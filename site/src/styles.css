@@ -751,3 +751,14 @@ a:hover .book-cover, a:focus-visible .book-cover { transform: translateY(-3px); 
 .book-hero { display: flex; gap: 24px; align-items: flex-start; margin-bottom: 24px; flex-wrap: wrap; }
 .book-hero .card { flex: 1 1 22rem; }
 @media (prefers-reduced-motion: reduce) { .book-cover { transition: none; } }
+
+/* Table-of-contents groups that twirl open: the Raleigh books, on the
+   landing page and in the reader drawer, closed by default. The summary
+   keeps its native marker, the twirl-down triangle, so no display rule
+   here may turn it into a plain block. */
+.toc-group { background: var(--bg-elev); border-radius: var(--radius); padding: 20px; margin: 0 0 20px; box-shadow: var(--shadow); }
+.toc-group summary { cursor: pointer; }
+.toc-group-title { font-size: 21px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+.toc-group summary .muted { font-size: 15px; }
+.toc-group .links { margin-top: 12px; }
+.reader-toc-list summary { font-size: 13px; font-weight: 600; color: var(--label-2); margin: 14px 0 2px; cursor: pointer; }

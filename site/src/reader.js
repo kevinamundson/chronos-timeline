@@ -226,12 +226,19 @@
       if (!toc) { tocList.innerHTML = '<li><a href="../">Contents on the book page</a></li>'; return; }
       var html = '';
       toc.groups.forEach(function (g) {
-        html += '<li class="reader-toc-group"><span>' + g.title + '</span><ul>';
+        // The Raleigh books are twirl-downs, closed by default; the group
+        // holding the page being read opens, so the reader sees where they
+        // are. Short groups (Preface, Contents, single-essay books) stay
+        // open as plain lists.
+        var collapsible = /^Book [IVX]+$/.test(g.title);
+        var hasCurrent = g.units.some(function (u) { return u.url === location.pathname; });
+        if (collapsible) html += '<li class="reader-toc-group"><details' + (hasCurrent ? ' open' : '') + '><summary>' + g.title + '</summary><ul>';
+        else html += '<li class="reader-toc-group"><span>' + g.title + '</span><ul>';
         g.units.forEach(function (u) {
           var current = u.url === location.pathname ? ' aria-current="true"' : '';
           html += '<li><a href="' + u.url + '"' + current + '>' + u.title + '</a></li>';
         });
-        html += '</ul></li>';
+        html += collapsible ? '</ul></details></li>' : '</ul></li>';
       });
       tocList.innerHTML = html;
     });

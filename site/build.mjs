@@ -1755,7 +1755,16 @@ function writeBookLanding(book, units) {
     if (!groups.has(g)) groups.set(g, []);
     groups.get(g).push(u);
   }
-  const tocHtml = [...groups.entries()].map(([g, us]) => `<section class="card"><h2>${esc(g)}</h2><ul class="links">${us.map((u) => `<li><a href="./${esc(u.slug)}/">${esc(u.title)}</a></li>`).join('')}</ul></section>`).join('\n');
+  const tocHtml = [...groups.entries()].map(([g, us]) => {
+    const list = `<ul class="links">${us.map((u) => `<li><a href="./${esc(u.slug)}/">${esc(u.title)}</a></li>`).join('')}</ul>`;
+    // The Raleigh books are long (645 sections); each book is a twirl-down,
+    // closed by default, so the landing page is a shelf of five books rather
+    // than a wall of sections. Short groups stay open as plain cards.
+    if (/^Book [IVX]+$/.test(g)) {
+      return `<details class="toc-group"><summary><span class="toc-group-title">${esc(g)}</span> <span class="muted">${us.length} sections</span></summary>${list}</details>`;
+    }
+    return `<section class="card"><h2>${esc(g)}</h2>${list}</section>`;
+  }).join('\n');
   const count = book.kind === 'raleigh' ? `${units.length} sections` : book.kind === 'bc' ? `${units.length} issues` : units.length > 1 ? `${units.length} essays` : 'Complete text';
   const formats = book.kind === 'raleigh'
     ? 'Read online, or download the whole work or any section as Markdown, EPUB, Word, PDF, or XML (<a href="/raleigh-modern/">downloads</a>).'
