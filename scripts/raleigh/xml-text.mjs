@@ -7,14 +7,17 @@
 // Book II, Part I chapter. Pass 18 raises this through Chapter XXVIII, the end of the book.
 // `book3Through` is the last Book III, Part I chapter. Pass 19 stores Chapters I–VI.
 // Pass 20 stores the rest of Book III, Part I (Chapters VII–XII) and Book IV, Part I.
+// Pass 21 stores the remainder of Book IV, Part I, through Chapter VII, §. V.
 // `book4Through` is the last Book IV, Part I chapter. `book4SectionThrough` cuts that
 // last chapter at the close of the section div with that n. Pass 20 stops Book IV,
 // Chapter II at section n="10", the printed §. X (the battle of Arbela). Later
-// section divs in that chapter reuse n and are not printed §. X.
+// section divs in that chapter reuse n and are not printed §. X. Pass 21 stops
+// Book IV, Chapter VII at section n="5", the printed §. V.
 // The constant BOOK3_THROUGH is raised as each chapter of this pass is stored.
 // BOOK4_THROUGH is raised when Book IV is stored. BOOK4_SECTION_THROUGH applies
 // only when BOOK4_THROUGH is the chapter being cut. Pass 20 sets BOOK4_THROUGH
-// to 2 and BOOK4_SECTION_THROUGH to '10'.
+// to 2 and BOOK4_SECTION_THROUGH to '10'. Pass 21 sets BOOK4_THROUGH to 7 and
+// BOOK4_SECTION_THROUGH to '5'.
 // `<hi>` is the 1617 italic (EarlyPrint leaves the rend off the unadorned file).
 // Each passage carries `italics` as [start, end] pairs into `passage`, derived here.
 // The plain `passage` string does not contain the tags.
@@ -31,12 +34,12 @@ export const BOOK2_THROUGH = 28;
 /** Last Book III, Part I chapter stored in the account file. 0 means Book III is not included. */
 export const BOOK3_THROUGH = 12;
 /** Last Book IV, Part I chapter stored in the account file. 0 means Book IV is not included. */
-export const BOOK4_THROUGH = 2;
+export const BOOK4_THROUGH = 7;
 /**
  * When set, the last Book IV chapter is stored only through the close of this
- * section div. Null stores that chapter whole. Pass 20 uses '10'.
+ * section div. Null stores that chapter whole. Pass 20 uses '10'; pass 21 uses '5'.
  */
-export const BOOK4_SECTION_THROUGH = '10';
+export const BOOK4_SECTION_THROUGH = '5';
 /** Last Book V, Part I chapter. Book V has 6 chapters. 0 means Book V is not included. */
 export const BOOK5_THROUGH = 6;
 /**

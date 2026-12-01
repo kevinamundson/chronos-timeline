@@ -4,7 +4,9 @@
 // Chapters XVIII–XXIII (pass 16), and Chapters XXIV–XXVIII (pass 18).
 // Book III, Part I, Chapters I–VI (pass 19) are joined as they are stored.
 // Book III, Chapters VII–XII, and Book IV through Chapter II, §. X (pass 20)
-// are joined from b3-ch7-attach.mjs.
+// are joined from b3-ch7-attach.mjs. The remainder of Book IV, Part I —
+// Chapter II, §. XI through Chapter VII, §. V (pass 21, p04003–p04467) —
+// is joined from the same file, as PASS21.
 // covered.mjs keeps only these links there.
 import { CH7, CH7_NEW, CH7_EVENTS } from './ch7-attach.mjs';
 import { CH8_9, CH8_9_NEW, CH8_9_EVENTS } from './ch8-9-attach.mjs';
@@ -14,10 +16,10 @@ import { CH14_17, CH14_17_NEW, CH14_17_EVENTS } from './ch14-17-attach.mjs';
 import { CH18_23, CH18_23_NEW, CH18_23_EVENTS } from './ch18-23-attach.mjs';
 import { CH24_28, CH24_28_NEW, CH24_28_EVENTS } from './ch24-28-attach.mjs';
 import { B3, B3_NEW, B3_EVENTS, B3_CHAPTERS } from './b3-ch1-attach.mjs';
-import { PASS20, PASS20_NEW, PASS20_EVENTS, B4_CHAPTERS } from './b3-ch7-attach.mjs';
+import { PASS20, PASS20_NEW, PASS20_EVENTS, B4_CHAPTERS, PASS21, PASS21_NEW, PASS21_EVENTS } from './b3-ch7-attach.mjs';
 
-export const HAND_NEW = { ...CH7_NEW, ...CH8_9_NEW, ...CH10_NEW, ...CH11_13_NEW, ...CH14_17_NEW, ...CH18_23_NEW, ...CH24_28_NEW, ...B3_NEW, ...PASS20_NEW };
-export const HAND_EVENTS = new Set([...CH7_EVENTS, ...CH8_9_EVENTS, ...CH10_EVENTS, ...CH11_13_EVENTS, ...CH14_17_EVENTS, ...CH18_23_EVENTS, ...CH24_28_EVENTS, ...B3_EVENTS, ...PASS20_EVENTS]);
+export const HAND_NEW = { ...CH7_NEW, ...CH8_9_NEW, ...CH10_NEW, ...CH11_13_NEW, ...CH14_17_NEW, ...CH18_23_NEW, ...CH24_28_NEW, ...B3_NEW, ...PASS20_NEW, ...PASS21_NEW };
+export const HAND_EVENTS = new Set([...CH7_EVENTS, ...CH8_9_EVENTS, ...CH10_EVENTS, ...CH11_13_EVENTS, ...CH14_17_EVENTS, ...CH18_23_EVENTS, ...CH24_28_EVENTS, ...B3_EVENTS, ...PASS20_EVENTS, ...PASS21_EVENTS]);
 const CHAPTERS = new Set(['7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28']);
 
 export function isHand(p) {
@@ -35,7 +37,7 @@ export function isPass12(p) {
 }
 
 export function handEntries(passageId) {
-  return (CH7[passageId] || CH8_9[passageId] || CH10[passageId] || CH11_13[passageId] || CH14_17[passageId] || CH18_23[passageId] || CH24_28[passageId] || B3[passageId] || PASS20[passageId] || []).map((e) => {
+  return (CH7[passageId] || CH8_9[passageId] || CH10[passageId] || CH11_13[passageId] || CH14_17[passageId] || CH18_23[passageId] || CH24_28[passageId] || B3[passageId] || PASS20[passageId] || PASS21[passageId] || []).map((e) => {
     const i = e.indexOf('=');
     return i < 0 ? { id: e, surface: null } : { id: e.slice(0, i), surface: e.slice(i + 1) };
   });
