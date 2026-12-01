@@ -1,0 +1,45 @@
+name: Verify
+
+# Runs the same checks as the local `npm run verify` gate, on a networked
+# runner: validate, build (including the Raleigh download builder and
+# Pagefind), then the headless Playwright suite in Chromium and WebKit.
+# The BibleUp popover checks fetch live BSB/AIV text, so they only pass
+# here — the sandbox cannot reach those hosts.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Validate, build, and verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          # Tracks the repo's pinned toolchain (.node-version, currently 20).
+          node-version-file: '.node-version'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium webkit
+
+      - name: Validate and build
+        run: npm run build
+
+      - name: Verify
+        run: npm run verify
