@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "philip-the-commander",
+  "type": "person",
+  "title": "Philip the Commander",
+  "summary": "Raleigh names Philip the Commander in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Philip, an honest and obedient man, under whom Eumenes bestowed the weakest of his horse and Elephants in the right wing opposite Peithon, commanding him to protract the fight and make a leisurely retreat; by fighting and retiring together he kept that wing from loss. He is not Philip the father of Alexander, and not Philip the table king of Macedon. The one-word title would fold onto that record, so the title is three words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter IV, §. VI, sig. 507a–507b"
+    }
+  ]
+}
