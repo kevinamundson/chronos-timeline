@@ -41,8 +41,11 @@
     img.addEventListener('error', () => fail(img));
     img.addEventListener('load', () => loaded(img));
     // A cached image can finish before this script runs. A lazy image that has not
-    // started may also report complete with no pixels, so a zero width is not a failure.
+    // started may also report complete with no pixels, so a zero width is not a failure
+    // on its own — but one with a current source has already failed, and its error
+    // event fired before this listener existed, so run the fallback now.
     if (img.complete && img.naturalWidth > 0) loaded(img);
+    else if (img.complete && img.naturalWidth === 0 && img.currentSrc) fail(img);
   }
   if ('IntersectionObserver' in window) {
     const near = new IntersectionObserver((entries) => {
