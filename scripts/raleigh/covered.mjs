@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Covered text of Raleigh's History (1617): Preface, contents, Book I, Part I,
-// Book II, Part I, Book III, Part I, and Book IV, Part I through the last stored chapter.
+// Book II, Part I, Book III, Part I, Book IV, Part I through the last stored chapter,
+// and Book V, Part I through the last stored chapter.
 // Rebuilds data/raleigh-accounts.json. With --write, also adds a person record
 // for every named individual in that range who does not already have one.
 // Undated people get a null CFAH date and no sort year.
@@ -8,6 +9,7 @@
 //   node scripts/raleigh/covered.mjs
 //   node scripts/raleigh/covered.mjs --through=12
 //   node scripts/raleigh/covered.mjs --through=12 --book2=28 --book3=1 --write
+//   node scripts/raleigh/covered.mjs --through=12 --book2=28 --book3=12 --book4=7 --book4-section=5 --book5=1 --write
 //
 // --through is the last Book I, Part I chapter. It cannot be less than 8, because
 // passes 1–3 already covered Chapters I–VIII. --book2 is the last Book II, Part I
@@ -16,11 +18,13 @@
 // stores Chapters I–VI. Pass 20 stores Chapters VII–XII. Book III, Part I has twelve chapters.
 // --book4 is the last Book IV, Part I chapter. 0 leaves Book IV out. Pass 20 stores
 // Chapter I whole and Chapter II through --book4-section (the section div n).
-// Book IV, Part I has seven chapters.
+// Book IV, Part I has seven chapters. Pass 21 stores Chapters II §. XI through VII §. V.
+// --book5 is the last Book V, Part I chapter. 0 leaves Book V out. Pass 22 stores Chapter I.
+// Book V, Part I has six chapters. --book5 requires the earlier books at their full through-values.
 // The constant BOOK2_THROUGH is raised as each chapter of this pass is stored. A value of 8 is
 // unused: pass 12 took Chapters VIII and IX together.
 // The constant BOOK3_THROUGH is raised as each chapter of pass 19 and pass 20 is stored.
-// BOOK4_THROUGH stays 0 until Book IV is stored.
+// BOOK4_THROUGH is 7 from pass 21. BOOK5_THROUGH is raised as Book V is stored.
 // A passage is attached by the name as printed. Groups, places, and unnamed
 // people are not split into individuals. God, Jehovah, and the Holy Ghost are
 // not person records. Ambiguous shared names are left unattached.
@@ -45,6 +49,8 @@ const book4Arg = process.argv.find((a) => a.startsWith('--book4='));
 const book4Through = book4Arg ? Number(book4Arg.slice('--book4='.length)) : 0;
 const book4SectionArg = process.argv.find((a) => a.startsWith('--book4-section='));
 const book4SectionThrough = book4SectionArg ? book4SectionArg.slice('--book4-section='.length) : null;
+const book5Arg = process.argv.find((a) => a.startsWith('--book5='));
+const book5Through = book5Arg ? Number(book5Arg.slice('--book5='.length)) : 0;
 if (!Number.isInteger(throughChapter) || throughChapter < 8 || throughChapter > 12) {
   throw new Error('--through must be an integer from 8 to 12 (Book I, Part I ends at Chapter XII)');
 }
@@ -66,6 +72,12 @@ if (book4Through > 0 && book3Through !== 12) {
 if (book4SectionThrough && !/^\d+$/.test(book4SectionThrough)) {
   throw new Error('--book4-section must be the section div n, for example 10');
 }
+if (!Number.isInteger(book5Through) || book5Through < 0 || book5Through > 6) {
+  throw new Error('--book5 must be 0–6 (Book V, Part I has six chapters)');
+}
+if (book5Through > 0 && (book4Through !== 7 || book3Through !== 12 || book2Through !== 28 || throughChapter !== 12)) {
+  throw new Error('--book5 requires --through=12 --book2=28 --book3=12 --book4=7, so earlier books stay in the extract ahead of Book V');
+}
 const LINK = 'https://texts.earlyprint.org/works/A10357.xml';
 const SRC = 'raleigh-history-of-the-world';
 const SRC_ID = 'raleigh-history-of-the-world-1617';
@@ -86,7 +98,7 @@ for (const f of readdirSync(join(DATA, 'events')).filter((f) => f.endsWith('.jso
 const nameDoc = readJSON(join(DATA, 'name-forms.json'));
 
 const xml = loadXml(root);
-const passages = extractPassages(xml, { throughChapter, book2Through, book3Through, book4Through, book4SectionThrough });
+const passages = extractPassages(xml, { throughChapter, book2Through, book3Through, book4Through, book4SectionThrough, book5Through });
 const corpus = normalizedDocumentText(xml);
 for (const p of passages) {
   if (!corpus.includes(p.passage)) throw new Error(`passage ${p.id} is not verbatim in the 1617 text (${p.citation})`);
@@ -2061,7 +2073,7 @@ function earliestPassage(id) {
 function isBackfill(p) {
   if (!p) return false;
   if (p.kind === 'preface' || p.kind === 'contents') return true;
-  if (p.book === '2' || p.book === '3') return false;
+  if (p.book === '2' || p.book === '3' || p.book === '4' || p.book === '5') return false;
   return p.kind === 'body' && Number(p.chapter) < 8;
 }
 
@@ -2295,8 +2307,11 @@ function formsFor(id, title) {
   const person = nameDoc.people.find((p) => p.id === id);
   const stored = new Set((person?.forms || []).map((f) => f.form.toLowerCase()));
   stored.add((title || '').toLowerCase());
+  const pass22 = book5Through >= 1;
   const pass20 = book3Through >= 7 || book4Through >= 1;
-  const newNote = pass20
+  const newNote = pass22
+    ? 'Spelling only. Read in Book V, Part I, Chapter I.'
+    : pass20
     ? 'Spelling only. Read in Book III, Part I, Chapters VII–XII, and Book IV, Part I, through Chapter II, §. X.'
     : book3Through >= 1
     ? `Spelling only. Read in Book III, Part I, Chapter${book3Through === 1 ? '' : 's'} ${book3Through === 1 ? 'I' : `I–${['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][book3Through]}`}.`
@@ -2336,7 +2351,9 @@ function formsFor(id, title) {
     const holder = held.find((p) => p && p.passage.includes(form));
     if (!holder) continue;
     // Earlier passes stored the spellings they read. Add a form only from this pass.
-    const inPass = pass20
+    const inPass = pass22
+      ? (holder.kind === 'body' && holder.book === '5' && Number(holder.chapter) >= 1 && Number(holder.chapter) <= book5Through)
+      : pass20
       ? (holder.kind === 'body' && holder.book === '3' && Number(holder.chapter) >= 7 && Number(holder.chapter) <= book3Through)
         || (holder.kind === 'body' && holder.book === '4' && Number(holder.chapter) >= 1 && Number(holder.chapter) <= book4Through)
       : book3Through >= 1
