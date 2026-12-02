@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "telemachus-of-agrigentum",
+  "type": "person",
+  "title": "Telemachus of Agrigentum",
+  "summary": "Raleigh names Telemachus of Agrigentum in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Telemachus, who in the end fell upon Phalaris with the whole multitude of Agrigentum and stoned him to death. He is not Telemachus son of Ulysses. The one-word title would not say which, so the title is three words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter I, §. IV, subsection II, sig. 547b–548a"
+    }
+  ],
+  "alt_names": [
+    "Telemachus"
+  ]
+}

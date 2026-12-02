@@ -881,3 +881,26 @@ Every record keeps the sort it already had. The new people stay without a sort y
 Book IV, Chapter II, §. XI through Chapter VII, §. V, was attached by hand in `scripts/raleigh/b3-ch7-attach.mjs` (PASS21). A tribe is on its patriarch. Aetolians are `aetolus`; Macedonians were not attached to `macedon-son-of-osiris`, an asymmetry left for Kevin (see N111). A printed spelling that is already the title or a stored form of another record was not added as a name form. 398 of the 465 passages carry at least one link. The sixty-seven without one are listed in the pass log. See N109–N112.
 
 Existing events received an account where the passage narrates that event: `persian-empire-falls-to-alexander`, `alexander-dies-empire-divided`, `battle-of-ipsus`, `founding-of-rome`, `gauls-sack-rome`, `st-bartholomews-day-massacre`, and `wars-of-the-diadochi` (its first Raleigh account). No new event was created. There is no Lamian War event, no siege-of-Rhodes event, and none was invented.
+
+# Pass 22
+
+This pass is a single-size pass. Range covered: Book V, Part I, Chapter I, "CHAP. I. Of the first Punicke Warre.", sig. 537b through §. XI, sig. 570b. Two hundred six passages, p04468–p04673. Book V is now covered through Chapter I. The next passage is Book V, Part I, Chapter II, p04674. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+## Statements written
+
+None. No yeere of the World is printed in this chapter.
+
+Every record keeps the sort it already had. The new people stay without a sort year. No calculated sort was written.
+
+## Figures that were not entered
+
+- Reign lengths, including Gelon, Hiero I, Thrasybulus, Dionysius the Tyrant (eight and thirty years), Hiero II, and the twenty-four years of the first Punic War. See N117.
+- Olympiad marks, including Gelon's change of government in the second year of the seventy-second Olympiad, and the Sicilian war ending in the ninety-first Olympiad. They were not put on `first-olympic-games`. See N117.
+- Army numbers, fleets, talents, furlongs, and the ship-losses of seven hundred Roman and five hundred Carthaginian quinqueremes. They were not given a new event. See N117.
+- Calendar years printed as 1378, 1380, 1588, 1589, 1590, 1596, and 1597. They are not yeeres of the World. See N117.
+
+## Names
+
+Book V, Chapter I was attached by hand in `scripts/raleigh/b5-ch1-attach.mjs` (PASS22). A tribe is on its patriarch. Aetolians are `aetolus`. Phoenicians are `phoenix`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 161 of the 206 passages carry at least one link. The forty-five without one are listed in the pass log. See N114–N117.
+
+Existing events received an account where the passage narrates that event: `founding-of-carthage` (p04485). No new event was created. There is no first-Punic-War event, no battle-of-Mylae event, no Regulus-in-Africa event, and none was invented.

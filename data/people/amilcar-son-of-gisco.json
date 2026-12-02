@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "amilcar-son-of-gisco",
+  "type": "person",
+  "title": "Amilcar son of Gisco",
+  "summary": "Raleigh names Amilcar son of Gisco in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Amilcar, the son of Gisco, who gathering the remainders of a ship-wreck passed over into Sicily, fought Agathocles near Gela, closed him up in Syracuse, and was carried prisoner into the city and beheaded. He is not Amilcar Barcas. The title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter I, §. IV, subsection IV, sig. 556b"
+    }
+  ],
+  "alt_names": [
+    "Amilcar"
+  ]
+}
