@@ -1220,7 +1220,7 @@ for (const [path, shot, sel] of [
   await r.page.locator('#reader-toc-toggle').click();
   await r.page.waitForSelector('#reader-toc-list li a', { state: 'attached', timeout: 10000 });
   const tocN = await r.page.locator('#reader-toc-list li a').count();
-  check('library: contents drawer lists all 645 sections', tocN === 645, `${tocN} links`);
+  check('library: contents drawer lists all 644 sections', tocN === 644, `${tocN} links`); // 644 after the N113 excision (section-6b removed)
   const drawerGroups = await r.page.locator('#reader-toc-list details').evaluateAll((els) => els.map((e) => ({ title: e.querySelector('summary').textContent.trim(), open: e.open })));
   check('library: drawer Books are closed by default', drawerGroups.length === 5 && drawerGroups.every((g) => !g.open), drawerGroups.map((g) => g.title).join(' | '));
   await r.page.locator('#reader-toc-list details summary').first().click();
