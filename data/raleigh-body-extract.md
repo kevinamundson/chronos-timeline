@@ -904,3 +904,27 @@ Every record keeps the sort it already had. The new people stay without a sort y
 Book V, Chapter I was attached by hand in `scripts/raleigh/b5-ch1-attach.mjs` (PASS22). A tribe is on its patriarch. Aetolians are `aetolus`. Phoenicians are `phoenix`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 161 of the 206 passages carry at least one link. The forty-five without one are listed in the pass log. See N114–N117.
 
 Existing events received an account where the passage narrates that event: `founding-of-carthage` (p04485). No new event was created. There is no first-Punic-War event, no battle-of-Mylae event, no Regulus-in-Africa event, and none was invented.
+
+# Pass 23
+
+This pass is a single-size pass. Range covered: Book V, Part I, Chapter II, "CHAP. II. Of diuers actions passing betweene the first and second Punick Warres.", sig. 570b through §. VIII, sig. 595a. One hundred twenty-two passages, p04674–p04795: 1, 10, 20, 21, 5, 8, 32, 11, and 14. Book V is now covered through Chapter II. The next passage is Book V, Part I, Chapter III, p04796, "CHAP. III. Of the second Punick Warre.", sig. 595b. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+## Statements written
+
+None. No yeere of the World is printed in this chapter.
+
+Every record keeps the sort it already had. The new people stay without a sort year. No calculated sort was written.
+
+## Figures that were not entered
+
+- Reign lengths, including Demetrius the son of Antigonus (ten yeeres) and the other reigns named in this chapter. See N121.
+- Olympiad marks, including the one hundred and foure and twentieth Olympiad (p04745). They were not put on `first-olympic-games`. See N121.
+- Army numbers, fleets, and the day-counts of the battles. They were not given a new event. See N121.
+- "in the yeere 1503" (p04789), the French retreat at Naples. That is not a yeere of the World. It was not stored. See N121.
+- "three and twentie yeeres" after the peace with Carthage (p04795). That is not a yeere of the World. See N121.
+
+## Names
+
+Book V, Chapter II was attached by hand in `scripts/raleigh/b5-ch2-attach.mjs` (PASS23). A tribe is on its patriarch. Aetolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 107 of the 122 passages carry at least one link. The fifteen without one are listed in the pass log. See N118–N121.
+
+Existing events received an account where the passage narrates that event: `gauls-sack-rome` (p04783). It is not attached on p04795, where the city name sits in a gap. No new event was created. There is no second-Punic-War event, no Trebia event, no Cannae event, and none was invented.

@@ -10,6 +10,7 @@
 // Pass 20 stores the rest of Book III, Part I (Chapters VII–XII) and Book IV, Part I.
 // Pass 21 stores the remainder of Book IV, Part I, through Chapter VII, §. V.
 // Pass 22 stores Book V, Part I, Chapter I (p04468–p04673).
+// Pass 23 stores Book V, Part I, Chapter II (p04674–p04795).
 // `book4Through` is the last Book IV, Part I chapter. `book4SectionThrough` cuts that
 // last chapter at the close of the section div with that n. Pass 20 stops Book IV,
 // Chapter II at section n="10", the printed §. X (the battle of Arbela). Later
@@ -20,6 +21,7 @@
 // only when BOOK4_THROUGH is the chapter being cut. Pass 20 sets BOOK4_THROUGH
 // to 2 and BOOK4_SECTION_THROUGH to '10'. Pass 21 sets BOOK4_THROUGH to 7 and
 // BOOK4_SECTION_THROUGH to '5'. Pass 22 sets BOOK5_THROUGH to 1 (Chapter I only).
+// Pass 23 sets BOOK5_THROUGH to 2 (Chapters I and II, through p04795).
 // `<hi>` is the 1617 italic (EarlyPrint leaves the rend off the unadorned file).
 // Each passage carries `italics` as [start, end] pairs into `passage`, derived here.
 // The plain `passage` string does not contain the tags.
@@ -45,13 +47,14 @@ export const BOOK4_SECTION_THROUGH = '5';
 /**
  * Last Book V, Part I chapter stored in the account file. Book V has 6 chapters.
  * 0 means Book V is not included. Pass 22 stores Chapter I only.
+ * Pass 23 stores through Chapter II (p04795).
  */
-export const BOOK5_THROUGH = 1;
+export const BOOK5_THROUGH = 2;
 /**
  * The full work: Preface, contents, and Books I–V, Part I, whole.
  * `extractFullPassages` uses this (modern edition). It keeps the intake ids.
  * `book5Through` here stays 6 so the stored modern files cover all of Book V,
- * even while the account file stops at Chapter I (BOOK5_THROUGH).
+ * even while the account file stops at Chapter II (BOOK5_THROUGH).
  */
 export const FULL_THROUGH = {
   throughChapter: 12,

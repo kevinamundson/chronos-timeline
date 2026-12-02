@@ -8,8 +8,9 @@
 // Hercules and Mars stay unattached (N33). Men who share a name are kept
 // apart only where the passage says which one.
 
-/** Book V chapters attached only from this table. */
-export const B5_CHAPTERS = new Set(['1']);
+/** Book V chapters attached only by hand. Chapter I is PASS22 in this file.
+ * Chapter II is PASS23 in b5-ch2-attach.mjs. */
+export const B5_CHAPTERS = new Set(['1', '2']);
 
 export const PASS22 = {
   // CHAP. I. Of the first Punicke Warre. p04468–p04673.

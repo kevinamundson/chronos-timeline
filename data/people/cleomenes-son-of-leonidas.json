@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "cleomenes-son-of-leonidas",
+  "type": "person",
+  "title": "Cleomenes son of Leonidas",
+  "summary": "Raleigh names Cleomenes son of Leonidas in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Cleomenes, also printed Cleomones, son of Leonidas, to whom the widow of Agis was given, afterwards King of Sparta against Aratus, and entertained in Egypt by Ptolemy Euergetes. He is not Cleomenes who deposed Demaratus. The one-word title would fold onto that record, so the title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter II, §. VI, sig. 586b–587a"
+    }
+  ],
+  "alt_names": [
+    "Cleomones"
+  ]
+}
