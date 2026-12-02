@@ -11,6 +11,7 @@
 //   node scripts/raleigh/covered.mjs --through=12 --book2=28 --book3=1 --write
 //   node scripts/raleigh/covered.mjs --through=12 --book2=28 --book3=12 --book4=7 --book4-section=5 --book5=1 --write
 //   node scripts/raleigh/covered.mjs --through=12 --book2=28 --book3=12 --book4=7 --book4-section=5 --book5=2 --write
+//   node scripts/raleigh/covered.mjs --through=12 --book2=28 --book3=12 --book4=7 --book4-section=5 --book5=3 --write
 //
 // --through is the last Book I, Part I chapter. It cannot be less than 8, because
 // passes 1–3 already covered Chapters I–VIII. --book2 is the last Book II, Part I
@@ -21,13 +22,15 @@
 // Chapter I whole and Chapter II through --book4-section (the section div n).
 // Book IV, Part I has seven chapters. Pass 21 stores Chapters II §. XI through VII §. V.
 // --book5 is the last Book V, Part I chapter. 0 leaves Book V out. Pass 22 stores Chapter I.
-// Pass 23 stores Chapter II (p04674–p04795). Book V, Part I has six chapters.
+// Pass 23 stores Chapter II (p04674–p04795). Pass 24 stores Chapter III (p04796–p05050).
+// Book V, Part I has six chapters.
 // --book5 requires the earlier books at their full through-values.
 // The constant BOOK2_THROUGH is raised as each chapter of this pass is stored. A value of 8 is
 // unused: pass 12 took Chapters VIII and IX together.
 // The constant BOOK3_THROUGH is raised as each chapter of pass 19 and pass 20 is stored.
 // BOOK4_THROUGH is 7 from pass 21. BOOK5_THROUGH is raised as Book V is stored.
-// Pass 23 sets it to 2. A spelling note for Chapter II must not retag Chapter I.
+// Pass 23 sets it to 2. Pass 24 sets it to 3. A spelling note for Chapter III must
+// not retag Chapter I or Chapter II.
 // A passage is attached by the name as printed. Groups, places, and unnamed
 // people are not split into individuals. God, Jehovah, and the Holy Ghost are
 // not person records. Ambiguous shared names are left unattached.
@@ -2310,10 +2313,13 @@ function formsFor(id, title) {
   const person = nameDoc.people.find((p) => p.id === id);
   const stored = new Set((person?.forms || []).map((f) => f.form.toLowerCase()));
   stored.add((title || '').toLowerCase());
-  const pass23 = book5Through >= 2;
-  const pass22 = book5Through >= 1 && !pass23;
+  const pass24 = book5Through >= 3;
+  const pass23 = book5Through >= 2 && !pass24;
+  const pass22 = book5Through >= 1 && !pass23 && !pass24;
   const pass20 = book3Through >= 7 || book4Through >= 1;
-  const newNote = pass23
+  const newNote = pass24
+    ? 'Spelling only. Read in Book V, Part I, Chapter III.'
+    : pass23
     ? 'Spelling only. Read in Book V, Part I, Chapter II.'
     : pass22
     ? 'Spelling only. Read in Book V, Part I, Chapter I.'
@@ -2357,7 +2363,9 @@ function formsFor(id, title) {
     const holder = held.find((p) => p && p.passage.includes(form));
     if (!holder) continue;
     // Earlier passes stored the spellings they read. Add a form only from this pass.
-    const inPass = pass23
+    const inPass = pass24
+      ? (holder.kind === 'body' && holder.book === '5' && Number(holder.chapter) >= 3 && Number(holder.chapter) <= book5Through)
+      : pass23
       ? (holder.kind === 'body' && holder.book === '5' && Number(holder.chapter) >= 2 && Number(holder.chapter) <= book5Through)
       : pass22
       ? (holder.kind === 'body' && holder.book === '5' && holder.chapter === '1')

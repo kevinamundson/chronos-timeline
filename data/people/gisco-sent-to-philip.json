@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "gisco-sent-to-philip",
+  "type": "person",
+  "title": "Gisco sent to Philip",
+  "summary": "Raleigh names Gisco sent to Philip in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Gisco, sent with Bostar and Mago from Hannibal to ratify the agreement with Philip, and detected by the Romans. He is not Gesco of the mercenary war. The one-word title would not say which, so the title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter III, §. XII, sig. 631b–632a"
+    }
+  ],
+  "alt_names": [
+    "Gisco"
+  ]
+}

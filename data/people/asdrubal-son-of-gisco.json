@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "asdrubal-son-of-gisco",
+  "type": "person",
+  "title": "Asdrubal son of Gisco",
+  "summary": "Raleigh names Asdrubal son of Gisco in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Asdrubal the son of Gisco, named with Mago in Spain, five days' march from Asdrubal son of Amilcar. He is not Asdrubal brother of Hannibal, and not Asdrubal at Cannae. The title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter III, §. XI, sig. 627b–628b"
+    }
+  ],
+  "alt_names": [
+    "Asdrubal the sonne of Gisco",
+    "Asdrubal, the sonne of Gisco",
+    "ASDRVBAL",
+    "Gisco"
+  ]
+}

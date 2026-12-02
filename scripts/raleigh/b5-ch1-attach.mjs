@@ -9,8 +9,9 @@
 // apart only where the passage says which one.
 
 /** Book V chapters attached only by hand. Chapter I is PASS22 in this file.
- * Chapter II is PASS23 in b5-ch2-attach.mjs. */
-export const B5_CHAPTERS = new Set(['1', '2']);
+ * Chapter II is PASS23 in b5-ch2-attach.mjs. Chapter III is PASS24 in
+ * b5-ch3-attach.mjs. */
+export const B5_CHAPTERS = new Set(['1', '2', '3']);
 
 export const PASS22 = {
   // CHAP. I. Of the first Punicke Warre. p04468–p04673.

@@ -2520,6 +2520,55 @@ Pass 19 read Book III, Part I, Chapters I–VI, and stopped at the end of Chapte
   2. Name a figure that should be stored, or an existing event that should gain or lose a passage.
 - **Recommendation:** option 1.
 
+### N122. Chapter III of Book V was attached by hand, and the tribes go to the patriarchs
+
+- **Why it matters:** This chapter is the second Punic War, from Hannibal in Spain through Zama and the peace. It prints most cities, rivers, and mountains in capitals. The automatic linker would have made people of places and headings. So `scripts/raleigh/b5-ch3-attach.mjs` names each person or event on each passage by hand. Names not in that table are not attached. 227 of the 255 passages carry at least one link. The twenty-eight without one are listed in `docs/raleigh-body-pass-log.md`. There is no XML section n="7"; the printed §. VII heading sits inside section 6 as p04854. A passage that names a tribe is on the patriarch. Aetolians are `aetolus`. Romans, Carthaginians, Spaniards, Gauls and Gaules, Samnites, Campans, Lucans, Brutians, Ligurians, Numidians, Africans, Latines, and the other nations and armies as groups were not attached to a patriarch. Places in capitals were not made people. Hercules and Mars stay unattached (N33). A spelling that is already the title or a stored form of another record is not added as a name form.
+- **Options:**
+  1. Leave the tribes on the patriarchs, as now.
+  2. Make a separate record for each tribe, and move the land passages there.
+- **Recommendation:** option 1. It matches N59, N65, N71, N77, N83, N89, N94, N98, N102, N109, N114, and N118.
+
+### N123. Men who share a name in this chapter
+
+- **Why it matters:** Each was kept apart only where the passage says which one it means.
+  - **Hannibal:** stored `hannibal` is the great Hannibal, son of Amilcar Barcas, throughout this chapter, including the headings HANNIBAL.
+  - **Amilcar:** Amilcar and Barcas, and AMILCAR at Eryx, are `amilcar-barcas`.
+  - **Hanno:** the old enemy of the Barchine house at Carthage, including the Aegates speech Raleigh ascribes to him, is `hanno-against-the-mercenaries`. Hanno left east of Iberus is `hanno-east-of-iberus`. Hanno son of Bomilcar at the Rhone is `hanno-son-of-bomilcar`. Hanno sent to the Lucans is `hanno-to-the-lucans`. Hanno in the Capua garrison is `hanno-in-capua`. Hanno of the Sardinian revolt is `hanno-of-the-sardinian-revolt`. Hanno with Epicides at Agrigentum is `hanno-with-epicides`. He is not `hanno-at-agrigentum` of the first war.
+  - **Asdrubal:** the son-in-law who died in Spain before Saguntum, and the Iberus treaty, stay `asdrubal-in-spain`. Hannibal's brother, including ASDRVBAL the son of AMILCAR, is `asdrubal-brother-of-hannibal`. The cavalry commander at Cannae is `asdrubal-at-cannae`. Asdrubal son of Gisco, also printed Gesco, is `asdrubal-son-of-gisco`. Asdrubal the Kid, also printed Asdrubal Haedus, is `asdrubal-the-kid`. Stored `asdrubal` (the name-etymology record) was not used.
+  - **Scipio:** stored `scipio` (contents table, title "Scipio", form "Scipio African") was not used for the body. The Consul wounded at Ticinum is `p-cornelius-scipio`. His brother sent into Spain is the pass-23 `cn-cornelius-scipio`. The son afterward surnamed Africanus, including P. CORNELIVS SCIPIO of the headings, is `scipio-africanus`. "the two Scipio's" as a pair were left unattached.
+  - **Fabius:** Q. Fabius who offered peace or war at Carthage is `q-fabius`. The Dictator, QFABIVS, Q. Fabius Maximus, and the Shield, is `fabius-maximus`. Q. Fabius the son of that Consul is `q-fabius-the-son`. Fabius the Roman historian is `fabius-pictor`.
+  - **Varro:** the Consul C. Terentius Varro is `c-terentius-varro`. Stored `varro` was not used. P. Quintilius Varus is `p-quintilius-varus`.
+  - **Liuie:** the historian stays `livy`. The Consul at Metaurus, also printed Liuius, Linius, and M. Liuius, is `m-livius-the-consul`. The title is "Liuie the Consul" so it does not fold onto the historian.
+  - **Aemilius / Paulus:** Aemilius against Demetrius Pharius is `aemilius-against-demetrius-pharius`. Paulus / Aemilius / L. Aemilius Paulus at Cannae is `paulus-the-consul`. He is not `paulus-aemylius` (Perseus) and not the Gallic-war `aemilius-the-consul`.
+  - **Marcellus, Flaminius, Claudius Nero:** Marcellus is the pass-23 `m-claudius-marcellus`. Flaminius, including FLAMINIVS, is stored `flaminius`. C. Claudius Nero, in Spain and at Metaurus, is the stored `claudius-against-asdrubal`. Appius Claudius at Capua is `appius-claudius-at-capua`, not the decemvir.
+  - **Mago:** Hannibal's brother is `mago-brother-of-hannibal`. Mago sent to Philip with Gisco and Bostar is `mago-sent-to-philip`. He is not `mago-the-ambassador` of Pyrrhus's time.
+  - **Hiero / Hieronymus / Hippocrates:** Hiero and Hieron are `hieron-ii`. Hieronymus of Syracuse is `hieronymus-of-syracuse`, not `hieronymus-aegyptius`. Hippocrates with Epicides is `hippocrates-of-syracuse`, not the physician.
+  - **Philip:** Philip King of Macedon in this chapter is `philip-v-of-macedon`.
+  - **Cato:** "the elder Cato" (p04888) is the existing `cato`.
+  - **Later ages:** Henrie the second of France is `henry-ii`. Don Iohn is `don-iohn`, not stored `john`. Philip, the second, of Spaine is `philip-king-of-spaine`. Sir Francis Bacon is the existing `francis-bacon`. Captaine Gam and King Henrie the fift are `captaine-gam` and `henry-the-fifth`. Marshall Monluc is stored `monluc`.
+  - **Five HAND_NEW titles already had records:** `appian`, `archimedes`, `francis-bacon`, `gentius`, `philinus`. No new file was written for those five. The passages are on the stored records.
+- **Options:**
+  1. Leave these as they are.
+  2. Name a passage that should move to another record, or two records that should merge.
+- **Recommendation:** option 1. A silent merge would attach a different man.
+
+### N124. Names that were not attached in this chapter
+
+- **Why it matters:** Hercules and Mars stay unlinked (N33). God, the Lord, and Fortune were not made people. Gaps were not filled. Hannibal's brother left in Spain on p04813 sits in a gap. The old Consuls on p04857 ("〈◊ 〉 and Atilius") leave Seruilius in a gap. The Dictator on p04880 ("M. 〈◊ 〉") is unnamed there; `m-junius-the-dictator` is attached only where M. Iunius is printed. "the two Scipio's" as a pair were left off. Groups were not split into invented individuals. Nations, cities, rivers, and headings were not made people. Twenty-eight passages have no link: p04811, p04815, p04816, p04872, p04909, p04919, p04942, p04959, p04991–p04996, p04998–p05001, p05003–p05011, p05021. Several of those are headings or the duels digression in §. XVII †. II–III.
+- **Options:**
+  1. Leave these unattached, as now.
+  2. Name the man for a passage, and it will be attached.
+- **Recommendation:** option 1, unless you know the man.
+
+### N125. No yeere of the World, and figures that have no new event
+
+- **Why it matters:** No sentence in p04796–p05050 prints a yeere of the World. `year_am` was not stored. `year_bc_ad` stays null. Every new person has `sorting_year` null. Reign lengths, army numbers, the eight months of Saguntum, and Hannibal's age of about six and twenty, or nine yeeres at the altar, were not entered (N46, N101, N105, N112, N117, N121). Dated statements written in this pass: 0.
+- **Where an existing event was attached:** the passage narrates it. `second-punic-war` is attached on p04796 (the chapter heading) and p04813 ("So began the second Punick Warre"). `gauls-sack-rome` is attached on p04842 ("since Rome itselfe was taken"). No Trebia event, Trasimene event, Cannae event, Metaurus event, or Zama event exists, and none was invented.
+- **Options:**
+  1. Leave the years unstored and these events as attached, as now.
+  2. Name a figure that should be stored, or an existing event that should gain or lose a passage.
+- **Recommendation:** option 1.
+
 ## O. Dynasty of Slaves (BLK SHP Scott, 2026)
 
 Source: BLK SHP Scott, *Dynasty of Slaves: Uncovering the Archeological Record of Israel in Egypt* (BLK SHP Publishing, 2026; Kindle Direct Publishing). eBook ISBN 979-8-9960110-3-2; softcover 979-8-9960110-0-1; hardcover 979-8-9960110-2-5; audiobook 979-8-9960110-1-8. © the author, all rights reserved. The dated statements are in `data/dynasty-of-slaves-dates-extract.md`. The chronology `dynasty-of-slaves` is display only. It does not set a sort year. Citations are chapter and section. The edition has no printed page numbers.
