@@ -1758,7 +1758,7 @@ function writeBookLanding(book, units) {
   }
   const tocHtml = [...groups.entries()].map(([g, us]) => {
     const list = `<ul class="links">${us.map((u) => `<li><a href="./${esc(u.slug)}/">${esc(u.title)}</a></li>`).join('')}</ul>`;
-    // The Raleigh books are long (645 sections); each book is a twirl-down,
+    // The Raleigh books are long (644 sections); each book is a twirl-down,
     // closed by default, so the landing page is a shelf of five books rather
     // than a wall of sections. Short groups stay open as plain cards.
     if (/^Book [IVX]+$/.test(g)) {

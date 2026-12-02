@@ -28,6 +28,9 @@
 //     misprint for "hath" (has) in five passages (p00008, p00012, p00027,
 //     p00979, p02718) and is corrected to "has" in the modern edition
 //     only; the original text is untouched. See PASSAGE_CORRECTIONS.
+//   - Excision (Kevin, Dec 1, 2026, N113): the duplicated Book II block
+//     inside Book IV, Chapter III is cut out of the modern edition only;
+//     the original text is untouched. See PASSAGE_CUTS.
 //   - Dates, figures, and citations are never rewritten (repo cardinal
 //     rule). The original text is untouched.
 //   - A passage is addressable by the same passage id the intake uses
@@ -258,6 +261,9 @@ const FOOTNOTES = {
   p02228: [{ word: 'cuened', note: 'Unknown word.' }],
   p04168: [{ word: 'wcs', note: 'Unknown word.' }],
   p03601: [{ word: 'ns', note: 'Unknown word.' }],
+  // N113: the two broken joints of the excised block (see PASSAGE_CUTS).
+  p04141: [{ word: 'perform', note: 'The 1617 text breaks off here: the passage that follows in the print is a misplaced block from Book II, Chapter I, §. V–VI, omitted in this edition (N113).' }],
+  p04152: [{ word: 'disappointed', note: 'The Eumenes narrative resumes here; the Sarah and Rab. Solomon passage that precedes it in the print is a misplaced block from Book II, Chapter I, §. VI, omitted in this edition (N113).' }],
 };
 const FOOTNOTE_MARKS = ['¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'];
 
@@ -284,6 +290,68 @@ function applyFootnotes(id, text, spans, startN) {
     notes.push({ n, word: fn.word, text: fn.note });
   }
   return { text: out, spans: cur, notes };
+}
+
+// Excision of the duplicated Book II block from Book IV, Chapter III
+// (Kevin, 2026-12-01, open question N113). The EarlyPrint XML repeats the
+// end of Book II, Chapter I, §. V and the whole of §. VI inside Book IV,
+// Chapter III, between §. IX's first paragraph and §. X; the misplaced
+// block also holds the continuation of the Eumenes narrative, so §. IX is
+// split around it. The original text is untouched. In the modern edition
+// only:
+//   - p04141 keeps its Eumenes head and drops the Laban tail (cut after
+//     "which now intending to performe, he").
+//   - p04142–p04151 are dropped whole (the duplicated Laban/Abraham text;
+//     it stands in its proper place in Book II, Chapter I, §. V–VI,
+//     p01572–p01582).
+//   - p04152 drops its Sarah/Rab. Solomon head and keeps the Eumenes tail
+//     (cut before "for to was shamefully disappointed").
+//   - p04152–p04155 are re-filed under §. IX (section 9); the misplaced
+//     §. VI file (section-6b) is not generated. Their citations still read
+//     §. VI, as printed: citations are never rewritten.
+// The two broken joints carry footnotes (see FOOTNOTES). A marker that
+// does not occur exactly once throws: the cut must be exact, never guessed.
+const EXCISED_PASSAGES = new Set([
+  'p04142', 'p04143', 'p04144', 'p04145', 'p04146',
+  'p04147', 'p04148', 'p04149', 'p04150', 'p04151',
+]);
+const PASSAGE_CUTS = {
+  p04141: { after: 'which now intending to performe, he' },
+  p04152: { before: 'for to was shamefully disappointed' },
+};
+const PASSAGE_REFILE = {
+  p04152: '9', p04153: '9', p04154: '9', p04155: '9',
+};
+
+function countOccurrences(text, marker) {
+  return text.split(marker).length - 1;
+}
+
+// Apply the N113 excision to one passage. Returns null to drop the
+// passage, or the passage with its text, italics, and section adjusted.
+function applyExcision(p) {
+  if (EXCISED_PASSAGES.has(p.id)) return null;
+  const cut = PASSAGE_CUTS[p.id];
+  let passage = p.passage;
+  let italics = p.italics || [];
+  if (cut && cut.after) {
+    if (countOccurrences(passage, cut.after) !== 1) throw new Error(`excision marker not found exactly once in ${p.id}`);
+    const end = passage.indexOf(cut.after) + cut.after.length;
+    passage = passage.slice(0, end);
+    italics = italics.map(([a, b]) => [Math.min(a, end), Math.min(b, end)]).filter(([a, b]) => a < b);
+  }
+  if (cut && cut.before) {
+    if (countOccurrences(passage, cut.before) !== 1) throw new Error(`excision marker not found exactly once in ${p.id}`);
+    const start = passage.indexOf(cut.before);
+    passage = passage.slice(start);
+    italics = italics
+      .map(([a, b]) => [a - start, b - start])
+      .filter(([a, b]) => b > 0 && a < passage.length)
+      .map(([a, b]) => [Math.max(a, 0), Math.min(b, passage.length)])
+      .filter(([a, b]) => a < b);
+  }
+  const refile = PASSAGE_REFILE[p.id];
+  return { ...p, passage, italics, ...(refile ? { section: refile } : {}) };
 }
 
 // Modernize one passage, keeping the italic spans. Returns the modern text
@@ -461,6 +529,12 @@ export function buildModernEdition() {
   for (const r of nameReplacements) nameByNorm.set(normPhrase(r.phrase), r.modern);
 
   const full = extractFullPassages(loadXml(root));
+  // N113: excise the duplicated Book II block from the Book IV modern
+  // files (the original XML is untouched; see PASSAGE_CUTS). Dropped
+  // passages never reach the grouping below, so the re-filed Eumenes
+  // passages (p04152–p04155) group with §. IX and no section-6b file
+  // is generated.
+  const passages = full.map(applyExcision).filter(Boolean);
   // Group passages into sections: document-order runs of
   // (kind, book, part, chapter, section). Preface and contents are their own files.
   const groups = [];
@@ -470,7 +544,7 @@ export function buildModernEdition() {
     if (p.kind === 'contents') return `contents-book-${p.book || '?'}`;
     return `body/${p.book}/${p.part}/${p.chapter}/${p.section ?? 'intro'}`;
   };
-  for (const p of full) {
+  for (const p of passages) {
     const key = groupKey(p);
     if (!cur || cur.key !== key) {
       if (cur) groups.push(cur);
@@ -729,6 +803,15 @@ pass can link a passage to its modern form directly.
   it; the original stays as a quotation: \`*Sic vos non vobis* ("Thus you
   labour not for yourselves")\`. Translations are in
   \`scripts/raleigh/translations.json\`.
+- One editorial excision (Kevin, Dec 1, 2026, N113): the duplicated Book II
+  block inside Book IV, Chapter III is cut out of this edition only. The
+  end of Book II, Chapter I, §. V and the whole of §. VI appear twice in
+  the 1617 print — once in their proper place and once misplaced inside
+  Book IV, Chapter III, splitting the Eumenes narrative of §. IX around
+  it. Here p04141 keeps only its Eumenes head, p04142–p04151 are omitted
+  (the text stands in Book II, Chapter I, §. V–VI), p04152 keeps only its
+  Eumenes tail, and p04152–p04155 are filed under §. IX. The two broken
+  joints carry footnotes. The original text is untouched.
 - Dates, figures, and citations are never rewritten. The original text is
   untouched.
 
