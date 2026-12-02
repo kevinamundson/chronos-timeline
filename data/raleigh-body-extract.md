@@ -928,3 +928,25 @@ Every record keeps the sort it already had. The new people stay without a sort y
 Book V, Chapter II was attached by hand in `scripts/raleigh/b5-ch2-attach.mjs` (PASS23). A tribe is on its patriarch. Aetolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 107 of the 122 passages carry at least one link. The fifteen without one are listed in the pass log. See N118–N121.
 
 Existing events received an account where the passage narrates that event: `gauls-sack-rome` (p04783). It is not attached on p04795, where the city name sits in a gap. No new event was created. There is no second-Punic-War event, no Trebia event, no Cannae event, and none was invented.
+
+# Pass 24
+
+This pass is a single-size pass. Range covered: Book V, Part I, Chapter III, "CHAP. III. Of the second Punick Warre.", sig. 595b through §. XXI, sig. 680b–681a. Two hundred fifty-five passages, p04796–p05050: 1, 15, 4, 4, 14, 7, 21, 10, 11, 9, 15, 12, 10, 13, 15, 23, 22, 19, 6, 6, and 18. There is no XML section n="7"; the printed §. VII heading is p04854 inside section 6. Book V is now covered through Chapter III. The next passage is Book V, Part I, Chapter IV, p05051, "CHAP. IIII. Of PHILIP the father of PERSEVS, King of Macedon; His first Acts and warre with the Romans, by whom he was subdued.", sig. 681a. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+## Statements written
+
+None. No yeere of the World is printed in this chapter.
+
+Every record keeps the sort it already had. The new people stay without a sort year. No calculated sort was written.
+
+## Figures that were not entered
+
+- Reign lengths and ages, including Hannibal about six and twenty when chosen general, and nine yeeres old at the altar. See N125.
+- The eight months of Saguntum, army numbers, fleets, and the day-counts of the battles. They were not given a new event. See N125.
+- Calendar years and Olympiad marks, if any, are not yeeres of the World. See N125.
+
+## Names
+
+Book V, Chapter III was attached by hand in `scripts/raleigh/b5-ch3-attach.mjs` (PASS24). A tribe is on its patriarch. Aetolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 227 of the 255 passages carry at least one link. The twenty-eight without one are listed in the pass log. See N122–N125.
+
+Existing events received an account where the passage narrates that event: `second-punic-war` (p04796, p04813); `gauls-sack-rome` (p04842). No new event was created. There is no Trebia event, no Trasimene event, no Cannae event, no Metaurus event, no Zama event, and none was invented.

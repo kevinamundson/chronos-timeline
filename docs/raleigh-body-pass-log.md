@@ -618,6 +618,37 @@ The fifteen passages without a link are: p04674, p04675, p04676, p04679, p04685,
 
 The open questions for this chapter are N118–N121.
 
+# Pass 24
+
+Range covered: Book V, Part I, Chapter III, sig. 595b, through §. XXI, sig. 680b–681a. The heading is "CHAP. III. Of the second Punick Warre." Two hundred fifty-five passages, p04796–p05050: 1 (chapter heading), 15, 4, 4, 14, 7, 21, 10, 11, 9, 15, 12, 10, 13, 15, 23, 22, 19, 6, 6, and 18. There is no XML section n="7"; the printed §. VII heading is p04854 inside section 6. Book V is now covered through Chapter III. The next passage is Book V, Part I, Chapter IV. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+Hand table: `scripts/raleigh/b5-ch3-attach.mjs`, PASS24, PASS24_NEW, PASS24_EVENTS. `B5_CHAPTERS` is `['1','2','3']`. `BOOK5_THROUGH` is 3 in `scripts/raleigh/xml-text.mjs` (the stored account file; `FULL_THROUGH.book5Through` stays 6 so the modern edition still covers all of Book V). `covered.mjs` treats `--book5=3` as this pass (`pass24`). `--book5=2` still uses the Chapter II note and does not treat Chapter III as pass 23. The spelling note on the new forms is "Spelling only. Read in Book V, Part I, Chapter III."
+
+Counts:
+
+- Dated statements written: 0
+- People created: 110, all first named in this range, all display-only. Five HAND_NEW titles already had records (`appian`, `archimedes`, `francis-bacon`, `gentius`, `philinus`); no new file was written for those five.
+- Places created: 0
+- Events created: 0
+- Existing person and event files rewritten: 0. `second-punic-war` received an account (p04796, p04813). `gauls-sack-rome` gained p04842.
+- Name forms added: 63. The note on each of these forms is "Spelling only. Read in Book V, Part I, Chapter III." No earlier form was rewritten. A surface already held by another record was not stored.
+- Accounts: 5,050 passages on 2,954 records. The first 4,795 passages are unchanged, no earlier link was dropped, and no earlier record was renamed.
+
+Cumulative totals through pass 24:
+
+- Dated statements: 167
+- People created: 2,431
+- Name forms: 1,543
+- Accounts: 5,050 passages on 2,954 records
+
+Events attached (existing records only): `second-punic-war` (p04796, p04813); `gauls-sack-rome` (p04842). No Trebia, Trasimene, Cannae, Metaurus, or Zama event exists, and none was invented.
+
+Surfaces are the printed 1617 forms. 227 of the 255 passages carry at least one link.
+
+The twenty-eight passages without a link are: p04811, p04815, p04816, p04872, p04909, p04919, p04942, p04959, p04991, p04992, p04993, p04994, p04995, p04996, p04998, p04999, p05000, p05001, p05003, p05004, p05005, p05006, p05007, p05008, p05009, p05010, p05011, p05021.
+
+The open questions for this chapter are N122–N125.
+
 ## RESUME POINT
 
-Book V, Part I, Chapter III. The heading is "CHAP. III. Of the second Punick Warre." Pass 23 stopped at the close of Book V, Part I, Chapter II, §. VIII. The last stored passage is p04795, Book V, Part I, Chapter II, §. VIII, sig. 595a. The next passage is p04796, sig. 595b. Do not start again inside Book V Chapter II. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21), `scripts/raleigh/b5-ch1-attach.mjs` (pass 22), and `scripts/raleigh/b5-ch2-attach.mjs` (pass 23). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 2. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1' and '2'. Book V still names many people who share letters with records already stored.
+Book V, Part I, Chapter IV. The heading is "CHAP. IIII. Of PHILIP the father of PERSEVS, King of Macedon; His first Acts and warre with the Romans, by whom he was subdued." Pass 24 stopped at the close of Book V, Part I, Chapter III, §. XXI. The last stored passage is p05050, Book V, Part I, Chapter III, §. XXI, sig. 680b–681a. The next passage is p05051, sig. 681a. Do not start again inside Book V Chapter III. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21), `scripts/raleigh/b5-ch1-attach.mjs` (pass 22), `scripts/raleigh/b5-ch2-attach.mjs` (pass 23), and `scripts/raleigh/b5-ch3-attach.mjs` (pass 24). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 3. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1', '2', and '3'. Book V still names many people who share letters with records already stored.
