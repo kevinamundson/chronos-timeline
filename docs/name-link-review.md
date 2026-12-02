@@ -10,9 +10,9 @@ Tubal in a passage or note about Cain’s line resolves to Tubal-cain. Otherwise
 
 - Tubal resolved to Tubal-cain: 9
 - Tubal resolved to Japheth’s son: 40
-- Ambiguous tokens left unlinked: 4916 occurrences, 163 distinct tokens
-- Names that match no record, in the 1617 passages and in summaries and descriptions: 65051 occurrences, 9646 distinct names
-- Capitalized words skipped as citation boilerplate or intake wording: 105554
+- Ambiguous tokens left unlinked: 6437 occurrences, 173 distinct tokens
+- Names that match no record, in the 1617 passages and in summaries and descriptions: 70638 occurrences, 10072 distinct names
+- Capitalized words skipped as citation boilerplate or intake wording: 109358
 - Overrides stored: 0
 
 ## Tubal
@@ -57,7 +57,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 
 ### Alexander
 
-- Occurrences: 355
+- Occurrences: 633
 - Candidates: alexander-balas (Alexander); alexander-jannaeus (Alexander); alexander-the-great (Alexander the Great)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
@@ -110,8 +110,11 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:event:thales-predicts-eclipse:chronologies:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 408 (p… |
 | note:event:thales-predicts-eclipse:chronologies:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 578 (printed p. 564… |
 | note:event:wars-of-the-diadochi:summary | 1 | Alexander's generals fight over his empire |
+| note:person:abiasares:description | 1 | …ndia, an Enemy to Omphis, who having heard that Alexander had received his enemy Omphis into his protecti… |
+| note:person:abulites:description | 1 | …ites, governor of Susa, who gave the City up to Alexander with fifty thousand talents of silver in money,… |
 | note:person:ada:description | 1 | … out by Darius his Lieutenants, and who adopted Alexander her sonne. The printed spelling is kept. No yee… |
 | note:person:aeropus-the-conspirator:description | 1 | …aid to haue foreshewen, hired by Darius to slay Alexander. He is not Aeropus the Macedonian King. The one… |
+| note:person:agathon:description | 1 | …orld (1617). Agathon, one of the three Captains Alexander left in charge of Babylon. The printed spelling… |
 | note:person:alcetas:description | 1 | …tory of the World (1617). Alcetas, the sonne of Alexander the Rich, slaine by Archelaus together with Ale… |
 | note:person:alexander-balas:description | 1 | …d in Raleigh's History of the World (1617). The Alexander which called himselfe the sonne of Antiochus Ep… |
 | note:person:alexander-balas:summary | 1 | Raleigh names Alexander in the History of the World (1617). |
@@ -120,11 +123,17 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:alexander-of-epirus:description | 1 | Named in Raleigh's History of the World (1617). Alexander, King of Epirus, brother of Olympias, who marri… |
 | note:person:alexander-of-pheres:description | 1 | Named in Raleigh's History of the World (1617). Alexander, the Tyrant of Pheres, murdered before Lycophro… |
 | note:person:alexander-son-of-amintas:description | 1 | Named in Raleigh's History of the World (1617). Alexander, the sonne of Amintas King of Macedon, great Gr… |
+| note:person:alexander-son-of-cassander:description | 1 | Named in Raleigh's History of the World (1617). Alexander, the younger son of Cassander, who called in Py… |
+| note:person:alexander-son-of-polysperchon:description | 1 | Named in Raleigh's History of the World (1617). Alexander, the son of Polysperchon, to whom Antigonus gav… |
+| note:person:alexander-son-of-roxana:description | 2 | Named in Raleigh's History of the World (1617). Alexander, the young son of Alexander the Great by Roxana… |
 | note:person:alexander-the-great:dates:birth:2:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 423 (p… |
 | note:person:alexander-the-great:dates:birth:3:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 595 (printed p. 581… |
 | note:person:alexander-the-great:dates:death:2:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 434 (p… |
 | note:person:alexander-the-great:dates:death:3:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 595 (printed p. 581… |
 | note:person:alexander-the-great:name-form:0:citation | 1 | …art I, Chapter I, sig. 36b. The passage prints “Alexander”. |
+| note:person:amenides:description | 1 | …. Amenides, sometime Darius his Secretary, whom Alexander made Governor of the Araspians or Euergetae. Th… |
+| note:person:amyntas-of-parthenia:description | 1 | …s History of the World (1617). Amyntas, left by Alexander with six thousand Horse in Parthenia, when he e… |
+| note:person:amyntas-the-conspirator:description | 1 | …s one of the partners in the conspiracy against Alexander, with Demetrius and Nicanor. He is not Amyntas … |
 | note:person:anaxagoras:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 409 (p… |
 | note:person:anaxagoras:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 578 (printed p. 564… |
 | note:person:anaxagoras:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 409 (p… |
@@ -133,54 +142,104 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:anaximander:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 578 (printed p. 564… |
 | note:person:anaximander:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 408 (p… |
 | note:person:anaximander:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 578 (printed p. 564… |
+| note:person:antipater-son-of-cassander:description | 1 | … not Antipater already on record, Lieutenant of Alexander in Greece and Macedon. The one-word title would… |
 | note:person:antipater:description | 1 | …, who put her to death, and later Lieutenant of Alexander in Greece and Macedon. The printed spelling is … |
+| note:person:apollodorus-the-captain:description | 1 | … (1617). Apollodorus, one of the three Captains Alexander left in charge of Babylon with Agathon and Mine… |
+| note:person:arimazes:description | 1 | …Arimazes, a startup-Rebel, who defended against Alexander a strong piece of ground on the top of a high H… |
+| note:person:ariobarzanes:description | 1 | …he World (1617). Ariobarzanes, who kept against Alexander those Straights called Pylae Persidis, and bein… |
 | note:person:aristobulus:description | 1 | …us the Historian, from whom it is reported that Alexander imbraced the Wife of Memnon. The printed spelli… |
 | note:person:aristotle:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 415 (p… |
 | note:person:aristotle:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 585 (printed p. 571… |
 | note:person:aristotle:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 415 (p… |
 | note:person:aristotle:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 585 (printed p. 571… |
+| note:person:artabazus-father-of-barsine:description | 1 | …rtabazus, a Persian, father of Barsine, on whom Alexander begot Hercules. He is not Artabazus who fled wi… |
+| note:person:aspastes:description | 1 | …s History of the World (1617). Aspastes, one of Alexander his Provincial Governors, whom he commanded to … |
 | note:person:astaces:description | 1 | … Lieutenant in Aegypt, who deliuered Memphis to Alexander. The printed spelling is kept. No yeere of the … |
+| note:person:barsine:description | 1 | …e, the Daughter of Artabazus a Persian, on whom Alexander begot Hercules. The printed spelling is kept. N… |
+| note:person:bessus:description | 1 | …s own Commanders bound him and delivered him to Alexander, who gave him into the hands of Oxathres to be … |
 | note:person:betis:description | 1 | … who defended Gaza, also called Babemesis, whom Alexander drew about the streets. The printed spelling is… |
+| note:person:bevis:description | 1 | …evis of Southampton, named in the comparison of Alexander leaping from the top of the wall into a City of… |
+| note:person:carranus-the-captain:description | 1 | …nus, by whose industry and valour with Erigyius Alexander subdued again the Arians, who since he left the… |
+| note:person:catans:description | 1 | …h Dataphernes bound Bessus and delivered him to Alexander, and afterward with Spitamenes stirred the Bact… |
 | note:person:catus:description | 1 | …eigh's History of the World (1617). Catus, whom Alexander left Gouernour in Paphlagonia with one Regiment… |
+| note:person:cenus:description | 1 | …orments Philotas accused his own self, and whom Alexander commanded to invade the right wing at Hydaspes,… |
+| note:person:cleo:description | 1 | …617). Cleo, one of the two pernicious Parasites Alexander employed to allure the Macedonians to honour hi… |
 | note:person:cleopatra-daughter-of-philip:description | 1 | …er of Philip and Olympias, married to her Vncle Alexander King of Epirus, and after her Brother Alexander… |
 | note:person:cleopatra-daughter-of-ptolemy:description | 1 | …7). Cleopatra, daughter of Ptolomie and wife of Alexander. Not Cleopatra VII. No yeere of the World was t… |
+| note:person:clitus:description | 1 | …armed men. He is not Clitus the Black, slain by Alexander. The printed spelling is kept. No yeere of the … |
+| note:person:clytus:description | 1 | …nio, and derided the Oracle of Ammon, for which Alexander slew him at a drunken Banquet, and afterward so… |
+| note:person:cohortanes:description | 1 | … (1617). Cohortanes, who submitted himself unto Alexander, feasted him greatly, and presented him with th… |
+| note:person:cophes:description | 1 | …'s History of the World (1617). Cophes, sent by Alexander to persuade Arimazes to yield the place, showin… |
 | note:person:darius-of-the-first-race:description | 1 | …the sonne of Hystaspes, and not the Darius whom Alexander conquered. The one-word title would fold onto t… |
+| note:person:dataphernes:description | 1 | …as he had done his Master, and delivered him to Alexander, and was afterward seized upon by the Dahans an… |
+| note:person:demetrius-of-the-kings-chamber:description | 1 | …s one of the partners in the conspiracy against Alexander. He is not Demetrius in the chronological table… |
 | note:person:demetrius-son-of-antiochus-the-great:description | 1 | …the sonnes of Antiochus the great, against whom Alexander made war. The other Demetrius named in this cha… |
+| note:person:dimnus:description | 1 | … conspired with some others against the life of Alexander, and went about to draw Nicomachus into the sam… |
 | note:person:diogenes-of-sinope:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 414 (p… |
 | note:person:diogenes-of-sinope:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 584 (printed p. 570… |
 | note:person:diogenes-of-sinope:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 414 (p… |
 | note:person:diogenes-of-sinope:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 584 (printed p. 570… |
+| note:person:erigyius:description | 1 | …yius, by whose industry and valour with Caranus Alexander subdued again the Arians. The printed spelling … |
+| note:person:eryx:description | 2 | …istory of the World (1617). Eryx, one upon whom Alexander won a passage in his journey into India, whose … |
 | note:person:euripides:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 417 (p… |
 | note:person:euripides:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 587 (printed p. 573… |
 | note:person:euripides:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 417 (p… |
 | note:person:euripides:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 587 (printed p. 573… |
 | note:person:gygea-wife-of-amyntas:description | 1 | …and a gapped sonne. She is not Gygea, sister of Alexander the sonne of Amintas. The one-word title would … |
 | note:person:gygea:description | 1 | …story of the World (1617). Gygea, the sister of Alexander the sonne of Amintas, giuen in marriage to Buba… |
+| note:person:hagis:description | 1 | …d horse and a hundred armed wagons to entertain Alexander at Hydaspes. The printed spelling is kept. No y… |
+| note:person:harpalus-the-treasurer:description | 1 | …aleigh's History of the World (1617). Harpalus, Alexander his Treasurer in Babylon, who lavishly consumed… |
 | note:person:hephaestion:description | 1 | …story of the World (1617). Hephaestion, to whom Alexander gaue the Kingdome of Zidon to dispose of. He is… |
 | note:person:heraclitus:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 412 (p… |
 | note:person:heraclitus:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 581 (printed p. 567… |
 | note:person:heraclitus:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 412 (p… |
 | note:person:heraclitus:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 581 (printed p. 567… |
+| note:person:hermolaus:description | 1 | …17). Hermolaus, who afterward conspired against Alexander, and made the Kings cruelty and delight in bloo… |
+| note:person:jolaus:description | 1 | …ipater, and brother of Cassander, cup-bearer to Alexander, by whom, as was suspected, the King was poison… |
+| note:person:leonatus:description | 3 | …od, a goodly Gentleman and valiant, directed by Alexander with Antigonus to break upon Porus his battle o… |
 | note:person:lycophron-of-pheres:description | 1 | …ycophron, who with Tisiphonus held Pheres after Alexander the Tyrant was murdered, till Philip beat them … |
+| note:person:lyncestes:description | 1 | …r, who had been three years in prison, and whom Alexander commanded to be slain while his hands were yet … |
 | note:person:memnon-the-persian:description | 1 | …aste prouisions and giue ground, and whose Wife Alexander imbraced after Issus. He is not Memnon who came… |
+| note:person:menedemus:description | 1 | …ory of the World (1617). Menedemus, employed by Alexander with three thousand foot and eight hundred hors… |
+| note:person:menon-of-arachosia:description | 1 | …h's History of the World (1617). Menon, left by Alexander to command over the Arachosians after he subdue… |
+| note:person:minetus:description | 1 | …orld (1617). Minetus, one of the three Captains Alexander left in charge of Babylon. The printed spelling… |
+| note:person:naburzanes:description | 1 | …arzanes in the passage where he was received by Alexander. The printed spelling is kept. No yeere of the … |
+| note:person:nearchus:description | 1 | … History of the World (1617). Nearchus, sent by Alexander with Onesicritus to discover the coast towards … |
 | note:person:nebuchadnezzar-ii:dates:reign:10:note | 1 | …ake. His siege of Tyre, about 200 yeeres before Alexander took it. Not converted. Not a yeere of the Worl… |
+| note:person:nicanor-the-conspirator:description | 1 | …s one of the partners in the conspiracy against Alexander, with Demetrius and Amyntas. He is not Nicanor … |
+| note:person:nicarides:description | 1 | …y of the World (1617). Nicarides, a creature of Alexander his own, who had the trust of Persepolis after … |
+| note:person:nicomachus:description | 1 | …and went about to draw into the treason against Alexander, who acquainted his own brother Ceballinus with… |
+| note:person:omphis:description | 1 | …e Country about Indus, who submitted himself to Alexander with all the strength of his Country, and six a… |
+| note:person:onesicritus:description | 1 | …story of the World (1617). Onesicritus, sent by Alexander with Nearchus to discover the coast towards the… |
+| note:person:orsines:description | 1 | … of Persia, of the race of Cyrus, who presented Alexander with many rich gifts at the Sepulchre of Cyrus … |
+| note:person:oxathres:description | 1 | … Oxathres, Darius his brother, into whose hands Alexander gave the Traitor Bessus to be tormented. The pr… |
+| note:person:oxyartes:description | 1 | …ld (1617). Oxyartes, the father of Roxana, whom Alexander had more solemnly married. The printed spelling… |
 | note:person:parmenio:description | 1 | …7). Parmenio, Lieutenant of Philip and later of Alexander, of whom it was said that the King without Parm… |
+| note:person:peithon:description | 1 | … Alexanders Captains, who proclaimed the Son of Alexander by Roxana, and afterwards slew Perdiccas in his… |
 | note:person:perdiccas-ii:description | 1 | …orld (1617). Perdiccas the second, the sonne of Alexander, who liued in the time of the Peloponnesian War… |
+| note:person:perdiccas-the-captain:description | 4 | … (1617). Perdiccas, one of Alexanders Captains, Alexander his General, who gave up the Indian horsemen at… |
 | note:person:pericles:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 406 (p… |
 | note:person:pericles:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 576 (printed p. 562… |
 | note:person:pericles:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 406 (p… |
 | note:person:pericles:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 576 (printed p. 562… |
+| note:person:phataphernes:description | 1 | …ther of his best followers submitted himself to Alexander, and was restored to his place and government. … |
 | note:person:philip-ii-of-macedon:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 424 (p… |
 | note:person:philip-ii-of-macedon:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 595 (printed p. 581… |
 | note:person:philip-ii-of-macedon:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 423 (p… |
 | note:person:philip-ii-of-macedon:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 593 (printed p. 579… |
 | note:person:philip-son-of-alexander-the-rich:description | 1 | …617). Philip, named last of the three sonnes of Alexander surnamed the rich. He is not Philip II of Maced… |
+| note:person:philip-son-of-cassander:description | 1 | … leaving his two younger brethren Antipater and Alexander to contend for the Kingdom. He is not Philip th… |
+| note:person:philip-the-commander:description | 1 | … wing from loss. He is not Philip the father of Alexander, and not Philip the table king of Macedon. The … |
 | note:person:philotas:description | 1 | …1617). Philotas, the Sonne of Parmenio, to whom Alexander gaue the gouernement of Tyre his Territorie, an… |
 | note:person:phoenix-of-thebes:description | 1 | … the World (1617). Phoenix, whom with Prothytes Alexander required the Thebans to deliuer as stirrers of … |
+| note:person:phradates:description | 1 | …'s History of the World (1617). Phradates, whom Alexander caused to be slain, suspecting his greatness. T… |
 | note:person:plato:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 414 (p… |
 | note:person:plato:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 584 (printed p. 570… |
 | note:person:plato:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 414 (p… |
 | note:person:plato:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 584 (printed p. 570… |
+| note:person:polysperchon:description | 1 | … Alexanders Captains, by whom Nora was taken in Alexander his journey into India, to whom Antipater beque… |
+| note:person:polystratus:description | 1 | …sented him water, and carried his last words to Alexander. The printed spelling is kept. No yeere of the … |
+| note:person:porus:description | 1 | …hat part of India beyond Hydaspes, who attended Alexander on the farther bank with thirty thousand foot, … |
 | note:person:prothytes:description | 1 | … the World (1617). Prothytes, whom with Phoenix Alexander required the Thebans to deliuer. The printed sp… |
 | note:person:psammones:description | 1 | … Psammones the Philosopher at Memphis, who told Alexander that God was the Father-King of all men. The pr… |
 | note:person:ptolemy-lathurus:description | 1 | …orld (1617). Ptolomaeus Lathurus, who overthrew Alexander King of the Iewes near Asophon. No yeere of the… |
@@ -188,7 +247,9 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:pythagoras:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 578 (printed p. 564… |
 | note:person:pythagoras:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 409 (p… |
 | note:person:pythagoras:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 578 (printed p. 564… |
+| note:person:roxana:description | 1 | …ne of the thirty beautiful Virgins presented to Alexander by Cohortanes, whom he had more solemnly marrie… |
 | note:person:sanballat:description | 1 | …e satrap of Samaria who revolted from Darius to Alexander. No yeere of the World was taken for him. Displ… |
+| note:person:satibarzanes:description | 2 | …History of the World (1617). Satibarzanes, whom Alexander had established in his former government over t… |
 | note:person:seleucus-i:summary | 1 | One of Alexander's generals; founder of the Seleucid kingdom. |
 | note:person:socrates-under-parmenio:description | 1 | …orld (1617). Socrates, to whom with Andromachus Alexander committed a charge vnder Parmenio. He is not So… |
 | note:person:socrates:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 412 (p… |
@@ -199,12 +260,16 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:sophocles:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 587 (printed p. 573… |
 | note:person:sophocles:dates:death:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 417 (p… |
 | note:person:sophocles:dates:death:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 587 (printed p. 573… |
+| note:person:spitamenes:description | 2 | …o with Catans delivered the Traitor Bessus into Alexander his hands, and afterward stirred the Bactrians … |
 | note:person:spithridates:description | 1 | …e of two Persian Commanders whom Plutarch sayth Alexander encountred at Granick. The printed spelling is … |
+| note:person:statira-daughter-of-darius:description | 1 | …617). Statira, Darius his eldest Daughter, whom Alexander married at Susa, and whom Roxana by assistance … |
 | note:person:strato-king-of-zidon:description | 1 | …of the World (1617). Strato King of Zidon, whom Alexander Macedon threw out. No yeere of the World was ta… |
 | note:person:thais:description | 1 | …orld (1617). Thais the Harlot, at whose request Alexander burnt the old Persepolis. The printed spelling … |
 | note:person:thales-of-miletus:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 408 (p… |
 | note:person:thales-of-miletus:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 577 (printed p. 563… |
+| note:person:thalestris:description | 1 | …thea, a Queen of the Amazons, who came to visit Alexander, and whose suit was that she might accompany hi… |
 | note:person:thebe:description | 1 | …History of the World (1617). Thebe, the wife of Alexander the Tyrant of Pheres, with whom Lycophron and T… |
+| note:person:thessalus:description | 1 | …). Thessalus, who was of the conspiracy against Alexander, having invited him to a drinking feast of purp… |
 | note:person:timoclea:description | 1 | …(1617). Timoclea, the sister of Theagenes, whom Alexander set at libertie after Thebes was taken, who thr… |
 | note:person:xenophanes:dates:birth:1:citation | 1 | …st ed., 2020), ch. 13 "The Misguided Greeks and Alexander's Ill-Fated Empire (800–150 BC)", PDF p. 412 (p… |
 | note:person:xenophanes:dates:birth:2:citation | 1 | …nd ed., 2024), ch. 21 "The Misguided Greeks and Alexander's Ill-Fated Empire", PDF p. 579 (printed p. 565… |
@@ -345,10 +410,372 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p04000 (Book IV, Part I, Chapter II, §. X, sig. 475b–476a) | 3 | …, which he 〈◊ 〉 yet dared so much as to hazard. Alexander consults with his Captaines, Parmenio perswades… |
 | p04001 (Book IV, Part I, Chapter II, §. X, sig. 476a) | 1 | The numbers which Alexander had, saith Arrianus, were fortie thousand foot,… |
 | p04002 (Book IV, Part I, Chapter II, §. X, sig. 476a) | 4 | …on whom to bestow the Garland: And lastly, That Alexander in person wrought wonders, being charged in his… |
+| p04005 (Book IV, Part I, Chapter II, §. XI, sig. 476b) | 1 | Alexander soone after Darius his departure arriues at Arb… |
+| p04006 (Book IV, Part I, Chapter II, §. XI, sig. 476b) | 3 | From Arbela Alexander took his way towards Babylon, where Mazeus in w… |
+| p04007 (Book IV, Part I, Chapter II, §. XI, sig. 476b–477a) | 1 | …who 〈◊ 〉 〈◊ 〉 stiled Chiliarchi. This new order Alexander brought in, was to honor those Captaines which … |
+| p04008 (Book IV, Part I, Chapter II, §. XI, sig. 477a) | 1 | While Alexander was yet in Babylon, there came to him a great s… |
+| p04009 (Book IV, Part I, Chapter II, §. XI, sig. 477a) | 1 | …afetie with the Kings treasures. And herein was Alexander well aduised, that whatsoeuer titles he gaue to… |
+| p04010 (Book IV, Part I, Chapter II, §. XI, sig. 477a) | 1 | While Alexander spoiled Arbela, Mazeus might haue furnisht the … |
+| p04013 (Book IV, Part I, Chapter II, §. XII, sig. 477b) | 1 | §. XII. How ALEXANDER came to Persepolis, and burnt it. |
+| p04014 (Book IV, Part I, Chapter II, §. XII, sig. 477b) | 2 | FRom Susa Alexander leadeth his Armie toward Persepolis, and when h… |
+| p04015 (Book IV, Part I, Chapter II, §. XII, sig. 477b) | 2 | …soners by the Persians, presented themselues to Alexander now in sight of Persepolis. These had the barba… |
+| p04016 (Book IV, Part I, Chapter II, §. XII, sig. 477b–478a) | 2 | …and siluer, and other jewels; there remained to Alexander himselfe one hundred and twentie thousand talen… |
+| p04018 (Book IV, Part I, Chapter II, §. XII, sig. 478a) | 2 | But Alexander is now returned to Persepolis, where those Hist… |
+| p04020 (Book IV, Part I, Chapter II, §. VIII, sig. 478a–478b) | 2 | …d him to be aduised, and serue the time, seeing Alexander was at hand, and that hee would at least make s… |
+| p04022 (Book IV, Part I, Chapter II, §. VIII, sig. 478b) | 1 | …they held, eyther by deliuering him Prisoner to Alexander, or if that hope failed, to make themselues Kin… |
+| p04023 (Book IV, Part I, Chapter II, §. VIII, sig. 478b–479a) | 3 | Alexander hauing knowledge that Darius was retyred toward… |
+| p04024 (Book IV, Part I, Chapter II, §. VIII, sig. 479a) | 3 | … sorrowes vnheard, but that by this Macedonian, Alexander might know and take vengeance on those Traitors… |
+| p04025 (Book IV, Part I, Chapter II, §. XIV, sig. 479a) | 1 | §. XIIII. How ALEXANDER pursued BESSVS, and tooke into his grace DARIVS… |
+| p04026 (Book IV, Part I, Chapter II, §. XIV, sig. 479a) | 1 | … euery man preparing for his 〈◊ 〉. Heereof when Alexander had knowledge, hee was greatly grieued; for the… |
+| p04027 (Book IV, Part I, Chapter II, §. XIV, sig. 479a–479b) | 2 | …her of his best followers, submit themselues to Alexander, and were restored to their places and gouernem… |
+| p04030 (Book IV, Part I, Chapter II, §. XV, sig. 479b) | 5 | …Historians, reporting this meeting of 〈◊ 〉 with Alexander, and some contradicting it. But, indeede, the 〈… |
+| p04039 (Book IV, Part I, Chapter II, §. XVI, sig. 480b) | 1 | §. XVI. How ALEXANDER fell into the Persians Luxurie: and how hee fur… |
+| p04040 (Book IV, Part I, Chapter II, §. XVI, sig. 480b–481a) | 2 | NOw as Alexander had begunne to change his condition after the t… |
+| p04041 (Book IV, Part I, Chapter II, §. XVII, sig. 481a) | 1 | §. XVII. A Conspiracie against ALEXANDER. The death of PHILOTAS and PARMENIO. |
+| p04042 (Book IV, Part I, Chapter II, §. XVII, sig. 481a) | 1 | ALEXANDER was, after he parted hence, no where resisted, … |
+| p04043 (Book IV, Part I, Chapter II, §. XVII, sig. 481a–481b) | 4 | … conspired with some others against the life of Alexander, went about to draw Nicomachus, a yong man whom… |
+| p04044 (Book IV, Part I, Chapter II, §. XVII, sig. 481b–482a) | 4 | …; he cryed out vpon the King in these wordes: O ALEXANDER, the malice of mine Enemies hath surmounted thy… |
+| p04047 (Book IV, Part I, Chapter II, §. XVII, sig. 482a) | 1 | …owne ill intent. Therefore, Seneca, speaking of Alexander, saith thus: Crudelit as minime humanum malum e… |
+| p04049 (Book IV, Part I, Chapter II, §. XVIII, sig. 482b) | 1 | §. XVIII. How ALEXANDER subdued the Bactrians, Sogdians, and other peop… |
+| p04050 (Book IV, Part I, Chapter II, §. XVIII, sig. 482b–483a) | 2 | WHen these things had end, Alexander went on with his Armie, and brought vnder his o… |
+| p04051 (Book IV, Part I, Chapter II, §. XVIII, sig. 483a) | 1 | In the meane while Alexander was arriued at a certaine Towne inhabited with … |
+| p04055 (Book IV, Part I, Chapter II, §. XVIII, sig. 483a) | 3 | In the heate of these tumults Alexander marched on( if we may beleeue Curtius and other… |
+| p04056 (Book IV, Part I, Chapter II, §. XVIII, sig. 483a) | 2 | …hat runnes betweene Sogdiana and Scythia, which Alexander past ouer, while Menedemus was imployed in the … |
+| p04058 (Book IV, Part I, Chapter II, §. XVIII, sig. 483b) | 1 | …ares nothing that may set out the greatnesse of Alexander) and the little bootie that was gotten; doe mak… |
+| p04059 (Book IV, Part I, Chapter II, §. XVIII, sig. 483b) | 2 | While Alexander was assuring himselfe of those Scythians border… |
+| p04060 (Book IV, Part I, Chapter II, §. XVIII, sig. 483b) | 2 | … of ground on the top of a high Hill; whom when Alexander had sought in vaine to winne by faire words, he… |
+| p04062 (Book IV, Part I, Chapter II, §. XIX, sig. 484a) | 1 | §. XIX. How ALEXANDER slew his owne friends. |
+| p04063 (Book IV, Part I, Chapter II, §. XIX, sig. 484a) | 1 | … the vertue of Philip the father before that of Alexander the sonne, or rather because he obiected to the… |
+| p04065 (Book IV, Part I, Chapter II, §. XIX, sig. 484a–484b) | 3 | …, who slew Bessus, and had lately reuolted from Alexander, was murdered by his Wife, and his head present… |
+| p04066 (Book IV, Part I, Chapter II, §. XIX, sig. 484b) | 3 | …e assembly, he told Cleo, That he thought, that Alexander would disdaine the gift of God-head from his Va… |
+| p04068 (Book IV, Part I, Chapter II, §. XX, sig. 484b–485b) | 16 | …one hundred and twenty thousand foot and horse, Alexander did enter the borders of 〈◊ 〉, where such of th… |
+| p04069 (Book IV, Part I, Chapter II, §. XI, sig. 485b) | 1 | §. XXI. How ALEXANDER finished his expedition, and returned out of In… |
+| p04070 (Book IV, Part I, Chapter II, §. XI, sig. 485b) | 1 | … their trauailes: or of those pettie Wars which Alexander made betweene the ouerthrow of Porus, and his s… |
+| p04073 (Book IV, Part I, Chapter II, §. XI, sig. 485b–486a) | 4 | … tells vs, that those two great Captaines( whom Alexander sought by all meanes to out-fame) when they ind… |
+| p04075 (Book IV, Part I, Chapter II, §. XI, sig. 486a) | 1 | …gypt) was wounded, and cured by an hearbe which Alexander dreamt that he had seene in the mouth of a Serp… |
+| p04079 (Book IV, Part I, Chapter II, §. XII, sig. 486b) | 1 | FRom Gedrosia, Alexander led his Armie into Carmania, and so drawing nee… |
+| p04080 (Book IV, Part I, Chapter II, §. XII, sig. 486b) | 1 | …nded; and their offences were so outragious, as Alexander was perswaded, that, had they not altogether de… |
+| p04082 (Book IV, Part I, Chapter II, §. XII, sig. 486b) | 1 | …ne handes in tormenting him. At which time also Alexander caused Phradates to be slaine, suspecting his g… |
+| p04084 (Book IV, Part I, Chapter II, §. XII, sig. 487a) | 2 | …ut he was reiected in Greece, and there slaine. Alexander greatly reioyced at the fidelitie of the Greeks… |
+| p04088 (Book IV, Part I, Chapter II, §. XIII, sig. 487b) | 1 | …t, as disproportionable to his fortune: to whom Alexander replyed, That hee did not enquire what became h… |
+| p04090 (Book IV, Part I, Chapter II, §. XIII, sig. 487b–488a) | 1 | … Seneca, who speaking of Philip the Father, and Alexander the Sonne, giues this judgement of them. Quod n… |
+| p04092 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 1 | §. I. Of the question about succession to ALEXANDER. |
+| p04093 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 2 | THE death of Alexander left his Armie( as 〈◊ 〉 the Athenian then compa… |
+| p04094 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 3 | …rmerly beene shewed, That Philip( the Father of Alexander) gouerning in Macedon as Protector, assumed vnt… |
+| p04095 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 1 | Alexander hauing taken many wiues, had issue by none of t… |
+| p04096 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 1 | Cleopatra the sister of Alexander, widdow to the King of Epirus, and Aridaeus his… |
+| p04099 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 2 | …ther of the Captaines, interpreted the words of Alexander; saying, That he left his Kingdome to the worth… |
+| p04100 (Book IV, Part I, Chapter III, §. I, sig. 488b–489a) | 1 | …it had beene great happinesse to haue succeeded Alexander. For not content to haue the acclamation of the… |
+| p04102 (Book IV, Part I, Chapter III, §. II, sig. 489a) | 1 | …d man, tooke vpon him to proclaime the Sonne of Alexander by Roxane, according to the counsaile which Per… |
+| p04105 (Book IV, Part I, Chapter III, §. II, sig. 489b–490a) | 2 | …s remaining with him. Then were the funerals of Alexander thought vpon; whose bodie hauing beene seuen da… |
+| p04107 (Book IV, Part I, Chapter III, §. III, sig. 490a) | 1 | … the courage which they had taken by his death. Alexander, not long before he died, had commanded that al… |
+| p04108 (Book IV, Part I, Chapter III, §. III, sig. 490a–490b) | 2 | …st likely assurance of his life. Craterus, whom Alexander held as of all men the most assured vnto him, w… |
+| p04109 (Book IV, Part I, Chapter III, §. III, sig. 490b) | 1 | …indeede who had long stood firme for Philip and Alexander, who also were the best horse-men of Greece, fu… |
+| p04111 (Book IV, Part I, Chapter III, §. IV, sig. 490b) | 1 | …sely sought the marriage of 〈◊ 〉, the sister of Alexander; yet about the same time hee either married Nic… |
+| p04112 (Book IV, Part I, Chapter III, §. IV, sig. 490b–491a) | 1 | …e Persians roome. This hee did not; neither did Alexander call him to account, being occupied with greate… |
+| p04113 (Book IV, Part I, Chapter III, §. IV, sig. 491a) | 1 | …( all old Souldiers) who planted in Colonies by Alexander, to bridle the barbarous Nations, were soone we… |
+| p04130 (Book IV, Part I, Chapter III, §. VII, sig. 493a–493b) | 2 | …n the best beloued, and most respected, both of Alexander and of the whole Armie. Next vnto these had Per… |
+| p04132 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 1 | …f these garboiles he celebrated the funerall of Alexander with great solemnitie, purchasing thereby to hi… |
+| p04137 (Book IV, Part I, Chapter III, §. VIII, sig. 494a–494b) | 1 | …kes. Python had liued in honourable place about Alexander; he was in the diuision of the Prouinces made G… |
+| p04157 (Book IV, Part I, Chapter III, §. X, sig. 497a) | 2 | …rotectors of King Aridaeus, and the children of Alexander, tooke the way to Asia the lesse, conducting th… |
+| p04158 (Book IV, Part I, Chapter III, §. X, sig. 497a–497b) | 2 | …; shee had led Armies, and( as a true Sister of Alexander) fighting hand to hand with Caeria Queene of th… |
+| p04163 (Book IV, Part I, Chapter III, §. XII, sig. 498a–498b) | 2 | … of mightie Princes, with such reputation, that Alexander in all his greatnesse was 〈◊ 〉 of him, and the … |
+| p04173 (Book IV, Part I, Chapter III, §. XV, sig. 500a) | 4 | …ping the one Hauen, saw him now Master of both. Alexander, the sonne of Polysperchon, came 〈◊ 〉 〈◊ 〉 afte… |
+| p04174 (Book IV, Part I, Chapter III, §. XV, sig. 500a–500b) | 2 | …tie; yet all too little to change Aridaeus into Alexander: for he did nothing there, but either laugh or … |
+| p04176 (Book IV, Part I, Chapter III, §. XVI, sig. 500b–501a) | 1 | …iue Cassander out of Athens, hee left his sonne Alexander, with such number of men, as excecded not the p… |
+| p04182 (Book IV, Part I, Chapter III, §. XVII, sig. 501b) | 1 | …m leaue to put in Olympias, and the children of Alexander, binding himselfe to them and their adherents, … |
+| p04187 (Book IV, Part I, Chapter III, §. XVIII, sig. 502a–502b) | 2 | …o bring help to her and her Nephew the sonne of Alexander; and in the meane time to giue her his aduice i… |
+| p04190 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | …e extirpation of the roiall house of Philip and Alexander: I hold it conuenient in this place, before we … |
+| p04192 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | …n Office, had a purpose to aduance the sonne of Alexander by Roxane to the Kingdome, and become Gouernour… |
+| p04193 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | …uainted with Cassander, who hated the memory of Alexander, and was therefore the fitter for her turne. |
+| p04194 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | …ther with the indignitie offered to himselfe by Alexander, who knocked his head against a wall for deridi… |
+| p04198 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | …h Polysperchon, and set vp, as King, her Nephew Alexander, the sonne of Roxane, remouing 〈◊ 〉 before Cass… |
+| p04201 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | …ead and buried, shee accused of poyson giuen to Alexander, & thereupon caused his Tombe to be throwne dow… |
+| p04204 (Book IV, Part I, Chapter III, §. XX, subsection I, sig. 503b) | 3 | … the State of things in that Countrie, ( though Alexander the sonne of Polysperchon were there with an Ar… |
+| p04210 (Book IV, Part I, Chapter III, §. XX, subsection III, sig. 504a–504b) | 1 | … in a copper bason. For these things, her sonne Alexander( otherwise louing her wel) forbade her to meddl… |
+| p04212 (Book IV, Part I, Chapter III, §. XX, subsection IV, sig. 504b) | 1 | …ne twentie yeeres waste, being vtterly razed by Alexander. By these meanes, especially by the restauratio… |
+| p04215 (Book IV, Part I, Chapter IV, §. I, sig. 505a) | 2 | …n order by compulsion. Therefore hee 〈◊ 〉, that Alexander had appointed vnto him in a dreame, a place for… |
+| p04240 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 1 | … of their seruices, in the warres of Philip and Alexander. |
+| p04246 (Book IV, Part I, Chapter IV, §. VIII, sig. 508b) | 1 | …id finely delude Pithon. By his greatnesse with Alexander; his authoritie in that Prouince where they lay… |
+| p04251 (Book IV, Part I, Chapter IV, §. IX, sig. 509a) | 1 | …e. In that Castle he found all the treasures of Alexander, with the Iewels of the Persian Kings, which, a… |
+| p04262 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 1 | …e. ANTIGONVS his declaration against CASSANDER. ALEXANDER the sonne of POLISPERCHON reuolteth from ANTIGO… |
+| p04264 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 3 | …ery cruelly slain Olympias, mother to the great Alexander; and not herewith contented, had shut vp in clo… |
+| p04266 (Book IV, Part I, Chapter V, §. III, sig. 510b–511a) | 1 | …imselfe, not without great cost. For he gaue to Alexander the sonne of Polysperchon fiue hundred talents,… |
+| p04267 (Book IV, Part I, Chapter V, §. III, sig. 511a) | 3 | … like to continue his. Finally, perceiuing that Alexander came furnished with plentie of gold, wherewith … |
+| p04268 (Book IV, Part I, Chapter V, §. III, sig. 511a) | 1 | Alexander had liued a while with Antigonus since the begi… |
+| p04272 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 2 | …behalfe had been sent into Peloponnesus against Alexander, finding no neede of his seruice in that Countr… |
+| p04273 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 1 | …for his losses in Syria. Likewise the reuolt of Alexander from Antigonus did equall the Confederacy, made… |
+| p04295 (Book IV, Part I, Chapter V, §. VIII, sig. 514b–515a) | 1 | …and many other Nations, ( which the victorie of Alexander had ouer-runne, with so hastie a course, as gau… |
+| p04297 (Book IV, Part I, Chapter V, §. VIII, sig. 515a) | 1 | …as the Macedonian Captaines, after the death of Alexander, 〈◊ 〉 to lay hold vpon those Prouinces, which h… |
+| p04304 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 1 | …all peace made and broken. How all the house of ALEXANDER was destroyed. |
+| p04306 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 2 | …lse colour, to the businesse: That the sonne of ALEXANDER by ROXANE, should be made King, when hee came t… |
+| p04307 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 1 | …n, of seeking to make himselfe Lord of all that Alexander had gotten. |
+| p04310 (Book IV, Part I, Chapter V, §. IX, sig. 516b–517a) | 3 | …g as yet vnborne, proclaimed Heire to the great Alexander. Immediatly vpon the death of Alexander, she ha… |
+| p04312 (Book IV, Part I, Chapter V, §. IX, sig. 517a) | 1 | …desired worke, that Cratesipolis, the Widdow of Alexander, Polysperchons sonne, gaue vp into his hands th… |
+| p04316 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | …ge: leading in his hand 〈◊ 〉 sonne of the great Alexander, and meaning to place him in his Fathers Throne… |
+| p04319 (Book IV, Part I, Chapter V, §. IX, sig. 518a–518b) | 3 | 〈◊ 〉, Sister vnto the great Alexander, lay for the most part in Sardes; whom he had a… |
+| p04354 (Book IV, Part I, Chapter VI, §. II, sig. 522a–522b) | 2 | … for Ptolomie, which they had formerly done for Alexander his Master, for as Alexander consulted the Orac… |
+| p04356 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 2 | …imed Captaine Generall of Greece, as Philip and Alexander had been in former times: whereupon( as if he w… |
+| p04362 (Book IV, Part I, Chapter VI, §. IV, sig. 523a–523b) | 1 | … so, that as ancient Captaines vnder Philip and Alexander, two of them were held worthie enough, to recei… |
+| p04363 (Book IV, Part I, Chapter VI, §. IV, sig. 523b) | 1 | …ell exercised: many of them hauing serued vnder Alexander; though of those old Companies, the long space … |
+| p04376 (Book IV, Part I, Chapter VI, §. VI, sig. 525b) | 4 | …sonne, whose two yonger brethren, Antipater and Alexander, 〈◊ 〉 for the Kingdome. In this quarrell Thessa… |
+| p04379 (Book IV, Part I, Chapter VI, §. VII, sig. 526a–526b) | 3 | …nd diuided the Kingdome with his yonger brother Alexander; who likewise felt the aide of Pyrrhus so troub… |
+| p04380 (Book IV, Part I, Chapter VI, §. VII, sig. 526b) | 1 | … him they seemed to behold the liuely figure of Alexander in his best qualitie. Other Kings did imitate, … |
+| p04394 (Book IV, Part I, Chapter VI, §. IX, sig. 528b) | 2 | …last of all the great Heröes which had followed Alexander. For now he seemed to himselfe, as Lord and Hei… |
+| p04423 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 1 | …ght enlarge his Empire to the West, as farre as Alexander had gotten Eastward; and still by one victorie … |
+| p04438 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 1 | …e children of those, which vnder the conduct of Alexander, had subdued all the East. Thus hee issued fort… |
+| p04440 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 1 | … in lesse then fiftie yeares after the death of Alexander, who sought to discouer and subdue vnknowne Cou… |
+| p04459 (Book IV, Part I, Chapter VII, §. V, sig. 535b–536a) | 1 | …all Greece, nor, indeede, in all the Lands that Alexander had wonne, any Leader of such name and worth, a… |
+
+### Darius
+
+- Occurrences: 364
+- Candidates: darius-d31 (Darius); darius-hystaspis (Darius Hystaspes); darius-i (Darius I); darius-iii (Darius)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:battle-of-marathon:chronologies:6:note | 3 | Darius prepares a second expedition after the news of … |
+| note:event:cambyses-conquers-egypt:chronologies:5:note | 2 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:event:esther-made-queen:description | 1 | …is made queen (Esth 2:17). Jones places this in Darius’s seventh year. The year is the Appendix F figu… |
+| note:event:esther-made-queen:summary | 1 | …is made queen (Esth 2:17). Jones places this in Darius’s seventh year. |
+| note:event:fall-of-babylon-539-bc:chronologies:7:note | 1 | …erting the Euphrates; the "second" taking is by Darius (3.159). Herodotus gives no year; Generations d… |
+| note:event:pseudo-smerdis-stops-the-temple:chronologies:1:note | 1 | …24 says the work ceased unto the second year of Darius. The name is not in that verse. |
+| note:event:reign-of-darius-i:chronologies:1:note | 1 | Heading "Darius the Great (522-486 bc)". |
+| note:event:reign-of-darius-i:chronologies:2:note | 1 | "Darius the Great (522–486 BC)" on the same page. |
+| note:event:reign-of-darius-i:chronologies:4:note | 1 | … Magus is unmasked; the seven conspirators make Darius king (3.68–88). |
+| note:event:reign-of-darius-i:chronologies:6:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:event:reign-of-xerxes-i:chronologies:4:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:event:second-temple-completed:chronologies:1:note | 1 | …pletion of the Second Temple in the 6th year of Darius (Ezra 6:15); Josephus shifts it to the 9th year… |
+| note:event:temple-rebuilding-resumed:chronologies:1:note | 1 | Jones identifies this Darius as the king of the second year in Haggai. Linke… |
+| note:event:temple-rebuilding-resumed:description | 1 | In Darius’s second year the Temple work begins again (Hag… |
+| note:event:temple-rebuilding-resumed:summary | 1 | In Darius’s second year the Temple work begins again (Hag… |
+| note:person:achemenes-son-of-darius:description | 1 | …tory of the World (1617). Achemenes, a sonne of Darius, gouernor of Aegypt. He is not Achaemenes, the … |
+| note:person:ada:description | 1 | … the Queene of Caria, who had beene cast out by Darius his Lieutenants, and who adopted Alexander her … |
+| note:person:aeropus-the-conspirator:description | 1 | … a Swallow is said to haue foreshewen, hired by Darius to slay Alexander. He is not Aeropus the Macedo… |
+| note:person:amenides:description | 1 | …History of the World (1617). Amenides, sometime Darius his Secretary, whom Alexander made Governor of … |
+| note:person:amintas-king-of-macedon:description | 1 | …World (1617). Amintas, King of Macedon, of whom Darius demanded the Earth and Water. He is not Amintas… |
+| note:person:amyntas-father-of-philip:description | 1 | …ilip. He is not Amintas King of Macedon of whom Darius demanded the Earth and Water, and not the table… |
+| note:person:amyntas-of-parthenia:description | 1 | …ather of Philip, and not Amyntas the Captain in Darius his pay. Whether he is the Amyntas named by Dim… |
+| note:person:amyntas-the-captain:description | 1 | …d (1617). Amyntas, Captaine of the Graecians in Darius his pay, who marched away in order after Issus,… |
+| note:person:amyntas-the-conspirator:description | 1 | …ather of Philip, and not Amyntas the Captain in Darius his pay. Whether he is the Amyntas left in Part… |
+| note:person:anabignes:description | 1 | …tory of the World (1617). Anabignes, a sonne of Darius, named last of the fiue sonnes left at his deat… |
+| note:person:ariabignes:description | 1 | …ory of the World (1617). Ariabignes, a sonne of Darius, who commaunded among the Princes of Persia oue… |
+| note:person:aristodemus-the-admiral:description | 1 | …igh's History of the World (1617). Aristodemus, Darius Admirall, whose Fleet was partly taken and in p… |
+| note:person:artabasanes:description | 2 | …ry of the World (1617). Artabasanes, a sonne of Darius, borne before Darius obtained the kingdome. The… |
+| note:person:artaphernes:description | 1 | …ernes, a sonne of Hystaspes, and Lieutenant for Darius in Sardis. The printed spellings were left as o… |
+| note:person:artozostre:description | 1 | …f the World (1617). Artozostre, the Daughter of Darius, married to Mardonius her Cosen germaine. The p… |
+| note:person:astaces:description | 1 | …Raleigh's History of the World (1617). Astaces, Darius his Lieutenant in Aegypt, who deliuered Memphis… |
+| note:person:atarnes:description | 1 | …tabanus as a great Commander in the warre which Darius made. The printed spelling is kept. No yeere of… |
+| note:person:atossa-wife-of-pharnaces:description | 1 | …a. She is not Queene Atossa, whose desire moued Darius to warre against the Greekes. The one-word titl… |
+| note:person:atossa:description | 1 | … the Grecian dames her bondwomen did first moue Darius to prepare warre against the Greekes. No yeere … |
+| note:person:bessus:description | 1 | …ho with Naburzanes conspired against his Master Darius, bound him in a Cart with Chains of Gold, and w… |
+| note:person:betis:description | 1 | …the World (1617). Betis, a faithfull seruant to Darius, who defended Gaza, also called Babemesis, whom… |
+| note:person:bubaris:description | 1 | …orld (1617). Bubaris, a principall Commander of Darius forces, who married Gygea. The printed spelling… |
+| note:person:cambyses-ii:dates:reign:4:note | 1 | …ed 8 years" is at the top of p. 89, followed by Darius. |
+| note:person:charidemus:description | 1 | …idemus, a banished Graecian of Athens, who told Darius the truth about his Armie and was slaine. The p… |
+| note:person:cyaxares:dates:reign:5:note | 1 | …e reign of Cyaxares. Given as the background to Darius's Scythian expedition. |
+| note:person:darius-d31:dates:reign:1:note | 1 | Thirty-first Dynasty, the third king. Not Darius the son of Hystaspes, and not the son of Xerxes… |
+| note:person:darius-d31:summary | 1 | Darius is named in Cory, Ancient Fragments (1876, ed. … |
+| note:person:darius-hystaspis:name-form:2:citation | 1 | …ter III, §. VII, sig. 401a. The passage prints “DARIVS”. |
+| note:person:darius-i:dates:birth:1:note | 1 | Darius's age at the time of Cyrus's last campaign. DER… |
+| note:person:darius-i:dates:death:1:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:person:darius-i:dates:reign:10:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:person:darius-i:dates:reign:12:note | 1 | Pass 1, p. 89, prints 'then Darius 36 years'. |
+| note:person:darius-i:dates:reign:3:note | 1 | Darius's siege of revolted Babylon. |
+| note:person:darius-i:dates:reign:4:note | 1 | Darius takes Babylon by Zopyrus's stratagem (the first… |
+| note:person:darius-i:dates:reign:5:note | 1 | Synchronism: the burning of Sardis falls in Darius's reign; it is his grievance against Athens. |
+| note:person:darius-i:dates:reign:8:note | 3 | Darius prepares a second expedition after the news of … |
+| note:person:darius-i:dates:reign:9:note | 2 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:person:darius-i:name-form:0:citation | 1 | …, 2013), p. 93 (PDF p. 95). The passage prints “Darius”. |
+| note:person:darius-i:name-form:1:citation | 1 | …r Polyhistor, ap. Eusebius. The passage prints “Darius”. |
+| note:person:darius-iii:description | 2 | Named in Raleigh's History of the World (1617). Darius their last King, with whom the Persians held Sy… |
+| note:person:darius-iii:summary | 1 | Raleigh names Darius in the History of the World (1617). |
+| note:person:darius-longimanus:description | 1 | Named in Raleigh's History of the World (1617). Darius Longimanus, in Metasthenes his catalogue, who i… |
+| note:person:darius-of-the-first-race:description | 3 | Named in Raleigh's History of the World (1617). Darius, named in Reineccius his first race of the Acha… |
+| note:person:dartus:description | 1 | …d before Ptolemie the second. Not folded onto a Darius record. No yeere of the World was taken for him… |
+| note:person:datis:description | 1 | …(1617). Datis, who commaunded the late Armie of Darius in Greece. His sonnes, who led the horsemen vnd… |
+| note:person:demantus:description | 1 | …anion King with Cleomenes, deposed, who fled to Darius. The printed spelling is kept. No yeere of the … |
+| note:person:hippagoras:description | 1 | …istory of the World (1617). Hippagoras, to whom Darius gaue order to prepare a Fleet for the Armie tha… |
+| note:person:hippias:description | 1 | …hens after his father, and who was presented to Darius after he gaue ouer the citie. The printed spell… |
+| note:person:histiaeus:description | 1 | …ridge, and preuailed with the Ionians to attend Darius. The two spellings were left as one man. No yee… |
+| note:person:hystaspes:description | 1 | …the World (1617). Hystaspes, the father of that Darius who was chosen King after the Magi, and named i… |
+| note:person:lauthinus:description | 1 | …m Iustine calleth by that name, and who refused Darius his Daughter in marriage. The printed spelling … |
+| note:person:mardonius:description | 2 | …he sonne of Gobryas, who commanded the Armie of Darius in Macedon, and married Artozostre the Daughter… |
+| note:person:masistes:description | 1 | …story of the World (1617). Masistes, a sonne of Darius, named with Artabasanes, Xerxes, Achemenes, and… |
+| note:person:megabasus:description | 1 | …'s History of the World (1617). Megabasus, whom Darius imployed in the inuasion of Thrace and Macedon,… |
+| note:person:miltiades:description | 1 | …o perswaded the Asian Graecians to breake downe Darius his bridge, and who perswaded the triall by bat… |
+| note:person:naburzanes:description | 2 | …. Naburzanes, who with Bessus conspired against Darius, and advised the election of Bessus, with promi… |
+| note:person:oebarus:description | 2 | …e World (1617). Oebarus, Master of the horse to Darius, who caused the horse to couer a Mare so that D… |
+| note:person:otanes-son-of-hystaspes:description | 1 | … Reineccius giues as a sonne of Hystaspes, with Darius, Artabanus, Artaphernes, and Atarnes. He is not… |
+| note:person:oxathres:description | 1 | …aleigh's History of the World (1617). Oxathres, Darius his brother, into whose hands Alexander gave th… |
+| note:person:patron:description | 1 | …eks, which had in all the former Battles served Darius with great faith, and offered himself to guard … |
+| note:person:phataphernes:description | 1 | …story of the World (1617). Phataphernes, one of Darius his greatest Commanders, who with other of his … |
+| note:person:polystratus:description | 1 | …Macedonian, who being pressed with thirst found Darius bathing in his own blood in a Cart, and present… |
+| note:person:priscus-artaxerxes:description | 2 | … calls Artaxerxes Assuerus, set in the place of Darius the sonne of Hystaspes. He was not equated with… |
+| note:person:sanballat:description | 1 | …nabula, the satrap of Samaria who revolted from Darius to Alexander. No yeere of the World was taken f… |
+| note:person:sisygambis:description | 1 | … of the World (1617). Sisygambis, the Mother of Darius, who led the Reareward in glorious Chariots at … |
+| note:person:statira-daughter-of-darius:description | 1 | …Raleigh's History of the World (1617). Statira, Darius his eldest Daughter, whom Alexander married at … |
+| note:person:tiridates:description | 1 | …dates, from Persepolis, who might have relieved Darius with the great mass of treasure laid up in that… |
+| note:person:xerxes-i:dates:reign:4:note | 2 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
+| note:person:xerxes-i:summary | 1 | King of Persia, son of Darius; invaded Greece (Herodotus 7.2 – 9.121). |
+| note:person:zopirus:description | 2 | …World (1617). Zopirus, who for the loue he bare Darius cut off his owne Eares and Nose, and deliuered … |
+| p00054 (Preface, sig. 16a–16b) | 1 | …ost mighty Princes of the world; That gaue vnto Darius the part of the greatest Emperour, and the part… |
+| p00522 (Contents, Book III, Part I, Chapter IIII, sig. 34b) | 1 | …things from the death of Cyrus to the reigne of Darius. |
+| p00526 (Contents, Book III, Part I, Chapter IIII, sig. 34b) | 1 | …IIII. Of the Inter-regnum betweene Cambyses and Darius. |
+| p00527 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | CHAP. V. Of Darius the Sonne of Hystaspes. |
+| p00528 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. I. OF Darius his Linage. |
+| p00529 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. II. Of Darius his Gouernement; and suppressing the rebellion … |
+| p00530 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. III. Of Darius his fauour to the Iewes in building the Temple. |
+| p00531 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. IIII. Of Darius his Scythian warre. |
+| p00533 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. VI. The first occasion of the Warre which Darius made vpon Greece; with a rehearsall of the Goue… |
+| p00535 (Contents, Book III, Part I, Chapter V, sig. 34b) | 2 | §. VIII. The Warre which Darius made vpon Greece; with the battaile of Marathon… |
+| p00626 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 2 | §. IIII. Of the vnwarlike Armie leuied by Darius against Alexander. The vnaduised courses which … |
+| p00628 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | §. VI. How Darius offered conditions of peace to Alexander. Alexa… |
+| p00630 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | §. VIII. How Alexander marching against Darius, was opposed very vnskilfully by the Enemie. |
+| p00631 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | §. IX. The new prouisions of Darius. Accidents foregoing the battaile of Arbela. |
+| p00635 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 2 | §. XIII. The Treason of Bessus against Darius. Darius his death. |
+| p00636 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | …xander pursued Bessus, and tooke into his grace Darius his Captaines. |
+| p01253 (Book I, Part I, Chapter VIII, §. VIII, sig. 119b–120a) | 1 | …ith them( who altogether vnited vnder Cyrus and Darius, came to the spoile of the Babylonian Empire) w… |
+| p01259 (Book I, Part I, Chapter VIII, §. IX, sig. 120b) | 1 | … Macedon, before he gaue the first ouerthrow to Darius, and casting himselfe into the Riuer to bathe a… |
+| p01260 (Book I, Part I, Chapter VIII, §. IX, sig. 120b–121a) | 1 | …LIP, went forth of the Land of Cethim, and slew DARIVS King of the Persians and Medes. IOSEPHVS sets C… |
+| p01986 (Book II, Part I, Chapter VI, §. VII, sig. 213b–214a) | 3 | …f writing. For 〈◊ 〉 Syrius reporteth, That when Darius sending letters, threatned Idanthura, King of t… |
+| p02047 (Book II, Part I, Chapter VII, §. III, subsection III, sig. 220b) | 2 | …us remembreth: and how Sanaballat reuolted from Darius, and came to Alexander with 8000. Souldiers: wh… |
+| p02194 (Book II, Part I, Chapter VIII, §. II, sig. 233a–233b) | 1 | …edon threw out, because of his dependancie vpon Darius, and that his Predecessors had serued the East … |
+| p02297 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | …he Empire of Persia, it receiued a Garrison for Darius: in despight whereof it was by the Macedonians … |
+| p02425 (Book II, Part I, Chapter XI, §. IV, sig. 255a–255b) | 1 | … yeeres. After these the Persians from Cyrus to Darius their last King, held Syria about 200. yeeres. |
+| p02621 (Book II, Part I, Chapter XV, §. II, sig. 284b) | 1 | … was plagued in Aegypt: and Nabuchodonosor, and Darius, when they had seene his miracles by Daniel. |
+| p02921 (Book II, Part I, Chapter XXI, §. VI, sig. 323a) | 2 | …uestionlesse it is, that the warre commenced by Darius, and pursued by Xerxes against the Greekes, pro… |
+| p02926 (Book II, Part I, Chapter XXI, §. VI, sig. 323b–324a) | 1 | …e in that narration. Yet had not the purpose of Darius, the desire of his Wife, and the businesse at S… |
+| p03151 (Book II, Part I, Chapter XXV, §. IV, sig. 353a) | 1 | …. yeeres. Apanda alone. who raigned 30. yeeres. Darius with Cyrus. who raigned 36. yeeres. |
+| p03262 (Book II, Part I, Chapter XXVII, §. V, sig. 367b) | 1 | …ent with ill successe. The raignes of Cambyses, Darius, Hystaspis, Xerxes, and Ochus, haue beene sough… |
+| p03365 (Book III, Part I, Chapter I, §. II, sig. 382b) | 1 | …spising all future peril and 〈◊ 〉, he conquered Darius, and the Easterne Empire in a shorter time than… |
+| p03384 (Book III, Part I, Chapter I, §. V, sig. 385b) | 1 | …s said to haue beene but a yong man, and one of Darius his Pages threescore yeeres after this, as by o… |
+| p03386 (Book III, Part I, Chapter I, §. V, sig. 385b–386a) | 3 | …l one with Balthasar, is by 〈◊ 〉 thought to bee Darius of the Medes. But herein Scaliger is no firme B… |
+| p03388 (Book III, Part I, Chapter I, §. V, sig. 386a–386b) | 2 | …Medes and Persians, either wee must thinke that Darius of the Medes was not Nabonidus, or else wee mus… |
+| p03433 (Book III, Part I, Chapter II, §. I, sig. 394a) | 1 | …o Cyrus alone, yet the Scriptures teach vs that Darius was not onely King of Media, and had the Persia… |
+| p03437 (Book III, Part I, Chapter II, §. II, sig. 394a–394b) | 2 | …me that either Astyages himselfe must haue been Darius of the Medes, which cannot agree with his place… |
+| p03439 (Book III, Part I, Chapter II, §. II, sig. 394b) | 1 | …yrus, who was possest of whatsoeuer belonged to Darius, before the fame of any such King or Conquerour… |
+| p03440 (Book III, Part I, Chapter II, §. II, sig. 394b) | 3 | …elfe not onely liued a great Officer vnder King Darius, but that hee continued in that estate to the f… |
+| p03445 (Book III, Part I, Chapter II, §. III, sig. 395a) | 1 | … after, the Armie lying before it being paid by Darius, whom Xenophon calleth Cyaxares, and led by Cyr… |
+| p03455 (Book III, Part I, Chapter II, §. IV, sig. 395b) | 1 | …rus. Teispeus. Ariaramnes. Arsamnes. Hystaspes. Darius. Xerxes. |
+| p03457 (Book III, Part I, Chapter II, §. IV, sig. 396a) | 1 | …menes, the sonne of 〈◊ 〉, first King of Persia. Darius. Cyrus, the first of that name, had Cambyses an… |
+| p03458 (Book III, Part I, Chapter II, §. IV, sig. 396a) | 1 | …d 〈◊ 〉 of the Magi, chose from among themselues Darius the 〈◊ 〉 of Hystaspes King. |
+| p03514 (Book III, Part I, Chapter III, §. VII, sig. 401a) | 1 | …nces from the first foundation to the second of Darius. |
+| p03518 (Book III, Part I, Chapter III, §. VII, sig. 401a) | 3 | … as they gouerned, and Artaxerxes written after Darius; as: And they built and finished it( to wit, th… |
+| p03521 (Book III, Part I, Chapter III, §. VIII, sig. 401b) | 2 | …eroe their brother Cambyses married; Artystona, Darius Hystaspes obtained; so did he Atossa, Cambyses … |
+| p03522 (Book III, Part I, Chapter IV, sig. 402a) | 1 | …things from the death of CYRVS to the Raigne of DARIVS. |
+| p03526 (Book III, Part I, Chapter IV, §. I, sig. 402a) | 1 | …cessor of Cyrus; in place( saith Melancthon) of Darius the sonne of Hystaspes: for Metasthenes, as Mel… |
+| p03532 (Book III, Part I, Chapter IV, §. I, sig. 402b) | 1 | …r greatly, when he saith in the same note, that Darius 〈◊ 〉 was an enemie to the people of God, and st… |
+| p03542 (Book III, Part I, Chapter IV, §. I, sig. 402b–403a) | 1 | Likewise the twentieth of Darius, who succeeded Cambyses, is according to Ptolom… |
+| p03561 (Book III, Part I, Chapter IV, §. IV, sig. 404a) | 1 | …IIII. Of the inter-regnum betweene CAMBYSES and DARIVS. |
+| p03562 (Book III, Part I, Chapter IV, §. IV, sig. 404a) | 1 | …, Gobrias, Megabysus, Asphatines, Hidarnes, and Darius, who were all descended from 〈◊ 〉 the first Per… |
+| p03566 (Book III, Part I, Chapter IV, §. IV, sig. 404b) | 2 | Darius gaue the third iudgement, who perswaded the 〈◊ … |
+| p03567 (Book III, Part I, Chapter IV, §. IV, sig. 404b) | 4 | The other foure Princes adhered to Darius, and agreed to continue the same Imperiall goue… |
+| p03568 (Book III, Part I, Chapter IV, §. IV, sig. 404b) | 1 | …, that in memorie of the seuen Princes, whereof Darius himselfe was one, that deliuered the Empire fro… |
+| p03569 (Book III, Part I, Chapter V, sig. 404b) | 1 | CHAP. V. Of DARIVS the sonne of HYSTASPES. |
+| p03570 (Book III, Part I, Chapter V, §. I, sig. 404b) | 1 | §. I. Of DARIVS his Linage. |
+| p03571 (Book III, Part I, Chapter V, §. I, sig. 404b) | 1 | DARIVS was descended of the ancient Persian Kings, to … |
+| p03572 (Book III, Part I, Chapter V, §. I, sig. 404b–405a) | 1 | …hians, at which time Cyrus being made jelous of Darius by a dreame of his owne, caused him to be sent … |
+| p03573 (Book III, Part I, Chapter V, §. I, sig. 405a) | 4 | …ystaspes, according to * Herodotus, had besides Darius these three sonnes, who were great Commanders i… |
+| p03574 (Book III, Part I, Chapter V, §. I, sig. 405a) | 1 | Reineccius giues to Hystaspes fiue sonnes, Darius who sueceeded Cambyses, Artabanus, Artaphernes,… |
+| p03575 (Book III, Part I, Chapter V, §. II, sig. 405a) | 1 | §. II. Of DARIVS his Gouernment, and suppressing the rebellion o… |
+| p03576 (Book III, Part I, Chapter V, §. II, sig. 405a) | 1 | DARIVS deuised equall lawes whereby all his subiects m… |
+| p03577 (Book III, Part I, Chapter V, §. II, sig. 405a) | 4 | …rtie, and to shake off the Persian yoke, wherof Darius being aduertised, he prepared an Armie to recou… |
+| p03578 (Book III, Part I, Chapter V, §. III, sig. 405a) | 1 | §. III. Of DARIVS his fauour to the Iewes in building the Temple. |
+| p03579 (Book III, Part I, Chapter V, §. III, sig. 405a–405b) | 2 | IN the second yeere of Darius, he gaue order that the building of the Temple … |
+| p03580 (Book III, Part I, Chapter V, §. III, sig. 405b) | 1 | …ished with money and all things necessarie from Darius) the Temple was in all finished, to wit, in the… |
+| p03581 (Book III, Part I, Chapter V, §. IV, sig. 405b) | 1 | §. IIII. Of DARIVS his Scythian Warre. |
+| p03582 (Book III, Part I, Chapter V, §. IV, sig. 405b–406a) | 7 | …King Iustine calleth Lauthinus; and saith, that Darius vnder-tooke this warre against him, because he … |
+| p03584 (Book III, Part I, Chapter V, §. V, sig. 406a–406b) | 3 | DARIVS hauing thus escaped out of Scythia, determined … |
+| p03585 (Book III, Part I, Chapter V, §. VI, sig. 406b) | 1 | §. VI. The first occasion of the Warre which DARIVS made vpon Greece, with arehear sall of the goue… |
+| p03586 (Book III, Part I, Chapter V, §. VI, sig. 406b) | 1 | …ich Citie indured the hardest and worst 〈◊ 〉 of Darius inuasion on that side the Sea with admirable su… |
+| p03590 (Book III, Part I, Chapter V, §. VI, sig. 407a–407b) | 4 | …psacus, whom he knew to bee greatly fauoured by Darius, to whose sonne Hypoclus hee gaue one of his Da… |
+| p03591 (Book III, Part I, Chapter V, §. VI, sig. 407b) | 2 | Thus farre I haue digressed from Darius, to the ende the Reader may conceiue the better… |
+| p03595 (Book III, Part I, Chapter V, §. VII, sig. 408a) | 2 | …utifull affection they had well declared, when, Darius being in great extremitie, they vsed all meanes… |
+| p03600 (Book III, Part I, Chapter V, §. VII, sig. 408b) | 1 | … was the maine ground of the Warre commenced by Darius, and pursued by Xerxes against Athens: To which… |
+| p03601 (Book III, Part I, Chapter V, §. VII, sig. 408b–409a) | 1 | … this Ionian commotion extended the quarrell of Darius against many of the Ilanders, if not against th… |
+| p03602 (Book III, Part I, Chapter V, §. VII, sig. 409a) | 1 | … vndertaken the performance of great matters to Darius, was glad to flye from his Lieutenants, by whom… |
+| p03605 (Book III, Part I, Chapter V, §. VIII, sig. 409a) | 2 | §. VIII. The Warre which DARIVS made vpon Greece, with the battaile of MARATHON… |
+| p03606 (Book III, Part I, Chapter V, §. VIII, sig. 409a–409b) | 2 | …pts made on Europe side with variable successe: Darius obstinate in the enterprise and conquest of Gre… |
+| p03608 (Book III, Part I, Chapter V, §. VIII, sig. 409b) | 1 | …for that they needed not, these great forces of Darius were disordered and put in rout; the Athenians … |
+| p03613 (Book III, Part I, Chapter V, §. VIII, sig. 410a) | 2 | Now Darius taking greater care how to recouer his honour, … |
+| p03616 (Book III, Part I, Chapter VI, §. I, sig. 410b) | 4 | …ormerly commaunded in Thrace and Macedon, vnder Darius, and had also Hystaspes for his grandfather, as… |
+| p03621 (Book III, Part I, Chapter VI, §. I, sig. 410b–411a) | 2 | … Mardonius, the sonne of Gobryas by a sister of Darius, to whom were joyned some others of Xerxes his … |
+| p03622 (Book III, Part I, Chapter VI, §. I, sig. 411a) | 1 | …rinces of Persia, as by Ariabignes the sonne of Darius, and others. The rest of the Vessels for transp… |
+| p03631 (Book III, Part I, Chapter VI, §. II, sig. 412a) | 1 | …erxes Dominions( of whose resolution his father Darius had made a deare experience) the 〈◊ 〉 of this w… |
+| p03650 (Book III, Part I, Chapter VI, §. VIII, sig. 416a) | 1 | … firme. They alleadged, that neither Xerxes nor Darius had any pretence of Warre against the rest of G… |
+| p03669 (Book III, Part I, Chapter VI, §. XI, sig. 419a) | 1 | …it best to make a match betweene his owne Sonne Darius, and the Daughter of this Woman; hoping by that… |
+| p03686 (Book III, Part I, Chapter VII, §. III, sig. 421b) | 1 | …s if he himselfe had beene innocent) he accused Darius the sonne of Xerxes, and caused him to suffer d… |
+| p03701 (Book III, Part I, Chapter VII, §. VII, sig. 423b–424a) | 1 | …, the authoritie of which Princes beganne vnder Darius, the sonne of Hystaspes, wherefore he could be … |
+| p03702 (Book III, Part I, Chapter VII, §. VII, sig. 424a) | 2 | The continuall Warres which exercised King Darius the sonne of Hystaspes, together with the certa… |
+| p03772 (Book III, Part I, Chapter IX, §. I, sig. 434b–435a) | 6 | …er the Persians, left it by his death either to Darius, who was called Darius Nothus, or the Bastard, … |
+| p03849 (Book III, Part I, Chapter XII, §. IV, sig. 454b–455a) | 1 | …upplied with treasure, and all sorts of aide by Darius Nothus, were not able to vanquish 〈◊ 〉, till th… |
+| p03858 (Book III, Part I, Chapter XII, §. VIII, sig. 457b–458b) | 1 | …ed from Amyrlaeus of Sais, who rebelled against Darius 〈◊ 〉, 〈◊ 〉 retained the Country, notwithstandin… |
+| p03928 (Book IV, Part I, Chapter II, §. II, sig. 466b) | 2 | … Alexanders landing on Asia side was brought to Darius, hee so much scorned the Armie of Macedon, and … |
+| p03929 (Book IV, Part I, Chapter II, §. II, sig. 466b–467a) | 1 | …d scattered; and lastly, how those Graecians in Darius his pay, holding themselues in one bodie vpon a… |
+| p03933 (Book IV, Part I, Chapter II, §. III, sig. 467b) | 2 | … that shee held( except the Citie of Alinda) by Darius his Lieutenants, presented her selfe vnto him, … |
+| p03936 (Book IV, Part I, Chapter II, §. III, sig. 468a–468b) | 2 | Heere he vnderstood of the death of 〈◊ 〉, Darius Lieutenant, which hartned him greatly to passe … |
+| p03937 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | … desire to recouer the Streights thereof before Darius should arriue there. But first making a dispatc… |
+| p03938 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | …tions out of their owne Countries. Therefore if Darius had kept the Macedonians but a 〈◊ 〉 from meat a… |
+| p03939 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | …broad, in being beaten, lost onely his men; but Darius being inuaded by the Greekes, and fighting at h… |
+| p03945 (Book IV, Part I, Chapter II, §. III, sig. 469a) | 1 | …t Arsenes made all haste to joyne himselfe with Darius, burning down all as he went, like one despairi… |
+| p03946 (Book IV, Part I, Chapter II, §. IV, sig. 469b) | 2 | §. IIII. Of the vnwarlike Armie leuied by DARIVS against ALEXANDER. The 〈◊ 〉 courses which DARIV… |
+| p03947 (Book IV, Part I, Chapter II, §. IV, sig. 469b) | 1 | IN the meane season Darius approched; who( as Curtius reports) had compoun… |
+| p03949 (Book IV, Part I, Chapter II, §. IV, sig. 469b–470a) | 2 | … with the Title of the Kings Kinsmen. Then came Darius himselfe, the Gentle-men of his Guard-robe, rid… |
+| p03950 (Book IV, Part I, Chapter II, §. IV, sig. 470a) | 1 | …ously apparelled. By which it should seeme that Darius thought that the Macedonians had beene Comedian… |
+| p03951 (Book IV, Part I, Chapter II, §. IV, sig. 470a–470b) | 1 | … and the Kings safetie and his estate at lesse. Darius by this time found it true, that Charidemus a b… |
+| p03952 (Book IV, Part I, Chapter II, §. IV, sig. 470b) | 2 | But this discourse was so vnpleasing to Darius( who had beene accustomed to nothing so much as… |
+| p03955 (Book IV, Part I, Chapter II, §. IV, sig. 470b) | 2 | Darius did likewise value at nothing the Aduice giuen … |
+| p03957 (Book IV, Part I, Chapter II, §. IV, sig. 470b–471a) | 6 | …e Graecians also that made the retract, aduised Darius to retire his Armie into the plaine of Mesopota… |
+| p03958 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | Darius himselfe leauing his brother dead, with diuers … |
+| p03959 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | After this ouerthrow giuen vnto Darius, all Phoenicia( the Citie of Tyre excepted) was… |
+| p03960 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 2 | …nians, and others lately reuolted; Aristodemus, Darius Admirall, had his Fleet partly taken, and in pa… |
+| p03963 (Book IV, Part I, Chapter II, §. IV, sig. 471a–471b) | 4 | … stay in those parts, he receiued a letter from Darius, importing the ransome of his Wife, his Mother,… |
+| p03969 (Book IV, Part I, Chapter II, §. VI, sig. 471b) | 1 | §. VI. How DARIVS offered conditions of peace to ALEXANDER. ALEXA… |
+| p03970 (Book IV, Part I, Chapter II, §. VI, sig. 471b–473a) | 2 | IN the meane while Darius sends againe to Alexander, sets before him all … |
+| p03971 (Book IV, Part I, Chapter II, §. VI, sig. 473a) | 1 | …mming before Gaza, Betis a faithfull seruant to Darius, shuts the Gate against him, and defends the To… |
+| p03972 (Book IV, Part I, Chapter II, §. VI, sig. 473a) | 1 | …us the high Priest, being subiect and sworne to Darius, had refused him. The Iewes therefore fearing h… |
+| p03974 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | …urned againe towards Aegypt, and 〈◊ 〉 it, where Darius his Lieutenant, Astaces, receiued him and deliu… |
+| p03975 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | …s, fore-shewing the treason of Aeropus, 〈◊ 〉 by Darius to haue slaine him; That from the yron barres o… |
+| p03982 (Book IV, Part I, Chapter II, §. VIII, sig. 474a) | 1 | §. VIII. How ALEXANDER marching 〈◊ 〉 DARIVS, was opposed very 〈◊ 〉 by the Enemie. |
+| p03984 (Book IV, Part I, Chapter II, §. VIII, sig. 474a–474b) | 3 | …◊ 〉, and Syria, ( which being but the pawnes of Darius his ill 〈◊ 〉, 〈◊ 〉 〈◊ 〉 victorie would readily … |
+| p03988 (Book IV, Part I, Chapter II, §. IX, sig. 474b) | 1 | §. IX. The new prouisions of DARIVS. Accidents foregoing the battaile of Arbela. |
+| p03989 (Book IV, Part I, Chapter II, §. IX, sig. 474b–475a) | 2 | DARIVS, vpon Alexanders first returne out of Aegypt, h… |
+| p03996 (Book IV, Part I, Chapter II, §. IX, sig. 475a) | 1 | …sian Armie, 〈◊ 〉 〈◊ 〉 were surprized written by Darius to the 〈◊ 〉, perswading them for great 〈◊ 〉 of … |
+| p03997 (Book IV, Part I, Chapter II, §. IX, sig. 475a) | 2 | At this time also Darius his faire Wife, opprest with sorrow, and wearie… |
+| p03998 (Book IV, Part I, Chapter II, §. IX, sig. 475a–475b) | 6 | …t 〈◊ 〉 hee had 〈◊ 〉 on the Wife and children of Darius, proceeded from his owne naturall clemencie and… |
+| p04000 (Book IV, Part I, Chapter II, §. X, sig. 475b–476a) | 3 | WIth this answer the Embassadors 〈◊ 〉; Darius prepares to fight, and sends 〈◊ 〉 to defend a 〈… |
+| p04002 (Book IV, Part I, Chapter II, §. X, sig. 476a) | 3 | …ndred thousand Asians brought into the field by Darius, 〈◊ 〉 man had but cast a Dart, or a Stone, the … |
+| p04004 (Book IV, Part I, Chapter II, §. XI, sig. 476b) | 1 | DARIVS after the rout of his Armie recouered Arbela th… |
+| p04005 (Book IV, Part I, Chapter II, §. XI, sig. 476b) | 2 | Alexander soone after Darius his departure arriues at Arbela, which with a g… |
+| p04006 (Book IV, Part I, Chapter II, §. XI, sig. 476b) | 1 | …k his way towards Babylon, where Mazeus in whom Darius had most confidence rendred himselfe, his child… |
+| p04009 (Book IV, Part I, Chapter II, §. XI, sig. 477a) | 2 | … for the warre, with all other the treasures of Darius. In this sort did those Vassals of fortune, lou… |
+| p04011 (Book IV, Part I, Chapter II, §. XI, sig. 477a) | 1 | … Souldiers in Garrison to assure the place; and Darius Mother and her children to repose themselues. |
+| p04016 (Book IV, Part I, Chapter II, §. XII, sig. 477b–478a) | 1 | Tiridates, one of Darius his false-heatted Grandes, hearing of Alexander… |
+| p04019 (Book IV, Part I, Chapter II, §. VIII, sig. 478a) | 2 | §. XIII. The Treason of BESSVS against DARIVS. DARIVS his death. |
+| p04020 (Book IV, Part I, Chapter II, §. VIII, sig. 478a–478b) | 4 | … Souldiers out of Cilicia, and goes on to finde Darius in Media. Darius had there compounded his fourt… |
+| p04021 (Book IV, Part I, Chapter II, §. VIII, sig. 478b) | 1 | Now the day following Darius plainely discouered the purposes of Bessus, and… |
+| p04022 (Book IV, Part I, Chapter II, §. VIII, sig. 478b) | 1 | Now Darius, thus forsaken, was bound and layd in a Cart, c… |
+| p04023 (Book IV, Part I, Chapter II, §. VIII, sig. 478b–479a) | 2 | Alexander hauing knowledge that Darius was retyred towards Bactria, and durst not abid… |
+| p04024 (Book IV, Part I, Chapter II, §. VIII, sig. 479a) | 4 | …e to moue, searched the same, and therein found Darius bathing in his owne bloud. And by a Persian cap… |
+| p04025 (Book IV, Part I, Chapter II, §. XIV, sig. 479a) | 1 | …XANDER pursued BESSVS, and tooke into his grace DARIVS his Captaines. |
+| p04026 (Book IV, Part I, Chapter II, §. XIV, sig. 479a) | 1 | …that Bessus, a most cruell Taitor to his Master Darius, hauing at his deuotion the Hyrcanians, and Bac… |
+| p04027 (Book IV, Part I, Chapter II, §. XIV, sig. 479a–479b) | 3 | Phataphernes, one of Darius his greatest Commanders, with other of his best… |
+| p04040 (Book IV, Part I, Chapter II, §. XVI, sig. 480b–481a) | 3 | …e of Curtisans, and Sodomiticall Eunuches, that Darius had done, and imitated in all things the proud,… |
+| p04050 (Book IV, Part I, Chapter II, §. XVIII, sig. 482b–483a) | 3 | …ians or Euergitans; hee made Amenides( sometime Darius his Secretarie) their Gouernour; then he subdue… |
+| p04051 (Book IV, Part I, Chapter II, §. XVIII, sig. 483a) | 1 | … he gaue the Traitor into the hands of Oxatres, Darius his brother, to be tormented. |
+| p04066 (Book IV, Part I, Chapter II, §. XIX, sig. 484b) | 1 | …ew CALLISTHENES: When it shall be said, He slew DARIVS, it shall be replied, and CALLISTHENES; When it… |
+| p04068 (Book IV, Part I, Chapter II, §. XX, sig. 484b–485b) | 1 | …armed Chariots, and a great troupe of Horse. If Darius had done the like on Tigris, Alexander had sure… |
+| p04084 (Book IV, Part I, Chapter II, §. XII, sig. 487a) | 1 | …ada he came to Susa, where hee married Statira, Darius his eldest Daughter, giuing her younger 〈◊ 〉 to… |
+| p04112 (Book IV, Part I, Chapter III, §. IV, sig. 490b–491a) | 1 | …of so great an Empire, with much wisedome, and( Darius being slaine) with sufficient honour, he might … |
+| p04297 (Book IV, Part I, Chapter V, §. VIII, sig. 515a) | 1 | …trapae, or Princes of that Empire, did not when Darius was taken from them, as the Macedonian Captaine… |
+| p04299 (Book IV, Part I, Chapter V, §. VIII, sig. 515b) | 1 | …rs, descended from the Princes that ioyned with Darius, the Sonne of Hystaspes, in oppressing the Magi… |
+| p04310 (Book IV, Part I, Chapter V, §. IX, sig. 516b–517a) | 1 | …oudy malice, vpon Statira, the Daughter of King Darius; whom Alexander had likewise married according … |
 
 ### Cyrus
 
-- Occurrences: 346
+- Occurrences: 353
 - Candidates: cyrus-son-of-agenor (Cyrus); cyrus-the-great (Cyrus the Great)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
@@ -390,6 +817,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:artagerses:description | 1 | …n of sixe thousand before Artaxerxes, slaine by Cyrus with his owne hands. The printed spelling is ke… |
 | note:person:astyages:dates:reign:1:note | 3 | …: 595/594 BC − 35 = 560/559 BC, the CFAH Era of Cyrus (AP-7). Total Deioces→Astyages' fall = 53 + 22 … |
 | note:person:astyages:summary | 1 | … king of the Medes, son of Cyaxares, deposed by Cyrus (Herodotus 1.107–130). |
+| note:person:bagoas:description | 1 | … to witness against Orsines, that he had robbed Cyrus tomb, and assisted the Hang-man with his own ha… |
 | note:person:cambyses-father-of-cyrus:description | 2 | …ry of the World (1617). Cambyses, the father of Cyrus, whom Xenophon affirmeth was King of Persia, an… |
 | note:person:cambyses-ii:dates:reign:2:note | 1 | …tus's figure): Cambyses's accession 531/530 BC (Cyrus's 29 years from CFAH AP-7) + 7 y 5 m = about 52… |
 | note:person:cambyses-ii:summary | 1 | King of Persia, son of Cyrus; conquered Egypt (Herodotus 3.1–66). |
@@ -421,6 +849,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:nabonidus:dates:reign:1:note | 1 | Nabodenus (Nabonidus). "In his reign, Cyrus, the son of Cambyses, invaded" Babylonia. No BC… |
 | note:person:nabonidus:dates:reign:2:note | 1 | …nthesis is printed, and the sentence continues: Cyrus came out of Persia. Pass 1, p. 88, prints that … |
 | note:person:nabonidus:summary | 1 | …ldean king in Polyhistor's list, in whose reign Cyrus invades (Cory 1876). |
+| note:person:orsines:description | 2 | …s, one of the Princes of Persia, of the race of Cyrus, who presented Alexander with many rich gifts a… |
 | note:person:pactias:description | 1 | …mployed against the Nations that reuolted after Cyrus left Asia the lesse, before Harpagus. The gap w… |
 | note:person:peleg:dates:birth:4:note | 1 | …), which takes Daniel's 70 weeks literally from Cyrus (456 B.C. instead of the conventional 536 B.C.)… |
 | note:person:peleg:dates:death:4:note | 1 | …), which takes Daniel's 70 weeks literally from Cyrus (456 B.C. instead of the conventional 536 B.C.)… |
@@ -581,216 +1010,547 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03812 (Book III, Part I, Chapter X, §. XV, sig. 444b–445b) | 3 | …ither did they so much for hope of gaine follow Cyrus in that Warre, as in regard of his Honour, and … |
 | p03849 (Book III, Part I, Chapter XII, §. IV, sig. 454b–455a) | 1 | …e whole raigne of Artaxerxes, from the warre of Cyrus, to the 〈◊ 〉 of Aegypt, I finde nothing( this i… |
 | p03904 (Book IV, Part I, Chapter I, §. VIII, sig. 464a) | 1 | …rtible riddle, as Croesus did when he attempted Cyrus, and was in like sort mistaken in the expositio… |
+| p04082 (Book IV, Part I, Chapter II, §. XII, sig. 486b) | 3 | …w neere to Babylon, he visited the Sepulchre of Cyrus in Pasargada, now called Chelquera: where he wa… |
+| p04112 (Book IV, Part I, Chapter III, §. IV, sig. 490b–491a) | 1 | …padocia, who married Atossa sister to the great Cyrus. Some of his Ancesters had( indeede) beene oppr… |
 
-### Darius
+### Antigonus
 
-- Occurrences: 311
-- Candidates: darius-d31 (Darius); darius-hystaspis (Darius Hystaspes); darius-i (Darius I); darius-iii (Darius)
+- Occurrences: 328
+- Candidates: antigonus (Antigonus); antigonus-gonatas (Antigonus Gonatas)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:event:battle-of-marathon:chronologies:6:note | 3 | Darius prepares a second expedition after the news of … |
-| note:event:cambyses-conquers-egypt:chronologies:5:note | 2 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:event:esther-made-queen:description | 1 | …is made queen (Esth 2:17). Jones places this in Darius’s seventh year. The year is the Appendix F figu… |
-| note:event:esther-made-queen:summary | 1 | …is made queen (Esth 2:17). Jones places this in Darius’s seventh year. |
-| note:event:fall-of-babylon-539-bc:chronologies:7:note | 1 | …erting the Euphrates; the "second" taking is by Darius (3.159). Herodotus gives no year; Generations d… |
-| note:event:pseudo-smerdis-stops-the-temple:chronologies:1:note | 1 | …24 says the work ceased unto the second year of Darius. The name is not in that verse. |
-| note:event:reign-of-darius-i:chronologies:1:note | 1 | Heading "Darius the Great (522-486 bc)". |
-| note:event:reign-of-darius-i:chronologies:2:note | 1 | "Darius the Great (522–486 BC)" on the same page. |
-| note:event:reign-of-darius-i:chronologies:4:note | 1 | … Magus is unmasked; the seven conspirators make Darius king (3.68–88). |
-| note:event:reign-of-darius-i:chronologies:6:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:event:reign-of-xerxes-i:chronologies:4:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:event:second-temple-completed:chronologies:1:note | 1 | …pletion of the Second Temple in the 6th year of Darius (Ezra 6:15); Josephus shifts it to the 9th year… |
-| note:event:temple-rebuilding-resumed:chronologies:1:note | 1 | Jones identifies this Darius as the king of the second year in Haggai. Linke… |
-| note:event:temple-rebuilding-resumed:description | 1 | In Darius’s second year the Temple work begins again (Hag… |
-| note:event:temple-rebuilding-resumed:summary | 1 | In Darius’s second year the Temple work begins again (Hag… |
-| note:person:achemenes-son-of-darius:description | 1 | …tory of the World (1617). Achemenes, a sonne of Darius, gouernor of Aegypt. He is not Achaemenes, the … |
-| note:person:ada:description | 1 | … the Queene of Caria, who had beene cast out by Darius his Lieutenants, and who adopted Alexander her … |
-| note:person:aeropus-the-conspirator:description | 1 | … a Swallow is said to haue foreshewen, hired by Darius to slay Alexander. He is not Aeropus the Macedo… |
-| note:person:amintas-king-of-macedon:description | 1 | …World (1617). Amintas, King of Macedon, of whom Darius demanded the Earth and Water. He is not Amintas… |
-| note:person:amyntas-father-of-philip:description | 1 | …ilip. He is not Amintas King of Macedon of whom Darius demanded the Earth and Water, and not the table… |
-| note:person:amyntas-the-captain:description | 1 | …d (1617). Amyntas, Captaine of the Graecians in Darius his pay, who marched away in order after Issus,… |
-| note:person:anabignes:description | 1 | …tory of the World (1617). Anabignes, a sonne of Darius, named last of the fiue sonnes left at his deat… |
-| note:person:ariabignes:description | 1 | …ory of the World (1617). Ariabignes, a sonne of Darius, who commaunded among the Princes of Persia oue… |
-| note:person:aristodemus-the-admiral:description | 1 | …igh's History of the World (1617). Aristodemus, Darius Admirall, whose Fleet was partly taken and in p… |
-| note:person:artabasanes:description | 2 | …ry of the World (1617). Artabasanes, a sonne of Darius, borne before Darius obtained the kingdome. The… |
-| note:person:artaphernes:description | 1 | …ernes, a sonne of Hystaspes, and Lieutenant for Darius in Sardis. The printed spellings were left as o… |
-| note:person:artozostre:description | 1 | …f the World (1617). Artozostre, the Daughter of Darius, married to Mardonius her Cosen germaine. The p… |
-| note:person:astaces:description | 1 | …Raleigh's History of the World (1617). Astaces, Darius his Lieutenant in Aegypt, who deliuered Memphis… |
-| note:person:atarnes:description | 1 | …tabanus as a great Commander in the warre which Darius made. The printed spelling is kept. No yeere of… |
-| note:person:atossa-wife-of-pharnaces:description | 1 | …a. She is not Queene Atossa, whose desire moued Darius to warre against the Greekes. The one-word titl… |
-| note:person:atossa:description | 1 | … the Grecian dames her bondwomen did first moue Darius to prepare warre against the Greekes. No yeere … |
-| note:person:betis:description | 1 | …the World (1617). Betis, a faithfull seruant to Darius, who defended Gaza, also called Babemesis, whom… |
-| note:person:bubaris:description | 1 | …orld (1617). Bubaris, a principall Commander of Darius forces, who married Gygea. The printed spelling… |
-| note:person:cambyses-ii:dates:reign:4:note | 1 | …ed 8 years" is at the top of p. 89, followed by Darius. |
-| note:person:charidemus:description | 1 | …idemus, a banished Graecian of Athens, who told Darius the truth about his Armie and was slaine. The p… |
-| note:person:cyaxares:dates:reign:5:note | 1 | …e reign of Cyaxares. Given as the background to Darius's Scythian expedition. |
-| note:person:darius-d31:dates:reign:1:note | 1 | Thirty-first Dynasty, the third king. Not Darius the son of Hystaspes, and not the son of Xerxes… |
-| note:person:darius-d31:summary | 1 | Darius is named in Cory, Ancient Fragments (1876, ed. … |
-| note:person:darius-hystaspis:name-form:2:citation | 1 | …ter III, §. VII, sig. 401a. The passage prints “DARIVS”. |
-| note:person:darius-i:dates:birth:1:note | 1 | Darius's age at the time of Cyrus's last campaign. DER… |
-| note:person:darius-i:dates:death:1:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:person:darius-i:dates:reign:10:note | 4 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:person:darius-i:dates:reign:12:note | 1 | Pass 1, p. 89, prints 'then Darius 36 years'. |
-| note:person:darius-i:dates:reign:3:note | 1 | Darius's siege of revolted Babylon. |
-| note:person:darius-i:dates:reign:4:note | 1 | Darius takes Babylon by Zopyrus's stratagem (the first… |
-| note:person:darius-i:dates:reign:5:note | 1 | Synchronism: the burning of Sardis falls in Darius's reign; it is his grievance against Athens. |
-| note:person:darius-i:dates:reign:8:note | 3 | Darius prepares a second expedition after the news of … |
-| note:person:darius-i:dates:reign:9:note | 2 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:person:darius-i:name-form:0:citation | 1 | …, 2013), p. 93 (PDF p. 95). The passage prints “Darius”. |
-| note:person:darius-i:name-form:1:citation | 1 | …r Polyhistor, ap. Eusebius. The passage prints “Darius”. |
-| note:person:darius-iii:description | 2 | Named in Raleigh's History of the World (1617). Darius their last King, with whom the Persians held Sy… |
-| note:person:darius-iii:summary | 1 | Raleigh names Darius in the History of the World (1617). |
-| note:person:darius-longimanus:description | 1 | Named in Raleigh's History of the World (1617). Darius Longimanus, in Metasthenes his catalogue, who i… |
-| note:person:darius-of-the-first-race:description | 3 | Named in Raleigh's History of the World (1617). Darius, named in Reineccius his first race of the Acha… |
-| note:person:dartus:description | 1 | …d before Ptolemie the second. Not folded onto a Darius record. No yeere of the World was taken for him… |
-| note:person:datis:description | 1 | …(1617). Datis, who commaunded the late Armie of Darius in Greece. His sonnes, who led the horsemen vnd… |
-| note:person:demantus:description | 1 | …anion King with Cleomenes, deposed, who fled to Darius. The printed spelling is kept. No yeere of the … |
-| note:person:hippagoras:description | 1 | …istory of the World (1617). Hippagoras, to whom Darius gaue order to prepare a Fleet for the Armie tha… |
-| note:person:hippias:description | 1 | …hens after his father, and who was presented to Darius after he gaue ouer the citie. The printed spell… |
-| note:person:histiaeus:description | 1 | …ridge, and preuailed with the Ionians to attend Darius. The two spellings were left as one man. No yee… |
-| note:person:hystaspes:description | 1 | …the World (1617). Hystaspes, the father of that Darius who was chosen King after the Magi, and named i… |
-| note:person:lauthinus:description | 1 | …m Iustine calleth by that name, and who refused Darius his Daughter in marriage. The printed spelling … |
-| note:person:mardonius:description | 2 | …he sonne of Gobryas, who commanded the Armie of Darius in Macedon, and married Artozostre the Daughter… |
-| note:person:masistes:description | 1 | …story of the World (1617). Masistes, a sonne of Darius, named with Artabasanes, Xerxes, Achemenes, and… |
-| note:person:megabasus:description | 1 | …'s History of the World (1617). Megabasus, whom Darius imployed in the inuasion of Thrace and Macedon,… |
-| note:person:miltiades:description | 1 | …o perswaded the Asian Graecians to breake downe Darius his bridge, and who perswaded the triall by bat… |
-| note:person:oebarus:description | 2 | …e World (1617). Oebarus, Master of the horse to Darius, who caused the horse to couer a Mare so that D… |
-| note:person:otanes-son-of-hystaspes:description | 1 | … Reineccius giues as a sonne of Hystaspes, with Darius, Artabanus, Artaphernes, and Atarnes. He is not… |
-| note:person:priscus-artaxerxes:description | 2 | … calls Artaxerxes Assuerus, set in the place of Darius the sonne of Hystaspes. He was not equated with… |
-| note:person:sanballat:description | 1 | …nabula, the satrap of Samaria who revolted from Darius to Alexander. No yeere of the World was taken f… |
-| note:person:sisygambis:description | 1 | … of the World (1617). Sisygambis, the Mother of Darius, who led the Reareward in glorious Chariots at … |
-| note:person:xerxes-i:dates:reign:4:note | 2 | …4 BC; that was "the year following the death of Darius" (7.7), so Darius died about 486/485 BC; he die… |
-| note:person:xerxes-i:summary | 1 | King of Persia, son of Darius; invaded Greece (Herodotus 7.2 – 9.121). |
-| note:person:zopirus:description | 2 | …World (1617). Zopirus, who for the loue he bare Darius cut off his owne Eares and Nose, and deliuered … |
-| p00054 (Preface, sig. 16a–16b) | 1 | …ost mighty Princes of the world; That gaue vnto Darius the part of the greatest Emperour, and the part… |
-| p00522 (Contents, Book III, Part I, Chapter IIII, sig. 34b) | 1 | …things from the death of Cyrus to the reigne of Darius. |
-| p00526 (Contents, Book III, Part I, Chapter IIII, sig. 34b) | 1 | …IIII. Of the Inter-regnum betweene Cambyses and Darius. |
-| p00527 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | CHAP. V. Of Darius the Sonne of Hystaspes. |
-| p00528 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. I. OF Darius his Linage. |
-| p00529 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. II. Of Darius his Gouernement; and suppressing the rebellion … |
-| p00530 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. III. Of Darius his fauour to the Iewes in building the Temple. |
-| p00531 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. IIII. Of Darius his Scythian warre. |
-| p00533 (Contents, Book III, Part I, Chapter V, sig. 34b) | 1 | §. VI. The first occasion of the Warre which Darius made vpon Greece; with a rehearsall of the Goue… |
-| p00535 (Contents, Book III, Part I, Chapter V, sig. 34b) | 2 | §. VIII. The Warre which Darius made vpon Greece; with the battaile of Marathon… |
-| p00626 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 2 | §. IIII. Of the vnwarlike Armie leuied by Darius against Alexander. The vnaduised courses which … |
-| p00628 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | §. VI. How Darius offered conditions of peace to Alexander. Alexa… |
-| p00630 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | §. VIII. How Alexander marching against Darius, was opposed very vnskilfully by the Enemie. |
-| p00631 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | §. IX. The new prouisions of Darius. Accidents foregoing the battaile of Arbela. |
-| p00635 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 2 | §. XIII. The Treason of Bessus against Darius. Darius his death. |
-| p00636 (Contents, Book IV, Part I, Chapter II, sig. 37a) | 1 | …xander pursued Bessus, and tooke into his grace Darius his Captaines. |
-| p01253 (Book I, Part I, Chapter VIII, §. VIII, sig. 119b–120a) | 1 | …ith them( who altogether vnited vnder Cyrus and Darius, came to the spoile of the Babylonian Empire) w… |
-| p01259 (Book I, Part I, Chapter VIII, §. IX, sig. 120b) | 1 | … Macedon, before he gaue the first ouerthrow to Darius, and casting himselfe into the Riuer to bathe a… |
-| p01260 (Book I, Part I, Chapter VIII, §. IX, sig. 120b–121a) | 1 | …LIP, went forth of the Land of Cethim, and slew DARIVS King of the Persians and Medes. IOSEPHVS sets C… |
-| p01986 (Book II, Part I, Chapter VI, §. VII, sig. 213b–214a) | 3 | …f writing. For 〈◊ 〉 Syrius reporteth, That when Darius sending letters, threatned Idanthura, King of t… |
-| p02047 (Book II, Part I, Chapter VII, §. III, subsection III, sig. 220b) | 2 | …us remembreth: and how Sanaballat reuolted from Darius, and came to Alexander with 8000. Souldiers: wh… |
-| p02194 (Book II, Part I, Chapter VIII, §. II, sig. 233a–233b) | 1 | …edon threw out, because of his dependancie vpon Darius, and that his Predecessors had serued the East … |
-| p02297 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | …he Empire of Persia, it receiued a Garrison for Darius: in despight whereof it was by the Macedonians … |
-| p02425 (Book II, Part I, Chapter XI, §. IV, sig. 255a–255b) | 1 | … yeeres. After these the Persians from Cyrus to Darius their last King, held Syria about 200. yeeres. |
-| p02621 (Book II, Part I, Chapter XV, §. II, sig. 284b) | 1 | … was plagued in Aegypt: and Nabuchodonosor, and Darius, when they had seene his miracles by Daniel. |
-| p02921 (Book II, Part I, Chapter XXI, §. VI, sig. 323a) | 2 | …uestionlesse it is, that the warre commenced by Darius, and pursued by Xerxes against the Greekes, pro… |
-| p02926 (Book II, Part I, Chapter XXI, §. VI, sig. 323b–324a) | 1 | …e in that narration. Yet had not the purpose of Darius, the desire of his Wife, and the businesse at S… |
-| p03151 (Book II, Part I, Chapter XXV, §. IV, sig. 353a) | 1 | …. yeeres. Apanda alone. who raigned 30. yeeres. Darius with Cyrus. who raigned 36. yeeres. |
-| p03262 (Book II, Part I, Chapter XXVII, §. V, sig. 367b) | 1 | …ent with ill successe. The raignes of Cambyses, Darius, Hystaspis, Xerxes, and Ochus, haue beene sough… |
-| p03365 (Book III, Part I, Chapter I, §. II, sig. 382b) | 1 | …spising all future peril and 〈◊ 〉, he conquered Darius, and the Easterne Empire in a shorter time than… |
-| p03384 (Book III, Part I, Chapter I, §. V, sig. 385b) | 1 | …s said to haue beene but a yong man, and one of Darius his Pages threescore yeeres after this, as by o… |
-| p03386 (Book III, Part I, Chapter I, §. V, sig. 385b–386a) | 3 | …l one with Balthasar, is by 〈◊ 〉 thought to bee Darius of the Medes. But herein Scaliger is no firme B… |
-| p03388 (Book III, Part I, Chapter I, §. V, sig. 386a–386b) | 2 | …Medes and Persians, either wee must thinke that Darius of the Medes was not Nabonidus, or else wee mus… |
-| p03433 (Book III, Part I, Chapter II, §. I, sig. 394a) | 1 | …o Cyrus alone, yet the Scriptures teach vs that Darius was not onely King of Media, and had the Persia… |
-| p03437 (Book III, Part I, Chapter II, §. II, sig. 394a–394b) | 2 | …me that either Astyages himselfe must haue been Darius of the Medes, which cannot agree with his place… |
-| p03439 (Book III, Part I, Chapter II, §. II, sig. 394b) | 1 | …yrus, who was possest of whatsoeuer belonged to Darius, before the fame of any such King or Conquerour… |
-| p03440 (Book III, Part I, Chapter II, §. II, sig. 394b) | 3 | …elfe not onely liued a great Officer vnder King Darius, but that hee continued in that estate to the f… |
-| p03445 (Book III, Part I, Chapter II, §. III, sig. 395a) | 1 | … after, the Armie lying before it being paid by Darius, whom Xenophon calleth Cyaxares, and led by Cyr… |
-| p03455 (Book III, Part I, Chapter II, §. IV, sig. 395b) | 1 | …rus. Teispeus. Ariaramnes. Arsamnes. Hystaspes. Darius. Xerxes. |
-| p03457 (Book III, Part I, Chapter II, §. IV, sig. 396a) | 1 | …menes, the sonne of 〈◊ 〉, first King of Persia. Darius. Cyrus, the first of that name, had Cambyses an… |
-| p03458 (Book III, Part I, Chapter II, §. IV, sig. 396a) | 1 | …d 〈◊ 〉 of the Magi, chose from among themselues Darius the 〈◊ 〉 of Hystaspes King. |
-| p03514 (Book III, Part I, Chapter III, §. VII, sig. 401a) | 1 | …nces from the first foundation to the second of Darius. |
-| p03518 (Book III, Part I, Chapter III, §. VII, sig. 401a) | 3 | … as they gouerned, and Artaxerxes written after Darius; as: And they built and finished it( to wit, th… |
-| p03521 (Book III, Part I, Chapter III, §. VIII, sig. 401b) | 2 | …eroe their brother Cambyses married; Artystona, Darius Hystaspes obtained; so did he Atossa, Cambyses … |
-| p03522 (Book III, Part I, Chapter IV, sig. 402a) | 1 | …things from the death of CYRVS to the Raigne of DARIVS. |
-| p03526 (Book III, Part I, Chapter IV, §. I, sig. 402a) | 1 | …cessor of Cyrus; in place( saith Melancthon) of Darius the sonne of Hystaspes: for Metasthenes, as Mel… |
-| p03532 (Book III, Part I, Chapter IV, §. I, sig. 402b) | 1 | …r greatly, when he saith in the same note, that Darius 〈◊ 〉 was an enemie to the people of God, and st… |
-| p03542 (Book III, Part I, Chapter IV, §. I, sig. 402b–403a) | 1 | Likewise the twentieth of Darius, who succeeded Cambyses, is according to Ptolom… |
-| p03561 (Book III, Part I, Chapter IV, §. IV, sig. 404a) | 1 | …IIII. Of the inter-regnum betweene CAMBYSES and DARIVS. |
-| p03562 (Book III, Part I, Chapter IV, §. IV, sig. 404a) | 1 | …, Gobrias, Megabysus, Asphatines, Hidarnes, and Darius, who were all descended from 〈◊ 〉 the first Per… |
-| p03566 (Book III, Part I, Chapter IV, §. IV, sig. 404b) | 2 | Darius gaue the third iudgement, who perswaded the 〈◊ … |
-| p03567 (Book III, Part I, Chapter IV, §. IV, sig. 404b) | 4 | The other foure Princes adhered to Darius, and agreed to continue the same Imperiall goue… |
-| p03568 (Book III, Part I, Chapter IV, §. IV, sig. 404b) | 1 | …, that in memorie of the seuen Princes, whereof Darius himselfe was one, that deliuered the Empire fro… |
-| p03569 (Book III, Part I, Chapter V, sig. 404b) | 1 | CHAP. V. Of DARIVS the sonne of HYSTASPES. |
-| p03570 (Book III, Part I, Chapter V, §. I, sig. 404b) | 1 | §. I. Of DARIVS his Linage. |
-| p03571 (Book III, Part I, Chapter V, §. I, sig. 404b) | 1 | DARIVS was descended of the ancient Persian Kings, to … |
-| p03572 (Book III, Part I, Chapter V, §. I, sig. 404b–405a) | 1 | …hians, at which time Cyrus being made jelous of Darius by a dreame of his owne, caused him to be sent … |
-| p03573 (Book III, Part I, Chapter V, §. I, sig. 405a) | 4 | …ystaspes, according to * Herodotus, had besides Darius these three sonnes, who were great Commanders i… |
-| p03574 (Book III, Part I, Chapter V, §. I, sig. 405a) | 1 | Reineccius giues to Hystaspes fiue sonnes, Darius who sueceeded Cambyses, Artabanus, Artaphernes,… |
-| p03575 (Book III, Part I, Chapter V, §. II, sig. 405a) | 1 | §. II. Of DARIVS his Gouernment, and suppressing the rebellion o… |
-| p03576 (Book III, Part I, Chapter V, §. II, sig. 405a) | 1 | DARIVS deuised equall lawes whereby all his subiects m… |
-| p03577 (Book III, Part I, Chapter V, §. II, sig. 405a) | 4 | …rtie, and to shake off the Persian yoke, wherof Darius being aduertised, he prepared an Armie to recou… |
-| p03578 (Book III, Part I, Chapter V, §. III, sig. 405a) | 1 | §. III. Of DARIVS his fauour to the Iewes in building the Temple. |
-| p03579 (Book III, Part I, Chapter V, §. III, sig. 405a–405b) | 2 | IN the second yeere of Darius, he gaue order that the building of the Temple … |
-| p03580 (Book III, Part I, Chapter V, §. III, sig. 405b) | 1 | …ished with money and all things necessarie from Darius) the Temple was in all finished, to wit, in the… |
-| p03581 (Book III, Part I, Chapter V, §. IV, sig. 405b) | 1 | §. IIII. Of DARIVS his Scythian Warre. |
-| p03582 (Book III, Part I, Chapter V, §. IV, sig. 405b–406a) | 7 | …King Iustine calleth Lauthinus; and saith, that Darius vnder-tooke this warre against him, because he … |
-| p03584 (Book III, Part I, Chapter V, §. V, sig. 406a–406b) | 3 | DARIVS hauing thus escaped out of Scythia, determined … |
-| p03585 (Book III, Part I, Chapter V, §. VI, sig. 406b) | 1 | §. VI. The first occasion of the Warre which DARIVS made vpon Greece, with arehear sall of the goue… |
-| p03586 (Book III, Part I, Chapter V, §. VI, sig. 406b) | 1 | …ich Citie indured the hardest and worst 〈◊ 〉 of Darius inuasion on that side the Sea with admirable su… |
-| p03590 (Book III, Part I, Chapter V, §. VI, sig. 407a–407b) | 4 | …psacus, whom he knew to bee greatly fauoured by Darius, to whose sonne Hypoclus hee gaue one of his Da… |
-| p03591 (Book III, Part I, Chapter V, §. VI, sig. 407b) | 2 | Thus farre I haue digressed from Darius, to the ende the Reader may conceiue the better… |
-| p03595 (Book III, Part I, Chapter V, §. VII, sig. 408a) | 2 | …utifull affection they had well declared, when, Darius being in great extremitie, they vsed all meanes… |
-| p03600 (Book III, Part I, Chapter V, §. VII, sig. 408b) | 1 | … was the maine ground of the Warre commenced by Darius, and pursued by Xerxes against Athens: To which… |
-| p03601 (Book III, Part I, Chapter V, §. VII, sig. 408b–409a) | 1 | … this Ionian commotion extended the quarrell of Darius against many of the Ilanders, if not against th… |
-| p03602 (Book III, Part I, Chapter V, §. VII, sig. 409a) | 1 | … vndertaken the performance of great matters to Darius, was glad to flye from his Lieutenants, by whom… |
-| p03605 (Book III, Part I, Chapter V, §. VIII, sig. 409a) | 2 | §. VIII. The Warre which DARIVS made vpon Greece, with the battaile of MARATHON… |
-| p03606 (Book III, Part I, Chapter V, §. VIII, sig. 409a–409b) | 2 | …pts made on Europe side with variable successe: Darius obstinate in the enterprise and conquest of Gre… |
-| p03608 (Book III, Part I, Chapter V, §. VIII, sig. 409b) | 1 | …for that they needed not, these great forces of Darius were disordered and put in rout; the Athenians … |
-| p03613 (Book III, Part I, Chapter V, §. VIII, sig. 410a) | 2 | Now Darius taking greater care how to recouer his honour, … |
-| p03616 (Book III, Part I, Chapter VI, §. I, sig. 410b) | 4 | …ormerly commaunded in Thrace and Macedon, vnder Darius, and had also Hystaspes for his grandfather, as… |
-| p03621 (Book III, Part I, Chapter VI, §. I, sig. 410b–411a) | 2 | … Mardonius, the sonne of Gobryas by a sister of Darius, to whom were joyned some others of Xerxes his … |
-| p03622 (Book III, Part I, Chapter VI, §. I, sig. 411a) | 1 | …rinces of Persia, as by Ariabignes the sonne of Darius, and others. The rest of the Vessels for transp… |
-| p03631 (Book III, Part I, Chapter VI, §. II, sig. 412a) | 1 | …erxes Dominions( of whose resolution his father Darius had made a deare experience) the 〈◊ 〉 of this w… |
-| p03650 (Book III, Part I, Chapter VI, §. VIII, sig. 416a) | 1 | … firme. They alleadged, that neither Xerxes nor Darius had any pretence of Warre against the rest of G… |
-| p03669 (Book III, Part I, Chapter VI, §. XI, sig. 419a) | 1 | …it best to make a match betweene his owne Sonne Darius, and the Daughter of this Woman; hoping by that… |
-| p03686 (Book III, Part I, Chapter VII, §. III, sig. 421b) | 1 | …s if he himselfe had beene innocent) he accused Darius the sonne of Xerxes, and caused him to suffer d… |
-| p03701 (Book III, Part I, Chapter VII, §. VII, sig. 423b–424a) | 1 | …, the authoritie of which Princes beganne vnder Darius, the sonne of Hystaspes, wherefore he could be … |
-| p03702 (Book III, Part I, Chapter VII, §. VII, sig. 424a) | 2 | The continuall Warres which exercised King Darius the sonne of Hystaspes, together with the certa… |
-| p03772 (Book III, Part I, Chapter IX, §. I, sig. 434b–435a) | 6 | …er the Persians, left it by his death either to Darius, who was called Darius Nothus, or the Bastard, … |
-| p03849 (Book III, Part I, Chapter XII, §. IV, sig. 454b–455a) | 1 | …upplied with treasure, and all sorts of aide by Darius Nothus, were not able to vanquish 〈◊ 〉, till th… |
-| p03858 (Book III, Part I, Chapter XII, §. VIII, sig. 457b–458b) | 1 | …ed from Amyrlaeus of Sais, who rebelled against Darius 〈◊ 〉, 〈◊ 〉 retained the Country, notwithstandin… |
-| p03928 (Book IV, Part I, Chapter II, §. II, sig. 466b) | 2 | … Alexanders landing on Asia side was brought to Darius, hee so much scorned the Armie of Macedon, and … |
-| p03929 (Book IV, Part I, Chapter II, §. II, sig. 466b–467a) | 1 | …d scattered; and lastly, how those Graecians in Darius his pay, holding themselues in one bodie vpon a… |
-| p03933 (Book IV, Part I, Chapter II, §. III, sig. 467b) | 2 | … that shee held( except the Citie of Alinda) by Darius his Lieutenants, presented her selfe vnto him, … |
-| p03936 (Book IV, Part I, Chapter II, §. III, sig. 468a–468b) | 2 | Heere he vnderstood of the death of 〈◊ 〉, Darius Lieutenant, which hartned him greatly to passe … |
-| p03937 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | … desire to recouer the Streights thereof before Darius should arriue there. But first making a dispatc… |
-| p03938 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | …tions out of their owne Countries. Therefore if Darius had kept the Macedonians but a 〈◊ 〉 from meat a… |
-| p03939 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | …broad, in being beaten, lost onely his men; but Darius being inuaded by the Greekes, and fighting at h… |
-| p03945 (Book IV, Part I, Chapter II, §. III, sig. 469a) | 1 | …t Arsenes made all haste to joyne himselfe with Darius, burning down all as he went, like one despairi… |
-| p03946 (Book IV, Part I, Chapter II, §. IV, sig. 469b) | 2 | §. IIII. Of the vnwarlike Armie leuied by DARIVS against ALEXANDER. The 〈◊ 〉 courses which DARIV… |
-| p03947 (Book IV, Part I, Chapter II, §. IV, sig. 469b) | 1 | IN the meane season Darius approched; who( as Curtius reports) had compoun… |
-| p03949 (Book IV, Part I, Chapter II, §. IV, sig. 469b–470a) | 2 | … with the Title of the Kings Kinsmen. Then came Darius himselfe, the Gentle-men of his Guard-robe, rid… |
-| p03950 (Book IV, Part I, Chapter II, §. IV, sig. 470a) | 1 | …ously apparelled. By which it should seeme that Darius thought that the Macedonians had beene Comedian… |
-| p03951 (Book IV, Part I, Chapter II, §. IV, sig. 470a–470b) | 1 | … and the Kings safetie and his estate at lesse. Darius by this time found it true, that Charidemus a b… |
-| p03952 (Book IV, Part I, Chapter II, §. IV, sig. 470b) | 2 | But this discourse was so vnpleasing to Darius( who had beene accustomed to nothing so much as… |
-| p03955 (Book IV, Part I, Chapter II, §. IV, sig. 470b) | 2 | Darius did likewise value at nothing the Aduice giuen … |
-| p03957 (Book IV, Part I, Chapter II, §. IV, sig. 470b–471a) | 6 | …e Graecians also that made the retract, aduised Darius to retire his Armie into the plaine of Mesopota… |
-| p03958 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | Darius himselfe leauing his brother dead, with diuers … |
-| p03959 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | After this ouerthrow giuen vnto Darius, all Phoenicia( the Citie of Tyre excepted) was… |
-| p03960 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 2 | …nians, and others lately reuolted; Aristodemus, Darius Admirall, had his Fleet partly taken, and in pa… |
-| p03963 (Book IV, Part I, Chapter II, §. IV, sig. 471a–471b) | 4 | … stay in those parts, he receiued a letter from Darius, importing the ransome of his Wife, his Mother,… |
-| p03969 (Book IV, Part I, Chapter II, §. VI, sig. 471b) | 1 | §. VI. How DARIVS offered conditions of peace to ALEXANDER. ALEXA… |
-| p03970 (Book IV, Part I, Chapter II, §. VI, sig. 471b–473a) | 2 | IN the meane while Darius sends againe to Alexander, sets before him all … |
-| p03971 (Book IV, Part I, Chapter II, §. VI, sig. 473a) | 1 | …mming before Gaza, Betis a faithfull seruant to Darius, shuts the Gate against him, and defends the To… |
-| p03972 (Book IV, Part I, Chapter II, §. VI, sig. 473a) | 1 | …us the high Priest, being subiect and sworne to Darius, had refused him. The Iewes therefore fearing h… |
-| p03974 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | …urned againe towards Aegypt, and 〈◊ 〉 it, where Darius his Lieutenant, Astaces, receiued him and deliu… |
-| p03975 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | …s, fore-shewing the treason of Aeropus, 〈◊ 〉 by Darius to haue slaine him; That from the yron barres o… |
-| p03982 (Book IV, Part I, Chapter II, §. VIII, sig. 474a) | 1 | §. VIII. How ALEXANDER marching 〈◊ 〉 DARIVS, was opposed very 〈◊ 〉 by the Enemie. |
-| p03984 (Book IV, Part I, Chapter II, §. VIII, sig. 474a–474b) | 3 | …◊ 〉, and Syria, ( which being but the pawnes of Darius his ill 〈◊ 〉, 〈◊ 〉 〈◊ 〉 victorie would readily … |
-| p03988 (Book IV, Part I, Chapter II, §. IX, sig. 474b) | 1 | §. IX. The new prouisions of DARIVS. Accidents foregoing the battaile of Arbela. |
-| p03989 (Book IV, Part I, Chapter II, §. IX, sig. 474b–475a) | 2 | DARIVS, vpon Alexanders first returne out of Aegypt, h… |
-| p03996 (Book IV, Part I, Chapter II, §. IX, sig. 475a) | 1 | …sian Armie, 〈◊ 〉 〈◊ 〉 were surprized written by Darius to the 〈◊ 〉, perswading them for great 〈◊ 〉 of … |
-| p03997 (Book IV, Part I, Chapter II, §. IX, sig. 475a) | 2 | At this time also Darius his faire Wife, opprest with sorrow, and wearie… |
-| p03998 (Book IV, Part I, Chapter II, §. IX, sig. 475a–475b) | 6 | …t 〈◊ 〉 hee had 〈◊ 〉 on the Wife and children of Darius, proceeded from his owne naturall clemencie and… |
-| p04000 (Book IV, Part I, Chapter II, §. X, sig. 475b–476a) | 3 | WIth this answer the Embassadors 〈◊ 〉; Darius prepares to fight, and sends 〈◊ 〉 to defend a 〈… |
-| p04002 (Book IV, Part I, Chapter II, §. X, sig. 476a) | 3 | …ndred thousand Asians brought into the field by Darius, 〈◊ 〉 man had but cast a Dart, or a Stone, the … |
+| note:event:parthians-appoint-antigonus:chronologies:1:note | 1 | Antigonus Mattathias; the Timeline Review (p. 524) labels… |
+| note:event:parthians-appoint-antigonus:summary | 1 | The Parthians install Antigonus as king in Judea |
+| note:person:alcetas-brother-of-perdiccas:description | 1 | …, with Attalus, refused to join Eumenes against Antigonus, and slew himself at Termessus. He is not Alcet… |
+| note:person:alexander-son-of-polysperchon:description | 2 | …7). Alexander, the son of Polysperchon, to whom Antigonus gave five hundred talents to set the war on foo… |
+| note:person:antigonus-gonatas:name-form:1:citation | 1 | …pter VII, §. IV, sig. 534b. The passage prints “ANTIGONVS”. |
+| note:person:antigonus:description | 1 | Named in Raleigh's History of the World (1617). Antigonus, by whose commandement Cleopatra, sister of Ale… |
+| note:person:antigonus:name-form:0:citation | 1 | …er III, §. XVII, sig. 501b. The passage prints “ANTIGONVS”. |
+| note:person:antigonus:summary | 1 | Raleigh names Antigonus in the History of the World (1617). |
+| note:person:apollonides:description | 1 | …neral of the horse to Eumenes, who fled over to Antigonus in the heat of battle, and was pursued and cut … |
+| note:person:aristodemus-the-flatterer:description | 1 | …stodemus, a notable flatterer, who brought unto Antigonus the news of the victory in Cyprus, saluting him… |
+| note:person:arrhidaeus-the-captain:description | 1 | …f Phrygia sought Cyzicus, and was driven out by Antigonus. He is not Aridaeus the King, already on record… |
+| note:person:attalus-brother-in-law-of-perdiccas:description | 1 | …ho with Alcetas refused to join Eumenes against Antigonus, and was taken prisoner in Pisidia. He is not A… |
+| note:person:cleopatra-daughter-of-philip:description | 1 | …er Brother Alexanders death slaine at Sardis by Antigonus. She is not Cleopatra VII. The one-word title w… |
+| note:person:clitus:description | 1 | … Nicanor at the Propontis, and slain on land by Antigonus his light-armed men. He is not Clitus the Black… |
+| note:person:eudamus:description | 1 | …nts, who with four hundred horse was cut off by Antigonus his men and rescued by Eumenes, and who afterwa… |
+| note:person:helenus-son-of-pyrrhus:description | 1 | … of Tarentum, and sent for into Greece, to whom Antigonus gave his father's body with honourable funeral … |
+| note:person:leonatus:description | 1 | …ntleman and valiant, directed by Alexander with Antigonus to break upon Porus his battle of foot at Hydas… |
+| note:person:menander-the-captain:description | 1 | …nder, who was set to look unto the carriages of Antigonus his Army, and brought the news that Eumenes had… |
+| note:person:nicanor-of-media:description | 1 | …s History of the World (1617). Nicanor, to whom Antigonus had committed his Army in Media, who came with … |
+| note:person:nicocles:description | 1 | …hos, who having entered into some practice with Antigonus, was required by Menelaus to yield himself to d… |
+| note:person:pausanias-general-of-antigonus:description | 1 | …'s History of the World (1617). Pausanias, whom Antigonus had sent over with an Army, and whom Lysimachus… |
+| note:person:peithon:description | 2 | …fused the Kings warrant against Eumenes, joined Antigonus, was left by him to besiege the Castle of Susa,… |
+| note:person:peucestes:description | 2 | … withdrew his horse out of the last battle with Antigonus, and was afterwards carried away by Antigonus a… |
+| note:person:plistarchus:description | 1 | … gotten Cilicia as his share in the division of Antigonus his possessions, and lost it to Demetrius. The … |
+| note:person:ptolemy-son-of-pyrrhus:description | 1 | … (1617). Ptolemy, son of Pyrrhus, who came upon Antigonus at Thessalonica, easily defeating his weak forc… |
+| note:person:teutamus:description | 1 | … of the Silver-shields, who dealt secretly with Antigonus to deliver Eumenes alive into his hands, that t… |
+| note:person:theodatus:description | 1 | …tory of the World (1617). Theodatus, Admiral to Antigonus, whose fleet the Rhodians bore along the coast … |
+| p00657 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | §. XI. Antigonus, Lieutenant of Asia, winnes a battaile of Eumen… |
+| p00663 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 2 | §. XVII. Antigonus seekes to make himselfe an absolute Lord: and t… |
+| p00664 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | §. XVIII. Antigonus pursues Eumenes. Eumenes hauing authoritie from… |
+| p00670 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | CHAP. IIII. Of the great Lordship which Antigonus got in Asia. |
+| p00672 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | §. II. How Antigonus, comming to set vpon Eumenes, was driuen off wi… |
+| p00673 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | …umenes his cunning. A battaile betweene him and Antigonus. |
+| p00674 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | §. IIII. Of diuers stratagems practised by Antigonus, and Eumenes; one against the other. |
+| p00676 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | §. VI. The last Battaile betweene Antigonus and Eumenes. |
+| p00677 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | §. VII. How Eumenes was betrayed to Antigonus, and slaine. |
+| p00678 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 1 | §. VIII. How Antigonus slew Pithon, and occupied Media. How he remoued… |
+| p00679 (Contents, Book IV, Part I, Chapter IIII, sig. 37b) | 2 | …. IX. How Seleucus was chasedout of Babylon, by Antigonus. The great riches of Antigonus. |
+| p00681 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | …tion of Ptolemie Cassander, and others, against Antigonus. Their demands, and his answere. |
+| p00683 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | … part sought to winne the assistance of Greece. Antigonus his declaration against Cassander. Alexander, t… |
+| p00684 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 3 | … Aetolians rise against Cassander, in fauour of Antigonus, and are beaten. A Fleet, and Land-Armie of Ant… |
+| p00685 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | …vanquished some Enemies, raysed against them by Antigonus. The good successe of Antigonus in Asia and Gre… |
+| p00686 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | … Seleucus wanne, against Demetrius the sonne of Antigonus. |
+| p00688 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | … Of diuers pettie enterprizes, taken in hand by Antigonus and Demetrius, with ill successe. |
+| p00690 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | §. X. How Demetrius, the sonne of Antigonus, gaue libertie to Athens; expelling the Garriso… |
+| p00691 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | …ie of Demetrius against Ptolemie in Cyprus. How Antigonus and Demetrius tooke vpon them the stile of King… |
+| p00693 (Contents, Book IV, Part I, Chapter VI, sig. 38a) | 1 | §. I. THe expedition of Antigonus against Aegypt, with ill successe. |
+| p00695 (Contents, Book IV, Part I, Chapter VI, sig. 38a) | 2 | …preuailed in Greece. Cassander desires peace of Antigonus, and cannot obtaine it. Great preparations of W… |
+| p00696 (Contents, Book IV, Part I, Chapter VI, sig. 38a–38b) | 1 | §. IIII. How Antigonus was slaine in a great battaile at Ipsus, neere … |
+| p00706 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 2 | §. IIII. How Antigonus, the sonne of Demetrius deliuered Macedon from … |
+| p03911 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | … death slaine at Sardis, by the commandement of Antigonus. |
+| p03960 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | …d him so fast that it troade on his heeles; for Antigonus, Alexanders Lieutenant in Asia the lesse, ouert… |
+| p04068 (Book IV, Part I, Chapter II, §. XX, sig. 484b–485b) | 1 | … commanding Cenus or Cenon to inuade the right; Antigonus and Leonatus, hee directed to breake vpon Porus… |
+| p04131 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 4 | …w of himselfe, or bee driuen to come to reason. Antigonus likewise then gouerning in Phrygia, a busie-hea… |
+| p04132 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 1 | As the comming of Antigonus made Craterus and Antipater manifestly perceiue… |
+| p04158 (Book IV, Part I, Chapter III, §. X, sig. 497a–497b) | 1 | … Princes along with him into Macedonia, leauing Antigonus Generall of the Royall Armie: to whom for his g… |
+| p04159 (Book IV, Part I, Chapter III, §. XI, sig. 497b) | 1 | §. XI. ANTIGONVS Lieutenant of Asia, winnes a battaile of EVMENE… |
+| p04160 (Book IV, Part I, Chapter III, §. XI, sig. 497b–498a) | 15 | HEre beginnes the greatnesse of Antigonus, whose power in few yeeres ouergrowing, the res… |
+| p04163 (Book IV, Part I, Chapter III, §. XII, sig. 498a–498b) | 1 | …esirous of rest, and therefore contented to let Antigonus pursue the dispatch of those businesses in Asia… |
+| p04166 (Book IV, Part I, Chapter III, §. XIII, sig. 498b–499a) | 3 | …ing to trust him with, or for him to part with. Antigonus vpon the first newes of Antipaters death, began… |
+| p04168 (Book IV, Part I, Chapter III, §. XIV, sig. 499a–499b) | 1 | … the ready disposition, which might be found in Antigonus and Ptolomie, to the strengthning of rebellion;… |
+| p04176 (Book IV, Part I, Chapter III, §. XVI, sig. 500b–501a) | 1 | …things were done, Cassander with such forces as Antigonus lent him, entrcd into Piraeus; which newes drew… |
+| p04178 (Book IV, Part I, Chapter III, §. XVI, sig. 501a) | 2 | …icanor, who taking along with him some ships of Antigonus, came to the Propontis, where hee fought with C… |
+| p04179 (Book IV, Part I, Chapter III, §. XVI, sig. 501a–501b) | 1 | …n, vneasie to be quenched; which presented vnto Antigonus an 〈◊ 〉, that he neglected not, of making himse… |
+| p04180 (Book IV, Part I, Chapter III, §. XVII, sig. 501b) | 2 | §. XVII. ANTIGONVS seekes to make himselfe an absolute Lord: and t… |
+| p04181 (Book IV, Part I, Chapter III, §. XVII, sig. 501b) | 2 | ANTIGONVS had in Antipaters life time a firme resolution,… |
+| p04182 (Book IV, Part I, Chapter III, §. XVII, sig. 501b) | 5 | Antigonus knowing the great sufficiencie of Eumenes, and … |
+| p04183 (Book IV, Part I, Chapter III, §. XVII, sig. 501b–502a) | 1 | Antigonus had taken vpon him, as soone as hee came downe … |
+| p04184 (Book IV, Part I, Chapter III, §. XVII, sig. 502a) | 1 | … but was faine to goe away without it. Hereupon Antigonus tooke 〈◊ 〉 to command him out of the Countrie. … |
+| p04185 (Book IV, Part I, Chapter III, §. XVIII, sig. 502a) | 2 | §. XVIII. ANTIGONVS pursues EVMENES. EVMENES hauing authoritie from… |
+| p04186 (Book IV, Part I, Chapter III, §. XVIII, sig. 502a) | 2 | ANTIGONVS hauing thus gotten into his hands all, or most … |
+| p04187 (Book IV, Part I, Chapter III, §. XVIII, sig. 502a–502b) | 2 | …m thence to raise an Armie, and make warre vpon Antigonus, taking of the Kings treasure as much as hee sh… |
+| p04196 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | Among these, Ptolomie and Antigonus were well enough alreadie, if their ambition wo… |
+| p04208 (Book IV, Part I, Chapter III, §. XX, subsection II, sig. 504a) | 1 | …at we should rehearse the doings of EVMENES and ANTIGONVS in this place, leauing OLYMPIAS yet a while to … |
+| p04213 (Book IV, Part I, Chapter IV, sig. 505a) | 1 | CHAP. IIII. Of the great Lordship which ANTIGONVS got in Asia. |
+| p04215 (Book IV, Part I, Chapter IV, §. I, sig. 505a) | 1 | … assurance. Yet when Ptolomie requested them, & Antigonus bribed them to forsake him, they continued( tho… |
+| p04216 (Book IV, Part I, Chapter IV, §. II, sig. 505b) | 1 | §. II. How ANTIGONVS, comming to set vpon EVMENES, was driuen off wi… |
+| p04217 (Book IV, Part I, Chapter IV, §. II, sig. 505b) | 3 | ANTIGONVS, hearing that Eumenes lay in the Prouince of Su… |
+| p04218 (Book IV, Part I, Chapter IV, §. III, sig. 505b) | 1 | …VMENES his cunning. A battaile betweene him and ANTIGONVS. |
+| p04219 (Book IV, Part I, Chapter IV, §. III, sig. 505b) | 1 | …e had them to enter vpon those Prouinces, which Antigonus had left behinde him; to which also the Captain… |
+| p04220 (Book IV, Part I, Chapter IV, §. III, sig. 505b–506a) | 4 | … Commander, as they found soone after. For when Antigonus, comming out of Media, drew neere vnto them, Eu… |
+| p04221 (Book IV, Part I, Chapter IV, §. IV, sig. 506a) | 1 | §. IIII. Of diuers stratagems practised by ANTIGONVS, and EVMENES, one against the other. |
+| p04222 (Book IV, Part I, Chapter IV, §. IV, sig. 506a–506b) | 5 | …many, from pursuing all aduantages to the best. Antigonus grew dayly weaker in men and repuration, so tha… |
+| p04225 (Book IV, Part I, Chapter IV, §. V, sig. 506b–507a) | 2 | …be slaine, before the battaile were fought with Antigonus, wherein they confessed that it stood best with… |
+| p04226 (Book IV, Part I, Chapter IV, §. VI, sig. 507a) | 1 | §. VI. The last battaile betweene ANTIGONVS and EVMENES. |
+| p04228 (Book IV, Part I, Chapter IV, §. VI, sig. 507a) | 2 | …roclaimed with a loud voice to the followers of Antigonus, That their wickednesse, in fighting against th… |
+| p04229 (Book IV, Part I, Chapter IV, §. VI, sig. 507a) | 1 | Antigonus was now againe farre the stronger in horse, whi… |
+| p04230 (Book IV, Part I, Chapter IV, §. VI, sig. 507a–507b) | 1 | …n the 〈◊ 〉 wing of his battaile, in the face of Antigonus, meaning both to preuent the Traitors, his Comp… |
+| p04231 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 1 | So they joyned very fiercely; Antigonus, labouring to make himselfe master of all; Eume… |
+| p04232 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 2 | The footmen of Antigonus, being, euen in their owne opinions, farre infe… |
+| p04233 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 1 | … enemies, labouring to breake open the way vnto Antigonus himselfe. And though hee failed of his purpose;… |
+| p04234 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 1 | … man could see what was done a little from him. Antigonus finding 〈◊ 〉 aduantage, dispatched away some co… |
+| p04235 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 1 | …, that the Elephants meeting together, those of Antigonus had the better hand; wherupon Eumenes, finding … |
+| p04237 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 2 | …were desirous to returne into their Campes. Yet Antigonus conceiued hope of doing somewhat more; and ther… |
+| p04238 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 1 | §. VII. How EVMENES was betrayed to ANTIGONVS, and slaine. |
+| p04240 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 1 | …ng the loue of those bands, dealt secretly with Antigonus, requesting him to restore vnto those old Sould… |
+| p04241 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 1 | Antigonus, as a subtile man, knew very well, that they wh… |
+| p04242 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 3 | …out of the Campe to see him, was so great, that Antigonus was faine, to send a guard of horsemen and Elep… |
+| p04244 (Book IV, Part I, Chapter IV, §. VII, sig. 508b) | 1 | Antigonus himselfe gaue to the bodie of Eumenes honourabl… |
+| p04246 (Book IV, Part I, Chapter IV, §. VIII, sig. 508b) | 4 | …. Besides, he thought himselfe as good a man as Antigonus, vnlesse it were in the Souldiers opinion, whic… |
+| p04250 (Book IV, Part I, Chapter IV, §. IX, sig. 509a) | 2 | … IX. How SELEVCVS was chased out of Babylon, by ANTIGONVS. The great riches of ANTIGONVS. |
+| p04251 (Book IV, Part I, Chapter IV, §. IX, sig. 509a) | 8 | …ime continued in the same tenor of good-will to Antigonus, and now gaue proofe of his heartie affection t… |
+| p04253 (Book IV, Part I, Chapter V, §. I, sig. 509b) | 1 | …ion of PTOLOMIE, CASSANDER, and others, against ANTIGONVS. Their demands, and his 〈◊ 〉. |
+| p04254 (Book IV, Part I, Chapter V, §. I, sig. 509b) | 1 | …S great riches, and the rest of his power, made Antigonus dreaded, 〈◊ 〉, and suspected, whereby he quickl… |
+| p04255 (Book IV, Part I, Chapter V, §. I, sig. 509b–510a) | 1 | Antigonus knew, that after many losses receiued, hee shou… |
+| p04257 (Book IV, Part I, Chapter V, §. II, sig. 510a) | 1 | …his answer, nothing was thought vpon but warre. Antigonus perceiuing that he should bee inuaded from Euro… |
+| p04258 (Book IV, Part I, Chapter V, §. II, sig. 510a) | 1 | …edience, than to confront a forraine enemie. So Antigonus tooke many Cities, and Places, of that Countrie… |
+| p04259 (Book IV, Part I, Chapter V, §. II, sig. 510a) | 1 | … doe. His forces were not able to stand against Antigonus in plaine field, but likely they were to increa… |
+| p04260 (Book IV, Part I, Chapter V, §. II, sig. 510a) | 2 | …e along the coast of Syria, in the full view of Antigonus, and his Armie, to their no little discomfort. … |
+| p04261 (Book IV, Part I, Chapter V, §. II, sig. 510a–510b) | 1 | …r distant, which would haue ouerwhelmed him, if Antigonus had beaten all the rest. |
+| p04262 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 2 | …artie sought to winne the assistance of Greece. ANTIGONVS his declaration against CASSANDER. ALEXANDER th… |
+| p04263 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 1 | …d was of great importance. Herein at the first, Antigonus sped so well by large effusion of his treasure,… |
+| p04264 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 1 | …ieutenant Generall of the Empire( by which name Antigonus himselfe was vnderstood) or else should be repu… |
+| p04265 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 1 | These things being decreed, Antigonus was perswaded, that not only the Greekes would … |
+| p04266 (Book IV, Part I, Chapter V, §. III, sig. 510b–511a) | 1 | …s the point, at which both sides aimed. Wherein Antigonus 〈◊ 〉 to make all sure, deceiued himselfe, not w… |
+| p04267 (Book IV, Part I, Chapter V, §. III, sig. 511a) | 2 | …matters in controuersie; letting him know, that Antigonus was verie skilful in setting men together by th… |
+| p04268 (Book IV, Part I, Chapter V, §. III, sig. 511a) | 1 | Alexander had liued a while with Antigonus since the beginning of these wars; among whose … |
+| p04270 (Book IV, Part I, Chapter V, §. IV, sig. 511a) | 3 | …e Aetolians rise against CASSANDER in fauour of ANTIGONVS, and are beaten. A fleet and land-armie of ANTI… |
+| p04271 (Book IV, Part I, Chapter V, §. IV, sig. 511a–511b) | 1 | ANTIGONVS, when he found, that with so much monie he had … |
+| p04272 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 4 | …as many pettie Ilands were drawne to ioyne with Antigonus: so the fleet of the Rhodians vnder Theodatus, … |
+| p04273 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 2 | …in Syria. Likewise the reuolt of Alexander from Antigonus did equall the Confederacy, made betweene the A… |
+| p04274 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 1 | Contrariwise, Antigonus valued the losse of his men, monie, and ships, … |
+| p04276 (Book IV, Part I, Chapter V, §. V, sig. 512a) | 2 | …vanquished some enemies, raised against them by ANTIGONVS. The good successe of ANTIGONVS in Asia and Gre… |
+| p04277 (Book IV, Part I, Chapter V, §. V, sig. 512a) | 3 | THe comming of Antigonus into those parts, wrought a great alteration in… |
+| p04278 (Book IV, Part I, Chapter V, §. V, sig. 512a–512b) | 6 | …t these actions required some time, and wearied Antigonus his aduersaries with painefull trauaile; after … |
+| p04280 (Book IV, Part I, Chapter V, §. VI, sig. 512b) | 4 | AS the presence or neerenes of Antigonus gaue life to his affaires in the lower Asia, an… |
+| p04285 (Book IV, Part I, Chapter V, §. VII, sig. 513b) | 2 | …e courage to resist him; but left that worke to Antigonus his owne men, wishing them ill to speede. Some … |
+| p04286 (Book IV, Part I, Chapter V, §. VII, sig. 513b) | 2 | Antigonus had bestowed in Media and Persia, forces conuen… |
+| p04289 (Book IV, Part I, Chapter V, §. VIII, sig. 514a) | 1 | … Of diuers pettie enterprizes, taken in hand by ANTIGONVS and DEMETRIVS, with ill successe. |
+| p04290 (Book IV, Part I, Chapter V, §. VIII, sig. 514a) | 2 | … spared him none at all. Demetrius the sonne of Antigonus, hauing lost the battaile at Gaza, receiued fro… |
+| p04291 (Book IV, Part I, Chapter V, §. VIII, sig. 514a–514b) | 1 | …ly, wherewith he might redeeme his honour lost. Antigonus, vpon the first newes of this ouerthrow, had sa… |
+| p04292 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 1 | …erein he might perceiue, that if the comming of Antigonus found him entangled, he should either bee driue… |
+| p04293 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 1 | Antigonus, indeede, was nothing slow in his way towards S… |
+| p04294 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 2 | …tolomie had now lesse reason, to encounter with Antigonus, than before his comming to haue assailed the C… |
+| p04301 (Book IV, Part I, Chapter V, §. VIII, sig. 516a) | 2 | …the Arabians bordering vpon Syria: against whom Antigonus sent part of his Armie; thinking therwith to br… |
+| p04303 (Book IV, Part I, Chapter V, §. VIII, sig. 516a–516b) | 1 | Antigonus had laid vpon his sonne a peremptorie commandem… |
+| p04306 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 1 | …to haue beene a matter, forceably extorted from Antigonus; in whom was discouered a purpose, to make hims… |
+| p04307 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 1 | All this, either little concerned Antigonus; or tended greatly to his good. The yong Prince… |
+| p04308 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 1 | …much idle discourse: but it neuer tooke effect. Antigonus held scarse any Towne of theirs, Cassander occu… |
+| p04309 (Book IV, Part I, Chapter V, §. IX, sig. 516b) | 1 | …a greater, might serue to hold vp the credit of Antigonus, and to raise his hopes, as high as euer they h… |
+| p04311 (Book IV, Part I, Chapter V, §. IX, sig. 517a) | 1 | …e come, for each man to improue his owne stock. Antigonus his Lieutenants were busie in Peloponnesus, and… |
+| p04312 (Book IV, Part I, Chapter V, §. IX, sig. 517a) | 2 | …and in that voiage allured vnto him a nephew of Antigonus( a good Commander, but discontented with the il… |
+| p04315 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | …thereby, who could hardly retaine them, if once Antigonus tooke the worke in hand. But when he found such… |
+| p04316 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | …nes to allure vnto himselfe, the Lieutenants of Antigonus, that were in Peloponnesus, and about Hellespon… |
+| p04318 (Book IV, Part I, Chapter V, §. IX, sig. 517b–518a) | 2 | Antigonus had not all this while beene 〈◊ 〉; though his l… |
+| p04319 (Book IV, Part I, Chapter V, §. IX, sig. 518a–518b) | 4 | …ander, being all her earnest wooers. All these( Antigonus excepted) had wiues already, 〈◊ 〉 had many wiue… |
+| p04321 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 1 | §. X. How DEMETRIVS, the sonne of ANTIGONVS, gaue libertie to Athens, 〈◊ 〉 the Garrisons of… |
+| p04322 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 1 | … it: neither seemed it 〈◊ 〉 in the judgement of Antigonus, to crowne his last action with such a title, a… |
+| p04329 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | …ie of DEMETRIVS against PTOLOMIE in Cyprus. How ANTIGONVS and DEMETRIVS tooke vpon them the stile of King… |
+| p04330 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 2 | FRom this glorious worke, Antigonus called away Demetrius, vnto a businesse of grea… |
+| p04331 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | …g of Paphos, was entred into some practice with Antigonus: yet not so farre that he thought himselfe past… |
+| p04340 (Book IV, Part I, Chapter V, §. XI, sig. 520b) | 5 | …re the common expectation was great; especially Antigonus, whom it most concerned, was deeply perplexed w… |
+| p04341 (Book IV, Part I, Chapter V, §. XI, sig. 520b) | 1 | When it was once noised abroad, that Antigonus and Demetrius called themselues Kings; it was n… |
+| p04343 (Book IV, Part I, Chapter VI, §. I, sig. 521a) | 1 | §. I. The Expedition of ANTIGONVS against Aegypt, with ill successe. |
+| p04344 (Book IV, Part I, Chapter VI, §. I, sig. 521a) | 1 | … had taken that name vpon them, an imitation of Antigonus himselfe, as 〈◊ 〉 his greatnesse: which was suc… |
+| p04345 (Book IV, Part I, Chapter VI, §. I, sig. 521a–521b) | 5 | …ed, had not the tempest ceased when it did, and Antigonus appeared in sight, from whom these ouer-wearied… |
+| p04349 (Book IV, Part I, Chapter VI, §. II, sig. 521b) | 2 | THis departure of Antigonus left behinde it many dead carcasses, and a grea… |
+| p04351 (Book IV, Part I, Chapter VI, §. II, sig. 522a) | 2 | …t of their trade lay that way, as also for that Antigonus his disposition, greatnes, & neighbourhood was … |
+| p04354 (Book IV, Part I, Chapter VI, §. II, sig. 522a–522b) | 1 | …n, than that done by the Athenians, who Deified Antigonus and Demetrius, by decree of the people. A mad a… |
+| p04355 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 1 | …preuailed in Greece. CASSANDER desires peace of ANTIGONVS, and cannot obtaine it. Great preparations of w… |
+| p04357 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 3 | All Greece being now at the disposition of Antigonus, Cassander stood in great feare, 〈◊ 〉 the warre… |
+| p04358 (Book IV, Part I, Chapter VI, §. III, sig. 522b–523a) | 2 | Hereof Antigonus had notice: but scorned all their preparations,… |
+| p04359 (Book IV, Part I, Chapter VI, §. III, sig. 523a) | 3 | To represse this vnexpected boldnesse, Antigonus made hastie iournies, and came soone enough to … |
+| p04360 (Book IV, Part I, Chapter VI, §. III, sig. 523a) | 1 | …eing the ratification thereof was referred vnto Antigonus. It sufficed, that for the present, euery one f… |
+| p04361 (Book IV, Part I, Chapter VI, §. IV, sig. 523a) | 1 | §. IIII. How ANTIGONVS was slaine in a great battaile at Ipsus, neere … |
+| p04362 (Book IV, Part I, Chapter VI, §. IV, sig. 523a–523b) | 2 | …swerable, than equall to their aduersaries: for Antigonus had of long time kept them vnder with a masteri… |
+| p04363 (Book IV, Part I, Chapter VI, §. IV, sig. 523b) | 2 | … belonged vnto the Confederate Princes: whereas Antigonus his men could discerne no other necessitie of f… |
+| p04364 (Book IV, Part I, Chapter VI, §. IV, sig. 523b) | 1 | Antigonus himselfe, either troubled with the vnexpected g… |
+| p04365 (Book IV, Part I, Chapter VI, §. IV, sig. 523b) | 2 | …Elephants, between Demetrius and the Phalanx of Antigonus: and with many troups of horse offering to brea… |
+| p04366 (Book IV, Part I, Chapter VI, §. IV, sig. 523b–524a) | 1 | …t contemptible, and despised of all other. This Antigonus found true in part, while he liued; in part he … |
+| p04369 (Book IV, Part I, Chapter VI, §. V, sig. 524a–524b) | 2 | …nger to the rest of the new Kings, than that of Antigonus had done, they consulted vpon the same reason o… |
+| p04370 (Book IV, Part I, Chapter VI, §. V, sig. 524b) | 1 | …o had gotten it as his share in the diuision of Antigonus his possessions: for the Intruder was not stron… |
+| p04383 (Book IV, Part I, Chapter VI, §. VII, sig. 527a) | 1 | …rrhus, to joyne against this ambitious sonne of Antigonus; that was like to proue more dangerous to them … |
+| p04387 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b) | 1 | …t part of his forces in Greece, vnder his sonne Antigonus. Therfore it is like, that he had soone gotten … |
+| p04390 (Book IV, Part I, Chapter VI, §. VIII, sig. 528a) | 1 | …t in vaine) and then died, leauing to his sonne Antigonus, the same which his father had left vnto himsel… |
+| p04422 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 1 | …e warre vpon him, without farre greater forces. Antigonus, the sonne of Demetrius, held Corinth, at the s… |
+| p04434 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 3 | …ections of the Macedonians did serue to defeate Antigonus the sonne of Demetrius, that made an attempt vp… |
+| p04446 (Book IV, Part I, Chapter VII, §. IV, sig. 534b) | 2 | §. IIII. How ANTIGONVS, the sonne of DEMETRIVS, deliuered Macedon from… |
+| p04447 (Book IV, Part I, Chapter VII, §. IV, sig. 534b–535a) | 3 | …lad to submit themselues vnto the gouernmeˉt of Antigonus, than they had formerly beene desirous to free … |
+| p04448 (Book IV, Part I, Chapter VII, §. IV, sig. 535a) | 2 | …e: which tale, carried the Gaules head-long, to Antigonus his camp, where they expected a greater bootie,… |
+| p04449 (Book IV, Part I, Chapter VII, §. IV, sig. 535a) | 1 | …roud of the terrour which they had brought vpon Antigonus, they were so carelesse of the Sea-men, that wi… |
+| p04450 (Book IV, Part I, Chapter VII, §. IV, sig. 535a) | 2 | Part of the Armie 〈◊ 〉 left Antigonus, where he lay in couert; and had saued it self … |
+| p04453 (Book IV, Part I, Chapter VII, §. IV, sig. 535a) | 1 | Howsoeuer the good successe of Antigonus got him reputation, among the barbarous people,… |
+| p04454 (Book IV, Part I, Chapter VII, §. IV, sig. 535a–535b) | 1 | …in Italie stood vpon hard termes, had sent vnto Antigonus for helpe: not without threats, in case it were… |
+| p04455 (Book IV, Part I, Chapter VII, §. IV, sig. 535b) | 3 | …ding to take what spoile he could get, and make Antigonus compound with him, to be freed from trouble. At… |
+| p04456 (Book IV, Part I, Chapter VII, §. IV, sig. 535b) | 4 | It appeares, that Antigonus had no desire to fight with this hot warriour; … |
+| p04459 (Book IV, Part I, Chapter VII, §. V, sig. 535b–536a) | 3 | …pen fight, he had vanquished the Gaules, beaten Antigonus, and won the Kingdome of Macedon; There was not… |
+| p04460 (Book IV, Part I, Chapter VII, §. V, sig. 536a) | 1 | …r the barricadoes. Presently after this, one of Antigonus his Captaines got into Sparta with a good stren… |
+| p04461 (Book IV, Part I, Chapter VII, §. V, sig. 536a) | 1 | Antigonus had now raised an Armie, though not strong enou… |
+| p04462 (Book IV, Part I, Chapter VII, §. V, sig. 536a–536b) | 3 | …ads of seuerall factions to call in Pyrrhus and Antigonus; but the comming of these two Princes, taught t… |
+| p04463 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 1 | …to diuert their powers some other way. Hereunto Antigonus readily condescended, and gaue 〈◊ 〉 to assure h… |
+| p04466 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 1 | Indeede, the comming of Antigonus to the rescue, the disorder and confusion of hi… |
+| p04467 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 3 | …e: and thus returned the Kingdome of Macedon to Antigonus; who forthwith possessed the armie, the bodie, … |
+
+### Ptolomie
+
+- Occurrences: 222
+- Candidates: ptolemy (Ptolomie); ptolemy-son-in-law-of-simon (Ptolomie)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:acon-brother-of-ptolemy:description | 1 | …story of the World (1617). Acon, the brother of Ptolomie, from whom some say the city Acon took its name… |
+| note:person:arrianus:description | 1 | … World (1617). Arrianus, who from the report of Ptolomie writes of Dragons, and who numbers the Armie at… |
+| note:person:cleopatra-daughter-of-ptolemy:description | 1 | …ory of the World (1617). Cleopatra, daughter of Ptolomie and wife of Alexander. Not Cleopatra VII. No ye… |
+| note:person:lagus:description | 1 | …an to whom Philip married a Concubine, who bare Ptolomie, called the sonne of Lagus. The printed spellin… |
+| note:person:ptolemy-son-in-law-of-simon:description | 1 | Named in Raleigh's History of the World (1617). Ptolomie, who slew Simon Maccabeus his Father-in-Law at … |
+| note:person:ptolemy-son-in-law-of-simon:summary | 1 | Raleigh names Ptolomie in the History of the World (1617). |
+| note:person:ptolemy:summary | 1 | Raleigh names Ptolomie in the History of the World (1617). |
+| note:person:simon-maccabeus:description | 1 | …1617). Simon Maccabeus, slain by his son-in-law Ptolomie in the Castle Dok. No yeere of the World was ta… |
+| p00847 (Book I, Part I, Chapter I, §. XI, sig. 50a) | 1 | …ich a rationall mind doth not order nor direct. Ptolomie, Seneca, Democritus, Epicurus, Chrysippus, Empe… |
+| p00852 (Book I, Part I, Chapter I, §. XI, sig. 51a–51b) | 1 | …Husbandman helpeth the nature of the soile. And Ptolomie himselfe confesseth thus much, Sapiens, & omina… |
+| p00958 (Book I, Part I, Chapter III, §. IX, sig. 68a–68b) | 1 | …ning were lodged to defend the same. This place Ptolomie calleth Teridata, hauing Reseph( which he calle… |
+| p00960 (Book I, Part I, Chapter III, §. X, sig. 68b–69a) | 1 | …miles from Mosal, and that ancient Citie, which Ptolomie and Tacitus call Ninus, and the Scriptures Nine… |
+| p00978 (Book I, Part I, Chapter III, §. XIII, sig. 72a–72b) | 1 | …ene it, call it Bagdet. To this riuer of Pison, Ptolomie indeed with many others giue the name of Basili… |
+| p01138 (Book I, Part I, Chapter VII, §. VII, sig. 99a–99b) | 1 | …of Noas in Thrace, which Strabo calleth Noarus; Ptolomie 〈◊ 〉; diuiding Illyria from Panonia. Thus much … |
+| p01150 (Book I, Part I, Chapter VII, §. IX, sig. 100b) | 1 | …ssel built by Hiero of Syracuse, or the ship of Ptolomie Philo-pater. But S. Augustine( who at the first… |
+| p01159 (Book I, Part I, Chapter VII, §. X, subsection II, sig. 101b–102a) | 1 | …aines of Armenia Cordiaei, and Curtius Cordaei: Ptolomie Gordaei and Gordiaei: of which the Countrie nex… |
+| p01176 (Book I, Part I, Chapter VII, §. X, subsection VII, sig. 104b–105a) | 3 | …) there needes no great disproofe hereof, since Ptolomie doeth directly delineate Scythia Saga, or 〈◊ 〉,… |
+| p01180 (Book I, Part I, Chapter VII, §. X, subsection VII, sig. 105a–105b) | 3 | …od Okenitzkilies or Iepiphanolies. Volga, which Ptolomie cals Rha, and the Tartars call Edel, riseth out… |
+| p01189 (Book I, Part I, Chapter VII, §. X, subsection X, sig. 106b) | 2 | Furthermore, these Mountaines which Ptolomie cals 〈◊ 〉, are not those Mountaines which himse… |
+| p01191 (Book I, Part I, Chapter VII, §. X, subsection XI, sig. 106b–107a) | 1 | …ntaine Athos betweene Macedon and Thrace, which Ptolomie cals Olympus, now called Lacas, ( saith Castald… |
+| p01196 (Book I, Part I, Chapter VII, §. X, subsection XII, sig. 107a) | 1 | … what Region the Mountaines Gordiaei stand: for Ptolomie distinguisheth the Mountaines of Armenia from t… |
+| p01199 (Book I, Part I, Chapter VII, §. X, subsection XIII, sig. 107b–108a) | 4 | …s, which Plinie calleth by one name Taurus, and Ptolomie both Taurus, Niphates, Coatras, Coronus, Sariph… |
+| p01252 (Book I, Part I, Chapter VIII, §. VIII, sig. 119b) | 1 | …t name in Mysia. Of Ascania a Lake of Bithynia, Ptolomie witnesseth: and Strabo giueth Ascania both a La… |
+| p01332 (Book I, Part I, Chapter VIII, §. XIII, subsection I, sig. 129b–130a) | 1 | … that the Cittie Saba is seated: the same which Ptolomie calls Saue, now Semiscasac: and from this Saba … |
+| p01333 (Book I, Part I, Chapter VIII, §. XIII, subsection I, sig. 130a–130b) | 2 | …ta in the same Arabia: of which both Plinie and Ptolomie; who withall nameth Sabotale, within the walls … |
+| p01359 (Book I, Part I, Chapter VIII, §. XV, subsection II, sig. 132b) | 2 | …rt of Mesopotamia, ( to wit) to that part which Ptolomie cals Ancobaritis( so called from the Riuer Chab… |
+| p01362 (Book I, Part I, Chapter VIII, §. XV, subsection II, sig. 133a) | 1 | …sart of Palmyrena, as farre as Euphrates, where Ptolomie setteth the Citie of Gindareni. |
+| p01363 (Book I, Part I, Chapter VIII, §. XV, subsection II, sig. 133a) | 1 | … the Prouince of Cassiotis, and Seleucis, where Ptolomie placeth Gindarus, and the Nation by Plinie call… |
+| p01377 (Book I, Part I, Chapter VIII, §. XV, subsection IV, sig. 134a) | 1 | …he sonne of Abraham in Arabia the Desart, where Ptolomie setteth a Citie of that name. |
+| p01654 (Book II, Part I, Chapter III, §. II, sig. 174a–174b) | 1 | …tablus, Iunius, and our English call it On; and Ptolomie, Onium. There are two Cities of that name; the … |
+| p01943 (Book II, Part I, Chapter VI, §. III, sig. 209b) | 1 | …the Happie: and gaue name to the Adubens, which Ptolomie calleth Agubens. |
+| p01945 (Book II, Part I, Chapter VI, §. III, sig. 209b) | 1 | … to the Orchens, neere the Arabian gulfe, where Ptolomie setteth Zagmais. |
+| p02021 (Book II, Part I, Chapter VII, §. I, sig. 217b) | 1 | …tly Syria Palaestina bordering Aegypt: of which Ptolomie maketh Iudaea also a part: and to that Prouince… |
+| p02023 (Book II, Part I, Chapter VII, §. II, sig. 217b) | 1 | …which Strabo calleth Traconi or Traconitae, and Ptolomie Hippus. The name of Canaan it had from Canaan t… |
+| p02056 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 1 | …rme that it tooke name from Acon the brother of Ptolomie. Plinie calleth it Ace: and otherwise the Colon… |
+| p02057 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 3 | …r hauing married Cleopatra daughter of the said Ptolomie not long before. Therein also was Ionathan Macc… |
+| p02075 (Book II, Part I, Chapter VII, §. III, subsection VIII, sig. 223a–223b) | 3 | …fterward Canis, to which Ziegler ioyneth Lycus, Ptolomie, Leontis: both which fall into the Sea neere Be… |
+| p02077 (Book II, Part I, Chapter VII, §. III, subsection VIII, sig. 223b) | 1 | …rabo knowes them by the name of Traconitae: and Ptolomie by Hippus. Arias Montanus calleth these Mountai… |
+| p02088 (Book II, Part I, Chapter VII, §. IV, subsection I, sig. 224a) | 1 | …he elder, became Tetrarch or Gouernour: whereof Ptolomie gaue it the addition of Lysanij, and called it … |
+| p02094 (Book II, Part I, Chapter VII, §. IV, subsection III, sig. 225a) | 1 | … a Fountaine adioyning so called: and therefore Ptolomie calls it Caesaria Paniae. Hegesippus calls it P… |
+| p02100 (Book II, Part I, Chapter VII, §. IV, subsection IV, sig. 225b) | 1 | … by Iosephus, Hegesippus, and Stephanus: but by Ptolomie( whom I rather follow) in Phoenicia. The tenth … |
+| p02131 (Book II, Part I, Chapter VII, §. V, sig. 228b) | 1 | …e owne opinion, I take it to bee the same which Ptolomie calleth Chorseus: though others distinguish the… |
+| p02150 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 230a) | 1 | …ing to Timagenes 50000. after which victory, as Ptolomie past by the Villages of the Iewes; he slew all … |
+| p02161 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 230b) | 1 | …th by the Towne, may perhaps bee the same which Ptolomie calleth Chorseus: and not that of which wee hau… |
+| p02162 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 230b) | 2 | …tendeth Phoenicia as farre as Gaza: seeing also Ptolomie sets downe Chorseus for the partition of Phoeni… |
+| p02164 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 230b–231a) | 1 | …: the same which Plinie calls Apollonia: though Ptolomie sets Apollonia elsewhere, and toward Egypt, bet… |
+| p02174 (Book II, Part I, Chapter VIII, §. I, sig. 231b) | 1 | …nding it by Orthosia, to the North of Tripolis. Ptolomie makes it a little larger, as reaching from the … |
+| p02243 (Book II, Part I, Chapter IX, §. I, sig. 237b) | 1 | …g. c. 2. in which Castle as it is 1. Maccab. 16 Ptolomie most traiterously, at a banquet, slewe Simon Ma… |
+| p02278 (Book II, Part I, Chapter X, §. I, sig. 240a) | 1 | …ther reason nor authoritie for his opinion; for Ptolomie sets Anthedon farre to the South of Ioppe: And … |
+| p02345 (Book II, Part I, Chapter X, §. IV, subsection II, sig. 245a) | 1 | … which two the former is that Gazorus, of which Ptolomie in Palaestina, the later was a Tract belonging … |
+| p02352 (Book II, Part I, Chapter X, §. IV, subsection III, sig. 246a) | 1 | …a. For Pharan inhabited by Ismael, whose people Ptolomie calleth Pharanites, in stead of Ismaelites, and… |
+| p02375 (Book II, Part I, Chapter X, §. V, sig. 248b–249a) | 1 | …It is supposed to bee that * Philadelphia which Ptolomie findes in Coelosyria. Hierome and 〈◊ 〉 in Arabi… |
+| p02377 (Book II, Part I, Chapter X, §. V, sig. 249a–249b) | 1 | …Manasse, with a part of Reuben, are those which Ptolomie calleth the hilles of Hippus, a Citie of Coelos… |
+| p02385 (Book II, Part I, Chapter X, §. VII, sig. 250a) | 1 | …selues against them, for many ages. But Batanea Ptolomie setteth farther off, and to the North-East, as … |
+| p02390 (Book II, Part I, Chapter X, §. VII, sig. 250b) | 1 | …ke) Iosephus placeth Hippus, or Hippene, whence Ptolomie giues the name to the hills that compasse the p… |
+| p02397 (Book II, Part I, Chapter X, §. VII, sig. 251a–251b) | 1 | …math) vnder Palmyrene in the Countrie called by Ptolomie Trachonitis. or Bathanaea, the bounds of which … |
+| p02424 (Book II, Part I, Chapter XI, §. IV, sig. 255a) | 1 | …people captiue. And his sonne Salmanassar, whom Ptolomie calleth 〈◊ 〉, after the reuolt of Hosea, forced… |
+| p02814 (Book II, Part I, Chapter XIX, §. II, sig. 308b) | 2 | … were the Trogloditae, mentioned often in 〈◊ 〉, Ptolomie, and other Authors. The Troglodites inhabited n… |
+| p03034 (Book II, Part I, Chapter XXIII, §. IV, sig. 339b) | 1 | …Assyrians, doe shew, that Nabonassar, from whom Ptolomie drawes that Epocha, or account of times, was a … |
+| p03135 (Book II, Part I, Chapter XXV, §. I, sig. 350b) | 2 | …l, whom he carried into captiuitie: and whereas Ptolomie makes mention of Nabcnassar, speaking precisely… |
+| p03136 (Book II, Part I, Chapter XXV, §. I, sig. 350b–351a) | 4 | …ick Tables. Mardocempadus King of Babylon( whom Ptolomie, speaking of three Eclipses of the Moone, which… |
+| p03137 (Book II, Part I, Chapter XXV, §. I, sig. 351a–351b) | 3 | …e second yeere of whose raigne is, according to Ptolomie, concurrent in part with the twentie seuen of N… |
+| p03539 (Book III, Part I, Chapter IV, §. I, sig. 402b) | 2 | …s confirmed by the Astronomicall computation of Ptolomie, who refers the death of Alexander the Great, w… |
+| p03540 (Book III, Part I, Chapter IV, §. I, sig. 402b) | 1 | 〈◊ 〉 Ptolomie reckons the time answerable to two hundred and … |
+| p03542 (Book III, Part I, Chapter IV, §. I, sig. 402b–403a) | 1 | …Darius, who succeeded Cambyses, is according to Ptolomie the two hundred and sixe and fortieth of Nabona… |
+| p03799 (Book III, Part I, Chapter X, §. IX, sig. 441b) | 2 | …are not farre from the Spring of Tygris; though Ptolomie place them far more to the East vpon the Riuer … |
+| p03801 (Book III, Part I, Chapter X, §. X, sig. 442a) | 1 | …n commends as a goodly water, though small; but Ptolomie and others omit it. Teribazus gouerned that Cou… |
+| p03916 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | …rried to an obscure man, called Lagus, who bare Ptolomie, King of Aegypt, called the sonne of Lagus, but… |
+| p03975 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | Arrianus from the report of Ptolomie, the sonne of Lagus, saies, That he was led by … |
+| p03981 (Book IV, Part I, Chapter II, §. VII, sig. 474a) | 1 | …ere his Temple a 〈◊ 〉 called Fons solis( though Ptolomie in his third African Table sets it 〈◊ 〉 〈◊ 〉) t… |
+| p04026 (Book IV, Part I, Chapter II, §. XIV, sig. 479a) | 1 | …se. In Zadracarta or 〈◊ 〉, the same Citie which Ptolomie writes Hyrcania, the Metropolis of that Region,… |
+| p04030 (Book IV, Part I, Chapter II, §. XV, sig. 479b) | 1 | …imerians were the next Nations to the Amazones. PTOLOMIE sets them farther into the Land North-wards, ne… |
+| p04068 (Book IV, Part I, Chapter II, §. XX, sig. 484b–485b) | 3 | …on whereof, victuals 〈◊ 〉, he diuides his 〈◊ 〉: Ptolomie led one part, Cenon another, and himselfe the r… |
+| p04075 (Book IV, Part I, Chapter II, §. XI, sig. 486a) | 1 | …nst him with poisoned Swords, with one of which Ptolomie( afterward King of Aegypt) was wounded, and cur… |
+| p04097 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 1 | Ptolomie( soone after King of Aegypt) concurring with th… |
+| p04098 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 2 | This Ptolomie was called the sonne of Lagus, but reputed of P… |
+| p04099 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 1 | …tly to worke: so was it like to haue fared with Ptolomie and the rest, when Aristonus, another of the Ca… |
+| p04102 (Book IV, Part I, Chapter III, §. II, sig. 489a) | 1 | …. Finally, Perdiccas with sixe hundred men, and Ptolomie with the Kings Pages tooke vpon them to defend … |
+| p04131 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 2 | …e could be wished? Some impediment the power of Ptolomie might giue, who held Aegypt well fortified with… |
+| p04132 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 1 | …re nothing slack in prouiding to encounter him. Ptolomie being aduertised of these proceedings, and cons… |
+| p04134 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 1 | …his maine power, at length resolued to set vpon Ptolomie; leauing Eumenes to keepe to his vse, against C… |
+| p04135 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 2 | … with a great number, and of more able men than Ptolomie could bring. Perhaps he thought to make a quick… |
+| p04136 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 2 | Ptolomie by his sweet behauiour allured many to his part… |
+| p04137 (Book IV, Part I, Chapter III, §. VIII, sig. 494a–494b) | 1 | …from Ptolomy, which did set them in an vp-rore. Ptolomie had not only shewed much compassion on those wh… |
+| p04138 (Book IV, Part I, Chapter III, §. VIII, sig. 494b) | 2 | The next day Ptolomie came into the campe, where he was joyfully rece… |
+| p04153 (Book IV, Part I, Chapter III, §. VI, sig. 496a) | 1 | …ia, to hold Perdiccas at bay, and to joyne with Ptolomie. Craterus vsed great celeritie, to haue taken E… |
+| p04161 (Book IV, Part I, Chapter III, §. XII, sig. 498a) | 1 | §. XII. PTOLOMIE winnes Syria and Phoenicia. The death of ANTIPA… |
+| p04162 (Book IV, Part I, Chapter III, §. XII, sig. 498a) | 1 | …resent, than to confirme or enlarge them. Onely Ptolomie looking abroad, wanne all Syria and Phoenicia: … |
+| p04166 (Book IV, Part I, Chapter III, §. XIII, sig. 498b–499a) | 2 | …, opportunitie presented him with faire meanes. Ptolomie had by fine force, without any commission, anne… |
+| p04168 (Book IV, Part I, Chapter III, §. XIV, sig. 499a–499b) | 1 | …position, which might be found in Antigonus and Ptolomie, to the strengthning of rebellion; and well hee… |
+| p04196 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | Among these, Ptolomie and Antigonus were well enough alreadie, if the… |
+| p04215 (Book IV, Part I, Chapter IV, §. I, sig. 505a) | 2 | …ith the rest of Syria( as hath beene shewed) by Ptolomie, to the Kings obedience. But to effect this, hi… |
+| p04253 (Book IV, Part I, Chapter V, §. I, sig. 509b) | 1 | §. I. The combination of PTOLOMIE, CASSANDER, and others, against ANTIGONVS. Thei… |
+| p04254 (Book IV, Part I, Chapter V, §. I, sig. 509b) | 3 | …, whereby he quickly was embarked in a new War. Ptolomie, Cassander, and Lysimachus, had priuily combine… |
+| p04257 (Book IV, Part I, Chapter V, §. II, sig. 510a) | 1 | … as hee were entred into Syria; left his Nephew Ptolomie to guard the Sea coasts, and hinder Cassander f… |
+| p04259 (Book IV, Part I, Chapter V, §. II, sig. 510a) | 1 | Ptolomie was not asleepe, whilest these things were in d… |
+| p04261 (Book IV, Part I, Chapter V, §. II, sig. 510a–510b) | 1 | …ouersight, counted for the same) to declare for Ptolomie, and his Confederates, and busily imploy in the… |
+| p04265 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 1 | …is present hatred to Cassander. Yet herein also Ptolomie stroue to be as earnest as he, making the like … |
+| p04267 (Book IV, Part I, Chapter V, §. III, sig. 511a) | 1 | …and enter into a sure and faithfull league with Ptolomie, Cassander, and the rest of the Confederates. O… |
+| p04271 (Book IV, Part I, Chapter V, §. IV, sig. 511a–511b) | 1 | …tance he might be the better able to deale with Ptolomie, that greatly preuailed by reason of his strong… |
+| p04272 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 2 | …hese ill tidings caused Antigonus to deale with Ptolomie about some composition. First, hee sent Embassa… |
+| p04273 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 1 | …affaires in Cyprus, did seeme to make amends to Ptolomie for his losses in Syria. Likewise the reuolt of… |
+| p04274 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 1 | …r rate, as if thereby he had fed vpon a 〈◊ 〉 of Ptolomie his enemie, and strengthened the body of his ow… |
+| p04279 (Book IV, Part I, Chapter V, §. VI, sig. 512b) | 2 | §. VI. Victories of PTOLOMIE by Sea. A great battaile at Gaza, which PTOLOMI… |
+| p04280 (Book IV, Part I, Chapter V, §. VI, sig. 512b) | 4 | …her while faintly regarding their couenant with Ptolomie, was visited by an Aegyptian fleet, wherewith P… |
+| p04281 (Book IV, Part I, Chapter V, §. VI, sig. 513a) | 1 | Ptolomie and Seleucus issuing out of so rich a Prouince,… |
+| p04282 (Book IV, Part I, Chapter V, §. VI, sig. 513a) | 3 | This victorie restored vnto Ptolomie the best part of Syria, a Prouince more easie i… |
+| p04284 (Book IV, Part I, Chapter V, §. VII, sig. 513b) | 1 | WHile Ptolomie followed his businesse with such prosperitie, S… |
+| p04288 (Book IV, Part I, Chapter V, §. VII, sig. 514a) | 3 | …s Aera. The authoritie of that great Astrologer Ptolomie, from which there is no appeale, makes it plain… |
+| p04289 (Book IV, Part I, Chapter V, §. VIII, sig. 514a) | 1 | §. VIII. How PTOLOMIE lost all that he had wonne in Syria. What the c… |
+| p04290 (Book IV, Part I, Chapter V, §. VIII, sig. 514a) | 2 | …aied longer vpon hope of getting more Soldiers, Ptolomie could haue spared him none at all. Demetrius th… |
+| p04291 (Book IV, Part I, Chapter V, §. VIII, sig. 514a–514b) | 3 | This Noble dealing of Ptolomie, did kindle in Demetrius an earnest desire of r… |
+| p04292 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 4 | …er it enabled him, to recompence the bountie of Ptolomie, with equal fauor, in restoring to him Cilles, … |
+| p04294 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 1 | Ptolomie had now lesse reason, to encounter with Antigon… |
+| p04302 (Book IV, Part I, Chapter V, §. VIII, sig. 516a) | 1 | …m, had much impaired the good aduantage against Ptolomie: when the newes of 〈◊ 〉 his victories in the hi… |
+| p04311 (Book IV, Part I, Chapter V, §. IX, sig. 517a) | 2 | …Greece: yet did the same argument minister vnto Ptolomie, matter of quarrell, against both him and Cassa… |
+| p04313 (Book IV, Part I, Chapter V, §. IX, sig. 517a–517b) | 1 | Ptolomie had conceiued a vaine beliefe, that the Greekes… |
+| p04315 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | …r, how the rest of the Countrie stood affected. Ptolomie could not get them, to set their helping hands,… |
+| p04316 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | Before the comming of Ptolomie into Greece, Cassander bad beene held occupied … |
+| p04318 (Book IV, Part I, Chapter V, §. IX, sig. 517b–518a) | 2 | … order for the recouerie of those places, which Ptolomie had taken paines to winne. As for the rest it n… |
+| p04323 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 1 | …red the Hauen; it being thought that a fleet of Ptolomie, Cassanders good friend, had beene arriued. But… |
+| p04324 (Book IV, Part I, Chapter V, §. X, sig. 518b–519a) | 1 | …r her Townes of Sycion and Corinth, detained by Ptolomie, to whose Lieutenant, in those places, Demetriu… |
+| p04329 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | §. XI. The great victorie of DEMETRIVS against PTOLOMIE in Cyprus. How ANTIGONVS and DEMETRIVS tooke vp… |
+| p04330 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | …ficultie: meaning to imploy his seruice against Ptolomie in Cyprus. Before his departure out of Greece, … |
+| p04331 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | …ike. Also those brethren of Nicocles, vnto whom Ptolomie had intended no ill, being amazed with the sudd… |
+| p04332 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | …to be thought, that much dislike fell also vpon Ptolomie: as men that are grieued, cast an ill affection… |
+| p04333 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | …a power sufficient, against any opposition that Ptolomie was like to make. The Cypriots did little or no… |
+| p04334 (Book IV, Part I, Chapter V, §. XI, sig. 519b–520a) | 2 | Ptolomie brought with him, a hundred and fortie Gallies,… |
+| p04335 (Book IV, Part I, Chapter V, §. XI, sig. 520a) | 2 | … were, for the most part, greater than those of Ptolomie; better stored, with weapons fit for that serui… |
+| p04336 (Book IV, Part I, Chapter V, §. XI, sig. 520a) | 1 | …o betake themselues vnto speedie flight. As for Ptolomie, he was 〈◊ 〉 to leaue his 〈◊ 〉 vpon the enemie … |
+| p04337 (Book IV, Part I, Chapter V, §. XI, sig. 520a) | 1 | …were with 〈◊ 〉, had, aboue those which followed Ptolomie: partly the good furniture of the Ships, wherin… |
+| p04339 (Book IV, Part I, Chapter V, §. XI, sig. 520a–520b) | 2 | …is victorie were, the fruit was very great. For Ptolomie had no more than eight Gallies that accompanied… |
+| p04344 (Book IV, Part I, Chapter VI, §. I, sig. 521a) | 1 | …f his owne strength, hee resolued to single out Ptolomie, and make him an example to others: who should … |
+| p04345 (Book IV, Part I, Chapter VI, §. I, sig. 521a–521b) | 5 | …to preuent all preparations for resistance that Ptolomie should make, reiected this counsaile; imputing … |
+| p04349 (Book IV, Part I, Chapter VI, §. II, sig. 521b) | 1 | …d carcasses, and a great deale ofioy in Aegypt. Ptolomie held a solemne feast, and sent Messengers abroa… |
+| p04352 (Book IV, Part I, Chapter VI, §. II, sig. 522a) | 1 | … Towne, which had proued farre more extreme, if Ptolomie had not with many hazards relieued them, Demetr… |
+| p04354 (Book IV, Part I, Chapter VI, §. II, sig. 522a–522b) | 3 | …s in honour of Lysimachus, & Cassander, but for Ptolomie, whom they most affected, and from whom they re… |
+| p04357 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 1 | …s would soone be Master of Thrace. Neither were Ptolomie and Seleucus ignorant of that, which was like t… |
+| p04359 (Book IV, Part I, Chapter VI, §. III, sig. 523a) | 1 | …tigonus had giuen him) and with great aide from Ptolomie, that was ioyned with his forces. |
+| p04367 (Book IV, Part I, Chapter VI, §. V, sig. 524a) | 1 | …r his ouerthrow, was reconciled to SELEVCVS and PTOLOMIE, beginning a new fortune, and shortly entring i… |
+| p04369 (Book IV, Part I, Chapter VI, §. V, sig. 524a–524b) | 1 | …g present, and Master of the field, for neither Ptolomie, nor Cassander were at the ouerthrow giuen, hau… |
+| p04370 (Book IV, Part I, Chapter VI, §. V, sig. 524b) | 2 | …iance betweene Seleucus and Demetrius; betweene Ptolomie and Lysimachus; betweene Demetrius and Cassande… |
+| p04371 (Book IV, Part I, Chapter VI, §. V, sig. 524b–525a) | 2 | Seleucus and Ptolomie could both of them haue beene contented better,… |
+| p04374 (Book IV, Part I, Chapter VI, §. VI, sig. 525a) | 1 | …etrius. Yet was there some hope of succour from Ptolomie, who( trusting thereby to winne the loue of Gre… |
+| p04375 (Book IV, Part I, Chapter VI, §. VI, sig. 525a–525b) | 2 | …news called him in all haste, of Lysimachus and Ptolomie; that preuailed 〈◊ 〉 vpon him elsewhere, than h… |
+| p04378 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 2 | … be hostage for him, in his reconciliation with Ptolomie. In Aegypt he so behaued himselfe, that he got … |
+| p04380 (Book IV, Part I, Chapter VI, §. VII, sig. 526b) | 1 | …s lost: though more especially, by hearing that Ptolomie had with great honor, entertained and dismissed… |
+| p04383 (Book IV, Part I, Chapter VI, §. VII, sig. 527a) | 1 | …e fame of these preparations, made Seleucus and Ptolomie suspect their owne forces, and labour hard with… |
+| p04391 (Book IV, Part I, Chapter VI, §. IX, sig. 528a) | 1 | §. IX. The death of PTOLOMIE, of LYSIMACHVS, and of SELEVCVS, that was last … |
+| p04392 (Book IV, Part I, Chapter VI, §. IX, sig. 528a) | 2 | …ut the same time that Demetrius died, died also Ptolomie King of Aegypt; a vertuous Prince, warlike, gen… |
+| p04434 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | WHen Ptolomie Ceraunus had traiterously murdered his Benefact… |
+| p04435 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | Thus Ptolomie grew mightie on the suddaine; and the power tha… |
+| p04438 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 2 | When their Embassadors came to Ptolomie, asking what he would giue: His answere was, th… |
+| p04456 (Book IV, Part I, Chapter VII, §. IV, sig. 535b) | 1 | …s seruice; whereby hee might repaire his losse: Ptolomie, the sonne of Pyrrhus, came vpon him, and easil… |
+| p04467 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 1 | …s raigned ouer Asia and Syria; and the house of Ptolomie had quiet possession of Aegypt: vntill such tim… |
+
+### Philip
+
+- Occurrences: 219
+- Candidates: philip (Philip); philip-king-of-france (Philip); philip-the-apostle (Philip); philip-the-tetrarch (Philip)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:decius-becomes-emperor:chronologies:1:note | 1 | After the reign of Philip the Arab. |
+| note:event:defeat-of-the-spanish-armada:chronologies:2:note | 1 | Philip II assembled 130 ships. |
+| note:event:dispersion:description | 1 | …s Sura, 1,995 years from Ninus to the defeat of Philip and Antiochus; Eratosthenes, 1,008 years from M… |
+| note:event:reign-of-philip-ii:chronologies:1:note | 1 | Philip takes the throne in 359 BC; he is murdered in 3… |
+| note:event:reign-of-philip-ii:summary | 1 | Philip II rules Macedon |
+| note:person:aeacides:description | 1 | … Aetolians against Cassander, and was killed by Philip, Cassanders Lieutenant, an unfortunate Prince w… |
+| note:person:amyntas-father-of-philip:description | 1 | … great part of Macedonia, and who was father of Philip. He is not Amintas King of Macedon of whom Dari… |
+| note:person:amyntas-son-of-perdiccas:description | 1 | …the sonne of Philips Brother Perdiccas, of whom Philip had the protection, who had the right to Macedo… |
+| note:person:arcadion:description | 1 | …ld haue put to death for euill speech, and whom Philip relieued. The printed spelling is kept. No yeer… |
+| note:person:archelaus-son-of-amyntas:description | 1 | …myntas the second by Gygea, afterward slaine by Philip. He is not Archelaus of Macedon the Bastard. Th… |
+| note:person:argaeus-son-of-amyntas:description | 1 | …myntas the second by Gygea, afterward slaine by Philip. He is not Argaeus son of Aeropus. The one-word… |
+| note:person:argaeus:description | 1 | …us, a sonne of Aeropus the vsurper, set against Philip by the Athenians, who lost the battaile at Aege… |
+| note:person:aster:description | 1 | …'s History of the World (1617). Aster, who shot Philip at Methone, the shaft written Aster PHILIPPO. T… |
+| note:person:attalus-brother-in-law-of-perdiccas:description | 1 | …alus of Macedon, uncle to Cleopatra the wife of Philip, already on record. The one-word title would fo… |
+| note:person:attalus-of-macedon:description | 1 | …lips Armie into Asia, and whose Neece Cleopatra Philip married. He is not Attalus nephew of Daedalus. … |
+| note:person:bardillis:description | 1 | …7). Bardillis, King of the Illyrians, slaine by Philip with seuen thousand of his Nation. The printed … |
+| note:person:caranus-son-of-philip:description | 2 | … of the World (1617). Caranus, whom others call Philip, sonne of Philip by Cleopatra the Neece of Atta… |
+| note:person:cleopatra-niece-of-attalus:description | 1 | …1617). Cleopatra, the Neece of Attalus, wife of Philip, mother of Caranus and Europa, whom Olympias mu… |
+| note:person:cyna:description | 1 | … History of the World (1617). Cyna, Daughter of Philip, married to Amyntas son of Perdiccas. The print… |
+| note:person:euthicrates:description | 1 | … World (1617). Euthicrates, whom with Lasthenes Philip bought from the Olynthians, by whose treason he… |
+| note:person:herod-antipas:description | 1 | …etrarch, also printed Herod Antipas, brother of Philip, who built Tiberias and walled Sephoris. Not He… |
+| note:person:iollas:description | 1 | … Antipater, who with his brothers Cassander and Philip waited on Alexanders cup, and gave him poison. … |
+| note:person:lagus:description | 1 | …the World (1617). Lagus, an obscure man to whom Philip married a Concubine, who bare Ptolomie, called … |
+| note:person:lasthenes:description | 1 | … World (1617). Lasthenes, whom with Euthicrates Philip bought from the Olynthians. The printed spellin… |
+| note:person:lycophron-of-pheres:description | 1 | …s after Alexander the Tyrant was murdered, till Philip beat them out. He is not Lycophron who saith Ac… |
+| note:person:meda:description | 1 | …y of the World (1617). Meda, by whom with Phila Philip had no issue. The printed spelling is kept. No … |
+| note:person:nicanor:description | 1 | …orld (1617). Nicanor, named with Arcadion, whom Philip relieued after their euill speech. The printed … |
+| note:person:nicasipolis:description | 1 | …, the Sister of Iason Tyrant of Pheres, by whom Philip had Thessalonica. The printed spelling is kept.… |
+| note:person:olympias:description | 1 | …lympias, Daughter of Neoptolemus, first Wife of Philip and Mother of Alexander the Great, who Iustine … |
+| note:person:onomarchus:description | 1 | …ian Armie in place of Philomelus, who ouerthrew Philip once and was afterward hanged by him. The print… |
+| note:person:parmenio:description | 1 | …ry of the World (1617). Parmenio, Lieutenant of Philip and later of Alexander, of whom it was said tha… |
+| note:person:pausanias-of-macedon:description | 1 | … was later set vp by the King of Thrace against Philip. He is not Pausanias of Sparta, the writer, or … |
+| note:person:phallecus:description | 1 | …ded the Phocian Armie, made his owne peace with Philip, and withdrew into Peloponnesus. The printed sp… |
+| note:person:phila-daughter-of-antipater:description | 1 | …sband's misfortune. She is not Phila, a wife of Philip, already on record (p03915, 'By Phila and Meda … |
+| note:person:phila:description | 1 | …y of the World (1617). Phila, by whom with Meda Philip had no issue. The printed spelling is kept. No … |
+| note:person:philip-i-of-macedon:description | 1 | Named in Raleigh's History of the World (1617). Philip the first, successour of Argoeus in Macedon. He… |
+| note:person:philip-king-of-france:description | 2 | Named in Raleigh's History of the World (1617). Philip King of France, named with Richard King of Engl… |
+| note:person:philip-king-of-france:summary | 1 | Raleigh names Philip in the History of the World (1617). |
+| note:person:philip-king-of-spaine:description | 3 | Named in Raleigh's History of the World (1617). Philip, Sonne of the Emperor Charles the fift and King… |
+| note:person:philip-lieutenant-of-cassander:description | 1 | Named in Raleigh's History of the World (1617). Philip, Cassanders Lieutenant, who wasted the Country … |
+| note:person:philip-of-valois:description | 1 | Named in Raleigh's History of the World (1617). Philip of Valois, who set vpon King Edward at Cressie.… |
+| note:person:philip-son-of-alexander-the-rich:description | 1 | Named in Raleigh's History of the World (1617). Philip, named last of the three sonnes of Alexander su… |
+| note:person:philip-son-of-cassander:description | 1 | Named in Raleigh's History of the World (1617). Philip, the eldest son of Cassander, who died soon aft… |
+| note:person:philip-the-apostle:description | 2 | Named in Raleigh's History of the World (1617). Philip the Apostle, of Bethsaida, who dwelt at Caesari… |
+| note:person:philip-the-apostle:summary | 1 | Raleigh names Philip in the History of the World (1617). |
+| note:person:philip-the-commander:description | 3 | Named in Raleigh's History of the World (1617). Philip, an honest and obedient man, under whom Eumenes… |
+| note:person:philip-the-tetrarch:description | 1 | Named in Raleigh's History of the World (1617). Philip the sonne of the elder Herod, Tetrarch of Itura… |
+| note:person:philip-the-tetrarch:summary | 1 | Raleigh names Philip in the History of the World (1617). |
+| note:person:philip:name-form:0:citation | 1 | …nological Table, sig. 793a. The passage prints “Philip”. |
+| note:person:philip:summary | 1 | Philip is dated in Raleigh's chronological table (1617… |
+| note:person:phocion:description | 1 | …cion, who perswaded the Athenians to peace with Philip, and who was at Chaeronaea in disgrace by a con… |
+| note:person:richard-king-of-england:description | 1 | …World (1617). Richard King of England, who with Philip King of France repossessed Ptolomais in the yee… |
+| note:person:theagenes:description | 1 | …ed in defence of the libertie of Greece against Philip, brother of Timoclea. The printed spelling is k… |
+| note:person:thessalonica:description | 1 | … of the World (1617). Thessalonica, Daughter of Philip by Nicasipolis, whom Cassander married, afterwa… |
+| p00041 (Preface, sig. 11b) | 1 | …Daughter of Ferdinand, married to the Arch-duke Philip, turned foole; and died mad and depriued. His t… |
+| p00042 (Preface, sig. 11b) | 2 | Chatles the 〈◊ 〉, sonne to the Arch-duke Philip, in whose vaine enterprises vpon the French, vp… |
+| p00043 (Preface, sig. 11b–12b) | 1 | His Sonne againe King Philip the second, not satisfied to hold Holland and 〈… |
+| p00612 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | CHAPTER I. Of Philip, the Father of Alexander the Great, King of Mac… |
+| p00613 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. I. WHat Kings raigned in Macedon before Philip. |
+| p00615 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. III. The good successe which Philip 〈◊ 〉 〈◊ 〉 〈◊ 〉 enterprizes. |
+| p00616 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | …. VIIII. Of the Phocian Warre: which first drew Philip into Greece. V |
+| p00617 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | …the Olynthian Warre. The ambitious practices of Philip. |
+| p00618 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. VI. How Philip ended the Phocian Warre. |
+| p00619 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. VII. How Philip with ill successe attempted vpon Perinthus, Biz… |
+| p00620 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 2 | §. VIII. How Philip, ouerthrowing the Greekes in the battaile of Ch… |
+| p00621 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | …undations of Alexanders greatnesse were laid by Philip Of his laudable qualities, and issue. |
+| p00733 (Contents, Book V, Part I, Chapter II, sig. 39b) | 1 | …ece from the death of Pyrrhus, to the reigne of Philip the sonne of Demerrius in Macedon. |
+| p00748 (Contents, Book V, Part I, Chapter III, sig. 40a) | 2 | … with his whole Armie, is slaine by the Gaules. Philip King of Macedon enters into a League with Hanni… |
+| p00760 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | CHAP. IIII. Of Philip the Father of Perseus, King of Macedon; his fir… |
+| p00761 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | …ne time. The Aetolians ouer-runne Peloponnesus. Philip and his Associates make warre against the Aetol… |
+| p00762 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. II. How Philip was misse-aduised by ill Counsaylors: who after… |
+| p00763 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | §. III. Philip, at the perswasion of Demetrius Pharius, enters… |
+| p00764 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. IIII. How Philip yeelded to his naturall vices, being therein so… |
+| p00766 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. VI. Philip hauing peace with Rome, and with all Greece, Pr… |
+| p00767 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | §. VII. The Towne of Cios taken by Philip, at the instance of Prusias King of Bithynia, a… |
+| p00768 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 3 | …aginian warre, seeke matter of quarrell against Philip. The Athenians, vpon slight cause, proclaime wa… |
+| p00769 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. IX. The Romans decree warre against Philip, and send one of their Consuls into Greece, as … |
+| p00770 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | …eir Associates, that lay in Garrison at Athens. Philip attempteth to take Athens by surprise: wasteth … |
+| p00771 (Contents, Book V, Part I, Chapter IIII, sig. 40b–41a) | 1 | §. XI. The meeting of Philip with the Romans, and skirmishing with them on h… |
+| p00773 (Contents, Book V, Part I, Chapter IIII, sig. 41a) | 3 | …gotiation. T. Quintius winnes a passage against Philip. Thessalie wasted by Philip, the Romans, and Ae… |
+| p00774 (Contents, Book V, Part I, Chapter IIII, sig. 41a) | 1 | §. XIIII. The battaile at 〈◊ 〉, wherein Philip was vanquished by T. Quintius. |
+| p00775 (Contents, Book V, Part I, Chapter IIII, sig. 41a) | 1 | …s out with the Aetolians, and grants truce vnto Philip, with conditions, vpon which the peace is ratif… |
+| p00780 (Contents, Book V, Part I, Chapter V, sig. 41a–41b) | 1 | …ondence with Antiochus, during their warre with Philip: after whith they quarrell with him. The doings… |
+| p00782 (Contents, Book V, Part I, Chapter V, sig. 41b) | 1 | … VI. The Aetolians labour to prouoke Antiochus, Philip, and Nabis, to warre vpon the Romans; by whom t… |
+| p00783 (Contents, Book V, Part I, Chapter V, sig. 41b) | 1 | …f Aminander: and an idle vanitie, by which King Philip was lost. Hannibal giues good counsaile in vain… |
+| p00787 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | …ntiochus was finished. The Romans quarrell with Philip. They deale insolently with the Achaeans. The M… |
+| p00789 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 2 | §. III. Philip making prouision for warre against the Romans, … |
+| p01260 (Book I, Part I, Chapter VIII, §. IX, sig. 120b–121a) | 1 | …ter that ALEXANDER the Macedonian, the Sonne of PHILIP, went forth of the Land of Cethim, and slew DAR… |
+| p02058 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b–222a) | 1 | …inetie and one, by Richard King of England, and Philip King of France it was repossessed and redeliuer… |
+| p02094 (Book II, Part I, Chapter VII, §. IV, subsection III, sig. 225a) | 1 | …ten Paneum without an( R) : and at such time as Philip the sonne of the elder Herod, brother to Herod,… |
+| p02103 (Book II, Part I, Chapter VII, §. IV, subsection V, sig. 226a–226b) | 1 | …the plaines of the Territory of Ituraea; whence Philip the brother of Herode was Tetrarch or President… |
+| p02123 (Book II, Part I, Chapter VII, §. V, sig. 227b–228a) | 1 | …atiue Citie of the Apostles, Peter, Andrew, and Philip. Herein Christ did many miracles, but these peo… |
+| p02126 (Book II, Part I, Chapter VII, §. V, sig. 228a) | 1 | … reports) by Herod the Tetrarch, the brother of Philip, in the beginning of the raigne of Tiberius Cae… |
+| p02165 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a) | 1 | …enturion baptized by S. Peter: and herein dwelt Philip the Apostle: S. Paul was heerein two yeeres pri… |
+| p02284 (Book II, Part I, Chapter X, §. I, sig. 240b) | 1 | … and beyond the Fountaine of Aethiopia, wherein Philip the Apostle baptized the Eunuch, are Tsorah, or… |
+| p02288 (Book II, Part I, Chapter X, §. I, sig. 241a) | 2 | …nd inhabited it: which Citie after amplified by Philip the brother of Herod Antipas, was called Caesar… |
+| p02369 (Book II, Part I, Chapter X, §. V, sig. 247b–248a) | 1 | … Iulia. Another Iulias, hee saith, was built by Philip the brother of Herod, in the lower 〈◊ 〉, which,… |
+| p02387 (Book II, Part I, Chapter X, §. VII, sig. 250a) | 1 | …he name of that Pella in Macedon: in which both Philip the Father, and his Sonne Alexander the Great 〈… |
+| p02392 (Book II, Part I, Chapter X, §. VII, sig. 250b–251a) | 2 | …that which was built by Herod, but the other by Philip, which boundeth the Region Trachonitis towards … |
+| p03040 (Book II, Part I, Chapter XXIII, §. IV, sig. 340a–340b) | 2 | …or Charles the fift, who was borne in Gant, and Philip his Sonne, King of Spaine, and Lords of the 〈◊ … |
+| p03065 (Book II, Part I, Chapter XXIII, §. V, sig. 343a) | 1 | …aile of Leuctra, thirtie foure; to the death of Philip King of Macedon, fiue and thirtie; and finally … |
+| p03709 (Book III, Part I, Chapter VIII, §. I, sig. 424b–425a) | 1 | …gouernement of any one Prince or Estate; vntill Philip of Macedon, and after him Alexander, brought th… |
+| p03769 (Book III, Part I, Chapter VIII, §. XII, sig. 434a) | 1 | … of the Thebans, led by Epaminondas, vnder whom Philip of Macedon, Father to Alexander the Great, had … |
+| p03849 (Book III, Part I, Chapter XII, §. IV, sig. 454b–455a) | 1 | …at Kingdome, as pleased them best, they carried Philip the Sonne of Amyntas, and Father of Alexander t… |
+| p03858 (Book III, Part I, Chapter XII, §. VIII, sig. 457b–458b) | 1 | …he Lordship of the whole Countrie was seized by Philip King of Macedon, whose actions are now on foote… |
+| p03859 (Book IV, Part I, Chapter I, sig. 459b) | 1 | CHAP. I. Of PHILIP, the Father of ALEXANDER the Great, King of Mac… |
+| p03860 (Book IV, Part I, Chapter I, §. I, sig. 459b) | 1 | §. I. What Kings raigned in Macedon before PHILIP. |
+| p03863 (Book IV, Part I, Chapter I, §. I, sig. 459b–460a) | 1 | …o fared it at this time with the Greeks. For of Philip of Macedon( of whom we are now to speake) they … |
+| p03869 (Book IV, Part I, Chapter I, §. I, sig. 460a–460b) | 1 | Europus followed Philip, and gouerned sixe and twentie yeeres: in whose… |
+| p03872 (Book IV, Part I, Chapter I, §. I, sig. 460b) | 1 | …t them. He had three sonnes, 〈◊ 〉, 〈◊ 〉 as, and Philip. |
+| p03878 (Book IV, Part I, Chapter I, §. I, sig. 460b–461a) | 2 | … yeere, hee was driuen out by 〈◊ 〉 the sonne of Philip, the sonne of the first Perdiccas, the sonne of… |
+| p03879 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | … Alexander the second, Perdiccas the third, and Philip the second, Father of Alexander the Great; and … |
+| p03880 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 4 | …at summe of money) to leaue his yongest brother Philip in Hostage with the Illyrians, who had subiecte… |
+| p03883 (Book IV, Part I, Chapter I, §. II, sig. 461a–461b) | 1 | PHILIP the second, the yongest sonne of Amyntas by Eur… |
+| p03884 (Book IV, Part I, Chapter I, §. III, sig. 461b) | 1 | §. III. The good successe which PHILIP had in many enterprises. |
+| p03885 (Book IV, Part I, Chapter I, §. III, sig. 461b) | 1 | NOw had Philip leisure to looke Northward, and to attend the I… |
+| p03887 (Book IV, Part I, Chapter I, §. III, sig. 462a) | 2 | …n that Alexander did, till by the assistance of Philip they were beaten out, and Pheres restored to he… |
+| p03888 (Book IV, Part I, Chapter I, §. IV, sig. 462a) | 1 | §. IIII. Of the Phocian Warre which first drew PHILIP into Greece. |
+| p03889 (Book IV, Part I, Chapter I, §. IV, sig. 462a) | 1 | … conceiued against the Phocians, not only teach Philip how he might with halfe a hand wrest the sword … |
+| p03891 (Book IV, Part I, Chapter I, §. IV, sig. 462a–462b) | 3 | … defend them selues against their bad-Neighbour Philip, who encroched vpon them, and to draw others in… |
+| p03892 (Book IV, Part I, Chapter I, §. IV, sig. 462b) | 3 | The Tyrant Lycophron before mentioned, while Philip was busied on the border of Thrace, and the 〈◊ … |
+| p03893 (Book IV, Part I, Chapter I, §. V, sig. 462b) | 1 | …the Olynthian Warre. The ambitious practices of PHILIP. |
+| p03894 (Book IV, Part I, Chapter I, §. V, sig. 462b–463a) | 3 | FRom hence Philip resolued to inuade Phocis itselfe, but the Athe… |
+| p03896 (Book IV, Part I, Chapter I, §. VI, sig. 463a) | 1 | §. VI. How PHILIP ended the Phocian Warre. |
+| p03897 (Book IV, Part I, Chapter I, §. VI, sig. 463a) | 1 | …le to 〈◊ 〉 without some present aide, sent vnto Philip for succour, who willingly yeelded to their nec… |
+| p03898 (Book IV, Part I, Chapter I, §. VI, sig. 463a) | 1 | Now had Philip what he longed for; for he knew himselfe in 〈◊ … |
+| p03899 (Book IV, Part I, Chapter I, §. VII, sig. 463b) | 1 | §. VII. How PHILIP with ill successe attempted vpon Perinthus, Byz… |
+| p03900 (Book IV, Part I, Chapter I, §. VII, sig. 463b) | 6 | PHILIP, after his triumphant returne into Macedon, by … |
+| p03901 (Book IV, Part I, Chapter I, §. VIII, sig. 463b) | 2 | §. VIII. How PHILIP ouerthrowing the Greekes in the battaile of Cha… |
+| p03902 (Book IV, Part I, Chapter I, §. VIII, sig. 463b–464a) | 3 | …obeyed the decree of the Amphyctiones, in which Philip had a double voice, and who by reason that the … |
+| p03903 (Book IV, Part I, Chapter I, §. VIII, sig. 464a) | 4 | …ccepting such reasonable conditions of peace as Philip offered, and rather made choise( hauing drawne … |
+| p03905 (Book IV, Part I, Chapter I, §. VIII, sig. 464a–464b) | 2 | …an of his Guard, whom 〈◊ 〉( greatly fauoured by Philip) had first made drunke, and then left to be car… |
+| p03906 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 1 | …ndations of ALEXANDERS greatnesse were laied by PHILIP. Of his 〈◊ 〉 qualities, and 〈◊ 〉. |
+| p03908 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 1 | …ugh more glorious than the beginnings were vnto Philip, though lesse famous. For besides the recouerie… |
+| p03909 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 2 | …d Nicanor; whom, when for their euill speech of Philip, his familiars perswaded him to put to death; H… |
+| p03911 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | Philip had by this Olympias, the Daughter of Neoptolem… |
+| p03914 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | … 〉 of Attalus, he had Caranus, whom others call Philip: him, Olympias, the Mother of Alexander the Gre… |
+| p03916 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | …d the sonne of Lagus, but esteemed the sonne of Philip: by Philinna, his second Concubine, a publike D… |
+| p03919 (Book IV, Part I, Chapter II, §. I, sig. 465a–465b) | 4 | …DER, afterward called the Great, succeeded vnto Philip his Father; being a Prince no lesse Valiant by … |
+| p03922 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | …, not only other of his Predecessours, but euen Philip his Father: with all which, after diuers ouerth… |
+| p03923 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 2 | … besought the King to remember, that his father Philip had his education in that Citie, yea that his A… |
+| p03927 (Book IV, Part I, Chapter II, §. II, sig. 466b) | 1 | …iuen him, all his Mother-in-lawes Kinsmen, whom Philip his Father had greatly aduanced, not sparing su… |
+| p03991 (Book IV, Part I, Chapter II, §. IX, sig. 475a) | 1 | …r the ambition of one man, a man that disdained Philip for his Father, and would needs 〈◊ 〉 called the… |
+| p04063 (Book IV, Part I, Chapter II, §. XIX, sig. 484a) | 1 | … slew him sooneafter, for valuing the vertue of Philip the father before that of Alexander the sonne, … |
+| p04085 (Book IV, Part I, Chapter II, §. XII, sig. 487a) | 1 | … gaine-say) Antipater by his Sonnes, Cassander, Philip, and Iolla, who waited on Alexanders cup, gaue … |
+| p04090 (Book IV, Part I, Chapter II, §. XIII, sig. 487b–488a) | 1 | …ion, we will agree with Seneca, who speaking of Philip the Father, and Alexander the Sonne, giues this… |
+| p04094 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 3 | Ithath formerly beene shewed, That Philip( the Father of Alexander) gouerning in Macedon … |
+| p04096 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 1 | …Epirus, and Aridaeus his base brother( sonne to Philip by a Concubine of no account) who had married t… |
+| p04098 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 1 | …e was called the sonne of Lagus, but reputed of Philip: who hauing vsed the company of 〈◊ 〉 Ptolomeis … |
+| p04102 (Book IV, Part I, Chapter III, §. II, sig. 489a) | 1 | …e Souldiers, who called him by his Fathers name Philip, and brought him into the Palace, inuesting him… |
+| p04109 (Book IV, Part I, Chapter III, §. III, sig. 490b) | 1 | …hessalians indeede who had long stood firme for Philip and Alexander, who also were the best horse-men… |
+| p04123 (Book IV, Part I, Chapter III, §. VI, sig. 492b) | 1 | …e right. These turbulent fellowes( of whom King Philip had been wont to say, That warre to them was pe… |
+| p04157 (Book IV, Part I, Chapter III, §. X, sig. 497a) | 1 | …er Cyna, sister to Alexander by her Father King Philip, was married( as hath beene shewed) to Amyntas,… |
+| p04190 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | …tate, by the extirpation of the roiall house of Philip and Alexander: I hold it conuenient in this pla… |
+| p04210 (Book IV, Part I, Chapter III, §. XX, subsection III, sig. 504a–504b) | 1 | … ( which was his iustice vpon the adulteries of Philip, and the oppression done by him and others) aft… |
+| p04212 (Book IV, Part I, Chapter III, §. XX, subsection IV, sig. 504b) | 1 | … had taken at Pydna, being the daughter of King Philip, by another of his wiues; that by her he might … |
+| p04230 (Book IV, Part I, Chapter IV, §. VI, sig. 507a–507b) | 1 | …e weakest of his horse and Elephants, vnder one Philip, an honest man, and( which was enough at such a… |
+| p04235 (Book IV, Part I, Chapter IV, §. VI, sig. 507b) | 1 | …order, to the other side of the battaile, where Philip( as hee was directed) had by fighting and retir… |
+| p04240 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 1 | …nely reward of their seruices, in the warres of Philip and Alexander. |
+| p04264 (Book IV, Part I, Chapter V, §. III, sig. 510b) | 3 | …orcing the Ladie Thessalonica, Daughter to King Philip, a match vnfit for a man of no greater Parentag… |
+| p04277 (Book IV, Part I, Chapter V, §. V, sig. 512a) | 1 | …with them his owne Bands. The like successe had Philip, Cassanders Lieutenant, against the Aetolians. … |
+| p04356 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 1 | …o be proclaimed Captaine Generall of Greece, as Philip and Alexander had been in former times: whereup… |
+| p04362 (Book IV, Part I, Chapter VI, §. IV, sig. 523a–523b) | 1 | …osites: yet so, that as ancient Captaines vnder Philip and Alexander, two of them were held worthie en… |
+| p04376 (Book IV, Part I, Chapter VI, §. VI, sig. 525b) | 2 | …as lately dead in Macedon, and soone after him, Philip his eldest sonne, whose two yonger brethren, An… |
 
 ### Iosua
 
@@ -936,7 +1696,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 
 ### Xerxes
 
-- Occurrences: 203
+- Occurrences: 205
 - Candidates: xerxes (Xerxes); xerxes-i (Xerxes I); xerxes-ii-manetho (Xerxes)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
@@ -1083,155 +1843,243 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03849 (Book III, Part I, Chapter XII, §. IV, sig. 454b–455a) | 1 | …on to the Crowne of Persia. They had sided with Xerxes in his inuasion of Greece; with Darius and the … |
 | p03931 (Book IV, Part I, Chapter II, §. III, sig. 467a–467b) | 1 | …me( if euer) haue they been attempted in vaine? Xerxes and long after him, the Romans, forced the entr… |
 | p03939 (Book IV, Part I, Chapter II, §. III, sig. 468b) | 1 | Xerxes, when 〈◊ 〉 inuaded Greece and fought abroad, in… |
+| p04051 (Book IV, Part I, Chapter II, §. XVIII, sig. 483a) | 1 | …ted with Greekes of Miletum, brought thither by Xerxes, when long before he returned out of Greece, wh… |
+| p04299 (Book IV, Part I, Chapter V, §. VIII, sig. 515b) | 1 | …rned, in that example of crueltie, practised by Xerxes vpon his owne brother M sistes, which hath been… |
 
-### Philip
+### Demetrius
 
-- Occurrences: 184
-- Candidates: philip (Philip); philip-king-of-france (Philip); philip-the-apostle (Philip); philip-the-tetrarch (Philip)
+- Occurrences: 181
+- Candidates: demetrius (Demetrius); demetrius-son-of-antigonus (Demetrius son of Antigonus); demetrius-son-of-antiochus-the-great (Demetrius); demtrius (Demetrius)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:event:decius-becomes-emperor:chronologies:1:note | 1 | After the reign of Philip the Arab. |
-| note:event:defeat-of-the-spanish-armada:chronologies:2:note | 1 | Philip II assembled 130 ships. |
-| note:event:dispersion:description | 1 | …s Sura, 1,995 years from Ninus to the defeat of Philip and Antiochus; Eratosthenes, 1,008 years from M… |
-| note:event:reign-of-philip-ii:chronologies:1:note | 1 | Philip takes the throne in 359 BC; he is murdered in 3… |
-| note:event:reign-of-philip-ii:summary | 1 | Philip II rules Macedon |
-| note:person:amyntas-father-of-philip:description | 1 | … great part of Macedonia, and who was father of Philip. He is not Amintas King of Macedon of whom Dari… |
-| note:person:amyntas-son-of-perdiccas:description | 1 | …the sonne of Philips Brother Perdiccas, of whom Philip had the protection, who had the right to Macedo… |
-| note:person:arcadion:description | 1 | …ld haue put to death for euill speech, and whom Philip relieued. The printed spelling is kept. No yeer… |
-| note:person:archelaus-son-of-amyntas:description | 1 | …myntas the second by Gygea, afterward slaine by Philip. He is not Archelaus of Macedon the Bastard. Th… |
-| note:person:argaeus-son-of-amyntas:description | 1 | …myntas the second by Gygea, afterward slaine by Philip. He is not Argaeus son of Aeropus. The one-word… |
-| note:person:argaeus:description | 1 | …us, a sonne of Aeropus the vsurper, set against Philip by the Athenians, who lost the battaile at Aege… |
-| note:person:aster:description | 1 | …'s History of the World (1617). Aster, who shot Philip at Methone, the shaft written Aster PHILIPPO. T… |
-| note:person:attalus-of-macedon:description | 1 | …lips Armie into Asia, and whose Neece Cleopatra Philip married. He is not Attalus nephew of Daedalus. … |
-| note:person:bardillis:description | 1 | …7). Bardillis, King of the Illyrians, slaine by Philip with seuen thousand of his Nation. The printed … |
-| note:person:caranus-son-of-philip:description | 2 | … of the World (1617). Caranus, whom others call Philip, sonne of Philip by Cleopatra the Neece of Atta… |
-| note:person:cleopatra-niece-of-attalus:description | 1 | …1617). Cleopatra, the Neece of Attalus, wife of Philip, mother of Caranus and Europa, whom Olympias mu… |
-| note:person:cyna:description | 1 | … History of the World (1617). Cyna, Daughter of Philip, married to Amyntas son of Perdiccas. The print… |
-| note:person:euthicrates:description | 1 | … World (1617). Euthicrates, whom with Lasthenes Philip bought from the Olynthians, by whose treason he… |
-| note:person:herod-antipas:description | 1 | …etrarch, also printed Herod Antipas, brother of Philip, who built Tiberias and walled Sephoris. Not He… |
-| note:person:lagus:description | 1 | …the World (1617). Lagus, an obscure man to whom Philip married a Concubine, who bare Ptolomie, called … |
-| note:person:lasthenes:description | 1 | … World (1617). Lasthenes, whom with Euthicrates Philip bought from the Olynthians. The printed spellin… |
-| note:person:lycophron-of-pheres:description | 1 | …s after Alexander the Tyrant was murdered, till Philip beat them out. He is not Lycophron who saith Ac… |
-| note:person:meda:description | 1 | …y of the World (1617). Meda, by whom with Phila Philip had no issue. The printed spelling is kept. No … |
-| note:person:nicanor:description | 1 | …orld (1617). Nicanor, named with Arcadion, whom Philip relieued after their euill speech. The printed … |
-| note:person:nicasipolis:description | 1 | …, the Sister of Iason Tyrant of Pheres, by whom Philip had Thessalonica. The printed spelling is kept.… |
-| note:person:olympias:description | 1 | …lympias, Daughter of Neoptolemus, first Wife of Philip and Mother of Alexander the Great, who Iustine … |
-| note:person:onomarchus:description | 1 | …ian Armie in place of Philomelus, who ouerthrew Philip once and was afterward hanged by him. The print… |
-| note:person:parmenio:description | 1 | …ry of the World (1617). Parmenio, Lieutenant of Philip and later of Alexander, of whom it was said tha… |
-| note:person:pausanias-of-macedon:description | 1 | … was later set vp by the King of Thrace against Philip. He is not Pausanias of Sparta, the writer, or … |
-| note:person:phallecus:description | 1 | …ded the Phocian Armie, made his owne peace with Philip, and withdrew into Peloponnesus. The printed sp… |
-| note:person:phila:description | 1 | …y of the World (1617). Phila, by whom with Meda Philip had no issue. The printed spelling is kept. No … |
-| note:person:philip-i-of-macedon:description | 1 | Named in Raleigh's History of the World (1617). Philip the first, successour of Argoeus in Macedon. He… |
-| note:person:philip-king-of-france:description | 2 | Named in Raleigh's History of the World (1617). Philip King of France, named with Richard King of Engl… |
-| note:person:philip-king-of-france:summary | 1 | Raleigh names Philip in the History of the World (1617). |
-| note:person:philip-king-of-spaine:description | 3 | Named in Raleigh's History of the World (1617). Philip, Sonne of the Emperor Charles the fift and King… |
-| note:person:philip-of-valois:description | 1 | Named in Raleigh's History of the World (1617). Philip of Valois, who set vpon King Edward at Cressie.… |
-| note:person:philip-son-of-alexander-the-rich:description | 1 | Named in Raleigh's History of the World (1617). Philip, named last of the three sonnes of Alexander su… |
-| note:person:philip-the-apostle:description | 2 | Named in Raleigh's History of the World (1617). Philip the Apostle, of Bethsaida, who dwelt at Caesari… |
-| note:person:philip-the-apostle:summary | 1 | Raleigh names Philip in the History of the World (1617). |
-| note:person:philip-the-tetrarch:description | 1 | Named in Raleigh's History of the World (1617). Philip the sonne of the elder Herod, Tetrarch of Itura… |
-| note:person:philip-the-tetrarch:summary | 1 | Raleigh names Philip in the History of the World (1617). |
-| note:person:philip:name-form:0:citation | 1 | …nological Table, sig. 793a. The passage prints “Philip”. |
-| note:person:philip:summary | 1 | Philip is dated in Raleigh's chronological table (1617… |
-| note:person:phocion:description | 1 | …cion, who perswaded the Athenians to peace with Philip, and who was at Chaeronaea in disgrace by a con… |
-| note:person:richard-king-of-england:description | 1 | …World (1617). Richard King of England, who with Philip King of France repossessed Ptolomais in the yee… |
-| note:person:theagenes:description | 1 | …ed in defence of the libertie of Greece against Philip, brother of Timoclea. The printed spelling is k… |
-| note:person:thessalonica:description | 1 | … of the World (1617). Thessalonica, Daughter of Philip by Nicasipolis, whom Cassander married, afterwa… |
-| p00041 (Preface, sig. 11b) | 1 | …Daughter of Ferdinand, married to the Arch-duke Philip, turned foole; and died mad and depriued. His t… |
-| p00042 (Preface, sig. 11b) | 2 | Chatles the 〈◊ 〉, sonne to the Arch-duke Philip, in whose vaine enterprises vpon the French, vp… |
-| p00043 (Preface, sig. 11b–12b) | 1 | His Sonne againe King Philip the second, not satisfied to hold Holland and 〈… |
-| p00612 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | CHAPTER I. Of Philip, the Father of Alexander the Great, King of Mac… |
-| p00613 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. I. WHat Kings raigned in Macedon before Philip. |
-| p00615 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. III. The good successe which Philip 〈◊ 〉 〈◊ 〉 〈◊ 〉 enterprizes. |
-| p00616 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | …. VIIII. Of the Phocian Warre: which first drew Philip into Greece. V |
-| p00617 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | …the Olynthian Warre. The ambitious practices of Philip. |
-| p00618 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. VI. How Philip ended the Phocian Warre. |
-| p00619 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | §. VII. How Philip with ill successe attempted vpon Perinthus, Biz… |
-| p00620 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 2 | §. VIII. How Philip, ouerthrowing the Greekes in the battaile of Ch… |
-| p00621 (Contents, Book IV, Part I, Chapter I, sig. 36b) | 1 | …undations of Alexanders greatnesse were laid by Philip Of his laudable qualities, and issue. |
-| p00733 (Contents, Book V, Part I, Chapter II, sig. 39b) | 1 | …ece from the death of Pyrrhus, to the reigne of Philip the sonne of Demerrius in Macedon. |
-| p00748 (Contents, Book V, Part I, Chapter III, sig. 40a) | 2 | … with his whole Armie, is slaine by the Gaules. Philip King of Macedon enters into a League with Hanni… |
-| p00760 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | CHAP. IIII. Of Philip the Father of Perseus, King of Macedon; his fir… |
-| p00761 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | …ne time. The Aetolians ouer-runne Peloponnesus. Philip and his Associates make warre against the Aetol… |
-| p00762 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. II. How Philip was misse-aduised by ill Counsaylors: who after… |
-| p00763 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | §. III. Philip, at the perswasion of Demetrius Pharius, enters… |
-| p00764 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. IIII. How Philip yeelded to his naturall vices, being therein so… |
-| p00766 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. VI. Philip hauing peace with Rome, and with all Greece, Pr… |
-| p00767 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | §. VII. The Towne of Cios taken by Philip, at the instance of Prusias King of Bithynia, a… |
-| p00768 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 3 | …aginian warre, seeke matter of quarrell against Philip. The Athenians, vpon slight cause, proclaime wa… |
-| p00769 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. IX. The Romans decree warre against Philip, and send one of their Consuls into Greece, as … |
-| p00770 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 2 | …eir Associates, that lay in Garrison at Athens. Philip attempteth to take Athens by surprise: wasteth … |
-| p00771 (Contents, Book V, Part I, Chapter IIII, sig. 40b–41a) | 1 | §. XI. The meeting of Philip with the Romans, and skirmishing with them on h… |
-| p00773 (Contents, Book V, Part I, Chapter IIII, sig. 41a) | 3 | …gotiation. T. Quintius winnes a passage against Philip. Thessalie wasted by Philip, the Romans, and Ae… |
-| p00774 (Contents, Book V, Part I, Chapter IIII, sig. 41a) | 1 | §. XIIII. The battaile at 〈◊ 〉, wherein Philip was vanquished by T. Quintius. |
-| p00775 (Contents, Book V, Part I, Chapter IIII, sig. 41a) | 1 | …s out with the Aetolians, and grants truce vnto Philip, with conditions, vpon which the peace is ratif… |
-| p00780 (Contents, Book V, Part I, Chapter V, sig. 41a–41b) | 1 | …ondence with Antiochus, during their warre with Philip: after whith they quarrell with him. The doings… |
-| p00782 (Contents, Book V, Part I, Chapter V, sig. 41b) | 1 | … VI. The Aetolians labour to prouoke Antiochus, Philip, and Nabis, to warre vpon the Romans; by whom t… |
-| p00783 (Contents, Book V, Part I, Chapter V, sig. 41b) | 1 | …f Aminander: and an idle vanitie, by which King Philip was lost. Hannibal giues good counsaile in vain… |
-| p00787 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | …ntiochus was finished. The Romans quarrell with Philip. They deale insolently with the Achaeans. The M… |
-| p00789 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 2 | §. III. Philip making prouision for warre against the Romans, … |
-| p01260 (Book I, Part I, Chapter VIII, §. IX, sig. 120b–121a) | 1 | …ter that ALEXANDER the Macedonian, the Sonne of PHILIP, went forth of the Land of Cethim, and slew DAR… |
-| p02058 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b–222a) | 1 | …inetie and one, by Richard King of England, and Philip King of France it was repossessed and redeliuer… |
-| p02094 (Book II, Part I, Chapter VII, §. IV, subsection III, sig. 225a) | 1 | …ten Paneum without an( R) : and at such time as Philip the sonne of the elder Herod, brother to Herod,… |
-| p02103 (Book II, Part I, Chapter VII, §. IV, subsection V, sig. 226a–226b) | 1 | …the plaines of the Territory of Ituraea; whence Philip the brother of Herode was Tetrarch or President… |
-| p02123 (Book II, Part I, Chapter VII, §. V, sig. 227b–228a) | 1 | …atiue Citie of the Apostles, Peter, Andrew, and Philip. Herein Christ did many miracles, but these peo… |
-| p02126 (Book II, Part I, Chapter VII, §. V, sig. 228a) | 1 | … reports) by Herod the Tetrarch, the brother of Philip, in the beginning of the raigne of Tiberius Cae… |
-| p02165 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a) | 1 | …enturion baptized by S. Peter: and herein dwelt Philip the Apostle: S. Paul was heerein two yeeres pri… |
-| p02284 (Book II, Part I, Chapter X, §. I, sig. 240b) | 1 | … and beyond the Fountaine of Aethiopia, wherein Philip the Apostle baptized the Eunuch, are Tsorah, or… |
-| p02288 (Book II, Part I, Chapter X, §. I, sig. 241a) | 2 | …nd inhabited it: which Citie after amplified by Philip the brother of Herod Antipas, was called Caesar… |
-| p02369 (Book II, Part I, Chapter X, §. V, sig. 247b–248a) | 1 | … Iulia. Another Iulias, hee saith, was built by Philip the brother of Herod, in the lower 〈◊ 〉, which,… |
-| p02387 (Book II, Part I, Chapter X, §. VII, sig. 250a) | 1 | …he name of that Pella in Macedon: in which both Philip the Father, and his Sonne Alexander the Great 〈… |
-| p02392 (Book II, Part I, Chapter X, §. VII, sig. 250b–251a) | 2 | …that which was built by Herod, but the other by Philip, which boundeth the Region Trachonitis towards … |
-| p03040 (Book II, Part I, Chapter XXIII, §. IV, sig. 340a–340b) | 2 | …or Charles the fift, who was borne in Gant, and Philip his Sonne, King of Spaine, and Lords of the 〈◊ … |
-| p03065 (Book II, Part I, Chapter XXIII, §. V, sig. 343a) | 1 | …aile of Leuctra, thirtie foure; to the death of Philip King of Macedon, fiue and thirtie; and finally … |
-| p03709 (Book III, Part I, Chapter VIII, §. I, sig. 424b–425a) | 1 | …gouernement of any one Prince or Estate; vntill Philip of Macedon, and after him Alexander, brought th… |
-| p03769 (Book III, Part I, Chapter VIII, §. XII, sig. 434a) | 1 | … of the Thebans, led by Epaminondas, vnder whom Philip of Macedon, Father to Alexander the Great, had … |
-| p03849 (Book III, Part I, Chapter XII, §. IV, sig. 454b–455a) | 1 | …at Kingdome, as pleased them best, they carried Philip the Sonne of Amyntas, and Father of Alexander t… |
-| p03858 (Book III, Part I, Chapter XII, §. VIII, sig. 457b–458b) | 1 | …he Lordship of the whole Countrie was seized by Philip King of Macedon, whose actions are now on foote… |
-| p03859 (Book IV, Part I, Chapter I, sig. 459b) | 1 | CHAP. I. Of PHILIP, the Father of ALEXANDER the Great, King of Mac… |
-| p03860 (Book IV, Part I, Chapter I, §. I, sig. 459b) | 1 | §. I. What Kings raigned in Macedon before PHILIP. |
-| p03863 (Book IV, Part I, Chapter I, §. I, sig. 459b–460a) | 1 | …o fared it at this time with the Greeks. For of Philip of Macedon( of whom we are now to speake) they … |
-| p03869 (Book IV, Part I, Chapter I, §. I, sig. 460a–460b) | 1 | Europus followed Philip, and gouerned sixe and twentie yeeres: in whose… |
-| p03872 (Book IV, Part I, Chapter I, §. I, sig. 460b) | 1 | …t them. He had three sonnes, 〈◊ 〉, 〈◊ 〉 as, and Philip. |
-| p03878 (Book IV, Part I, Chapter I, §. I, sig. 460b–461a) | 2 | … yeere, hee was driuen out by 〈◊ 〉 the sonne of Philip, the sonne of the first Perdiccas, the sonne of… |
-| p03879 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | … Alexander the second, Perdiccas the third, and Philip the second, Father of Alexander the Great; and … |
-| p03880 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 4 | …at summe of money) to leaue his yongest brother Philip in Hostage with the Illyrians, who had subiecte… |
-| p03883 (Book IV, Part I, Chapter I, §. II, sig. 461a–461b) | 1 | PHILIP the second, the yongest sonne of Amyntas by Eur… |
-| p03884 (Book IV, Part I, Chapter I, §. III, sig. 461b) | 1 | §. III. The good successe which PHILIP had in many enterprises. |
-| p03885 (Book IV, Part I, Chapter I, §. III, sig. 461b) | 1 | NOw had Philip leisure to looke Northward, and to attend the I… |
-| p03887 (Book IV, Part I, Chapter I, §. III, sig. 462a) | 2 | …n that Alexander did, till by the assistance of Philip they were beaten out, and Pheres restored to he… |
-| p03888 (Book IV, Part I, Chapter I, §. IV, sig. 462a) | 1 | §. IIII. Of the Phocian Warre which first drew PHILIP into Greece. |
-| p03889 (Book IV, Part I, Chapter I, §. IV, sig. 462a) | 1 | … conceiued against the Phocians, not only teach Philip how he might with halfe a hand wrest the sword … |
-| p03891 (Book IV, Part I, Chapter I, §. IV, sig. 462a–462b) | 3 | … defend them selues against their bad-Neighbour Philip, who encroched vpon them, and to draw others in… |
-| p03892 (Book IV, Part I, Chapter I, §. IV, sig. 462b) | 3 | The Tyrant Lycophron before mentioned, while Philip was busied on the border of Thrace, and the 〈◊ … |
-| p03893 (Book IV, Part I, Chapter I, §. V, sig. 462b) | 1 | …the Olynthian Warre. The ambitious practices of PHILIP. |
-| p03894 (Book IV, Part I, Chapter I, §. V, sig. 462b–463a) | 3 | FRom hence Philip resolued to inuade Phocis itselfe, but the Athe… |
-| p03896 (Book IV, Part I, Chapter I, §. VI, sig. 463a) | 1 | §. VI. How PHILIP ended the Phocian Warre. |
-| p03897 (Book IV, Part I, Chapter I, §. VI, sig. 463a) | 1 | …le to 〈◊ 〉 without some present aide, sent vnto Philip for succour, who willingly yeelded to their nec… |
-| p03898 (Book IV, Part I, Chapter I, §. VI, sig. 463a) | 1 | Now had Philip what he longed for; for he knew himselfe in 〈◊ … |
-| p03899 (Book IV, Part I, Chapter I, §. VII, sig. 463b) | 1 | §. VII. How PHILIP with ill successe attempted vpon Perinthus, Byz… |
-| p03900 (Book IV, Part I, Chapter I, §. VII, sig. 463b) | 6 | PHILIP, after his triumphant returne into Macedon, by … |
-| p03901 (Book IV, Part I, Chapter I, §. VIII, sig. 463b) | 2 | §. VIII. How PHILIP ouerthrowing the Greekes in the battaile of Cha… |
-| p03902 (Book IV, Part I, Chapter I, §. VIII, sig. 463b–464a) | 3 | …obeyed the decree of the Amphyctiones, in which Philip had a double voice, and who by reason that the … |
-| p03903 (Book IV, Part I, Chapter I, §. VIII, sig. 464a) | 4 | …ccepting such reasonable conditions of peace as Philip offered, and rather made choise( hauing drawne … |
-| p03905 (Book IV, Part I, Chapter I, §. VIII, sig. 464a–464b) | 2 | …an of his Guard, whom 〈◊ 〉( greatly fauoured by Philip) had first made drunke, and then left to be car… |
-| p03906 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 1 | …ndations of ALEXANDERS greatnesse were laied by PHILIP. Of his 〈◊ 〉 qualities, and 〈◊ 〉. |
-| p03908 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 1 | …ugh more glorious than the beginnings were vnto Philip, though lesse famous. For besides the recouerie… |
-| p03909 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 2 | …d Nicanor; whom, when for their euill speech of Philip, his familiars perswaded him to put to death; H… |
-| p03911 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | Philip had by this Olympias, the Daughter of Neoptolem… |
-| p03914 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | … 〉 of Attalus, he had Caranus, whom others call Philip: him, Olympias, the Mother of Alexander the Gre… |
-| p03916 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | …d the sonne of Lagus, but esteemed the sonne of Philip: by Philinna, his second Concubine, a publike D… |
-| p03919 (Book IV, Part I, Chapter II, §. I, sig. 465a–465b) | 4 | …DER, afterward called the Great, succeeded vnto Philip his Father; being a Prince no lesse Valiant by … |
-| p03922 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | …, not only other of his Predecessours, but euen Philip his Father: with all which, after diuers ouerth… |
-| p03923 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 2 | … besought the King to remember, that his father Philip had his education in that Citie, yea that his A… |
-| p03927 (Book IV, Part I, Chapter II, §. II, sig. 466b) | 1 | …iuen him, all his Mother-in-lawes Kinsmen, whom Philip his Father had greatly aduanced, not sparing su… |
-| p03991 (Book IV, Part I, Chapter II, §. IX, sig. 475a) | 1 | …r the ambition of one man, a man that disdained Philip for his Father, and would needs 〈◊ 〉 called the… |
+| note:person:alexander-son-of-cassander:description | 2 | …ger son of Cassander, who called in Pyrrhus and Demetrius for aide against his brother Antipater, and was… |
+| note:person:amyntas-the-conspirator:description | 1 | …tners in the conspiracy against Alexander, with Demetrius and Nicanor. He is not Amyntas father of Philip… |
+| note:person:antiochus-i-soter:description | 1 | … not heard of before the journey to Ipsus, whom Demetrius charged and put to flight, and to whom his fath… |
+| note:person:antiochus-son-of-demetrius:description | 1 | …ry of the World (1617). The Antiochus, sonne of Demetrius, who pursued Tryphon and besieged him in Dor. N… |
+| note:person:cilles:description | 1 | … Cilles, Ptolemies Lieutenant, who undervaluing Demetrius was surprised in his Camp by night, taken alive… |
+| note:person:crates-the-philosopher:description | 1 | …hose mediation the Athenians were pacified with Demetrius when he laid siege to their Town. He is not Cra… |
+| note:person:demetrius-of-the-kings-chamber:description | 1 | Named in Raleigh's History of the World (1617). Demetrius of the Kings Chamber, named by Dimnus to Nicoma… |
+| note:person:demetrius-phalereus:description | 1 | Named in Raleigh's History of the World (1617). Demetrius Phalereus, whose statues Plinie numbers. Not th… |
+| note:person:demetrius-son-of-antigonus:description | 1 | Named in Raleigh's History of the World (1617). Demetrius, son of Antigonus, who escaped with his father … |
+| note:person:demetrius-son-of-antigonus:name-form:0:citation | 1 | …hapter V, §. VI, sig. 512b. The passage prints “DEMETRIVS”. |
+| note:person:demetrius-son-of-antiochus-the-great:description | 2 | …d in Raleigh's History of the World (1617). The Demetrius he calls one of the sonnes of Antiochus the gre… |
+| note:person:demetrius-son-of-antiochus-the-great:summary | 1 | Raleigh names Demetrius in the History of the World (1617). |
+| note:person:demetrius:name-form:0:citation | 1 | …nological Table, sig. 793a. The passage prints “Demetrius”. |
+| note:person:demetrius:summary | 1 | Demetrius is dated in Raleigh's chronological table (1617… |
+| note:person:demtrius:summary | 1 | Demetrius is dated in Raleigh's chronological table (1617… |
+| note:person:lachares-the-tyrant:description | 1 | …whose distemper their City was so weakened that Demetrius came against them as a revenging fury. He is no… |
+| note:person:menelaus-brother-of-ptolemy:description | 1 | …ward yielded up all that he held in Cyprus unto Demetrius. He is not Menelaus of the line of Pelops. The … |
+| note:person:nicanor-lieutenant-of-demetrius:description | 1 | …ory of the World (1617). Nicanor, Lieutenant to Demetrius, overthrown by Iudas Macchabaeus. Not Seleucus … |
+| note:person:nicanor-of-media:description | 1 | … named with Arcadion, nor Nicanor lieutenant of Demetrius. The one-word title would fold onto those recor… |
+| note:person:nicanor-the-conspirator:description | 1 | …tners in the conspiracy against Alexander, with Demetrius and Amyntas. He is not Nicanor named with Arcad… |
+| note:person:pantauchus:description | 1 | …the World (1617). Pantauchus, the Lieutenant of Demetrius, a strong man of body, who challenged Pyrrhus t… |
+| note:person:phila-daughter-of-antipater:description | 1 | …raterus took to Wife, and afterward the wife of Demetrius and sister of Cassander and Plistarchus, who po… |
+| note:person:plistarchus:description | 1 | …on of Antigonus his possessions, and lost it to Demetrius. The printed spelling is kept. No yeere of the … |
+| note:person:stratonica:description | 1 | …f the World (1617). Stratonica, the daughter of Demetrius, whom Seleucus sought to marry, and who was aft… |
+| p00686 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | …aza, which Ptolemie and Seleucus wanne, against Demetrius the sonne of Antigonus. |
+| p00688 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | …tie enterprizes, taken in hand by Antigonus and Demetrius, with ill successe. |
+| p00690 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | §. X. How Demetrius, the sonne of Antigonus, gaue libertie to Athen… |
+| p00691 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | §. XI. The great victorie of Demetrius against Ptolemie in Cyprus. How Antigonus and D… |
+| p00694 (Contents, Book IV, Part I, Chapter VI, sig. 38a) | 1 | §. II. How the Citie of Rhodes was besieged by Demetrius. |
+| p00695 (Contents, Book IV, Part I, Chapter VI, sig. 38a) | 1 | §. III. How Demetrius preuailed in Greece. Cassander desires peace of… |
+| p00697 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | §. V. How Demetrius, forsaken by the Athenians after his ouerthrow,… |
+| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 2 | …s in Macedon. The death of Cassanders children. Demetrius gets the Kingdome of Macedon, 〈◊ 〉 in warre aga… |
+| p00700 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | §. VIII. How Demetrius, gathering forces, enterprised many things with… |
+| p00706 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | §. IIII. How Antigonus, the sonne of Demetrius deliuered Macedon from the Gaules. How Pyrrhus … |
+| p00763 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. III. Philip, at the perswasion of Demetrius Pharius, enters into League with Hannibal again… |
+| p00764 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | …to his naturall vices, being therein soothed by Demetrius Pharius. His desire to tyrannize vpon the free … |
+| p00787 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | … for warre, obtaines peace at Rome by his sonne Demetrius; of whom thenceforth he becomes iealous. |
+| p00789 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | … 〉. His crueltie. He suspecteth his sonne 〈◊ 〉. Demetrius 〈◊ 〉 by his brother 〈◊ 〉; and shortly after sla… |
+| p02057 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 1 | …as the aforesaid Alexander in the warre against Demetrius one of the sonnes of Antiochus the great with w… |
+| p02072 (Book II, Part I, Chapter VII, §. III, subsection VII, sig. 223a) | 1 | …hat Ionathas Machabaeus ouer-threw the Armie of Demetrius. |
+| p02102 (Book II, Part I, Chapter VII, §. IV, subsection V, sig. 226a) | 1 | …re f Ionathas Macchabaeus attended the Armie of Demetrius, who fled from him, and remoued by night. |
+| p02167 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a) | 1 | …ereof, Tryphon fled from Antiochus the sonne of Demetrius: where he was by the same Antiochus besieged wi… |
+| p02169 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a–231b) | 1 | …w a part of the Armie of Nicanor, Lieutenant to Demetrius: an armie drawn into Iudaea by a traiterous Iew… |
+| p02282 (Book II, Part I, Chapter X, §. I, sig. 240b) | 1 | …ne by Bacchides and Alcimus, the Lieutenants of Demetrius. Afterward it was taken by Ionathas: and the re… |
+| p04131 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 1 | …h easily he did, putting himselfe and his sonne Demetrius aboord of some Athenian Gallies, that carried h… |
+| p04229 (Book IV, Part I, Chapter IV, §. VI, sig. 507a) | 1 | … field. Placing therfore himselfe and his sonne Demetrius in his right wing, and committing the left wing… |
+| p04242 (Book IV, Part I, Chapter IV, §. VII, sig. 508a) | 1 | …they were that sued for his life; but of these, Demetrius the sonne of Antigonus was one; the rest were d… |
+| p04275 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 1 | …left part of his 〈◊ 〉 in Syria, vnder his sonne Demetrius, to whom being then but two and twenty yeeres o… |
+| p04279 (Book IV, Part I, Chapter V, §. VI, sig. 512b) | 1 | …aza, which PTOLOMIE and SELEVCVS wanne, against DEMETRIVS the Sonne of ANTICONVS. |
+| p04280 (Book IV, Part I, Chapter V, §. VI, sig. 512b) | 4 | …ed his followers, and returned loden to Cyprus. Demetrius the sonne of Antigonus, hearing frequent report… |
+| p04281 (Book IV, Part I, Chapter V, §. VI, sig. 513a) | 5 | …ertooke. In all things else they had the ods of Demetrius; of Elephants they were vtterly vnprouided. But… |
+| p04289 (Book IV, Part I, Chapter V, §. VIII, sig. 514a) | 1 | …tie enterprizes, taken in hand by ANTIGONVS and DEMETRIVS, with ill successe. |
+| p04290 (Book IV, Part I, Chapter V, §. VIII, sig. 514a) | 1 | …rs, Ptolomie could haue spared him none at all. Demetrius the sonne of Antigonus, hauing lost the battail… |
+| p04291 (Book IV, Part I, Chapter V, §. VIII, sig. 514a–514b) | 3 | This Noble dealing of Ptolomie, did kindle in Demetrius an earnest desire of requiting him, with some a… |
+| p04292 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 1 | …ther was Ptolomie so weakned by this losse, nor Demetrius so emboldened by his victorie, that any matter … |
+| p04294 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 1 | …efore his comming to haue assailed the Campe of Demetrius. Yet he made it a matter of consultation; as if… |
+| p04301 (Book IV, Part I, Chapter V, §. VIII, sig. 516a) | 1 | …onely fiftie horse 〈◊ 〉. To reuenge this losse, Demetrius was set out with a greater power: yet all in va… |
+| p04302 (Book IV, Part I, Chapter V, §. VIII, sig. 516a) | 2 | …ours. A middle course was thought the best; and Demetrius, with fifteene thousand foot and three thousand… |
+| p04303 (Book IV, Part I, Chapter V, §. VIII, sig. 516a–516b) | 1 | …as like to become lesse terrible to the Enemie. Demetrius therefore leauing behind him fiue thousand foot… |
+| p04315 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | … Masters: erecting as many statuaes in honor of Demetrius Phalereus, as there were daies in the yeere. Th… |
+| p04321 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 2 | §. X. How DEMETRIVS, the sonne of ANTIGONVS, gaue libertie to Athen… |
+| p04322 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 1 | …aile, and fiue thousand talents of siluer, vnto Demetrius his sonne: willing him to beginne at Athens, an… |
+| p04323 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 2 | Demetrius came to Athens before he was expected: so that … |
+| p04324 (Book IV, Part I, Chapter V, §. X, sig. 518b–519a) | 2 | …〉 lay in Patras, and 〈◊ 〉 a great desire to see Demetrius; hoping, belike, that she might, by his meanes,… |
+| p04326 (Book IV, Part I, Chapter V, §. X, sig. 519a) | 1 | …as lowder, than of any other victory, gotten by Demetrius with greater skill and industrie. For the Athen… |
+| p04327 (Book IV, Part I, Chapter V, §. X, sig. 519a) | 3 | They decreed, vnto Antigonns and Demetrius, the name of Kings; they consecrated the place,… |
+| p04329 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 2 | §. XI. The great victorie of DEMETRIVS against PTOLOMIE in Cyprus. How ANTIGONVS and D… |
+| p04330 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 1 | FRom this glorious worke, Antigonus called away Demetrius, vnto a businesse of greater difficultie: meani… |
+| p04333 (Book IV, Part I, Chapter V, §. XI, sig. 519b) | 3 | Not long after this, Demetrius came into Cyprus, with a power sufficient, agai… |
+| p04335 (Book IV, Part I, Chapter V, §. XI, sig. 520a) | 1 | Demetrius had no more then one hundred and eighteene Gall… |
+| p04336 (Book IV, Part I, Chapter V, §. XI, sig. 520a) | 1 | …n wherewith hee encountred; but the successe of Demetrius was to better purpose. For his victorie in one … |
+| p04340 (Book IV, Part I, Chapter V, §. XI, sig. 520b) | 1 | …at name of King, both to 〈◊ 〉, and to his sonne Demetrius. Antigonus, in 〈◊ 〉 of the long suspence, where… |
+| p04341 (Book IV, Part I, Chapter V, §. XI, sig. 520b) | 1 | …n it was once noised abroad, that Antigonus and Demetrius called themselues Kings; it was not long ere th… |
+| p04345 (Book IV, Part I, Chapter VI, §. I, sig. 521a–521b) | 1 | …sewhere into such creeks as they could recouer: Demetrius himselfe, with the best and strongest vessels, … |
+| p04348 (Book IV, Part I, Chapter VI, §. II, sig. 521b) | 1 | §. II. How the Citie of Rhodes was besieged by DEMETRIVS. |
+| p04351 (Book IV, Part I, Chapter VI, §. II, sig. 522a) | 2 | …nesse of the enterprise, hee employed his sonne Demetrius against them in their owne Iland, who brought s… |
+| p04352 (Book IV, Part I, Chapter VI, §. II, sig. 522a) | 2 | Demetrius hauing refused the faire conditions offered, ( … |
+| p04353 (Book IV, Part I, Chapter VI, §. II, sig. 522a) | 4 | Hereunto Demetrius was brought by the vsuall policie of warre, and… |
+| p04354 (Book IV, Part I, Chapter VI, §. II, sig. 522a–522b) | 2 | Demetrius was no sooner out of the Iland, then that the R… |
+| p04355 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 1 | §. III. How DEMETRIVS preuailed in Greece. CASSANDER desires peace of… |
+| p04356 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 2 | DEMETRIVS comming with a strong Fleet and Armie into Gree… |
+| p04357 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 1 | … knew, that if once Cassander had lost Macedon, Demetrius would soone be Master of Thrace. Neither were P… |
+| p04358 (Book IV, Part I, Chapter VI, §. III, sig. 522b–523a) | 1 | …Asia, while himself with the rest should oppose Demetrius on Europe 〈◊ 〉. So Lysimachus passing the Helle… |
+| p04360 (Book IV, Part I, Chapter VI, §. III, sig. 523a) | 1 | To helpe in this needfull case, Demetrius was called ouer into Asia by his Fathers letter… |
+| p04362 (Book IV, Part I, Chapter VI, §. IV, sig. 523a–523b) | 1 | …t were held but Vsurpers of the title. Likewise Demetrius was generally acknowledged a braue Commander, h… |
+| p04365 (Book IV, Part I, Chapter VI, §. IV, sig. 523b) | 3 | …t memorable things in the battaile, were these: Demetrius with his best force of horse, charged valiantly… |
+| p04367 (Book IV, Part I, Chapter VI, §. V, sig. 524a) | 1 | §. V. How DEMETRIVS forsaken by the Athenians after his ouerthrow, … |
+| p04368 (Book IV, Part I, Chapter VI, §. V, sig. 524a) | 1 | FOr Demetrius, at his returne, from the idle pursuit of yong … |
+| p04369 (Book IV, Part I, Chapter VI, §. V, sig. 524a–524b) | 3 | … to day slaine Antigonus the father, and driuen Demetrius the sonne out of Asia, sought to morrow how to … |
+| p04370 (Book IV, Part I, Chapter VI, §. V, sig. 524b) | 6 | … neither did this aliance betweene Seleucus and Demetrius; betweene Ptolomie and Lysimachus; betweene Dem… |
+| p04371 (Book IV, Part I, Chapter VI, §. V, sig. 524b–525a) | 4 | … both of them haue beene contented better, that Demetrius, with helpe of their countenance, should seeke … |
+| p04372 (Book IV, Part I, Chapter VI, §. VI, sig. 525a) | 1 | §. VI. How DEMETRIVS wanne the Citie of Athens, and preuailed in Gre… |
+| p04373 (Book IV, Part I, Chapter VI, §. VI, sig. 525a) | 1 | …ians not knowing how to vse the libertie, which Demetrius had bestowed on them, were fallen by sedition, … |
+| p04374 (Book IV, Part I, Chapter VI, §. VI, sig. 525a) | 2 | …r dare to doe any thing at Sea, against that of Demetrius. Yet was there some hope of succour from Ptolom… |
+| p04375 (Book IV, Part I, Chapter VI, §. VI, sig. 525a–525b) | 2 | Demetrius, contented with the honour of the victorie, did… |
+| p04376 (Book IV, Part I, Chapter VI, §. VI, sig. 525b) | 1 | …. For which cause he called in both Pyrrhus and Demetrius; who how they dealt with him, it will soone app… |
+| p04377 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 2 | …s in Macedon. The death of CASSANDERS children. DEMETRIVS gets the Kingdome of Macedon; preuailes in 〈◊ 〉… |
+| p04378 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 3 | …ft him to trie the world anew. Then went hee to Demetrius ( who married his sister) became his Page; foll… |
+| p04379 (Book IV, Part I, Chapter VI, §. VII, sig. 526a–526b) | 6 | …that hee had no desire to attend the comming of Demetrius, but made an hastie agreement, and diuided the … |
+| p04380 (Book IV, Part I, Chapter VI, §. VII, sig. 526b) | 7 | …se of Dominion, added much to the greatnesse of Demetrius. But indeede it shewed his infirmitie; and ther… |
+| p04381 (Book IV, Part I, Chapter VI, §. VII, sig. 526b–527a) | 1 | …had almost wonne it all with little resistance. Demetrius lay then sicke in his bed: who recouering healt… |
+| p04383 (Book IV, Part I, Chapter VI, §. VII, sig. 527a) | 3 | …as his Father. It was easily discerned, that if Demetrius once preuailed in Asia, there could be no secur… |
+| p04384 (Book IV, Part I, Chapter VI, §. VII, sig. 527a–527b) | 3 | When Demetrius perceiued the bad affection of his Armie, hee t… |
+| p04386 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b) | 1 | §. VIII. How DEMETRIVS gathering 〈◊ 〉, enterprised many things with il… |
+| p04387 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b) | 2 | THe Athenians, were as vnthankefull to Demetrius in this his aduersitie, as they had beene in fo… |
+| p04388 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b–528a) | 5 | …m, with an Armie so strong, that it was not for Demetrius his good, to hazard his last stocke against it.… |
+| p04389 (Book IV, Part I, Chapter VI, §. VIII, sig. 528a) | 1 | …sie of Seleucus. Therefore, meere 〈◊ 〉 enforced Demetrius, to fight like a mad man; and his furie got him… |
+| p04390 (Book IV, Part I, Chapter VI, §. VIII, sig. 528a) | 1 | …ealous thoughts; and hindred him from admitting Demetrius to his presence, though otherwise he vsed him w… |
+| p04392 (Book IV, Part I, Chapter VI, §. IX, sig. 528a) | 1 | ABout the same time that Demetrius died, died also Ptolomie King of Aegypt; a vert… |
+| p04422 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 2 | … enough to purchase a Kingdome: but the fall of Demetrius had so encreased the power of Lysimachus, that … |
+| p04434 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | …ans did serue to defeate Antigonus the sonne of Demetrius, that made an attempt vpon the Kingdome. As for… |
+| p04446 (Book IV, Part I, Chapter VII, §. IV, sig. 534b) | 1 | §. IIII. How ANTIGONVS, the sonne of DEMETRIVS, deliuered Macedon from the Gaules. How PYRRHVS… |
+| p04447 (Book IV, Part I, Chapter VII, §. IV, sig. 534b–535a) | 1 | …themselues from the impotent rule of his father Demetrius. His comming into the Countrie, with an Armie, … |
+
+### Hercules
+
+- Occurrences: 144
+- Candidates: heracles (Heracles); hercules (Hercules)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:founding-of-tyre:chronologies:2:note | 1 | Priests of Melqart ("Hercules") at Tyre: the temple was as old as the city. D… |
+| note:person:alcmena:description | 1 | …ry of the World (1617). Alcmena, mother of that Hercules to whom the Greekes ascribe the twelue labours.… |
+| note:person:antaeus:description | 1 | …ry of the World (1617). Antaeus the gyant, whom Hercules slew in Lybia; fained sonne of the Earth for ca… |
+| note:person:antiopa:description | 1 | …(1617). Antiopa, Queen of the Amazons, taken by Hercules, and by him given to Theseus, though some affir… |
+| note:person:apollonius-tyanaeus:description | 1 | …stratus speaks of the expedition of Bacchus and Hercules into the East India. The printed spelling is ke… |
+| note:person:argon:description | 2 | …ed the Kingdome of Lydia. He came of a sonne of Hercules by Iardana. That sonnes name is a gap and was n… |
+| note:person:artabazus-father-of-barsine:description | 1 | …ian, father of Barsine, on whom Alexander begot Hercules. He is not Artabazus who fled with those that e… |
+| note:person:auge:description | 1 | …ld (1617). Auge, the Daughter of Aleus, on whom Hercules begat Telephus. She is not Augeas. No yeere of … |
+| note:person:azonus:description | 1 | …story of the World (1617). Azonus, the sonne of Hercules, from whom the Syrians name Gaza Azan. No yeere… |
+| note:person:barsine:description | 1 | …of Artabazus a Persian, on whom Alexander begot Hercules. The printed spelling is kept. No yeere of the … |
+| note:person:caecilius:description | 1 | …built by the Greekes, because they sacrifice to Hercules. No yeere of the World was taken for him. Displ… |
+| note:person:ceyx:description | 1 | …eyx, King of Trachinia, to whom the children of Hercules fled from Eurystheus. No yeere of the World was… |
+| note:person:gerion:description | 1 | …fetcht from Gades among the labours ascribed to Hercules. No yeere of the World was taken for him. Displ… |
+| note:person:heracles:name-form:1:citation | 1 | …Chronicle 7. The passage prints “Heracles (i.e. Hercules) the demigod, 15 years”. |
+| note:person:hercules:dates:reign:2:note | 1 | …ge the sort. The seven years are for Typhon and Hercules together. |
+| note:person:hercules:name-form:0:citation | 1 | …apter VII, §. IV, sig. 97a. The passage prints “HERCVLES”. |
+| note:person:hercules:summary | 1 | Raleigh names Hercules in the History of the World (1617). |
+| note:person:hesione:description | 1 | …er of Priamus, carried captiue into Greece when Hercules sacked Troy, aunt whom Paris sought to recouer.… |
+| note:person:hylas:description | 1 | …tory of the World (1617). Hylas, the darling of Hercules, rauished by the Nymphes in Mysia. No yeere of … |
+| note:person:hyllus:description | 1 | …s History of the World (1617). Hyllus, sonne of Hercules, who fought with Echenus for the Heraclidae and… |
+| note:person:iardana:description | 1 | …617). Iardana, a bond-woman, by whom a sonne of Hercules, whose name is a gap, begat the line of Argon. … |
+| note:person:pandea:description | 1 | …ry of the World (1617). Pandea, the Daughter of Hercules, after whom the Pandeans, or Padeans, are calle… |
+| note:person:poean:description | 1 | …Poean, father of the gap who had the arrowes of Hercules, without which Calchas said Troy could not be t… |
+| note:person:polyphemus-argonaut:description | 1 | …17). Polyphemus, the sonne of Elates, left with Hercules in Mysia, who built Cios. He is not Homers Cycl… |
+| note:person:sertorius:description | 1 | …utarke saith found a great bodie in Lybia where Hercules slew Antaeus. No yeere of the World was taken f… |
+| note:person:sistosichermes:dates:reign:1:note | 1 | Sistosichermes, the strength of Hercules. Not the demigod Heracles. |
+| note:person:telephus-brother-of-eurypylus:description | 1 | …into Italie. Reyneccius makes him the nephew of Hercules, by a sonne of the same name. He is not Telephu… |
+| note:person:telephus:description | 2 | …ory of the World (1617). Telephus, the Sonne of Hercules and Auge, and the father of Eurypylus. Suidas g… |
+| note:person:temenus:description | 2 | …amily the Kings of Macedon were, of the race of Hercules, and by nation Argiues. Hercules was not attach… |
+| note:person:typhon:dates:reign:2:note | 1 | …c_ad stays null. This does not change the sort. Hercules is printed on the same An. Mundi row. |
+| note:person:typhon:dates:reign:3:note | 1 | …ge the sort. The seven years are for Typhon and Hercules together. |
+| p00037 (Preface, sig. 10b) | 1 | …f his foure sonnes, Francis Charles, Henry, and Hercules. Of which although three of them became Kings, … |
+| p00262 (Contents, Book II, Part I, Chapter II, sig. 27b) | 1 | §. VI. Of Typhon, Hercules Aegyptius, Orus, and the two Sesostres, 〈◊ 〉 re… |
+| p00388 (Contents, Book II, Part I, Chapter XVI, sig. 31a) | 1 | …ch as liued with Samuel and Saul; of Hellen and Hercules, and of their issues, vpon occasion of the Dore… |
+| p00467 (Contents, Book II, Part I, Chapter XXV, sig. 32b) | 1 | … Candaules, Gyges, and the Kings descended from Hercules. |
+| p00977 (Book I, Part I, Chapter III, §. XIII, sig. 72a) | 1 | …lfe toward the North, as farre as the Altars of Hercules, and from thence imbraceth all that Tract of la… |
+| p01054 (Book I, Part I, Chapter V, §. VIII, sig. 85b–86a) | 1 | …t more Giganticall then the bodies of Nimrod or Hercules) hath written a large discourse, intituled Giga… |
+| p01070 (Book I, Part I, Chapter VI, §. IV, sig. 88a–88b) | 1 | …uer the power of Hell, occasioned the Fables of Hercules killing the Serpent of Hesperides, and descendi… |
+| p01083 (Book I, Part I, Chapter VI, §. V, sig. 89b) | 1 | …, by whom he had Pelasgus, Sarpedon, Argus, and Hercules: by Taygete he had Taygetus; of whom the Mounta… |
+| p01084 (Book I, Part I, Chapter VI, §. V, sig. 90a–90b) | 1 | …s in the other; the Kingdome of Aegypt giuen by Hercules Lybicus to Orus, by Bacchus to Iupiter, the Rat… |
+| p01087 (Book I, Part I, Chapter VI, §. VI, sig. 91a–91b) | 1 | … sonnes is made manifest; namely, Castor, 〈◊ 〉, Hercules, Sarpedon, and others, which liued in that age … |
+| p01124 (Book I, Part I, Chapter VII, §. IV, sig. 97a) | 5 | … which was Noah; he calleth the second Niliaca: Hercules and Prometheus then liuing, 44. yeeres before t… |
+| p01125 (Book I, Part I, Chapter VII, §. IV, sig. 97a) | 1 | …, and of one Moneths continuance in the time of Hercules and Prometheus Aegyptians: a third of two Monet… |
+| p01164 (Book I, Part I, Chapter VII, §. X, subsection IV, sig. 102b) | 2 | …Iupiter. By which meanes there it is said, that Hercules Aegyptius and Bacchus, ioyning their forces wer… |
+| p01211 (Book I, Part I, Chapter VIII, §. II, sig. 112a) | 1 | … HESIOD, and the Troian warre; and farre before HERCVLES, MVSAEVS, LINVS, CHIRON, ORPHEVS, CASTOR, POLLV… |
+| p01341 (Book I, Part I, Chapter VIII, §. XIV, sig. 131a) | 1 | … Ortelius takes to be the same which 〈◊ 〉 calls Hercules parua. Of the Casluhim and Caphtorim came the P… |
+| p01443 (Book I, Part I, Chapter X, §. VI, sig. 145b–146a) | 3 | …Saturne, the Sonne Iupiter, and the Grand-child Hercules. SATVRNI dicuntur familiarum Nobilium, Regum qu… |
+| p01619 (Book II, Part I, Chapter II, §. I, sig. 168a) | 1 | …191. Cham. 2008. 352. Osiris. 2269. 613. Typhon Hercules. 2276. 620. Orus. 2391. 735. Sesostris the grea… |
+| p01629 (Book II, Part I, Chapter II, §. V, sig. 170a–170b) | 2 | … made thus: Lehabim the sonne of Mizraim called Hercules Lybius, made warre in Italy, to reuenge his Fat… |
+| p01630 (Book II, Part I, Chapter II, §. V, sig. 170b) | 2 | Neither will this disagree with the time of Hercules Lybius his wars. For the warre which Hercules m… |
+| p01632 (Book II, Part I, Chapter II, §. VI, sig. 170b–171a) | 6 | COncerning the reigne of Typhon, and of Hercules, I finde none that precisely doth define how lo… |
+| p01976 (Book II, Part I, Chapter VI, §. VII, sig. 212b–213a) | 3 | …her Historians. To these Saint Augustine addeth Hercules; the same to whom the twelue labours are ascrib… |
+| p02047 (Book II, Part I, Chapter VII, §. III, subsection III, sig. 220b) | 3 | …ped the same Idolls that Zidon did: sauing that Hercules became their Patron in after-times. For Alexand… |
+| p02183 (Book II, Part I, Chapter VIII, §. I, sig. 232b) | 1 | …ians affirme that Atlas, Orion, Orpheus, Linus, Hercules, Prometheus, Cadmus, and others, had from them … |
+| p02297 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | …ians Azan: of Azonus( as they say) the sonne of Hercules. Other prophane writers affirme, that it was bu… |
+| p02476 (Book II, Part I, Chapter XIII, §. II, sig. 263a–263b) | 5 | …ealth being made knowne to Pyrithous, with whom Hercules and Theseus ioyned themselues, they agreed toge… |
+| p02519 (Book II, Part I, Chapter XIII, §. V, sig. 268a–268b) | 3 | To this time are referred many deeds of Hercules, as the killing of Antaeus the gyant, who was s… |
+| p02522 (Book II, Part I, Chapter XIII, §. VI, sig. 268b) | 1 | …es of Aeacus, and fathers of Aiax and Achilles, Hercules, Theseus, Zetes and Calais the two winged sonne… |
+| p02523 (Book II, Part I, Chapter XIII, §. VI, sig. 268b) | 2 | …e and arriued shortly in Mysia, where they left Hercules and Polyphemus the sonne of Elates, who went to… |
+| p02524 (Book II, Part I, Chapter XIII, §. VI, sig. 268b–269a) | 1 | …owne in Mysia, called Cios, wherein he reigned. Hercules returned to Argos. From Mysia the Argonautes sa… |
+| p02530 (Book II, Part I, Chapter XIII, §. VI, sig. 269b–270a) | 1 | … super-fine Chymists draw the twelue labours of Hercules. Suidas thinkes that by the golden Fleece, was … |
+| p02537 (Book II, Part I, Chapter XIII, §. VII, sig. 270b) | 1 | … beganne to reigne in Troy, who at such time as Hercules sacked 〈◊ 〉, was carried away captiue with his … |
+| p02541 (Book II, Part I, Chapter XIII, §. VII, sig. 271a) | 1 | …t Theseus did many great things in imitation of Hercules, whom hee made his patterne, and was the first … |
+| p02550 (Book II, Part I, Chapter XIII, §. VIII, sig. 272b) | 1 | … honour of one Opheltus, 〈◊ 〉 〈◊ 〉. Some say by Hercules, when 〈◊ 〉 〈◊ 〉 slaine the Nemaean Lyon: but th… |
+| p02551 (Book II, Part I, Chapter XIII, §. VIII, sig. 272b–273a) | 1 | …ts in the groues where they had practised them. Hercules taught the Italians to drowne men of hay in ste… |
+| p02570 (Book II, Part I, Chapter XIII, §. VIII, sig. 276b) | 1 | …o the time of Iephta 〈◊ 〉 referred the death of Hercules, the rape of Helen by Paris, and the prouisions… |
+| p02586 (Book II, Part I, Chapter XIV, §. II, sig. 279b–280a) | 1 | …one, King Priamus his sister, taken formerly by Hercules, and giuen to Telamon. This may haue beene true… |
+| p02591 (Book II, Part I, Chapter XIV, §. III, sig. 280b–281a) | 2 | … had beene rauished by Theseus the companion of Hercules, who tooke Troy when Priamus was very young; an… |
+| p02657 (Book II, Part I, Chapter XVI, §. VI, sig. 290b) | 1 | …ch as liued with SAMVEL and SAVL; of HELLEN and HERCVLES, and of their issues: vpon occasion of the DORE… |
+| p02661 (Book II, Part I, Chapter XVI, §. VI, sig. 290b–291a) | 1 | …after-times the Dores assisting the Nephewes of Hercules, inuaded Peloponnesus, and ouer-comming the Ach… |
+| p02662 (Book II, Part I, Chapter XVI, §. VI, sig. 291a) | 2 | …hat Kingdome about 700. yeeres. Of their Father Hercules many strange things are deliuered vnto vs by th… |
+| p02663 (Book II, Part I, Chapter XVI, §. VI, sig. 291a–291b) | 10 | …plexed than the labours themselues. For some by Hercules vnderstand Fortitude, Prudence, and Constancie,… |
+| p03056 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 2 | …xercises of actiuitie, were first instituted by Hercules, who measured the length of the race by his own… |
+| p03057 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 1 | 〈◊ 〉 the death of Hercules, these meetings were discontinued for many year… |
+| p03063 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 1 | …nes. From the taking of Troy, to the descent of Hercules his 〈◊ 〉 into Peloponnesus, were fourescore yea… |
+| p03083 (Book II, Part I, Chapter XXIII, §. VII, sig. 344a–344b) | 1 | …ules into the Riuer of 〈◊ 〉, in stead of which, Hercules commanded, that the waxen Images of men should … |
+| p03096 (Book II, Part I, Chapter XXIV, §. I, sig. 345b–346a) | 1 | …me of Italie, that began after the departure of Hercules out of the Countrey, not long before the Warre … |
+| p03099 (Book II, Part I, Chapter XXIV, §. I, sig. 346a) | 1 | …rdanus left the Countrey. But seeing that, when Hercules, who died a few yeeres before the Warre of Troy… |
+| p03105 (Book II, Part I, Chapter XXIV, §. II, sig. 347a) | 1 | … the Ceteans, being the Sonne of Telephus, whom Hercules begat vpon Auge, the Daughter of Aleus King of … |
+| p03112 (Book II, Part I, Chapter XXIV, §. III, sig. 347b) | 2 | …ted foure: one, the Sonne of Faunus, another of Hercules, a third of Vlysses by Circe, the fourth of Tel… |
+| p03123 (Book II, Part I, Chapter XXIV, §. V, sig. 349a) | 1 | … fashion, by ancient Ordinance doe sacrifice to HERCVLES: the Romanes also worship the mother of EVANDER… |
+| p03148 (Book II, Part I, Chapter XXV, §. IV, sig. 353a) | 1 | … CANDAVLES, GYGES, and the Kings descended from HERCVLES. |
+| p03162 (Book II, Part I, Chapter XXV, §. IV, sig. 354a) | 1 | …erred vpon Argon, who came of 〈◊ 〉 the sonne of Hercules, by Iardana, a bond-woman. The race of these 〈◊… |
+| p03164 (Book II, Part I, Chapter XXV, §. IV, sig. 354a) | 2 | …sus his Progenitor dispossest, are deduced from Hercules, so of the same Hercules there sprang many othe… |
+| p03244 (Book II, Part I, Chapter XXVII, §. IV, sig. 364b) | 1 | …ion is needlesse, than to say, that the 〈◊ 〉 of Hercules, driuing the issue of Pelops, and the Achaeans,… |
+| p03293 (Book II, Part I, Chapter XXVIII, §. II, sig. 371a) | 1 | …y returned home by the pillars and streights of Hercules( as the name was then) called now the straights… |
+| p03386 (Book III, Part I, Chapter I, §. V, sig. 385b–386a) | 1 | …〈◊ 〉; That Nabuchodonosor was more valiant than Hercules; that hee subdued all Lybia, and the rest of As… |
+| p03471 (Book III, Part I, Chapter III, §. II, sig. 396b–397a) | 1 | … an Oracle conferred vpon Argon, descended from Hercules, whereof there were two and twentie generations… |
+| p03845 (Book III, Part I, Chapter XII, §. II, sig. 453b–454a) | 1 | …ent, since the Dorians, vnder the posteritie of Hercules, had seized vpon Laconia, in all which time the… |
+| p03865 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | …s were of the family of Temenus, of the race of Hercules, and by nation Argiues; who are lifted as follo… |
+| p03923 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | … education in that Citie, yea that his Ancestor Hercules was borne therein: but all perswasions were fru… |
+| p03965 (Book IV, Part I, Chapter II, §. V, sig. 471b) | 2 | …nswere, That he desired to offer a sacrifice to Hercules, the Protector of their Citie, from whom he was… |
+| p03966 (Book IV, Part I, Chapter II, §. V, sig. 471b) | 1 | …d him fast with a golden chaine to the Idoll of Hercules; but Alexander like a gracious Prince loosened … |
+| p03978 (Book IV, Part I, Chapter II, §. VII, sig. 474a) | 1 | He had heard that Perseus and Hercules had formerly consulted with this Oracle, The on… |
+| p04030 (Book IV, Part I, Chapter II, §. XV, sig. 479b) | 1 | …Padeans, so called after Pandea the Daughter of Hercules, from whom all the rest deriue themselues. Clau… |
+| p04034 (Book IV, Part I, Chapter II, §. XV, sig. 480a) | 1 | … the taking of Antiopa Queene of the Amazons by Hercules, and by him giuen to Theseus, though some affir… |
+| p04066 (Book IV, Part I, Chapter II, §. XIX, sig. 484b) | 1 | …in the world. He further told him, That neither Hercules nor Bacchus were Deified at a banquet, and vpon… |
+| p04073 (Book IV, Part I, Chapter II, §. XI, sig. 485b–486a) | 1 | …aeus, speaking of the expedition of Bacchus and Hercules into the East India, tells vs, that those two g… |
+| p04085 (Book IV, Part I, Chapter II, §. XII, sig. 487a) | 2 | …of purpose. For after he had taken a carouse in Hercules his cup, a draught of drinke stronger than Herc… |
+| p04317 (Book IV, Part I, Chapter V, §. IX, sig. 517b) | 1 | The name of this yong Prince was Hercules: hee was begotten on Barsine, the Daughter of A… |
 
 ### Ioseph
 
-- Occurrences: 133
+- Occurrences: 134
 - Candidates: joseph (Joseph); joseph-husband-of-mary (Ioseph); joseph-of-arimathea (Ioseph)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
@@ -1340,108 +2188,188 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03181 (Book II, Part I, Chapter XXVI, §. II, sig. 356b) | 3 | …eckoning falls out right, betweene the times of Ioseph and Acherres( for Acherres was the eighth in or… |
 | p03184 (Book II, Part I, Chapter XXVI, §. III, sig. 357a) | 1 | …ter deedes or more absolute, then were those of Ioseph, who bought all the people of Aegypt as bond-me… |
 | p03190 (Book II, Part I, Chapter XXVI, §. IV, sig. 357b) | 1 | …ynastie was called of the Sheep-heards, because Ioseph gouerned in part therof; or from the Kings them… |
+| p04144 (Book IV, Part I, Chapter III, §. VI, sig. 495a) | 1 | …ac of Abraham; nor Iacob of Isaac; nor Iuda and Ioseph of Iacob: nor Dauid the eldest of Iesse; nor Sa… |
 
-### Hercules
+### Antipater
 
-- Occurrences: 132
-- Candidates: heracles (Heracles); hercules (Hercules)
+- Occurrences: 127
+- Candidates: antipater (Antipater); antipater-father-of-herod (Antipater)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:event:founding-of-tyre:chronologies:2:note | 1 | Priests of Melqart ("Hercules") at Tyre: the temple was as old as the city. D… |
-| note:person:alcmena:description | 1 | …ry of the World (1617). Alcmena, mother of that Hercules to whom the Greekes ascribe the twelue labours.… |
-| note:person:antaeus:description | 1 | …ry of the World (1617). Antaeus the gyant, whom Hercules slew in Lybia; fained sonne of the Earth for ca… |
-| note:person:argon:description | 2 | …ed the Kingdome of Lydia. He came of a sonne of Hercules by Iardana. That sonnes name is a gap and was n… |
-| note:person:auge:description | 1 | …ld (1617). Auge, the Daughter of Aleus, on whom Hercules begat Telephus. She is not Augeas. No yeere of … |
-| note:person:azonus:description | 1 | …story of the World (1617). Azonus, the sonne of Hercules, from whom the Syrians name Gaza Azan. No yeere… |
-| note:person:caecilius:description | 1 | …built by the Greekes, because they sacrifice to Hercules. No yeere of the World was taken for him. Displ… |
-| note:person:ceyx:description | 1 | …eyx, King of Trachinia, to whom the children of Hercules fled from Eurystheus. No yeere of the World was… |
-| note:person:gerion:description | 1 | …fetcht from Gades among the labours ascribed to Hercules. No yeere of the World was taken for him. Displ… |
-| note:person:heracles:name-form:1:citation | 1 | …Chronicle 7. The passage prints “Heracles (i.e. Hercules) the demigod, 15 years”. |
-| note:person:hercules:dates:reign:2:note | 1 | …ge the sort. The seven years are for Typhon and Hercules together. |
-| note:person:hercules:name-form:0:citation | 1 | …apter VII, §. IV, sig. 97a. The passage prints “HERCVLES”. |
-| note:person:hercules:summary | 1 | Raleigh names Hercules in the History of the World (1617). |
-| note:person:hesione:description | 1 | …er of Priamus, carried captiue into Greece when Hercules sacked Troy, aunt whom Paris sought to recouer.… |
-| note:person:hylas:description | 1 | …tory of the World (1617). Hylas, the darling of Hercules, rauished by the Nymphes in Mysia. No yeere of … |
-| note:person:hyllus:description | 1 | …s History of the World (1617). Hyllus, sonne of Hercules, who fought with Echenus for the Heraclidae and… |
-| note:person:iardana:description | 1 | …617). Iardana, a bond-woman, by whom a sonne of Hercules, whose name is a gap, begat the line of Argon. … |
-| note:person:poean:description | 1 | …Poean, father of the gap who had the arrowes of Hercules, without which Calchas said Troy could not be t… |
-| note:person:polyphemus-argonaut:description | 1 | …17). Polyphemus, the sonne of Elates, left with Hercules in Mysia, who built Cios. He is not Homers Cycl… |
-| note:person:sertorius:description | 1 | …utarke saith found a great bodie in Lybia where Hercules slew Antaeus. No yeere of the World was taken f… |
-| note:person:sistosichermes:dates:reign:1:note | 1 | Sistosichermes, the strength of Hercules. Not the demigod Heracles. |
-| note:person:telephus-brother-of-eurypylus:description | 1 | …into Italie. Reyneccius makes him the nephew of Hercules, by a sonne of the same name. He is not Telephu… |
-| note:person:telephus:description | 2 | …ory of the World (1617). Telephus, the Sonne of Hercules and Auge, and the father of Eurypylus. Suidas g… |
-| note:person:temenus:description | 2 | …amily the Kings of Macedon were, of the race of Hercules, and by nation Argiues. Hercules was not attach… |
-| note:person:typhon:dates:reign:2:note | 1 | …c_ad stays null. This does not change the sort. Hercules is printed on the same An. Mundi row. |
-| note:person:typhon:dates:reign:3:note | 1 | …ge the sort. The seven years are for Typhon and Hercules together. |
-| p00037 (Preface, sig. 10b) | 1 | …f his foure sonnes, Francis Charles, Henry, and Hercules. Of which although three of them became Kings, … |
-| p00262 (Contents, Book II, Part I, Chapter II, sig. 27b) | 1 | §. VI. Of Typhon, Hercules Aegyptius, Orus, and the two Sesostres, 〈◊ 〉 re… |
-| p00388 (Contents, Book II, Part I, Chapter XVI, sig. 31a) | 1 | …ch as liued with Samuel and Saul; of Hellen and Hercules, and of their issues, vpon occasion of the Dore… |
-| p00467 (Contents, Book II, Part I, Chapter XXV, sig. 32b) | 1 | … Candaules, Gyges, and the Kings descended from Hercules. |
-| p00977 (Book I, Part I, Chapter III, §. XIII, sig. 72a) | 1 | …lfe toward the North, as farre as the Altars of Hercules, and from thence imbraceth all that Tract of la… |
-| p01054 (Book I, Part I, Chapter V, §. VIII, sig. 85b–86a) | 1 | …t more Giganticall then the bodies of Nimrod or Hercules) hath written a large discourse, intituled Giga… |
-| p01070 (Book I, Part I, Chapter VI, §. IV, sig. 88a–88b) | 1 | …uer the power of Hell, occasioned the Fables of Hercules killing the Serpent of Hesperides, and descendi… |
-| p01083 (Book I, Part I, Chapter VI, §. V, sig. 89b) | 1 | …, by whom he had Pelasgus, Sarpedon, Argus, and Hercules: by Taygete he had Taygetus; of whom the Mounta… |
-| p01084 (Book I, Part I, Chapter VI, §. V, sig. 90a–90b) | 1 | …s in the other; the Kingdome of Aegypt giuen by Hercules Lybicus to Orus, by Bacchus to Iupiter, the Rat… |
-| p01087 (Book I, Part I, Chapter VI, §. VI, sig. 91a–91b) | 1 | … sonnes is made manifest; namely, Castor, 〈◊ 〉, Hercules, Sarpedon, and others, which liued in that age … |
-| p01124 (Book I, Part I, Chapter VII, §. IV, sig. 97a) | 5 | … which was Noah; he calleth the second Niliaca: Hercules and Prometheus then liuing, 44. yeeres before t… |
-| p01125 (Book I, Part I, Chapter VII, §. IV, sig. 97a) | 1 | …, and of one Moneths continuance in the time of Hercules and Prometheus Aegyptians: a third of two Monet… |
-| p01164 (Book I, Part I, Chapter VII, §. X, subsection IV, sig. 102b) | 2 | …Iupiter. By which meanes there it is said, that Hercules Aegyptius and Bacchus, ioyning their forces wer… |
-| p01211 (Book I, Part I, Chapter VIII, §. II, sig. 112a) | 1 | … HESIOD, and the Troian warre; and farre before HERCVLES, MVSAEVS, LINVS, CHIRON, ORPHEVS, CASTOR, POLLV… |
-| p01341 (Book I, Part I, Chapter VIII, §. XIV, sig. 131a) | 1 | … Ortelius takes to be the same which 〈◊ 〉 calls Hercules parua. Of the Casluhim and Caphtorim came the P… |
-| p01443 (Book I, Part I, Chapter X, §. VI, sig. 145b–146a) | 3 | …Saturne, the Sonne Iupiter, and the Grand-child Hercules. SATVRNI dicuntur familiarum Nobilium, Regum qu… |
-| p01619 (Book II, Part I, Chapter II, §. I, sig. 168a) | 1 | …191. Cham. 2008. 352. Osiris. 2269. 613. Typhon Hercules. 2276. 620. Orus. 2391. 735. Sesostris the grea… |
-| p01629 (Book II, Part I, Chapter II, §. V, sig. 170a–170b) | 2 | … made thus: Lehabim the sonne of Mizraim called Hercules Lybius, made warre in Italy, to reuenge his Fat… |
-| p01630 (Book II, Part I, Chapter II, §. V, sig. 170b) | 2 | Neither will this disagree with the time of Hercules Lybius his wars. For the warre which Hercules m… |
-| p01632 (Book II, Part I, Chapter II, §. VI, sig. 170b–171a) | 6 | COncerning the reigne of Typhon, and of Hercules, I finde none that precisely doth define how lo… |
-| p01976 (Book II, Part I, Chapter VI, §. VII, sig. 212b–213a) | 3 | …her Historians. To these Saint Augustine addeth Hercules; the same to whom the twelue labours are ascrib… |
-| p02047 (Book II, Part I, Chapter VII, §. III, subsection III, sig. 220b) | 3 | …ped the same Idolls that Zidon did: sauing that Hercules became their Patron in after-times. For Alexand… |
-| p02183 (Book II, Part I, Chapter VIII, §. I, sig. 232b) | 1 | …ians affirme that Atlas, Orion, Orpheus, Linus, Hercules, Prometheus, Cadmus, and others, had from them … |
-| p02297 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | …ians Azan: of Azonus( as they say) the sonne of Hercules. Other prophane writers affirme, that it was bu… |
-| p02476 (Book II, Part I, Chapter XIII, §. II, sig. 263a–263b) | 5 | …ealth being made knowne to Pyrithous, with whom Hercules and Theseus ioyned themselues, they agreed toge… |
-| p02519 (Book II, Part I, Chapter XIII, §. V, sig. 268a–268b) | 3 | To this time are referred many deeds of Hercules, as the killing of Antaeus the gyant, who was s… |
-| p02522 (Book II, Part I, Chapter XIII, §. VI, sig. 268b) | 1 | …es of Aeacus, and fathers of Aiax and Achilles, Hercules, Theseus, Zetes and Calais the two winged sonne… |
-| p02523 (Book II, Part I, Chapter XIII, §. VI, sig. 268b) | 2 | …e and arriued shortly in Mysia, where they left Hercules and Polyphemus the sonne of Elates, who went to… |
-| p02524 (Book II, Part I, Chapter XIII, §. VI, sig. 268b–269a) | 1 | …owne in Mysia, called Cios, wherein he reigned. Hercules returned to Argos. From Mysia the Argonautes sa… |
-| p02530 (Book II, Part I, Chapter XIII, §. VI, sig. 269b–270a) | 1 | … super-fine Chymists draw the twelue labours of Hercules. Suidas thinkes that by the golden Fleece, was … |
-| p02537 (Book II, Part I, Chapter XIII, §. VII, sig. 270b) | 1 | … beganne to reigne in Troy, who at such time as Hercules sacked 〈◊ 〉, was carried away captiue with his … |
-| p02541 (Book II, Part I, Chapter XIII, §. VII, sig. 271a) | 1 | …t Theseus did many great things in imitation of Hercules, whom hee made his patterne, and was the first … |
-| p02550 (Book II, Part I, Chapter XIII, §. VIII, sig. 272b) | 1 | … honour of one Opheltus, 〈◊ 〉 〈◊ 〉. Some say by Hercules, when 〈◊ 〉 〈◊ 〉 slaine the Nemaean Lyon: but th… |
-| p02551 (Book II, Part I, Chapter XIII, §. VIII, sig. 272b–273a) | 1 | …ts in the groues where they had practised them. Hercules taught the Italians to drowne men of hay in ste… |
-| p02570 (Book II, Part I, Chapter XIII, §. VIII, sig. 276b) | 1 | …o the time of Iephta 〈◊ 〉 referred the death of Hercules, the rape of Helen by Paris, and the prouisions… |
-| p02586 (Book II, Part I, Chapter XIV, §. II, sig. 279b–280a) | 1 | …one, King Priamus his sister, taken formerly by Hercules, and giuen to Telamon. This may haue beene true… |
-| p02591 (Book II, Part I, Chapter XIV, §. III, sig. 280b–281a) | 2 | … had beene rauished by Theseus the companion of Hercules, who tooke Troy when Priamus was very young; an… |
-| p02657 (Book II, Part I, Chapter XVI, §. VI, sig. 290b) | 1 | …ch as liued with SAMVEL and SAVL; of HELLEN and HERCVLES, and of their issues: vpon occasion of the DORE… |
-| p02661 (Book II, Part I, Chapter XVI, §. VI, sig. 290b–291a) | 1 | …after-times the Dores assisting the Nephewes of Hercules, inuaded Peloponnesus, and ouer-comming the Ach… |
-| p02662 (Book II, Part I, Chapter XVI, §. VI, sig. 291a) | 2 | …hat Kingdome about 700. yeeres. Of their Father Hercules many strange things are deliuered vnto vs by th… |
-| p02663 (Book II, Part I, Chapter XVI, §. VI, sig. 291a–291b) | 10 | …plexed than the labours themselues. For some by Hercules vnderstand Fortitude, Prudence, and Constancie,… |
-| p03056 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 2 | …xercises of actiuitie, were first instituted by Hercules, who measured the length of the race by his own… |
-| p03057 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 1 | 〈◊ 〉 the death of Hercules, these meetings were discontinued for many year… |
-| p03063 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 1 | …nes. From the taking of Troy, to the descent of Hercules his 〈◊ 〉 into Peloponnesus, were fourescore yea… |
-| p03083 (Book II, Part I, Chapter XXIII, §. VII, sig. 344a–344b) | 1 | …ules into the Riuer of 〈◊ 〉, in stead of which, Hercules commanded, that the waxen Images of men should … |
-| p03096 (Book II, Part I, Chapter XXIV, §. I, sig. 345b–346a) | 1 | …me of Italie, that began after the departure of Hercules out of the Countrey, not long before the Warre … |
-| p03099 (Book II, Part I, Chapter XXIV, §. I, sig. 346a) | 1 | …rdanus left the Countrey. But seeing that, when Hercules, who died a few yeeres before the Warre of Troy… |
-| p03105 (Book II, Part I, Chapter XXIV, §. II, sig. 347a) | 1 | … the Ceteans, being the Sonne of Telephus, whom Hercules begat vpon Auge, the Daughter of Aleus King of … |
-| p03112 (Book II, Part I, Chapter XXIV, §. III, sig. 347b) | 2 | …ted foure: one, the Sonne of Faunus, another of Hercules, a third of Vlysses by Circe, the fourth of Tel… |
-| p03123 (Book II, Part I, Chapter XXIV, §. V, sig. 349a) | 1 | … fashion, by ancient Ordinance doe sacrifice to HERCVLES: the Romanes also worship the mother of EVANDER… |
-| p03148 (Book II, Part I, Chapter XXV, §. IV, sig. 353a) | 1 | … CANDAVLES, GYGES, and the Kings descended from HERCVLES. |
-| p03162 (Book II, Part I, Chapter XXV, §. IV, sig. 354a) | 1 | …erred vpon Argon, who came of 〈◊ 〉 the sonne of Hercules, by Iardana, a bond-woman. The race of these 〈◊… |
-| p03164 (Book II, Part I, Chapter XXV, §. IV, sig. 354a) | 2 | …sus his Progenitor dispossest, are deduced from Hercules, so of the same Hercules there sprang many othe… |
-| p03244 (Book II, Part I, Chapter XXVII, §. IV, sig. 364b) | 1 | …ion is needlesse, than to say, that the 〈◊ 〉 of Hercules, driuing the issue of Pelops, and the Achaeans,… |
-| p03293 (Book II, Part I, Chapter XXVIII, §. II, sig. 371a) | 1 | …y returned home by the pillars and streights of Hercules( as the name was then) called now the straights… |
-| p03386 (Book III, Part I, Chapter I, §. V, sig. 385b–386a) | 1 | …〈◊ 〉; That Nabuchodonosor was more valiant than Hercules; that hee subdued all Lybia, and the rest of As… |
-| p03471 (Book III, Part I, Chapter III, §. II, sig. 396b–397a) | 1 | … an Oracle conferred vpon Argon, descended from Hercules, whereof there were two and twentie generations… |
-| p03845 (Book III, Part I, Chapter XII, §. II, sig. 453b–454a) | 1 | …ent, since the Dorians, vnder the posteritie of Hercules, had seized vpon Laconia, in all which time the… |
-| p03865 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | …s were of the family of Temenus, of the race of Hercules, and by nation Argiues; who are lifted as follo… |
-| p03923 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | … education in that Citie, yea that his Ancestor Hercules was borne therein: but all perswasions were fru… |
-| p03965 (Book IV, Part I, Chapter II, §. V, sig. 471b) | 2 | …nswere, That he desired to offer a sacrifice to Hercules, the Protector of their Citie, from whom he was… |
-| p03966 (Book IV, Part I, Chapter II, §. V, sig. 471b) | 1 | …d him fast with a golden chaine to the Idoll of Hercules; but Alexander like a gracious Prince loosened … |
-| p03978 (Book IV, Part I, Chapter II, §. VII, sig. 474a) | 1 | He had heard that Perseus and Hercules had formerly consulted with this Oracle, The on… |
+| note:person:alcetas-brother-of-perdiccas:description | 1 | …ant to Eumenes, and would not bear arms against Antipater; and afterwards, with Attalus, refused to join … |
+| note:person:alexander-son-of-cassander:description | 1 | …rhus and Demetrius for aide against his brother Antipater, and was himself feasted and slain by Demetrius… |
+| note:person:antipater-father-of-herod:description | 1 | Named in Raleigh's History of the World (1617). Antipater, father of the first Herod. No yeere of the Wor… |
+| note:person:antipater-father-of-herod:summary | 1 | Raleigh names Antipater in the History of the World (1617). |
+| note:person:antipater-son-of-cassander:description | 2 | Named in Raleigh's History of the World (1617). Antipater, the elder of Cassander's sons, who slew his ow… |
+| note:person:antipater:description | 1 | Named in Raleigh's History of the World (1617). Antipater, Fatherin-law of Thessalonica, who put her to d… |
+| note:person:antipater:summary | 1 | Raleigh names Antipater in the History of the World (1617). |
+| note:person:antiphilus:description | 1 | …s, and afterwards laboured to avoid battle with Antipater and Craterus. The printed spelling is kept. No … |
+| note:person:archias-sent-by-antipater:description | 1 | …he World (1617). Archias, sent with Soldiers by Antipater to take Demosthenes, whom he found in Sanctuary… |
+| note:person:cassander-of-caria:description | 2 | …aria, called also Cassander, but not the son of Antipater, who declared for Ptolemy and his Confederates.… |
+| note:person:craterus:description | 1 | …foot in Parthenia; sent into Macedon to succeed Antipater, and slain in battle against Eumenes, for whose… |
+| note:person:demades:description | 1 | …nocrates of the Embassy which sued for peace to Antipater. The printed spelling is kept. No yeere of the … |
+| note:person:demetrius-son-of-antigonus:description | 1 | …aped with his father aboard Athenian Galleys to Antipater, when Perdiccas sought his fathers death; place… |
+| note:person:hyperides:description | 1 | … World (1617). Hyperides, a famous Orator, whom Antipater caused to be slain with Demosthenes. The printe… |
+| note:person:iollas:description | 1 | …h's History of the World (1617). Iollas, son of Antipater, who with his brothers Cassander and Philip wai… |
+| note:person:jolaus:description | 1 | …History of the World (1617). Jolaus, the son of Antipater, and brother of Cassander, cup-bearer to Alexan… |
+| note:person:laomedon-ruler-of-syria:description | 1 | …7). Laomedon, who ruled Syria by appointment of Antipater, and formerly of Perdiccas, and was taken priso… |
+| note:person:leosthenes:description | 1 | … of eight thousand Greek Soldiers, and besieged Antipater in Lamia, where he was slain. The printed spell… |
+| note:person:lyncestes:description | 1 | …y of the World (1617). Lyncestes, son-in-law to Antipater, who had been three years in prison, and whom A… |
+| note:person:menillus:description | 1 | …ia before Nicanor, discharged by Cassander when Antipater was newly dead. The printed spelling is kept. N… |
+| note:person:neoptolemus-the-captain:description | 1 | …istant to Eumenes, but covenanted secretly with Antipater, and was slain by Eumenes in single fight. He i… |
+| note:person:nicaea:description | 1 | …ry of the World (1617). Nicaea, the Daughter of Antipater, whom Perdiccas either married, or made such lo… |
+| note:person:phila-daughter-of-antipater:description | 1 | …ory of the World (1617). Phila, the Daughter of Antipater, whom Craterus took to Wife, and afterward the … |
+| note:person:philip-son-of-cassander:description | 1 | …er his father, leaving his two younger brethren Antipater and Alexander to contend for the Kingdom. He is… |
+| note:person:polysperchon:description | 1 | …en in Alexander his journey into India, to whom Antipater bequeathed on his death-bed the Government of M… |
+| note:person:thessalonica:description | 1 | …om Cassander married, afterward put to death by Antipater. The printed spelling is kept. No yeere of the … |
+| note:person:thessalus:description | 1 | …nvited him to a drinking feast of purpose, that Antipater his Sons might give him poison. The printed spe… |
+| note:person:xenocrates:description | 1 | … Demades of the Embassy which sued for peace to Antipater, admired for wisdom, gravity of manners, and vi… |
+| p00652 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. VI. Of the Peace granted to Athens by Antipater. Of Demosthenes his death. |
+| p00653 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. VII. How Craterus and Antipater were drawne from their Aetolian Warres into Asi… |
+| p00658 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | …. 〈◊ 〉 winnes Syria and Phoenicia. The death of Antipater. |
+| p00659 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | §. XIII. Of Polysperchon, who succeeded vnto Antipater in the Protectorship. The insurrection of Cassa… |
+| p02226 (Book II, Part I, Chapter IX, §. I, sig. 236a) | 1 | …tored and built by the first Herod the sonne of Antipater: who to flatter Caesar called it Sebaste. Herei… |
+| p02353 (Book II, Part I, Chapter X, §. IV, subsection III, sig. 246a) | 1 | …mpregnable, he was content by the perswasion of Antipater, to take a composition of monie, and to quit it… |
+| p02872 (Book II, Part I, Chapter XX, §. III, sig. 315b–316a) | 1 | … Iewes by sundry Nations had beene brought low; Antipater the Edomite, with Herod his Sonne, and others o… |
+| p03913 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | …ied, but shee was afterward by her Fatherin-law Antipater put to death. |
+| p03922 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | …andoned should haue made, demanded Philotas and Antipater to bee deliuered vnto them; as if Thebes alone,… |
+| p03926 (Book IV, Part I, Chapter II, §. II, sig. 466b) | 1 | … at home, Alexander, committing to the trust of Antipater both Greece and Macedon, in the first of the Sp… |
+| p03935 (Book IV, Part I, Chapter II, §. III, sig. 468a) | 1 | …ile gotten, hee sent threescore talents more to Antipater his Lieutenant in 〈◊ 〉 and Macedon. From Celena… |
+| p03960 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | …leauied; the Lacedaemonians that warred against Antipater were beaten; foure thousand of those Greeks whi… |
+| p04030 (Book IV, Part I, Chapter II, §. XV, sig. 479b) | 1 | …t. But, indeede, the 〈◊ 〉 〈◊ 〉 〈◊ 〉 himselfe to Antipater, recounting all that befell him in those parts,… |
+| p04048 (Book IV, Part I, Chapter II, §. XVII, sig. 482a–482b) | 1 | …ud, he commanded that Lyncestes, sonne-inLaw to Antipater, who had beene three yeeres in prison, should b… |
+| p04084 (Book IV, Part I, Chapter II, §. XII, sig. 487a) | 4 | …he 〈◊ 〉 of Macedon, Thessaly, and Thrace, which Antipater had held from his first departure out of Europe… |
+| p04085 (Book IV, Part I, Chapter II, §. XII, sig. 487a) | 3 | After he had sent for Antipater, he made a iourney into Media to settle things … |
+| p04086 (Book IV, Part I, Chapter II, §. XII, sig. 487a–487b) | 2 | …ortion and distance be obserued. It may be that Antipater hauing commanded two or three Kingdoms twelue y… |
+| p04107 (Book IV, Part I, Chapter III, §. III, sig. 490a) | 3 | …these things were in doing, or presently after, Antipater and Crater us, two principall Noble men, and in… |
+| p04108 (Book IV, Part I, Chapter III, §. III, sig. 490a–490b) | 5 | …ce nothing so heauily burthened the thoughts of Antipater as the returne of Craterus into 〈◊ 〉; which hee… |
+| p04109 (Book IV, Part I, Chapter III, §. III, sig. 490b) | 2 | …r the libertie of Greece. With these forces did Antipater in 〈◊ 〉 trie the fortune of a battaile with Leo… |
+| p04111 (Book IV, Part I, Chapter III, §. IV, sig. 490b) | 1 | … time hee either married Nicaea the Daughter of Antipater, or made such loue to her as blinded their 〈◊ 〉… |
+| p04116 (Book IV, Part I, Chapter III, §. V, sig. 491b) | 2 | WE left Antipater hardly besieged, wanting meanes to free himself… |
+| p04117 (Book IV, Part I, Chapter III, §. V, sig. 491b) | 3 | …arture left the trenches so thinly manned, that Antipater found means to sally out vpon his enemies to th… |
+| p04118 (Book IV, Part I, Chapter III, §. V, sig. 491b–492a) | 2 | …sight of the enemie that day; the day following Antipater with his men came into their camp and tooke the… |
+| p04119 (Book IV, Part I, Chapter III, §. V, sig. 492a) | 5 | …nd comming into Thessalie, ioyned himselfe with Antipater. The forces of 〈◊ 〉, Antipater, and Craterus, b… |
+| p04120 (Book IV, Part I, Chapter III, §. VI, sig. 492a) | 1 | §. VI. Of the peace granted to Athens by ANTIPATER. Of DEMOSTHENES his death. |
+| p04121 (Book IV, Part I, Chapter III, §. VI, sig. 492a) | 2 | …rre being farre from them. But the celeritie of Antipater confounded all their imaginations; who sate sti… |
+| p04122 (Book IV, Part I, Chapter III, §. VI, sig. 492a–492b) | 1 | Antipater calling to minde the pride of Leosthenes, requi… |
+| p04123 (Book IV, Part I, Chapter III, §. VI, sig. 492b) | 1 | … That warre to them was peace, and peace warre) Antipater planted in Thrace, and gaue them lands to manur… |
+| p04125 (Book IV, Part I, Chapter III, §. VI, sig. 492b) | 2 | …uria; there did Archias( sent with Souldiers by Antipater for the purpose) finde him, and gently perswade… |
+| p04127 (Book IV, Part I, Chapter III, §. VII, sig. 493a) | 1 | §. VII. How CRAYERVS and ANTIPATER were drawne from their Aetolian Warres into Asi… |
+| p04128 (Book IV, Part I, Chapter III, §. VII, sig. 493a) | 2 | SO Antipater with Craterus returned into Macedonia, where th… |
+| p04129 (Book IV, Part I, Chapter III, §. VII, sig. 493a) | 2 | … out of Asia into the Macedonian campe, as made Antipater and Craterus thinke 〈◊ 〉 houre a moneth, till t… |
+| p04130 (Book IV, Part I, Chapter III, §. VII, sig. 493a–493b) | 1 | …ch did set the world in an vp-rore, were these. Antipater and Craterus were of Alexanders Captaines the m… |
+| p04131 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 2 | …is Vice-roies( during the time) actually voide; Antipater with Craterus being once in case of priuate men… |
+| p04132 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 2 | As the comming of Antigonus made Craterus and Antipater manifestly perceiue their owne danger: so his f… |
+| p04134 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 1 | …menes to keepe to his vse, against Craterus and Antipater, the parts of Asia bordering vpon Europe. |
+| p04141 (Book IV, Part I, Chapter III, §. IX, sig. 494b–495a) | 3 | …men to beare armes against so great a person as Antipater, and a man so much honoured as 〈◊ 〉, Neoptolemu… |
+| p04152 (Book IV, Part I, Chapter III, §. VI, sig. 495b–496a) | 2 | …tooke their oath to 〈◊ 〉 him faithfull seruice. Antipater and Craterus endeuored with many goodly promise… |
+| p04153 (Book IV, Part I, Chapter III, §. VI, sig. 496a) | 2 | … foot, Neoptolemus came with his broken crue to Antipater, and his Associates, vilifying Eumenes, and cal… |
+| p04154 (Book IV, Part I, Chapter III, §. VI, sig. 496a–496b) | 1 | …done, they stale away by night, and fled toward Antipater. |
+| p04156 (Book IV, Part I, Chapter III, §. X, sig. 497a) | 1 | …otector. PYTHON resignes his office, into which ANTIPATER is chosen. |
+| p04158 (Book IV, Part I, Chapter III, §. X, sig. 497a–497b) | 3 | …thon, of their contrarie expectations: choosing Antipater, the onely powerfull man of Alexanders Captaine… |
+| p04161 (Book IV, Part I, Chapter III, §. XII, sig. 498a) | 1 | …OLOMIE winnes Syria and Phoenicia. The death of ANTIPATER. |
+| p04162 (Book IV, Part I, Chapter III, §. XII, sig. 498a) | 1 | …on prisoner, that ruled there by appointment of Antipater, and formerly of Perdiccas; but( as may seeme) … |
+| p04163 (Book IV, Part I, Chapter III, §. XII, sig. 498a–498b) | 4 | Antipater was old and sickly, desirous of rest, and there… |
+| p04164 (Book IV, Part I, Chapter III, §. XIII, sig. 498b) | 1 | §. XIII. Of POLYSPERCHON who succeeded vnto ANTIPATER in the Protectorship. The insurrection of CASSA… |
+| p04166 (Book IV, Part I, Chapter III, §. XIII, sig. 498b–499a) | 2 | …arded in their bosomes. Cassander, the Sonne of Antipater, was not able to discouer that great sufficienc… |
+| p04168 (Book IV, Part I, Chapter III, §. XIV, sig. 499a–499b) | 1 | …agistrates and principall Men, into whose hands Antipater had committed the supreme authority, should for… |
+| p04172 (Book IV, Part I, Chapter III, §. XV, sig. 499b–500a) | 1 | …hat was Captaine there before) discharged, when Antipater was newly dead. His comming to Athens was no wa… |
+| p04177 (Book IV, Part I, Chapter III, §. XVI, sig. 501a) | 1 | …anded that the principall Citizens, that had by Antipater beene made Rulers, should be either slaine, or … |
+| p04179 (Book IV, Part I, Chapter III, §. XVI, sig. 501a–501b) | 1 | …; and 〈◊ 〉 all things to the same state wherein Antipater had left them. The like inclination to the part… |
+| p04183 (Book IV, Part I, Chapter III, §. XVII, sig. 501b–502a) | 2 | …ing to the authoritie which hee had receiued of Antipater, to exercise in the time of warre. Neither did … |
+| p04261 (Book IV, Part I, Chapter V, §. II, sig. 510a–510b) | 1 | …ia( called also Cassander, but not the sonne of Antipater, howsoeuer by the painefull and learned writer … |
+| p04376 (Book IV, Part I, Chapter VI, §. VI, sig. 525b) | 3 | …ip his eldest sonne, whose two yonger brethren, Antipater and Alexander, 〈◊ 〉 for the Kingdome. In this q… |
+| p04379 (Book IV, Part I, Chapter VI, §. VII, sig. 526a–526b) | 2 | Antipater, the elder of Cassanders sonnes, was so farre t… |
+
+### Pyrrhus
+
+- Occurrences: 125
+- Candidates: pyrrhus (Pyrrhus); pyrrhus-son-of-achilles (Pyrrhus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:aeacides:description | 2 | …rld (1617). Aeacides, King of Epirus, father of Pyrrhus, who made great haste to bring succour to Olymp… |
+| note:person:alexander-son-of-cassander:description | 1 | …er, the younger son of Cassander, who called in Pyrrhus and Demetrius for aide against his brother Anti… |
+| note:person:antiochus-i-soter:description | 1 | …tonica, his own wife, to save his life; of whom Pyrrhus requested money for his Italian voyage. The pas… |
+| note:person:appius-claudius-caecus:description | 1 | …Romans to make good their honour by war against Pyrrhus, rather than take the peace offered by Cyneas. … |
+| note:person:appius-claudius:description | 1 | … Senator, who stirred the Romans to war against Pyrrhus. The title is two words; the blind Senator take… |
+| note:person:areus:description | 1 | …h two thousand men to the relief of Sparta when Pyrrhus assailed it. The printed spelling is kept. No y… |
+| note:person:berenice-i:description | 1 | …e principal wife of Ptolemy Lagus, whose favour Pyrrhus got in Egypt, and whose daughter he married. Sh… |
+| note:person:cleonymus:description | 1 | …elled out of his Country, who betook himself to Pyrrhus, and promised to restore him to his Kingdom. Th… |
+| note:person:curius-dentatus:description | 1 | …ion, and who afterwards leading the Romans beat Pyrrhus in a third battle and forced him out of Italy. … |
+| note:person:cyneas:description | 1 | …f the World (1617). Cyneas, chief Counsellor of Pyrrhus, who asked him what he meant to do after every … |
+| note:person:glaucias:description | 1 | …ucias, King of Illyria, who received the infant Pyrrhus from his Fosterers, refused two hundred talents… |
+| note:person:laevinus:description | 1 | …e Roman Consul, who came on confidently to meet Pyrrhus and give him battle at the River Siris, and was… |
+| note:person:pantauchus:description | 1 | …Demetrius, a strong man of body, who challenged Pyrrhus to fight hand to hand, and was utterly beaten. … |
+| note:person:penthesilea:description | 1 | … Amazons, who arriued at Troy and was slaine by Pyrrhus. No yeere of the World was taken for her. Displ… |
+| note:person:pyrrhus-son-of-achilles:description | 2 | Named in Raleigh's History of the World (1617). Pyrrhus, the sonne of Achilles, who slew Penthesilea at… |
+| note:person:pyrrhus-son-of-achilles:summary | 1 | Raleigh names Pyrrhus in the History of the World (1617). |
+| note:person:pyrrhus:name-form:0:citation | 1 | …pter VI, §. VII, sig. 526a. The passage prints “PYRRHVS”. |
+| note:person:pyrrhus:summary | 1 | Raleigh names Pyrrhus in the History of the World (1617). |
+| note:person:sostratus:description | 2 | … World (1617). Sostratus, who faithfully served Pyrrhus in Sicily and delivered the great and rich City… |
+| note:person:thoenon:description | 1 | …17). Thoenon of Syracuse, who faithfully served Pyrrhus and delivered the great and rich City of Syracu… |
+| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 4 | §. VII. Of Pyrrhus, and his doings in Macedon. The death of Cassan… |
+| p00703 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | …tilius, vnto such time as they were assayled by Pyrrhus. |
+| p00704 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | §. II. How Pyrrhus warred vpon the Romans, and vanquished them in … |
+| p00705 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 2 | …I. The great troubles in Macedon and Sicil. How Pyrrhus, being inuited into Sicil, forsooke Italie; wan… |
+| p00706 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | …emetrius deliuered Macedon from the Gaules. How Pyrrhus wonne the Kingdome of Macedon from Antigonus. |
+| p00707 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | §. V. How Pyrrhus assayled Sparta without successe. His enterpris… |
+| p00733 (Contents, Book V, Part I, Chapter II, sig. 39b) | 1 | §. VI. The estate of Greece from the death of Pyrrhus, to the reigne of Philip the sonne of Demerrius… |
+| p01098 (Book I, Part I, Chapter VI, §. VIII, sig. 93a) | 1 | …ly, by the Phlegians vtterly sackt: Thirdly, by Pyrrhus the sonne of Achilles: Fourthly, by the Armie o… |
+| p02599 (Book II, Part I, Chapter XIV, §. IV, sig. 282a) | 1 | … some proofe giuen of her valour, was slaine by Pyrrhus the sonne of Achilles. |
+| p02607 (Book II, Part I, Chapter XIV, §. VI, sig. 283a) | 1 | They who returned safe were Nestor, and Pyrrhus, whom Orestes afterward slew: also Idomeneus, a… |
+| p03963 (Book IV, Part I, Chapter II, §. IV, sig. 471a–471b) | 1 | …s, after that they had receiued an ouerthrow by Pyrrhus, returned him a more 〈◊ 〉 answere vpon the offe… |
+| p04376 (Book IV, Part I, Chapter VI, §. VI, sig. 525b) | 1 | …rraigne aide. For which cause he called in both Pyrrhus and Demetrius; who how they dealt with him, it … |
+| p04377 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 4 | §. VII. 〈◊ 〉 PYRRHVS and his doings in Macedon. The death of CASSAND… |
+| p04378 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 2 | PYRRHVS, the Sonne of that vnfortunate Prince Aeacides,… |
+| p04379 (Book IV, Part I, Chapter VI, §. VII, sig. 526a–526b) | 4 | …f Cassanders sonnes, was so farre too weake for Pyrrhus, that hee had no desire to attend the comming o… |
+| p04380 (Book IV, Part I, Chapter VI, §. VII, sig. 526b) | 5 | …ie. Another expedition he tooke in hand against Pyrrhus, with no better, or rather with worse euent. Py… |
+| p04381 (Book IV, Part I, Chapter VI, §. VII, sig. 526b–527a) | 2 | …r men. By these courses he grew so odious, that Pyrrhus gathered audacitie, and inuading Macedon, had a… |
+| p04382 (Book IV, Part I, Chapter VI, §. VII, sig. 527a) | 1 | …rom him. To this end, hee first made peace with Pyrrhus; that so hee might leaue all safe and quiet at … |
+| p04383 (Book IV, Part I, Chapter VI, §. VII, sig. 527a) | 2 | …wne forces, and labour hard with Lysimachus and Pyrrhus, to joyne against this ambitious sonne of Antig… |
+| p04384 (Book IV, Part I, Chapter VI, §. VII, sig. 527a–527b) | 5 | …from Lysimachus their owne Countrieman, against Pyrrhus that was a stranger: hoping by victorie against… |
+| p04385 (Book IV, Part I, Chapter VI, §. VII, sig. 527b) | 2 | Whilest Pyrrhus was making this triumphant entrie into the King… |
+| p04387 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b) | 1 | …y presently forsooke his friendship, and called Pyrrhus out of Macedon to be their Patron. Demetrius, w… |
+| p04393 (Book IV, Part I, Chapter VI, §. IX, sig. 528a–528b) | 1 | …their naturall Countrie-man, that they forsooke Pyrrhus, vpon none other ground than because hee was an… |
+| p04394 (Book IV, Part I, Chapter VI, §. IX, sig. 528b) | 1 | …uall to any of them, in the 〈◊ 〉 of warre: euen Pyrrhus the Epirot, of whom we spake before; that is no… |
+| p04396 (Book IV, Part I, Chapter VII, §. I, sig. 528b) | 1 | … HOSTILIVS, vnto such time as they were 〈◊ 〉 by PYRRHVS. |
+| p04420 (Book IV, Part I, Chapter VII, §. I, sig. 531b) | 1 | …ne weaknesse. Wherefore they agreed to send for Pyrrhus, by whose aide( being a Grecian, as the Tarenti… |
+| p04421 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 1 | §. II. How PYRRHVS warred vpon the Romans, and vanquished them in … |
+| p04422 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 2 | PYRRHVS, forsaken by the Macedonians, and vnable to dea… |
+| p04423 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 3 | …, the Tarentine Embassadours came very fitly to Pyrrhus: and they came with braue offers, as needing no… |
+| p04424 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 1 | …erthelesse, this Italian expedition seemed vnto Pyrrhus, a matter of such consequence, as was not to be… |
+| p04426 (Book IV, Part I, Chapter VII, §. II, sig. 532a–532b) | 1 | …n 〈◊ 〉: and therefore it fell out happily, that Pyrrhus relied more vpon his owne forces, than the issu… |
+| p04427 (Book IV, Part I, Chapter VII, §. II, sig. 532b) | 1 | … others, whom the danger most concerned, caused Pyrrhus to offer a treatie of peace: requiring to haue … |
+| p04428 (Book IV, Part I, Chapter VII, §. II, sig. 532b) | 2 | … to fight, before the arriuall of the Samnites; Pyrrhus, to hinder him from passing that Riuer, vntill … |
+| p04429 (Book IV, Part I, Chapter VII, §. II, sig. 532b) | 3 | This audacitie forced Pyrrhus to battaile; wherewith he thought it best to pr… |
+| p04430 (Book IV, Part I, Chapter VII, §. II, sig. 532b–533a) | 2 | …. And this honour was the more brauely wonne by Pyrrhus, for that hee had with him none of his Italian … |
+| p04431 (Book IV, Part I, Chapter VII, §. II, sig. 533a) | 1 | …f the Roman puissance and vertue; as kindled in Pyrrhus, a great desire of confederacie, with that gall… |
+| p04432 (Book IV, Part I, Chapter VII, §. II, sig. 533a) | 2 | …auing a more mightie armie than the former; and Pyrrhus being strengthned with accesse vnto his forces,… |
+| p04433 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 2 | …. The great troubles in Macedon and Sicill. How PYRRHVS, being inuited into Sicill, for sooke Italie; w… |
+| p04434 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | …r. While these three stroue about the Kingdome, Pyrrhus, who thought his claime as good as any of their… |
+| p04438 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 1 | …t he, who had giuen away part of his Armie vnto Pyrrhus, for very feare; should bee so confident in vnd… |
+| p04441 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 2 | …ery seasonably had these newes beene carried to Pyrrhus in Italie, who sought a faire pretext of relinq… |
+| p04442 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 1 | It grieued Pyrrhus exceedingly, that two such notable occasions, o… |
+| p04446 (Book IV, Part I, Chapter VII, §. IV, sig. 534b) | 1 | …METRIVS, deliuered Macedon from the Gaules. How PYRRHVS wonne the Kingdome of Macedon from ANTIGONVS. |
+| p04454 (Book IV, Part I, Chapter VII, §. IV, sig. 535a–535b) | 2 | …esently will appeare) was greatly helpfull vnto Pyrrhus: though as yet he knew not so much. For Pyrrhus… |
+| p04456 (Book IV, Part I, Chapter VII, §. IV, sig. 535b) | 5 | …of time, to wearie him out of the Countrie. For Pyrrhus ouertooke him in a straight passage, and charge… |
+| p04458 (Book IV, Part I, Chapter VII, §. V, sig. 535b) | 1 | §. V. How PYRRHVS assailed Sparta without successe. His enterpris… |
+| p04459 (Book IV, Part I, Chapter VII, §. V, sig. 535b–536a) | 4 | …ed out of his Countrie, had betaken himselfe to Pyrrhus: who readily entertained him, and promised to r… |
+| p04460 (Book IV, Part I, Chapter VII, §. V, sig. 536a) | 3 | …t easy. Three daies together it was assailed by Pyrrhus, exceeding fiercely; and no 〈◊ 〉 stoutly defend… |
+| p04461 (Book IV, Part I, Chapter VII, §. V, sig. 536a) | 1 | … yet able to hinder all his purposes. This made Pyrrhus doubtfull what way to take; being diuersly affe… |
+| p04462 (Book IV, Part I, Chapter VII, §. V, sig. 536a–536b) | 3 | …aused the heads of seuerall factions to call in Pyrrhus and Antigonus; but the comming of these two Pri… |
+| p04463 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 1 | …he weaker, and stood in neede of good-will. But Pyrrhus thought it enough to promise: Hostages he would… |
+| p04464 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 1 | …ate of the Citie should be opened by night vnto Pyrrhus, by his Complices within Argos: which was accor… |
+| p04465 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 1 | Pyrrhus therefore, vnderstanding by the confused noise,… |
+| p04466 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 3 | … and the Argiues pressing hard vpon him, forced Pyrrhus to make good his retrait, with his owne sword. … |
+| p04467 (Book IV, Part I, Chapter VII, §. V, sig. 536b) | 2 | Thus ended the restlesse ambition of Pyrrhus, together with his life: and thus returned the … |
 
 ### Cambyses
 
-- Occurrences: 107
+- Occurrences: 108
 - Candidates: cambyses (Cambyses); cambyses-ii (Cambyses II)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
@@ -1473,6 +2401,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:meroe:description | 1 | …a daughter of Cyrus the Great, whom her brother Cambyses married, with Atossa. She is not the citie. The… |
 | note:person:nabonidus:dates:reign:1:note | 1 | …s (Nabonidus). "In his reign, Cyrus, the son of Cambyses, invaded" Babylonia. No BC year is printed. |
 | note:person:nitetis:description | 1 | …he daughter of Apries, whom Amasis presented to Cambyses in stead of his owne daughter. The printed spel… |
+| note:person:orontes-of-armenia:description | 1 | …my under Polysperchon. He is not Orontes son of Cambyses already on record. The one-word title would fol… |
 | note:person:orontes:description | 1 | …s, a sonne whom Zonaras out of Hierome giues to Cambyses, drowned in the Riuer Ophites. The riuer was af… |
 | note:person:otanes-son-of-sysamnes:description | 1 | …rld (1617). Otanes, the sonne of Sysamnes, whom Cambyses had excoriated for false iudgement. He added Pe… |
 | note:person:pantaptes:description | 1 | …a Daughter whom Zonaras out of Hierome giues to Cambyses. The printed spelling is kept. No yeere of the … |
@@ -1531,84 +2460,81 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03694 (Book III, Part I, Chapter VII, §. V, sig. 422b–423a) | 1 | …ls of the Countrey, not long since oppressed by Cambyses, and after a reuolt very lately subdued by Xerx… |
 | p03701 (Book III, Part I, Chapter VII, §. VII, sig. 423b–424a) | 1 | …taspes, wherefore he could be neither Cyrus nor Cambyses. |
 
-### Ptolomie
+### Perdiccas
 
-- Occurrences: 94
-- Candidates: ptolemy (Ptolomie); ptolemy-son-in-law-of-simon (Ptolomie)
+- Occurrences: 105
+- Candidates: perdiccas-i (Perdiccas the first); perdiccas-ii (Perdiccas the second); perdiccas-iii (Perdiccas the third)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:person:acon-brother-of-ptolemy:description | 1 | …story of the World (1617). Acon, the brother of Ptolomie, from whom some say the city Acon took its name… |
-| note:person:arrianus:description | 1 | … World (1617). Arrianus, who from the report of Ptolomie writes of Dragons, and who numbers the Armie at… |
-| note:person:cleopatra-daughter-of-ptolemy:description | 1 | …ory of the World (1617). Cleopatra, daughter of Ptolomie and wife of Alexander. Not Cleopatra VII. No ye… |
-| note:person:lagus:description | 1 | …an to whom Philip married a Concubine, who bare Ptolomie, called the sonne of Lagus. The printed spellin… |
-| note:person:ptolemy-son-in-law-of-simon:description | 1 | Named in Raleigh's History of the World (1617). Ptolomie, who slew Simon Maccabeus his Father-in-Law at … |
-| note:person:ptolemy-son-in-law-of-simon:summary | 1 | Raleigh names Ptolomie in the History of the World (1617). |
-| note:person:ptolemy:summary | 1 | Raleigh names Ptolomie in the History of the World (1617). |
-| note:person:simon-maccabeus:description | 1 | …1617). Simon Maccabeus, slain by his son-in-law Ptolomie in the Castle Dok. No yeere of the World was ta… |
-| p00847 (Book I, Part I, Chapter I, §. XI, sig. 50a) | 1 | …ich a rationall mind doth not order nor direct. Ptolomie, Seneca, Democritus, Epicurus, Chrysippus, Empe… |
-| p00852 (Book I, Part I, Chapter I, §. XI, sig. 51a–51b) | 1 | …Husbandman helpeth the nature of the soile. And Ptolomie himselfe confesseth thus much, Sapiens, & omina… |
-| p00958 (Book I, Part I, Chapter III, §. IX, sig. 68a–68b) | 1 | …ning were lodged to defend the same. This place Ptolomie calleth Teridata, hauing Reseph( which he calle… |
-| p00960 (Book I, Part I, Chapter III, §. X, sig. 68b–69a) | 1 | …miles from Mosal, and that ancient Citie, which Ptolomie and Tacitus call Ninus, and the Scriptures Nine… |
-| p00978 (Book I, Part I, Chapter III, §. XIII, sig. 72a–72b) | 1 | …ene it, call it Bagdet. To this riuer of Pison, Ptolomie indeed with many others giue the name of Basili… |
-| p01138 (Book I, Part I, Chapter VII, §. VII, sig. 99a–99b) | 1 | …of Noas in Thrace, which Strabo calleth Noarus; Ptolomie 〈◊ 〉; diuiding Illyria from Panonia. Thus much … |
-| p01150 (Book I, Part I, Chapter VII, §. IX, sig. 100b) | 1 | …ssel built by Hiero of Syracuse, or the ship of Ptolomie Philo-pater. But S. Augustine( who at the first… |
-| p01159 (Book I, Part I, Chapter VII, §. X, subsection II, sig. 101b–102a) | 1 | …aines of Armenia Cordiaei, and Curtius Cordaei: Ptolomie Gordaei and Gordiaei: of which the Countrie nex… |
-| p01176 (Book I, Part I, Chapter VII, §. X, subsection VII, sig. 104b–105a) | 3 | …) there needes no great disproofe hereof, since Ptolomie doeth directly delineate Scythia Saga, or 〈◊ 〉,… |
-| p01180 (Book I, Part I, Chapter VII, §. X, subsection VII, sig. 105a–105b) | 3 | …od Okenitzkilies or Iepiphanolies. Volga, which Ptolomie cals Rha, and the Tartars call Edel, riseth out… |
-| p01189 (Book I, Part I, Chapter VII, §. X, subsection X, sig. 106b) | 2 | Furthermore, these Mountaines which Ptolomie cals 〈◊ 〉, are not those Mountaines which himse… |
-| p01191 (Book I, Part I, Chapter VII, §. X, subsection XI, sig. 106b–107a) | 1 | …ntaine Athos betweene Macedon and Thrace, which Ptolomie cals Olympus, now called Lacas, ( saith Castald… |
-| p01196 (Book I, Part I, Chapter VII, §. X, subsection XII, sig. 107a) | 1 | … what Region the Mountaines Gordiaei stand: for Ptolomie distinguisheth the Mountaines of Armenia from t… |
-| p01199 (Book I, Part I, Chapter VII, §. X, subsection XIII, sig. 107b–108a) | 4 | …s, which Plinie calleth by one name Taurus, and Ptolomie both Taurus, Niphates, Coatras, Coronus, Sariph… |
-| p01252 (Book I, Part I, Chapter VIII, §. VIII, sig. 119b) | 1 | …t name in Mysia. Of Ascania a Lake of Bithynia, Ptolomie witnesseth: and Strabo giueth Ascania both a La… |
-| p01332 (Book I, Part I, Chapter VIII, §. XIII, subsection I, sig. 129b–130a) | 1 | … that the Cittie Saba is seated: the same which Ptolomie calls Saue, now Semiscasac: and from this Saba … |
-| p01333 (Book I, Part I, Chapter VIII, §. XIII, subsection I, sig. 130a–130b) | 2 | …ta in the same Arabia: of which both Plinie and Ptolomie; who withall nameth Sabotale, within the walls … |
-| p01359 (Book I, Part I, Chapter VIII, §. XV, subsection II, sig. 132b) | 2 | …rt of Mesopotamia, ( to wit) to that part which Ptolomie cals Ancobaritis( so called from the Riuer Chab… |
-| p01362 (Book I, Part I, Chapter VIII, §. XV, subsection II, sig. 133a) | 1 | …sart of Palmyrena, as farre as Euphrates, where Ptolomie setteth the Citie of Gindareni. |
-| p01363 (Book I, Part I, Chapter VIII, §. XV, subsection II, sig. 133a) | 1 | … the Prouince of Cassiotis, and Seleucis, where Ptolomie placeth Gindarus, and the Nation by Plinie call… |
-| p01377 (Book I, Part I, Chapter VIII, §. XV, subsection IV, sig. 134a) | 1 | …he sonne of Abraham in Arabia the Desart, where Ptolomie setteth a Citie of that name. |
-| p01654 (Book II, Part I, Chapter III, §. II, sig. 174a–174b) | 1 | …tablus, Iunius, and our English call it On; and Ptolomie, Onium. There are two Cities of that name; the … |
-| p01943 (Book II, Part I, Chapter VI, §. III, sig. 209b) | 1 | …the Happie: and gaue name to the Adubens, which Ptolomie calleth Agubens. |
-| p01945 (Book II, Part I, Chapter VI, §. III, sig. 209b) | 1 | … to the Orchens, neere the Arabian gulfe, where Ptolomie setteth Zagmais. |
-| p02021 (Book II, Part I, Chapter VII, §. I, sig. 217b) | 1 | …tly Syria Palaestina bordering Aegypt: of which Ptolomie maketh Iudaea also a part: and to that Prouince… |
-| p02023 (Book II, Part I, Chapter VII, §. II, sig. 217b) | 1 | …which Strabo calleth Traconi or Traconitae, and Ptolomie Hippus. The name of Canaan it had from Canaan t… |
-| p02056 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 1 | …rme that it tooke name from Acon the brother of Ptolomie. Plinie calleth it Ace: and otherwise the Colon… |
-| p02057 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 3 | …r hauing married Cleopatra daughter of the said Ptolomie not long before. Therein also was Ionathan Macc… |
-| p02075 (Book II, Part I, Chapter VII, §. III, subsection VIII, sig. 223a–223b) | 3 | …fterward Canis, to which Ziegler ioyneth Lycus, Ptolomie, Leontis: both which fall into the Sea neere Be… |
-| p02077 (Book II, Part I, Chapter VII, §. III, subsection VIII, sig. 223b) | 1 | …rabo knowes them by the name of Traconitae: and Ptolomie by Hippus. Arias Montanus calleth these Mountai… |
-| p02088 (Book II, Part I, Chapter VII, §. IV, subsection I, sig. 224a) | 1 | …he elder, became Tetrarch or Gouernour: whereof Ptolomie gaue it the addition of Lysanij, and called it … |
-| p02094 (Book II, Part I, Chapter VII, §. IV, subsection III, sig. 225a) | 1 | … a Fountaine adioyning so called: and therefore Ptolomie calls it Caesaria Paniae. Hegesippus calls it P… |
-| p02100 (Book II, Part I, Chapter VII, §. IV, subsection IV, sig. 225b) | 1 | … by Iosephus, Hegesippus, and Stephanus: but by Ptolomie( whom I rather follow) in Phoenicia. The tenth … |
-| p02131 (Book II, Part I, Chapter VII, §. V, sig. 228b) | 1 | …e owne opinion, I take it to bee the same which Ptolomie calleth Chorseus: though others distinguish the… |
-| p02150 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 230a) | 1 | …ing to Timagenes 50000. after which victory, as Ptolomie past by the Villages of the Iewes; he slew all … |
-| p02161 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 230b) | 1 | …th by the Towne, may perhaps bee the same which Ptolomie calleth Chorseus: and not that of which wee hau… |
-| p02162 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 230b) | 2 | …tendeth Phoenicia as farre as Gaza: seeing also Ptolomie sets downe Chorseus for the partition of Phoeni… |
-| p02164 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 230b–231a) | 1 | …: the same which Plinie calls Apollonia: though Ptolomie sets Apollonia elsewhere, and toward Egypt, bet… |
-| p02174 (Book II, Part I, Chapter VIII, §. I, sig. 231b) | 1 | …nding it by Orthosia, to the North of Tripolis. Ptolomie makes it a little larger, as reaching from the … |
-| p02243 (Book II, Part I, Chapter IX, §. I, sig. 237b) | 1 | …g. c. 2. in which Castle as it is 1. Maccab. 16 Ptolomie most traiterously, at a banquet, slewe Simon Ma… |
-| p02278 (Book II, Part I, Chapter X, §. I, sig. 240a) | 1 | …ther reason nor authoritie for his opinion; for Ptolomie sets Anthedon farre to the South of Ioppe: And … |
-| p02345 (Book II, Part I, Chapter X, §. IV, subsection II, sig. 245a) | 1 | … which two the former is that Gazorus, of which Ptolomie in Palaestina, the later was a Tract belonging … |
-| p02352 (Book II, Part I, Chapter X, §. IV, subsection III, sig. 246a) | 1 | …a. For Pharan inhabited by Ismael, whose people Ptolomie calleth Pharanites, in stead of Ismaelites, and… |
-| p02375 (Book II, Part I, Chapter X, §. V, sig. 248b–249a) | 1 | …It is supposed to bee that * Philadelphia which Ptolomie findes in Coelosyria. Hierome and 〈◊ 〉 in Arabi… |
-| p02377 (Book II, Part I, Chapter X, §. V, sig. 249a–249b) | 1 | …Manasse, with a part of Reuben, are those which Ptolomie calleth the hilles of Hippus, a Citie of Coelos… |
-| p02385 (Book II, Part I, Chapter X, §. VII, sig. 250a) | 1 | …selues against them, for many ages. But Batanea Ptolomie setteth farther off, and to the North-East, as … |
-| p02390 (Book II, Part I, Chapter X, §. VII, sig. 250b) | 1 | …ke) Iosephus placeth Hippus, or Hippene, whence Ptolomie giues the name to the hills that compasse the p… |
-| p02397 (Book II, Part I, Chapter X, §. VII, sig. 251a–251b) | 1 | …math) vnder Palmyrene in the Countrie called by Ptolomie Trachonitis. or Bathanaea, the bounds of which … |
-| p02424 (Book II, Part I, Chapter XI, §. IV, sig. 255a) | 1 | …people captiue. And his sonne Salmanassar, whom Ptolomie calleth 〈◊ 〉, after the reuolt of Hosea, forced… |
-| p02814 (Book II, Part I, Chapter XIX, §. II, sig. 308b) | 2 | … were the Trogloditae, mentioned often in 〈◊ 〉, Ptolomie, and other Authors. The Troglodites inhabited n… |
-| p03034 (Book II, Part I, Chapter XXIII, §. IV, sig. 339b) | 1 | …Assyrians, doe shew, that Nabonassar, from whom Ptolomie drawes that Epocha, or account of times, was a … |
-| p03135 (Book II, Part I, Chapter XXV, §. I, sig. 350b) | 2 | …l, whom he carried into captiuitie: and whereas Ptolomie makes mention of Nabcnassar, speaking precisely… |
-| p03136 (Book II, Part I, Chapter XXV, §. I, sig. 350b–351a) | 4 | …ick Tables. Mardocempadus King of Babylon( whom Ptolomie, speaking of three Eclipses of the Moone, which… |
-| p03137 (Book II, Part I, Chapter XXV, §. I, sig. 351a–351b) | 3 | …e second yeere of whose raigne is, according to Ptolomie, concurrent in part with the twentie seuen of N… |
-| p03539 (Book III, Part I, Chapter IV, §. I, sig. 402b) | 2 | …s confirmed by the Astronomicall computation of Ptolomie, who refers the death of Alexander the Great, w… |
-| p03540 (Book III, Part I, Chapter IV, §. I, sig. 402b) | 1 | 〈◊ 〉 Ptolomie reckons the time answerable to two hundred and … |
-| p03542 (Book III, Part I, Chapter IV, §. I, sig. 402b–403a) | 1 | …Darius, who succeeded Cambyses, is according to Ptolomie the two hundred and sixe and fortieth of Nabona… |
-| p03799 (Book III, Part I, Chapter X, §. IX, sig. 441b) | 2 | …are not farre from the Spring of Tygris; though Ptolomie place them far more to the East vpon the Riuer … |
-| p03801 (Book III, Part I, Chapter X, §. X, sig. 442a) | 1 | …n commends as a goodly water, though small; but Ptolomie and others omit it. Teribazus gouerned that Cou… |
-| p03916 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | …rried to an obscure man, called Lagus, who bare Ptolomie, King of Aegypt, called the sonne of Lagus, but… |
-| p03975 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | Arrianus from the report of Ptolomie, the sonne of Lagus, saies, That he was led by … |
-| p03981 (Book IV, Part I, Chapter II, §. VII, sig. 474a) | 1 | …ere his Temple a 〈◊ 〉 called Fons solis( though Ptolomie in his third African Table sets it 〈◊ 〉 〈◊ 〉) t… |
+| note:person:alcetas-brother-of-perdiccas:description | 1 | …ry of the World (1617). Alcetas, the brother of Perdiccas, who refused to be assistant to Eumenes, and wo… |
+| note:person:amyntas-son-of-perdiccas:description | 1 | …d (1617). Amyntas, the sonne of Philips Brother Perdiccas, of whom Philip had the protection, who had the… |
+| note:person:ariarathes:description | 1 | …to the Persian Empire as long as it stood; whom Perdiccas overcame, took prisoner, and crucified with man… |
+| note:person:attalus-brother-in-law-of-perdiccas:description | 1 | …he World (1617). Attalus, the brother in-law to Perdiccas, who with Alcetas refused to join Eumenes again… |
+| note:person:cleopatra-of-macedon:description | 1 | …(1617). Cleopatra, the Mother of the young King Perdiccas, to whom Archelaus excused the drowning. She is… |
+| note:person:demetrius-son-of-antigonus:description | 1 | …ther aboard Athenian Galleys to Antipater, when Perdiccas sought his fathers death; placed by his father … |
+| note:person:laomedon-ruler-of-syria:description | 1 | …ia by appointment of Antipater, and formerly of Perdiccas, and was taken prisoner by Ptolemys Lieutenant.… |
+| note:person:leonatus:description | 2 | … Porus his battle of foot at Hydaspes; who with Perdiccas held the fields against the King, and was appoi… |
+| note:person:meleager-the-captain:description | 1 | …ure envious, and bearing a particular hatred to Perdiccas, who produced Arrhidaeus to the Soldiers, and w… |
+| note:person:neoptolemus-the-captain:description | 1 | …17). Neoptolemus, who had received command from Perdiccas to be assistant to Eumenes, but covenanted secr… |
+| note:person:nicaea:description | 1 | …(1617). Nicaea, the Daughter of Antipater, whom Perdiccas either married, or made such love to as blinded… |
+| note:person:peithon:description | 1 | …Son of Alexander by Roxana, and afterwards slew Perdiccas in his Tent, and was chosen Protector with Arrh… |
+| note:person:perdiccas-i:description | 1 | Named in Raleigh's History of the World (1617). Perdiccas the first, the sonne of Tyrimas, who appointed … |
+| note:person:perdiccas-i:name-form:0:citation | 1 | …Chapter I, §. I, sig. 460a. The passage prints “Perdiccas”. |
+| note:person:perdiccas-ii:description | 1 | Named in Raleigh's History of the World (1617). Perdiccas the second, the sonne of Alexander, who liued i… |
+| note:person:perdiccas-ii:name-form:0:citation | 1 | …Chapter I, §. I, sig. 460b. The passage prints “Perdiccas”. |
+| note:person:perdiccas-iii:name-form:0:citation | 1 | …Chapter I, §. I, sig. 460b. The passage prints “Perdiccas”. |
+| note:person:perdiccas-the-captain:description | 1 | Named in Raleigh's History of the World (1617). Perdiccas, one of Alexanders Captains, Alexander his Gene… |
+| note:person:ptolemy-alorites:description | 1 | …who slue Alexander the second and was slaine by Perdiccas. He is not Ptolemy Lagus. The one-word title wo… |
+| note:person:statira-daughter-of-darius:description | 1 | …rried at Susa, and whom Roxana by assistance of Perdiccas murdered, with her Sister, and threw their bodi… |
+| p00650 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. IIII. How Perdiccas employed his Armie. |
+| p00654 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. VIII. Perdiccas his Voyage into Egypt; and his dèath. |
+| p00657 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | …him in Nora. Hee vanquisheth other followers of Perdiccas. |
+| p03866 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | Perdiccas the first, the sonne of Tyrimas, gouerned one a… |
+| p03867 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | Argoeus succeeded vnto Perdiccas, and ruled eight and twentie yeeres. |
+| p03873 (Book IV, Part I, Chapter I, §. I, sig. 460b) | 1 | …st sixe bookes. Hee left behind him two sonnes; Perdiccas, who was very yong, and Archelaus who was base … |
+| p03878 (Book IV, Part I, Chapter I, §. I, sig. 460b–461a) | 2 | …◊ 〉 the sonne of Philip, the sonne of the first Perdiccas, the sonne of Alexander the Rich; which Philip … |
+| p03880 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | …for three yeeres, but was soone after slaine by Perdiccas the brother of Alexander. Diodor hath it otherw… |
+| p03883 (Book IV, Part I, Chapter I, §. II, sig. 461a–461b) | 1 | … enough. For, not withstanding that his brother Perdiccas had his death accompanied with 〈◊ 〉 thousand Ma… |
+| p03910 (Book IV, Part I, Chapter I, §. IX, sig. 464b–465a) | 1 | …e thereof: for Amyntas the sonne of his Brother Perdiccas( of whom he had the protection during his infan… |
+| p04002 (Book IV, Part I, Chapter II, §. X, sig. 476a) | 1 | …ns, in all this terrible 〈◊ 〉, 〈◊ 〉, That 〈◊ 〉, Perdiccas and others of name 〈◊ 〉 wounded. Arriannus find… |
+| p04068 (Book IV, Part I, Chapter II, §. XX, sig. 484b–485b) | 2 | …re, ouerturning the waggons, and those in them. Perdiccas also gaue vp the Indian hors-men, and the one &… |
+| p04094 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 1 | … vnto Amyntas, ( the Sonne of his elder brother Perdiccas) when he grew to mans estate; but only bestowin… |
+| p04099 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 2 | …eft his Kingdome to the worthiest, as designing Perdiccas, to whom( lying at the point of death) hee deli… |
+| p04100 (Book IV, Part I, Chapter III, §. I, sig. 488b–489a) | 1 | …ure enuious, and bearing a particular hatred to Perdiccas) tooke aduantage of his irresolute behauiour, a… |
+| p04102 (Book IV, Part I, Chapter III, §. II, sig. 489a) | 3 | …der by Roxane, according to the counsaile which Perdiccas at first had giuen, appointing Perdiccas and Le… |
+| p04103 (Book IV, Part I, Chapter III, §. II, sig. 489a) | 4 | …consisted( for the most part) of the Nobilitie. Perdiccas abode in the Citie( but standing vpon his guard… |
+| p04104 (Book IV, Part I, Chapter III, §. II, sig. 489a–489b) | 9 | Perdiccas hauing now ioyned himselfe with Leonatus, kept … |
+| p04105 (Book IV, Part I, Chapter III, §. II, sig. 489b–490a) | 1 | …ridaeus the office of a Visitor, and yet making Perdiccas his Protector, and Commander of the forces rema… |
+| p04110 (Book IV, Part I, Chapter III, §. IV, sig. 490b) | 1 | §. IIII. How PERDICCAS emploied his Armie. |
+| p04111 (Book IV, Part I, Chapter III, §. IV, sig. 490b) | 1 | KIng Aridaeus liuing vnder the rule of Perdiccas, when all the Princes were gone each to his own… |
+| p04112 (Book IV, Part I, Chapter III, §. IV, sig. 490b–491a) | 1 | …account, being occupied with greater cares. But Perdiccas, who had no greater businesse wherein to entert… |
+| p04113 (Book IV, Part I, Chapter III, §. IV, sig. 491a) | 5 | …owne, than to destroy them: which intent of his Perdiccas discouering, did both giue him in charge to put… |
+| p04114 (Book IV, Part I, Chapter III, §. IV, sig. 491a) | 1 | Now was Perdiccas mightie aboue the mightie, and had faire leisur… |
+| p04130 (Book IV, Part I, Chapter III, §. VII, sig. 493a–493b) | 3 | …der and of the whole Armie. Next vnto these had Perdiccas beene; whom the aduantage of his presence at th… |
+| p04131 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 5 | …hes of the burnt Citie for gold and siluer; but Perdiccas had businesse of greater importance troubling h… |
+| p04132 (Book IV, Part I, Chapter III, §. VII, sig. 493b) | 1 | … perceiue their owne danger: so his flight gaue Perdiccas to vnderstand that his intentions were laied op… |
+| p04133 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 1 | §. VIII. PERDICCAS his voyage into Aegypt, and his death. |
+| p04134 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 1 | PERDICCAS, vncertaine which way to bend his maine power, … |
+| p04136 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 3 | …y to his partie, without helpe of any bad arts. Perdiccas contrariwise was full of insolencie, which neue… |
+| p04137 (Book IV, Part I, Chapter III, §. VIII, sig. 494a–494b) | 4 | …kly found. Python was there, who inwardly hated Perdiccas, for the disgrace which hee had suffered by his… |
+| p04138 (Book IV, Part I, Chapter III, §. VIII, sig. 494b) | 2 | …y would haue made him Protector in the roome of Perdiccas. But this hee refused. It was an office fit for… |
+| p04139 (Book IV, Part I, Chapter III, §. VIII, sig. 494b) | 1 | …ations; and would haue giuen such reputation to Perdiccas, as bad caused both his priuate maligners to co… |
+| p04141 (Book IV, Part I, Chapter III, §. IX, sig. 494b–495a) | 3 | …led by Eumenes with notable dexteritie, whilest Perdiccas was occupied in the Aegyptian warres. Alcet as,… |
+| p04152 (Book IV, Part I, Chapter III, §. VI, sig. 495b–496a) | 1 | …imselfe, as a meane of reconciliation, betweene Perdiccas and Craterus, whom he dearely loued; professing… |
+| p04153 (Book IV, Part I, Chapter III, §. VI, sig. 496a) | 1 | …Antipater tooke the way toward Cilicia, to hold Perdiccas at bay, and to joyne with Ptolomie. Craterus vs… |
+| p04154 (Book IV, Part I, Chapter III, §. VI, sig. 496a–496b) | 1 | …f such, as thought more highly of none, than of Perdiccas and himselfe. To these also he gaue in charge, … |
+| p04155 (Book IV, Part I, Chapter III, §. VI, sig. 496b–497a) | 1 | …o be reconciled. They who had beene Traitors to Perdiccas, hated him for his faithfulnesse, as greatly, a… |
+| p04157 (Book IV, Part I, Chapter III, §. X, sig. 497a) | 1 | …gdome of Macedon, being the onely sonne of King Perdiccas, Philips elder brother. |
+| p04158 (Book IV, Part I, Chapter III, §. X, sig. 497a–497b) | 2 | …he Armie hauing shaken off such a rank-rider as Perdiccas, would not afterward be reined with a twined th… |
+| p04159 (Book IV, Part I, Chapter III, §. XI, sig. 497b) | 1 | … him in Nora: He vanquisheth other followers of PERDICCAS. |
+| p04160 (Book IV, Part I, Chapter III, §. XI, sig. 497b–498a) | 1 | … the brother, and Attalus the brother in-law to Perdiccas: worke enough to keepe his Armie imployed in th… |
+| p04162 (Book IV, Part I, Chapter III, §. XII, sig. 498a) | 1 | …re by appointment of Antipater, and formerly of Perdiccas; but( as may seeme) without any great strength … |
+| p04163 (Book IV, Part I, Chapter III, §. XII, sig. 498a–498b) | 1 | …ns, which Nation had stirred in the quarrell of Perdiccas, preuailing farre at the first, but soone losin… |
+| p04182 (Book IV, Part I, Chapter III, §. XVII, sig. 501b) | 1 | …enes, and considering his fidelitie shewed vnto Perdiccas, thought that hee could not finde in all the wo… |
+| p04294 (Book IV, Part I, Chapter V, §. VIII, sig. 514b) | 1 | …ithout remembrance of the good successe against Perdiccas, in the like defensiue warre. So he departed ou… |
+| p04310 (Book IV, Part I, Chapter V, §. IX, sig. 516b–517a) | 3 | …gular beautie, which was perhaps the cause, why Perdiccas desired to haue her sonne, being as yet vnborne… |
 
 ### Ieroboam
 
@@ -1679,7 +2605,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 
 ### Ammon
 
-- Occurrences: 89
+- Occurrences: 90
 - Candidates: ammon (Ammon); amnon (Ammon)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
@@ -1714,6 +2640,7 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:ammon:summary | 1 | Ammon is named in Cory, Ancient Fragments (1876, ed. … |
 | note:person:amnon:description | 2 | Named in Raleigh's History of the World (1617). Ammon, sonne of Achinoan and Dauid, whom Absalom slew… |
 | note:person:amnon:summary | 1 | Raleigh names Ammon in the History of the World (1617). |
+| note:person:clytus:description | 1 | …he death of Parmenio, and derided the Oracle of Ammon, for which Alexander slew him at a drunken Banq… |
 | note:person:david:dates:birth:4:note | 1 | … he there ends the 300 years of Judg 11:26 when Ammon took the villages, AM 2860, not at Jephthah's v… |
 | note:person:eli:dates:death:4:note | 1 | … he there ends the 300 years of Judg 11:26 when Ammon took the villages, AM 2860, not at Jephthah's v… |
 | note:person:samson:dates:birth:4:note | 1 | … he there ends the 300 years of Judg 11:26 when Ammon took the villages, AM 2860, not at Jephthah's v… |
@@ -1949,6 +2876,63 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03366 (Book III, Part I, Chapter I, §. II, sig. 382b–383a) | 1 | …his nineteenth chapter. Further, in the fift of Iohn, Christ distributeth the risen from the dead, a… |
 | p03514 (Book III, Part I, Chapter III, §. VII, sig. 401a) | 1 | …emselues affirme as it written in the second of Iohn, That the Temple was sixe and fortie yeeres in … |
 
+### Lysimachus
+
+- Occurrences: 73
+- Candidates: lysimachus (Lysimachus); lysimachus-writer (Lysimachus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:agathocles-son-of-lysimachus:description | 2 | …the World (1617). Agathocles, the eldest son of Lysimachus, whom his father poisoned at the instigation of… |
+| note:person:antipater-son-of-cassander:description | 1 | …ica, and was himself slain by his father-in-law Lysimachus. He is not Antipater already on record, Lieuten… |
+| note:person:arsinoe:description | 1 | …rsinoe, sister of Ptolemy Ceraunus and widow of Lysimachus, who held the strong City of Cassandria with he… |
+| note:person:lysimachus-writer:description | 2 | …d in Raleigh's History of the World (1617). The Lysimachus named with Cornelius Tacitus, who gives the Pha… |
+| note:person:lysimachus-writer:summary | 1 | Raleigh names Lysimachus in the History of the World (1617). |
+| note:person:lysimachus:name-form:0:citation | 1 | …nological Table, sig. 792b. The passage prints “Lysimachus”. |
+| note:person:lysimachus:name-form:1:citation | 1 | …Chapter V, §. V, sig. 512a. The passage prints “LYSIMACHVS”. |
+| note:person:lysimachus:summary | 1 | Lysimachus is dated in Raleigh's chronological table (1617… |
+| note:person:pausanias-general-of-antigonus:description | 1 | … Antigonus had sent over with an Army, and whom Lysimachus slew in battle. He is not Pausanias of Sparta, … |
+| note:person:seuthes:description | 1 | …1617). Seuthes, the Thracian King, against whom Lysimachus led no more than four thousand foot, and two th… |
+| p00685 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | §. V. How Lysimachus and Cassander vanquished some Enemies, raysed a… |
+| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | …How all conspire against Demetrius. Pyrrhus and Lysimachus inuade him: his Armie yeelds to Pyrrhus; who sh… |
+| p00701 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | §. IX. The death of Ptolemie, of Lysimachus, and of Seleucus, that was the last of Alexande… |
+| p04030 (Book IV, Part I, Chapter II, §. XV, sig. 479b) | 1 | …ing for inserting such newes of the Amazons, as Lysimachus himselfe had 〈◊ 〉 heard of. One that accompanie… |
+| p04117 (Book IV, Part I, Chapter III, §. V, sig. 491b) | 2 | …ks in open fight. Craterus was long in comming. Lysimachus who was neerest at hand in Thrace, had work too… |
+| p04254 (Book IV, Part I, Chapter V, §. I, sig. 509b) | 2 | …embarked in a new War. Ptolomie, Cassander, and Lysimachus, had priuily combined themselues together, inte… |
+| p04276 (Book IV, Part I, Chapter V, §. V, sig. 512a) | 1 | §. V. How LYSIMACHVS and CASSANDER vanquished some enemies, raised a… |
+| p04277 (Book IV, Part I, Chapter V, §. V, sig. 512a) | 2 | … ioyning with some Townes that rebelled against Lysimachus, brought also the bordering 〈◊ 〉 into the quarr… |
+| p04311 (Book IV, Part I, Chapter V, §. IX, sig. 517a) | 1 | …etter than worse. Heereupon all of them( except Lysimachus and Seleucus, that had worke enough at home) be… |
+| p04319 (Book IV, Part I, Chapter V, §. IX, sig. 518a–518b) | 1 | …hoise of all 〈◊ 〉 great Commanders: 〈◊ 〉, 〈◊ 〉, Lysimachus, and Cassander, being all her earnest wooers. A… |
+| p04341 (Book IV, Part I, Chapter V, §. XI, sig. 520b) | 1 | … a fleet: therefore they saluted him also King. Lysimachus in Thrace had boldnesse enough, to put the Diad… |
+| p04349 (Book IV, Part I, Chapter VI, §. II, sig. 521b) | 1 | …rs abroad, loaden with glad newes, to Seleucus, Lysimachus, and Cassander, his Confederates: strongly enco… |
+| p04354 (Book IV, Part I, Chapter VI, §. II, sig. 522a–522b) | 1 | …n that the Rodians erected statues in honour of Lysimachus, & Cassander, but for Ptolomie, whom they most … |
+| p04357 (Book IV, Part I, Chapter VI, §. III, sig. 522b) | 1 | …hem slow in apprehending the common Danger: for Lysimachus knew, that if once Cassander had lost Macedon, … |
+| p04358 (Book IV, Part I, Chapter VI, §. III, sig. 522b–523a) | 3 | …er was brought vnto him the tumultuous newes of Lysimachus his victories about Hellespont. For Cassander h… |
+| p04359 (Book IV, Part I, Chapter VI, §. III, sig. 523a) | 2 | …ouer his losses, but not strong enough to driue Lysimachus home, or compell him to come to battaile. Lysim… |
+| p04362 (Book IV, Part I, Chapter VI, §. IV, sig. 523a–523b) | 3 | …ELEVCVS, with his sonne Antiochus, ioyning with Lysimachus, compounded a great Armie, which was( all consi… |
+| p04368 (Book IV, Part I, Chapter VI, §. V, sig. 524a) | 1 | …s that had fewest briers, fell vpon a corner of Lysimachus his Kingdome, whereof he gaue all the spoile, t… |
+| p04369 (Book IV, Part I, Chapter VI, §. V, sig. 524a–524b) | 1 | … and so by Demetrius to serue his turne against Lysimachus. |
+| p04370 (Book IV, Part I, Chapter VI, §. V, sig. 524b) | 1 | …e Seleucus and Demetrius; betweene Ptolomie and Lysimachus; betweene Demetrius and Cassander; betweene Dem… |
+| p04371 (Book IV, Part I, Chapter VI, §. V, sig. 524b–525a) | 1 | …haue set his new father in law vpon the neck of Lysimachus; or whether hee were indeede greedie of the bar… |
+| p04375 (Book IV, Part I, Chapter VI, §. VI, sig. 525a–525b) | 2 | … the dangerous news called him in all haste, of Lysimachus and Ptolomie; that preuailed 〈◊ 〉 vpon him else… |
+| p04376 (Book IV, Part I, Chapter VI, §. VI, sig. 525b) | 1 | …ipater. But Antipater was so strongly backed by Lysimachus, whose Daughter he had married; that Alexander … |
+| p04377 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 2 | …How all conspire against DEMETRIVS. PYRRHVS and LYSIMACHVS inuade him, his Armie yeelds to PYRRHVS, who sh… |
+| p04379 (Book IV, Part I, Chapter VI, §. VII, sig. 526a–526b) | 1 | …. It fell out happily, that about the same time Lysimachus was busied in warre with a King of the wilde Th… |
+| p04380 (Book IV, Part I, Chapter VI, §. VII, sig. 526b) | 2 | …ace, but vsed his victorie with mercie. Against Lysimachus he would faine haue done somewhat( the peace be… |
+| p04383 (Book IV, Part I, Chapter VI, §. VII, sig. 527a) | 3 | …suspect their owne forces, and labour hard with Lysimachus and Pyrrhus, to joyne against this ambitious so… |
+| p04384 (Book IV, Part I, Chapter VI, §. VII, sig. 527a–527b) | 1 | …t way, to lead the Macedonians further off from Lysimachus their owne Countrieman, against Pyrrhus that wa… |
+| p04385 (Book IV, Part I, Chapter VI, §. VII, sig. 527b) | 1 | …triumphant entrie into the Kingdome of Macedon; Lysimachus came vpon him very vnseasonably, and would need… |
+| p04387 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b) | 2 | …e their Patron. Demetrius, when he went against Lysimachus, had left a great part of his forces in Greece,… |
+| p04388 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b–528a) | 2 | … There were also some Captaines, that fell from Lysimachus to him, with their companies, and treasures. Bu… |
+| p04391 (Book IV, Part I, Chapter VI, §. IX, sig. 528a) | 1 | §. IX. The death of PTOLOMIE, of LYSIMACHVS, and of SELEVCVS, that was last of ALEXANDERS C… |
+| p04392 (Book IV, Part I, Chapter VI, §. IX, sig. 528a) | 1 | …o part them. The pretence was the murders which Lysimachus had committed vpon many of his Nobles, together… |
+| p04393 (Book IV, Part I, Chapter VI, §. IX, sig. 528a–528b) | 2 | …at of admiration, beganne to hearken so well to Lysimachus, their naturall Countrie-man, that they forsook… |
+| p04394 (Book IV, Part I, Chapter VI, §. IX, sig. 528b) | 5 | Seleucus was encountred by Lysimachus on Asia side, where one battaile concluded the … |
+| p04422 (Book IV, Part I, Chapter VII, §. II, sig. 532a) | 3 | …en by the Macedonians, and vnable to deale with Lysimachus, was compelled a while to 〈◊ 〉 in rest: which h… |
+| p04434 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 2 | …ine the Conquerour. The houses of Cassander and Lysimachus were then fallen to the ground: neither was the… |
+| p04436 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | …ia was held by Arsinoe his sister, the widow of Lysimachus, who lay therin with her yong children. Her hee… |
+
 ### Manasses
 
 - Occurrences: 73
@@ -2008,6 +2992,68 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03301 (Book II, Part I, Chapter XXVIII, §. III, sig. 372a–372b) | 2 | …Nabulassar. This( as I take it) was he that had Manasses Prisoner and released him. He sped ill in Syria… |
 | p03335 (Book II, Part I, Chapter XXVIII, §. V, sig. 377a) | 1 | …and men of marke, as were betweene the death of Manasses, and the ruine of Ierusalem. Of the Aegyptians,… |
 | p03369 (Book III, Part I, Chapter I, §. III, sig. 383a) | 1 | …a were carried away captiues to Babylon: First, Manasses; then Iehoiakim, and with him among others, Dan… |
+
+### Antiochus
+
+- Occurrences: 70
+- Candidates: antiochus-of-ascalon (Antiochus); antiochus-sidetes (Antiochus); antiochus-son-of-demetrius (Antiochus); antiochus-the-great (Antiochus the Great)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:antiochus-plunders-the-temple:chronologies:1:note | 3 | … The row does not cite a verse. The later line "Antiochus offers a sow on the altar" is on antiochus-prof… |
+| note:event:antiochus-plunders-the-temple:description | 1 | Jones dates Antiochus Epiphanes plundering the Temple. The year is th… |
+| note:event:antiochus-profanes-the-altar:chronologies:1:note | 2 | The row does not cite a verse. Daniel 11:31 is the obviou… |
+| note:event:antiochus-profanes-the-altar:description | 1 | Jones dates Antiochus offering a sow on the altar. The year is the Ap… |
+| note:event:antiochus-profanes-the-altar:summary | 1 | Jones dates Antiochus offering a sow on the altar. |
+| note:event:battle-of-raphia:chronologies:1:note | 1 | Ptolemy IV defeats Antiochus III. |
+| note:event:dispersion:description | 1 | …95 years from Ninus to the defeat of Philip and Antiochus; Eratosthenes, 1,008 years from Menes to the Fa… |
+| note:event:persecution-under-antiochus-iv:summary | 1 | Persecution of the Jews under Antiochus IV |
+| note:event:seleucid-conquest-of-judea:summary | 1 | Antiochus III takes Judea from the Ptolemies |
+| note:person:antiochus-i-soter:description | 2 | Named in Raleigh's History of the World (1617). Antiochus, the son of Seleucus, a Prince not heard of bef… |
+| note:person:antiochus-of-ascalon:description | 1 | Named in Raleigh's History of the World (1617). Antiochus, a learned man of Ascalon. He is not Antiochus … |
+| note:person:antiochus-of-ascalon:summary | 1 | Raleigh names Antiochus in the History of the World (1617). |
+| note:person:antiochus-sidetes:description | 1 | Named in Raleigh's History of the World (1617). Antiochus besieged Ierusalem when Hyrcanus drew three tho… |
+| note:person:antiochus-sidetes:summary | 1 | Raleigh names Antiochus in the History of the World (1617). |
+| note:person:antiochus-son-of-demetrius:description | 1 | …d in Raleigh's History of the World (1617). The Antiochus, sonne of Demetrius, who pursued Tryphon and be… |
+| note:person:antiochus-son-of-demetrius:summary | 1 | Raleigh names Antiochus in the History of the World (1617). |
+| note:person:antiochus-the-great:name-form:0:citation | 1 | …art I, Chapter V, sig. 41a. The passage prints “Antiochus”. |
+| note:person:cendebaeus:description | 1 | … of the World (1617). Cendebaeus, Lieutenant of Antiochus, who fortified Cedron against the Iewes. No yee… |
+| note:person:gorgias:description | 1 | …ory of the World (1617). Gorgias, Lieutenant to Antiochus, ouerthrown by Iudas Macchabaeus. No yeere of t… |
+| note:person:judas-maccabeus:summary | 1 | Leader of the Jewish revolt against Antiochus IV. |
+| note:person:lysias:description | 1 | …tory of the World (1617). Lysias, Lieutenant to Antiochus, overthrown by Iudas Macchabaeus neere Bethoron… |
+| note:person:seron:description | 1 | …story of the World (1617). Seron, Lieutenant to Antiochus, overthrown by Iudas Macchabaeus neere Bethoron… |
+| note:person:stratonica:description | 1 | …erward given by her husband Seleucus to his son Antiochus. The printed spelling is kept. No yeere of the … |
+| p00778 (Contents, Book V, Part I, Chapter V, sig. 41a) | 5 | §. II. The beginning of the great Antiochus his reigne. Of Ptolemie Euergetes and Philopato… |
+| p00779 (Contents, Book V, Part I, Chapter V, sig. 41a) | 1 | …icall end of his Fauourites, when hee was dead. Antiochus prepares to warre on the yong childe Ptolemie E… |
+| p00780 (Contents, Book V, Part I, Chapter V, sig. 41a–41b) | 3 | …I. The Romans hold friendly correspondence with Antiochus, during their warre with Philip: after whith th… |
+| p00782 (Contents, Book V, Part I, Chapter V, sig. 41b) | 2 | §. VI. The Aetolians labour to prouoke Antiochus, Philip, and Nabis, to warre vpon the Romans; b… |
+| p00783 (Contents, Book V, Part I, Chapter V, sig. 41b) | 3 | §. VII. Antiochus, perswaded by Thoas the Aetolian, comes ouer in… |
+| p00784 (Contents, Book V, Part I, Chapter V, sig. 41b) | 3 | …ns. L. Scipio the Consul comes into Asia: where Antiochus most 〈◊ 〉 〈◊ 〉 desireth peace, and is denyed it… |
+| p00787 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | …e Associates of the Romans, when the Warre with Antiochus was finished. The Romans quarrell with Philip. … |
+| p00793 (Contents, Book V, Part I, Chapter VI, sig. 42a–42b) | 1 | …auerse from the Romans. Perseus negotiates with Antiochus and Eumenes. His false dealing with Gentius Kin… |
+| p00797 (Contents, Book V, Part I, Chapter VI, sig. 42b) | 1 | §. XI. The warre of Antiochus vpon Aegypt, brought to end by the Roman Embass… |
+| p01235 (Book I, Part I, Chapter VIII, §. V, sig. 116b–117a) | 1 | …e Berosus wrote onely three Books, dedicated to Antiochus the successor of Seleucus Nicanor: but Annius h… |
+| p01338 (Book I, Part I, Chapter VIII, §. XIV, sig. 130b–131a) | 1 | … as after the names of Alexander, Seleucus, and Antiochus, many Cities called Alexandria, Seleucia, and A… |
+| p02057 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 1 | …w Alexander, which called himselfe the sonne of Antiochus Epiphanes: the same Alexander hauing married Cl… |
+| p02167 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a) | 2 | …ie, for the strength thereof, Tryphon fled from Antiochus the sonne of Demetrius: where he was by the sam… |
+| p02229 (Book II, Part I, Chapter IX, §. I, sig. 236b) | 1 | …aeus ouerthrew Seron and Lysias, Lieutenants to Antiochus. This Citie had Salomon formerly repaired and f… |
+| p02285 (Book II, Part I, Chapter X, §. I, sig. 240b) | 1 | … 15. Cedron, which Cendebaeus the Lieutenant of Antiochus fortified against the Iewes, and neere which hi… |
+| p02294 (Book II, Part I, Chapter X, §. II, sig. 241a) | 1 | … It bred many learned men( saith Volaterran) as Antiochus, Sosus, Cygnus, Dorotheus the Historian, and Ar… |
+| p02301 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | …en Raphia, where Philopater ouerthrew the great Antiochus: and beyond it Rhinocura, whose Torrent is know… |
+| p02319 (Book II, Part I, Chapter X, §. III, sig. 243a) | 1 | …gaue a third ouerthrow to Gorgias Lieutenant to Antiochus. |
+| p02325 (Book II, Part I, Chapter X, §. III, sig. 243a–243b) | 1 | …se Hills adioyning the glorious gilt shields of Antiochus shined like lamps of fire in the eies of the le… |
+| p02433 (Book II, Part I, Chapter XII, §. I, sig. 256a) | 1 | …d) when Hierusalem was held by the wicked vnder Antiochus, so also in the time of Hieremie, after the des… |
+| p02737 (Book II, Part I, Chapter XVII, §. IX, sig. 301a) | 1 | …ence three thousand Talents, to rid himselfe of Antiochus then besieging Ierusalem, and afterward Herod o… |
+| p02753 (Book II, Part I, Chapter XVII, §. X, sig. 302a) | 1 | …ander, where Scipio gaue the great ouerthrow to Antiochus. In this territorie are the best Horses of the … |
+| p02979 (Book II, Part I, Chapter XXII, §. IX, sig. 332a–332b) | 1 | …and Hazael, and as afterwards they wrought with Antiochus, Crassus, and other sacrilegious Potentates. |
+| p03461 (Book III, Part I, Chapter II, §. IV, sig. 396a) | 1 | …, but is now called Siras, being the same which Antiochus, for the great riches thereof, twice attempted … |
+| p04362 (Book IV, Part I, Chapter VI, §. IV, sig. 523a–523b) | 2 | SELEVCVS, with his sonne Antiochus, ioyning with Lysimachus, compounded a great Ar… |
+| p04365 (Book IV, Part I, Chapter VI, §. IV, sig. 523b) | 1 | …est force of horse, charged valiantly vpon yong Antiochus; whom when hee had broken, and put to flight, h… |
+| p04368 (Book IV, Part I, Chapter VI, §. V, sig. 524a) | 1 | …, at his returne, from the idle pursuit of yong Antiochus, finding all quite lost, was glad to saue himse… |
+| p04370 (Book IV, Part I, Chapter VI, §. V, sig. 524b) | 1 | The storie of this Stratonica, with whom young Antiochus, the sonne of Seleucus fell so passionately in … |
+| p04390 (Book IV, Part I, Chapter VI, §. VIII, sig. 528a) | 1 | … libertie was reserued vnto the comming of yong Antiochus and Stratonica, out of the high Countries. In t… |
+| p04434 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | … which he had then in hand: requesting monie of Antiochus, ships of Antigonus, and souldiers of Ptolomie,… |
 
 ### Manasse
 
@@ -2136,6 +3182,56 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03008 (Book II, Part I, Chapter XXIII, §. I, sig. 336a) | 1 | …or the death of Zacharia, as had beene giuen to Iehu, for the slaughter of Iehoram, and for the erad… |
 | p03009 (Book II, Part I, Chapter XXIII, §. I, sig. 336a) | 1 | … against that King, in whose person the race of Iehu was to faile. Manifest it is, that Sallum had a… |
 
+### Nilus
+
+- Occurrences: 62
+- Candidates: nilus (Nilus); phruron (Phruron)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:first-olympic-games:chronologies:4:note | 1 | …s figure, as Shuckford prints it, used to place Nilus. |
+| note:person:mizraim:dates:reign:3:note | 1 | …ear, nine hundred and eighty-seven years before Nilus. He writes that he cannot say which of A. M. 17… |
+| note:person:nilus:dates:reign:1:note | 1 | …rs are printed. He also says Eratosthenes makes Nilus the thirty-sixth king from Menes. |
+| note:person:phruron:dates:reign:1:note | 3 | The edition says who is Nilus. Not attached to the existing person nilus. Shu… |
+| p00909 (Book I, Part I, Chapter III, §. II, sig. 60b) | 1 | …hinke it possible, that these Riuers of Ganges, Nilus, Tigris, and Euphrates, ( whereof the one ranne… |
+| p00925 (Book I, Part I, Chapter III, §. IV, sig. 62b) | 1 | …anges, which watereth the East India, and 〈◊ 〉, Nilus, which enricheth Aegypt, and these two Riuers s… |
+| p00927 (Book I, Part I, Chapter III, §. IV, sig. 62b) | 1 | …e, that from thence the foure Riuers of Ganges, Nilus, Euphrates, and Tigris, should fall downe, and … |
+| p00934 (Book I, Part I, Chapter III, §. VI, sig. 64a–64b) | 1 | … was vnpossible for those three Riuers, Ganges, Nilus, and Euphrates( which water three portions of t… |
+| p00935 (Book I, Part I, Chapter III, §. VI, sig. 64b) | 2 | …s falsly taken for Ganges, and Gehon falsly for Nilus, although Ganges be a Riuer by Hauilah in India… |
+| p00940 (Book I, Part I, Chapter III, §. VII, sig. 65a) | 2 | …ich dwell neere the Catadupae, or ouer-falls of Nilus. But this I hold as fayned. For I haue seene in… |
+| p00974 (Book I, Part I, Chapter III, §. XIII, sig. 71b) | 1 | …nd Aegypt, making the one Ganges, and the other Nilus? Two Riuers as farre distant, as any of fame kn… |
+| p00976 (Book I, Part I, Chapter III, §. XIII, sig. 72a) | 3 | …not either the one or the other, bee Ganges, or Nilus: for Nilus riseth in the vttermost of the South… |
+| p00978 (Book I, Part I, Chapter III, §. XIII, sig. 72a–72b) | 2 | …ins) out of Rabbi Saadia translateth Pison into Nilus: But Nilus findeth the same impossibility that … |
+| p00984 (Book I, Part I, Chapter III, §. XIV, sig. 73a) | 1 | …s followed, Gehon consequently was esteemed for Nilus. But Aethiopians are, as much, as blacke or bur… |
+| p00985 (Book I, Part I, Chapter III, §. XIV, sig. 73a–73b) | 3 | …he same sufficeth to proue that Gehon cannot be Nilus, but a Riuer which watereth Cush, and not Aethi… |
+| p00988 (Book I, Part I, Chapter III, §. XIV, sig. 74a) | 7 | …, or possible, that Moses could bee ignorant of Nilus? No, he knew it, no liuing man so well, and the… |
+| p00990 (Book I, Part I, Chapter III, §. XIV, sig. 74b–75a) | 2 | …ll proued that Pison was not Ganges, nor Gehon, Nilus: so where to find them else-where it seemeth he… |
+| p00995 (Book I, Part I, Chapter III, §. XV, sig. 77b) | 2 | … a branch of the Riuers of Eden; That Gehon was Nilus, the same distance maketh the same impossibilit… |
+| p01124 (Book I, Part I, Chapter VII, §. IV, sig. 97a) | 1 | …〉 depascentem occidisse; This floud( meaning of Nilus) for the swiftnesse of his course, as also for … |
+| p01274 (Book I, Part I, Chapter VIII, §. X, subsection IV, sig. 123a) | 1 | …ure, he could not haue done it: for the fall of Nilus( tumbling ouer high and steepie Mountaynes) cal… |
+| p01280 (Book I, Part I, Chapter VIII, §. X, subsection VI, sig. 123b–124a) | 1 | …fore Pelusium, a great Citie vpon the branch of Nilus next Arabia. For Senacherib had alreadie master… |
+| p01303 (Book I, Part I, Chapter VIII, §. XI, subsection VII, sig. 127a–127b) | 1 | …ed also Delta: because the seuerall branches of Nilus breaking asunder from one bodie of the Riuer, g… |
+| p01369 (Book I, Part I, Chapter VIII, §. XV, subsection III, sig. 133b) | 1 | …Children; vanquished all those Regions betweene Nilus and Tanais, the Aegyptians, Phoenicians, the Ki… |
+| p01633 (Book II, Part I, Chapter II, §. VI, sig. 171a–171b) | 2 | …erodotus attributes to his assaulting the riuer Nilus with a iaueline: which tale Diodorus hauing lik… |
+| p01654 (Book II, Part I, Chapter III, §. II, sig. 174a–174b) | 1 | …er some what lower on the Easter-most branch of Nilus falling into the Sea at Peleusium. And it it ma… |
+| p01696 (Book II, Part I, Chapter IV, §. I, sig. 184a) | 1 | …auigate the Red Sea, from the great Cities vpon Nilus. From 〈◊ 〉 he remoued to Elim, the sixth Mansio… |
+| p01970 (Book II, Part I, Chapter VI, §. VI, sig. 211a–211b) | 2 | …Aegypt, and there worshipped; one, the Sonne of Nilus, whose name the Aegyptians feared to vtter, as … |
+| p01981 (Book II, Part I, Chapter VI, §. VII, sig. 213b) | 1 | … their fields and limits, by the inundations of Nilus, were yeerely ouerflowne and confounded, so as … |
+| p01985 (Book II, Part I, Chapter VI, §. VII, sig. 213b) | 1 | …ensiue; and partly through the fertilitie, that Nilus giueth in those places; That the soule is immor… |
+| p02183 (Book II, Part I, Chapter VIII, §. I, sig. 232b) | 1 | …hom those which inhabited neerer the out-let of Nilus, as they say, borrowed their Diuinitie and Phil… |
+| p02185 (Book II, Part I, Chapter VIII, §. I, sig. 233a) | 1 | …hed among them: when Atlas liued in Mauritania: Nilus and Vulcan in Aegypt: and Ochus in Phoenicia. Y… |
+| p03186 (Book II, Part I, Chapter XXVI, §. III, sig. 357a) | 1 | …domes deepe. It serued to receiue the waters of Nilus, when the ouer-flow, being too great, was harme… |
+| p03292 (Book II, Part I, Chapter XXVIII, §. II, sig. 371a) | 1 | …e a channell, whereby Ships might passe, out of Nilus into the Redsea. It should haue reached aboue a… |
+| p03297 (Book II, Part I, Chapter XXVIII, §. II, sig. 372a) | 1 | …kes of Euphrates, that his voice was heard vnto Nilus, threatning to make himselfe Lord of all the Fo… |
+| p03405 (Book III, Part I, Chapter I, §. IX, sig. 389b–390b) | 1 | …and the much aduantage which the great riuer of Nilus would afford vnto themselues, did little auaile… |
+| p03560 (Book III, Part I, Chapter IV, §. III, sig. 404a) | 1 | …merly seated, and that of Meroe in the Iland of Nilus, calling it by the name of his sister Meroe. |
+| p03694 (Book III, Part I, Chapter VII, §. V, sig. 422b–423a) | 1 | …and Armie was consumed, entred by the branch of Nilus, called Mendesium, and fell vnawares among the … |
+| p03976 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | …, with the Mountaine of Lybia, and the Riuer of Nilus, are interiacent, and on the North he ioynes it… |
+| p03984 (Book IV, Part I, Chapter II, §. VIII, sig. 474a–474b) | 1 | …ng of Alexandria vpon the Wester-most branch of Nilus. And hauing 〈◊ 〉 setled( as hee could) the esta… |
+| p04136 (Book IV, Part I, Chapter III, §. VIII, sig. 494a) | 1 | …hich was his last) and came to the diuisions of Nilus, ouer against Memphis. There with much difficul… |
+| p04345 (Book IV, Part I, Chapter VI, §. I, sig. 521a–521b) | 3 | …. At Mount Cassius, which is neere adioyning to Nilus, he saw his Fleet, riding at Anchor, not farre … |
+
 ### Sheba
 
 - Occurrences: 62
@@ -2177,60 +3273,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02438 (Book II, Part I, Chapter XII, §. I, sig. 256b) | 1 | … from 〈◊ 〉, which was the North-border, to Beer-sheba which was the South-border, destroyed the place… |
 | p02711 (Book II, Part I, Chapter XVII, §. VII, sig. 297b) | 3 | …mie brake, and Dauid returned to Ierusalem. But Sheba the sonne of Bichri, a Beniamite, of the factio… |
 | p02794 (Book II, Part I, Chapter XVIII, §. IV, sig. 306a) | 1 | …ll that happened thereupon, as the 〈◊ 〉 made by Sheba, the death of Amasa and the rest, may well seem… |
-
-### Antiochus
-
-- Occurrences: 60
-- Candidates: antiochus-of-ascalon (Antiochus); antiochus-sidetes (Antiochus); antiochus-son-of-demetrius (Antiochus); antiochus-the-great (Antiochus the Great)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:event:antiochus-plunders-the-temple:chronologies:1:note | 3 | … The row does not cite a verse. The later line "Antiochus offers a sow on the altar" is on antiochus-prof… |
-| note:event:antiochus-plunders-the-temple:description | 1 | Jones dates Antiochus Epiphanes plundering the Temple. The year is th… |
-| note:event:antiochus-profanes-the-altar:chronologies:1:note | 2 | The row does not cite a verse. Daniel 11:31 is the obviou… |
-| note:event:antiochus-profanes-the-altar:description | 1 | Jones dates Antiochus offering a sow on the altar. The year is the Ap… |
-| note:event:antiochus-profanes-the-altar:summary | 1 | Jones dates Antiochus offering a sow on the altar. |
-| note:event:battle-of-raphia:chronologies:1:note | 1 | Ptolemy IV defeats Antiochus III. |
-| note:event:dispersion:description | 1 | …95 years from Ninus to the defeat of Philip and Antiochus; Eratosthenes, 1,008 years from Menes to the Fa… |
-| note:event:persecution-under-antiochus-iv:summary | 1 | Persecution of the Jews under Antiochus IV |
-| note:event:seleucid-conquest-of-judea:summary | 1 | Antiochus III takes Judea from the Ptolemies |
-| note:person:antiochus-of-ascalon:description | 1 | Named in Raleigh's History of the World (1617). Antiochus, a learned man of Ascalon. He is not Antiochus … |
-| note:person:antiochus-of-ascalon:summary | 1 | Raleigh names Antiochus in the History of the World (1617). |
-| note:person:antiochus-sidetes:description | 1 | Named in Raleigh's History of the World (1617). Antiochus besieged Ierusalem when Hyrcanus drew three tho… |
-| note:person:antiochus-sidetes:summary | 1 | Raleigh names Antiochus in the History of the World (1617). |
-| note:person:antiochus-son-of-demetrius:description | 1 | …d in Raleigh's History of the World (1617). The Antiochus, sonne of Demetrius, who pursued Tryphon and be… |
-| note:person:antiochus-son-of-demetrius:summary | 1 | Raleigh names Antiochus in the History of the World (1617). |
-| note:person:antiochus-the-great:name-form:0:citation | 1 | …art I, Chapter V, sig. 41a. The passage prints “Antiochus”. |
-| note:person:cendebaeus:description | 1 | … of the World (1617). Cendebaeus, Lieutenant of Antiochus, who fortified Cedron against the Iewes. No yee… |
-| note:person:gorgias:description | 1 | …ory of the World (1617). Gorgias, Lieutenant to Antiochus, ouerthrown by Iudas Macchabaeus. No yeere of t… |
-| note:person:judas-maccabeus:summary | 1 | Leader of the Jewish revolt against Antiochus IV. |
-| note:person:lysias:description | 1 | …tory of the World (1617). Lysias, Lieutenant to Antiochus, overthrown by Iudas Macchabaeus neere Bethoron… |
-| note:person:seron:description | 1 | …story of the World (1617). Seron, Lieutenant to Antiochus, overthrown by Iudas Macchabaeus neere Bethoron… |
-| p00778 (Contents, Book V, Part I, Chapter V, sig. 41a) | 5 | §. II. The beginning of the great Antiochus his reigne. Of Ptolemie Euergetes and Philopato… |
-| p00779 (Contents, Book V, Part I, Chapter V, sig. 41a) | 1 | …icall end of his Fauourites, when hee was dead. Antiochus prepares to warre on the yong childe Ptolemie E… |
-| p00780 (Contents, Book V, Part I, Chapter V, sig. 41a–41b) | 3 | …I. The Romans hold friendly correspondence with Antiochus, during their warre with Philip: after whith th… |
-| p00782 (Contents, Book V, Part I, Chapter V, sig. 41b) | 2 | §. VI. The Aetolians labour to prouoke Antiochus, Philip, and Nabis, to warre vpon the Romans; b… |
-| p00783 (Contents, Book V, Part I, Chapter V, sig. 41b) | 3 | §. VII. Antiochus, perswaded by Thoas the Aetolian, comes ouer in… |
-| p00784 (Contents, Book V, Part I, Chapter V, sig. 41b) | 3 | …ns. L. Scipio the Consul comes into Asia: where Antiochus most 〈◊ 〉 〈◊ 〉 desireth peace, and is denyed it… |
-| p00787 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | …e Associates of the Romans, when the Warre with Antiochus was finished. The Romans quarrell with Philip. … |
-| p00793 (Contents, Book V, Part I, Chapter VI, sig. 42a–42b) | 1 | …auerse from the Romans. Perseus negotiates with Antiochus and Eumenes. His false dealing with Gentius Kin… |
-| p00797 (Contents, Book V, Part I, Chapter VI, sig. 42b) | 1 | §. XI. The warre of Antiochus vpon Aegypt, brought to end by the Roman Embass… |
-| p01235 (Book I, Part I, Chapter VIII, §. V, sig. 116b–117a) | 1 | …e Berosus wrote onely three Books, dedicated to Antiochus the successor of Seleucus Nicanor: but Annius h… |
-| p01338 (Book I, Part I, Chapter VIII, §. XIV, sig. 130b–131a) | 1 | … as after the names of Alexander, Seleucus, and Antiochus, many Cities called Alexandria, Seleucia, and A… |
-| p02057 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 1 | …w Alexander, which called himselfe the sonne of Antiochus Epiphanes: the same Alexander hauing married Cl… |
-| p02167 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a) | 2 | …ie, for the strength thereof, Tryphon fled from Antiochus the sonne of Demetrius: where he was by the sam… |
-| p02229 (Book II, Part I, Chapter IX, §. I, sig. 236b) | 1 | …aeus ouerthrew Seron and Lysias, Lieutenants to Antiochus. This Citie had Salomon formerly repaired and f… |
-| p02285 (Book II, Part I, Chapter X, §. I, sig. 240b) | 1 | … 15. Cedron, which Cendebaeus the Lieutenant of Antiochus fortified against the Iewes, and neere which hi… |
-| p02294 (Book II, Part I, Chapter X, §. II, sig. 241a) | 1 | … It bred many learned men( saith Volaterran) as Antiochus, Sosus, Cygnus, Dorotheus the Historian, and Ar… |
-| p02301 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | …en Raphia, where Philopater ouerthrew the great Antiochus: and beyond it Rhinocura, whose Torrent is know… |
-| p02319 (Book II, Part I, Chapter X, §. III, sig. 243a) | 1 | …gaue a third ouerthrow to Gorgias Lieutenant to Antiochus. |
-| p02325 (Book II, Part I, Chapter X, §. III, sig. 243a–243b) | 1 | …se Hills adioyning the glorious gilt shields of Antiochus shined like lamps of fire in the eies of the le… |
-| p02433 (Book II, Part I, Chapter XII, §. I, sig. 256a) | 1 | …d) when Hierusalem was held by the wicked vnder Antiochus, so also in the time of Hieremie, after the des… |
-| p02737 (Book II, Part I, Chapter XVII, §. IX, sig. 301a) | 1 | …ence three thousand Talents, to rid himselfe of Antiochus then besieging Ierusalem, and afterward Herod o… |
-| p02753 (Book II, Part I, Chapter XVII, §. X, sig. 302a) | 1 | …ander, where Scipio gaue the great ouerthrow to Antiochus. In this territorie are the best Horses of the … |
-| p02979 (Book II, Part I, Chapter XXII, §. IX, sig. 332a–332b) | 1 | …and Hazael, and as afterwards they wrought with Antiochus, Crassus, and other sacrilegious Potentates. |
-| p03461 (Book III, Part I, Chapter II, §. IV, sig. 396a) | 1 | …, but is now called Siras, being the same which Antiochus, for the great riches thereof, twice attempted … |
 
 ### Beniamin
 
@@ -2291,54 +3333,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02873 (Book II, Part I, Chapter XX, §. III, sig. 316a) | 1 | …lfe at libertie. Libna stood in the confines of Beniamin and of Dan, farre from the assistance of any bo… |
 | p02877 (Book II, Part I, Chapter XX, §. IV, sig. 316b) | 1 | …e numbers found in the least muster of Iuda and Beniamin vnder Iehosaphat( wherein were inrolled three h… |
 | p03284 (Book II, Part I, Chapter XXVIII, §. I, sig. 369b) | 1 | …and caused all that were found in Ierusalem and Beniamin to doe the like, promising thereby to obserue t… |
-
-### Nilus
-
-- Occurrences: 58
-- Candidates: nilus (Nilus); phruron (Phruron)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:event:first-olympic-games:chronologies:4:note | 1 | …s figure, as Shuckford prints it, used to place Nilus. |
-| note:person:mizraim:dates:reign:3:note | 1 | …ear, nine hundred and eighty-seven years before Nilus. He writes that he cannot say which of A. M. 17… |
-| note:person:nilus:dates:reign:1:note | 1 | …rs are printed. He also says Eratosthenes makes Nilus the thirty-sixth king from Menes. |
-| note:person:phruron:dates:reign:1:note | 3 | The edition says who is Nilus. Not attached to the existing person nilus. Shu… |
-| p00909 (Book I, Part I, Chapter III, §. II, sig. 60b) | 1 | …hinke it possible, that these Riuers of Ganges, Nilus, Tigris, and Euphrates, ( whereof the one ranne… |
-| p00925 (Book I, Part I, Chapter III, §. IV, sig. 62b) | 1 | …anges, which watereth the East India, and 〈◊ 〉, Nilus, which enricheth Aegypt, and these two Riuers s… |
-| p00927 (Book I, Part I, Chapter III, §. IV, sig. 62b) | 1 | …e, that from thence the foure Riuers of Ganges, Nilus, Euphrates, and Tigris, should fall downe, and … |
-| p00934 (Book I, Part I, Chapter III, §. VI, sig. 64a–64b) | 1 | … was vnpossible for those three Riuers, Ganges, Nilus, and Euphrates( which water three portions of t… |
-| p00935 (Book I, Part I, Chapter III, §. VI, sig. 64b) | 2 | …s falsly taken for Ganges, and Gehon falsly for Nilus, although Ganges be a Riuer by Hauilah in India… |
-| p00940 (Book I, Part I, Chapter III, §. VII, sig. 65a) | 2 | …ich dwell neere the Catadupae, or ouer-falls of Nilus. But this I hold as fayned. For I haue seene in… |
-| p00974 (Book I, Part I, Chapter III, §. XIII, sig. 71b) | 1 | …nd Aegypt, making the one Ganges, and the other Nilus? Two Riuers as farre distant, as any of fame kn… |
-| p00976 (Book I, Part I, Chapter III, §. XIII, sig. 72a) | 3 | …not either the one or the other, bee Ganges, or Nilus: for Nilus riseth in the vttermost of the South… |
-| p00978 (Book I, Part I, Chapter III, §. XIII, sig. 72a–72b) | 2 | …ins) out of Rabbi Saadia translateth Pison into Nilus: But Nilus findeth the same impossibility that … |
-| p00984 (Book I, Part I, Chapter III, §. XIV, sig. 73a) | 1 | …s followed, Gehon consequently was esteemed for Nilus. But Aethiopians are, as much, as blacke or bur… |
-| p00985 (Book I, Part I, Chapter III, §. XIV, sig. 73a–73b) | 3 | …he same sufficeth to proue that Gehon cannot be Nilus, but a Riuer which watereth Cush, and not Aethi… |
-| p00988 (Book I, Part I, Chapter III, §. XIV, sig. 74a) | 7 | …, or possible, that Moses could bee ignorant of Nilus? No, he knew it, no liuing man so well, and the… |
-| p00990 (Book I, Part I, Chapter III, §. XIV, sig. 74b–75a) | 2 | …ll proued that Pison was not Ganges, nor Gehon, Nilus: so where to find them else-where it seemeth he… |
-| p00995 (Book I, Part I, Chapter III, §. XV, sig. 77b) | 2 | … a branch of the Riuers of Eden; That Gehon was Nilus, the same distance maketh the same impossibilit… |
-| p01124 (Book I, Part I, Chapter VII, §. IV, sig. 97a) | 1 | …〉 depascentem occidisse; This floud( meaning of Nilus) for the swiftnesse of his course, as also for … |
-| p01274 (Book I, Part I, Chapter VIII, §. X, subsection IV, sig. 123a) | 1 | …ure, he could not haue done it: for the fall of Nilus( tumbling ouer high and steepie Mountaynes) cal… |
-| p01280 (Book I, Part I, Chapter VIII, §. X, subsection VI, sig. 123b–124a) | 1 | …fore Pelusium, a great Citie vpon the branch of Nilus next Arabia. For Senacherib had alreadie master… |
-| p01303 (Book I, Part I, Chapter VIII, §. XI, subsection VII, sig. 127a–127b) | 1 | …ed also Delta: because the seuerall branches of Nilus breaking asunder from one bodie of the Riuer, g… |
-| p01369 (Book I, Part I, Chapter VIII, §. XV, subsection III, sig. 133b) | 1 | …Children; vanquished all those Regions betweene Nilus and Tanais, the Aegyptians, Phoenicians, the Ki… |
-| p01633 (Book II, Part I, Chapter II, §. VI, sig. 171a–171b) | 2 | …erodotus attributes to his assaulting the riuer Nilus with a iaueline: which tale Diodorus hauing lik… |
-| p01654 (Book II, Part I, Chapter III, §. II, sig. 174a–174b) | 1 | …er some what lower on the Easter-most branch of Nilus falling into the Sea at Peleusium. And it it ma… |
-| p01696 (Book II, Part I, Chapter IV, §. I, sig. 184a) | 1 | …auigate the Red Sea, from the great Cities vpon Nilus. From 〈◊ 〉 he remoued to Elim, the sixth Mansio… |
-| p01970 (Book II, Part I, Chapter VI, §. VI, sig. 211a–211b) | 2 | …Aegypt, and there worshipped; one, the Sonne of Nilus, whose name the Aegyptians feared to vtter, as … |
-| p01981 (Book II, Part I, Chapter VI, §. VII, sig. 213b) | 1 | … their fields and limits, by the inundations of Nilus, were yeerely ouerflowne and confounded, so as … |
-| p01985 (Book II, Part I, Chapter VI, §. VII, sig. 213b) | 1 | …ensiue; and partly through the fertilitie, that Nilus giueth in those places; That the soule is immor… |
-| p02183 (Book II, Part I, Chapter VIII, §. I, sig. 232b) | 1 | …hom those which inhabited neerer the out-let of Nilus, as they say, borrowed their Diuinitie and Phil… |
-| p02185 (Book II, Part I, Chapter VIII, §. I, sig. 233a) | 1 | …hed among them: when Atlas liued in Mauritania: Nilus and Vulcan in Aegypt: and Ochus in Phoenicia. Y… |
-| p03186 (Book II, Part I, Chapter XXVI, §. III, sig. 357a) | 1 | …domes deepe. It serued to receiue the waters of Nilus, when the ouer-flow, being too great, was harme… |
-| p03292 (Book II, Part I, Chapter XXVIII, §. II, sig. 371a) | 1 | …e a channell, whereby Ships might passe, out of Nilus into the Redsea. It should haue reached aboue a… |
-| p03297 (Book II, Part I, Chapter XXVIII, §. II, sig. 372a) | 1 | …kes of Euphrates, that his voice was heard vnto Nilus, threatning to make himselfe Lord of all the Fo… |
-| p03405 (Book III, Part I, Chapter I, §. IX, sig. 389b–390b) | 1 | …and the much aduantage which the great riuer of Nilus would afford vnto themselues, did little auaile… |
-| p03560 (Book III, Part I, Chapter IV, §. III, sig. 404a) | 1 | …merly seated, and that of Meroe in the Iland of Nilus, calling it by the name of his sister Meroe. |
-| p03694 (Book III, Part I, Chapter VII, §. V, sig. 422b–423a) | 1 | …and Armie was consumed, entred by the branch of Nilus, called Mendesium, and fell vnawares among the … |
-| p03976 (Book IV, Part I, Chapter II, §. VII, sig. 473b) | 1 | …, with the Mountaine of Lybia, and the Riuer of Nilus, are interiacent, and on the North he ioynes it… |
-| p03984 (Book IV, Part I, Chapter II, §. VIII, sig. 474a–474b) | 1 | …ng of Alexandria vpon the Wester-most branch of Nilus. And hauing 〈◊ 〉 setled( as hee could) the esta… |
 
 ### Gad
 
@@ -2775,6 +3769,77 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02791 (Book II, Part I, Chapter XVIII, §. IV, sig. 305b) | 1 | These things God punished by Adad of Idumaea, Rezin of Damascus, and by 〈◊ 〉 his … |
 | p02814 (Book II, Part I, Chapter XIX, §. II, sig. 308b) | 1 | …being now King of Aegypt, and with whom as well Adad of 〈◊ 〉, as Ieroboam, were familiar, and his in… |
 
+### ISMAEL
+
+- Occurrences: 36
+- Candidates: ishmael (Ishmael); ismael-who-slew-gedaliah (Ismael)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:iohanan:description | 1 | …wes, who discouered vnto Godoliah the intent of Ismael. No yeere of the World was taken for him. Displ… |
+| note:person:ishmael:name-form:0:citation | 1 | …ter III, §. XIII, sig. 72b. The passage prints “Ismael”. |
+| note:person:ismael-who-slew-gedaliah:description | 2 | Named in Raleigh's History of the World (1617). Ismael of the bloud of the Kings of Iuda, whom Baalis … |
+| note:person:ismael-who-slew-gedaliah:summary | 1 | Raleigh names Ismael in the History of the World (1617). |
+| p00982 (Book I, Part I, Chapter III, §. XIII, sig. 72b) | 1 | … must be found neerer home, where the sonnes of Ismael inhabited, and which Countrie Saul wasted: for … |
+| p00985 (Book I, Part I, Chapter III, §. XIV, sig. 73a–73b) | 5 | …Hauilah, according to the Scriptures: Habitauit ISMAEL ab Hauilah vnto Sur, quae respicit Aegyptum oeu… |
+| p00986 (Book I, Part I, Chapter III, §. XIV, sig. 73b–74a) | 1 | …manus omnium contra eum; His hand( sayth God of ISMAEL) shall bee against all men, and euery mans hand… |
+| p01033 (Book I, Part I, Chapter V, §. IV, sig. 83a) | 2 | … therefore the Euangelist nameth Isaac, and not Ismael, though Ismael were first in time: so doth he t… |
+| p01247 (Book I, Part I, Chapter VIII, §. VII, sig. 118b–119a) | 1 | …ountrie tooke name of Kedar the second sonne of Ismael, of whom a people of equall fiercenesse to any … |
+| p01576 (Book II, Part I, Chapter I, §. VI, sig. 161b) | 2 | …s age. And it was in Canaan that Hagar bare him Ismael, when Abraham had liued 86. yeeres. It was at G… |
+| p01577 (Book II, Part I, Chapter I, §. VI, sig. 161b) | 1 | … liued till Isaac had beene 35. yeeres old, and Ismael, 49. both which must then haue been borne in Me… |
+| p01914 (Book II, Part I, Chapter VI, §. I, sig. 207b–208a) | 2 | …◊ 〉 the Idumaeans: of Madian the Madianites: of Ismael, the eldest son of Abraham, came the Ismaelites… |
+| p01915 (Book II, Part I, Chapter VI, §. I, sig. 208a) | 2 | So also in the posteritie of Ismael, it might remaine as a seede or pretence of enm… |
+| p01941 (Book II, Part I, Chapter VI, §. III, sig. 209a) | 1 | …bee this: That the twelue Princes which came of Ismael, were content to leaue those barren Desarts of … |
+| p02104 (Book II, Part I, Chapter VII, §. IV, subsection V, sig. 226b) | 1 | …ea was so called of Iethur one of the sonnes of Ismael, it is placed in the bounds of Coelesyria and A… |
+| p02216 (Book II, Part I, Chapter VIII, §. III, sig. 234b–235a) | 1 | …ake name of their sonnes, I no where finde. And Ismael also had a sonne called Thema: of whom it is no… |
+| p02333 (Book II, Part I, Chapter X, §. IV, subsection I, sig. 244a) | 1 | …erward lewes: by Esau or Edom the Idumaeans: by Ismael the eldest sonne of Abraham, the 〈◊ 〉: and by K… |
+| p02334 (Book II, Part I, Chapter X, §. IV, subsection I, sig. 244a) | 1 | …eld Idumaea, which bounded Canaan on the South. Ismael tooke from the South-east part of the Dead Sea;… |
+| p02340 (Book II, Part I, Chapter X, §. IV, subsection I, sig. 244b) | 1 | …e sonnes of Moab and Ammon, Midian, Amalek, and Ismael. Yet the reason seemeth plaine enough why Ammon… |
+| p02352 (Book II, Part I, Chapter X, §. IV, subsection III, sig. 246a) | 1 | …ch neighboureth Iudaea. For Pharan inhabited by Ismael, whose people Ptolomie calleth Pharanites, in s… |
+| p02383 (Book II, Part I, Chapter X, §. VI, sig. 249b) | 1 | …ter whose taking by Nabuchodonosor, Baalis 〈◊ 〉 Ismael of the bloud of the Kings of Iuda, to slay Geda… |
+| p02433 (Book II, Part I, Chapter XII, §. I, sig. 256a) | 1 | …t of the Iewes) he was slaine by the treason of Ismael, one of the royall bloud of Iuda, as it is Hier… |
+| p03357 (Book II, Part I, Chapter XXVIII, §. VI, sig. 380a–380b) | 1 | … by Nabuchodonosor. This practice and intent of Ismael had beene formerly discouered vnto 〈◊ 〉 by Ioha… |
+| p03358 (Book II, Part I, Chapter XXVIII, §. VI, sig. 380b) | 1 | Iudaea being now left without a Gouernour( for Ismael durst not take it vpon him, but retired himself… |
+| p03399 (Book III, Part I, Chapter I, §. VII, sig. 388a) | 1 | …d of Baalis King of the Ammonites, when he sent Ismael, a Prince of the bloud of Iuda, to 〈◊ 〉 Gedalia… |
+| p04146 (Book IV, Part I, Chapter III, §. VI, sig. 495b) | 1 | …s age. And it was in Canaan that Hagar bare him Ismael, when Abraham had liued 86. yeeres. It was at G… |
+| p04147 (Book IV, Part I, Chapter III, §. VI, sig. 495b) | 1 | … liued till Isaac had beene 35. yeeres old, and Ismael, 49. both which must then haue been borne in Me… |
+
+### Nicanor
+
+- Occurrences: 36
+- Candidates: nicanor (Nicanor); nicanor-lieutenant-of-demetrius (Nicanor)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:alexander-son-of-polysperchon:description | 1 | …shows to the Citizens whilst he negotiated with Nicanor; and lay before Tegea when Cassander marched in… |
+| note:person:amyntas-the-conspirator:description | 1 | …onspiracy against Alexander, with Demetrius and Nicanor. He is not Amyntas father of Philip, and not Am… |
+| note:person:arcadion:description | 1 | …istory of the World (1617). Arcadion, whom with Nicanor Philips familiars would haue put to death for e… |
+| note:person:clitus:description | 1 | …aeus and cut off succour out of Asia; beaten by Nicanor at the Propontis, and slain on land by Antigonu… |
+| note:person:dercyllus:description | 1 | …hens, with whom the Athenians practised to take Nicanor prisoner. The printed spelling is kept. No yeer… |
+| note:person:hector-son-of-parmenio:description | 1 | …e World (1617). Hector, brother of Philotas and Nicanor, lost in the present War. He is not Hector of T… |
+| note:person:menillus:description | 1 | …lus, Captain of the Garrison at Munychia before Nicanor, discharged by Cassander when Antipater was new… |
+| note:person:nicanor-lieutenant-of-demetrius:description | 1 | Named in Raleigh's History of the World (1617). Nicanor, Lieutenant to Demetrius, overthrown by Iudas M… |
+| note:person:nicanor-lieutenant-of-demetrius:summary | 1 | Raleigh names Nicanor in the History of the World (1617). |
+| note:person:nicanor-of-media:description | 3 | Named in Raleigh's History of the World (1617). Nicanor, to whom Antigonus had committed his Army in Me… |
+| note:person:nicanor-son-of-parmenio:description | 2 | Named in Raleigh's History of the World (1617). Nicanor, brother of Philotas, lately dead when Philotas… |
+| note:person:nicanor-the-conspirator:description | 2 | Named in Raleigh's History of the World (1617). Nicanor, named by Dimnus to Nicomachus as one of the pa… |
+| note:person:nicanor:description | 1 | Named in Raleigh's History of the World (1617). Nicanor, named with Arcadion, whom Philip relieued afte… |
+| note:person:nicanor:summary | 1 | Raleigh names Nicanor in the History of the World (1617). |
+| p02169 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a–231b) | 2 | …as Macchabaeus ouerthrew a part of the Armie of Nicanor, Lieutenant to Demetrius: an armie drawn into I… |
+| p02236 (Book II, Part I, Chapter IX, §. I, sig. 237a) | 1 | …ccabeus with 3000. Iewes ouerthrew the Armie of Nicanor, Lieutenant of Syria; neere to Gaser or Gezer w… |
+| p03909 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 1 | … good example in his dealing with Arcadion, and Nicanor; whom, when for their euill speech of Philip, h… |
+| p04043 (Book IV, Part I, Chapter II, §. XVII, sig. 481a–481b) | 1 | …seruices of his Father Parmenio, of his brother Nicanor lately dead, and of Philotas himselfe, had free… |
+| p04044 (Book IV, Part I, Chapter II, §. XVII, sig. 481b–482a) | 1 | …ld, accused, his two other Brothers, Hector and Nicanor hauing beene lost in the present Warre. Hee was… |
+| p04045 (Book IV, Part I, Chapter II, §. XVII, sig. 482a) | 1 | … named vnto him Demetrius of the Kings Chamber, Nicanor, Amyntas, and some others, but spake not a word… |
+| p04171 (Book IV, Part I, Chapter III, §. XV, sig. 499b) | 1 | … put it in execution without further delay. But Nicanor, Captaine of the Garrison, which kept one of th… |
+| p04172 (Book IV, Part I, Chapter III, §. XV, sig. 499b–500a) | 3 | Nicanor, as a trusty follower of Cassander, was by him … |
+| p04173 (Book IV, Part I, Chapter III, §. XV, sig. 500a) | 3 | … returne into Macedon, had peremptorily charged Nicanor to restore to the Athenians the places which he… |
+| p04178 (Book IV, Part I, Chapter III, §. XVI, sig. 501a) | 2 | …Asia. Cassander also 〈◊ 〉 his whole Fleet vnder Nicanor, who taking along with him some ships of Antigo… |
+| p04286 (Book IV, Part I, Chapter V, §. VII, sig. 513b) | 1 | …friends could not doe for him; his enemies did. Nicanor, to whom Antigonus had committed his Armie in M… |
+| p04287 (Book IV, Part I, Chapter V, §. VII, sig. 513b–514a) | 1 | …ere he lay secretly waiting for some aduantage. Nicanor thought that hee had beene fled, and was the le… |
+
 ### Amenophis
 
 - Occurrences: 35
@@ -2812,40 +3877,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03189 (Book II, Part I, Chapter XXVI, §. IV, sig. 357b) | 1 | SETHOSIS, or Zethus, raigned after his Father Amenophis, fiftie fiue yeeres. To him are ascribed the fa… |
 | p03191 (Book II, Part I, Chapter XXVI, §. IV, sig. 357b–358a) | 1 | … nothing worth rehearsall of this Ramses, or of Amenophis, and Annemenes, that followed him in order, the… |
 | p03230 (Book II, Part I, Chapter XXVII, §. II, sig. 362b–363a) | 2 | …nd others, that are found in Iosephus, touching Amenophis and his children, to the storie of Amasis, & Ac… |
-
-### ISMAEL
-
-- Occurrences: 34
-- Candidates: ishmael (Ishmael); ismael-who-slew-gedaliah (Ismael)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:iohanan:description | 1 | …wes, who discouered vnto Godoliah the intent of Ismael. No yeere of the World was taken for him. Displ… |
-| note:person:ishmael:name-form:0:citation | 1 | …ter III, §. XIII, sig. 72b. The passage prints “Ismael”. |
-| note:person:ismael-who-slew-gedaliah:description | 2 | Named in Raleigh's History of the World (1617). Ismael of the bloud of the Kings of Iuda, whom Baalis … |
-| note:person:ismael-who-slew-gedaliah:summary | 1 | Raleigh names Ismael in the History of the World (1617). |
-| p00982 (Book I, Part I, Chapter III, §. XIII, sig. 72b) | 1 | … must be found neerer home, where the sonnes of Ismael inhabited, and which Countrie Saul wasted: for … |
-| p00985 (Book I, Part I, Chapter III, §. XIV, sig. 73a–73b) | 5 | …Hauilah, according to the Scriptures: Habitauit ISMAEL ab Hauilah vnto Sur, quae respicit Aegyptum oeu… |
-| p00986 (Book I, Part I, Chapter III, §. XIV, sig. 73b–74a) | 1 | …manus omnium contra eum; His hand( sayth God of ISMAEL) shall bee against all men, and euery mans hand… |
-| p01033 (Book I, Part I, Chapter V, §. IV, sig. 83a) | 2 | … therefore the Euangelist nameth Isaac, and not Ismael, though Ismael were first in time: so doth he t… |
-| p01247 (Book I, Part I, Chapter VIII, §. VII, sig. 118b–119a) | 1 | …ountrie tooke name of Kedar the second sonne of Ismael, of whom a people of equall fiercenesse to any … |
-| p01576 (Book II, Part I, Chapter I, §. VI, sig. 161b) | 2 | …s age. And it was in Canaan that Hagar bare him Ismael, when Abraham had liued 86. yeeres. It was at G… |
-| p01577 (Book II, Part I, Chapter I, §. VI, sig. 161b) | 1 | … liued till Isaac had beene 35. yeeres old, and Ismael, 49. both which must then haue been borne in Me… |
-| p01914 (Book II, Part I, Chapter VI, §. I, sig. 207b–208a) | 2 | …◊ 〉 the Idumaeans: of Madian the Madianites: of Ismael, the eldest son of Abraham, came the Ismaelites… |
-| p01915 (Book II, Part I, Chapter VI, §. I, sig. 208a) | 2 | So also in the posteritie of Ismael, it might remaine as a seede or pretence of enm… |
-| p01941 (Book II, Part I, Chapter VI, §. III, sig. 209a) | 1 | …bee this: That the twelue Princes which came of Ismael, were content to leaue those barren Desarts of … |
-| p02104 (Book II, Part I, Chapter VII, §. IV, subsection V, sig. 226b) | 1 | …ea was so called of Iethur one of the sonnes of Ismael, it is placed in the bounds of Coelesyria and A… |
-| p02216 (Book II, Part I, Chapter VIII, §. III, sig. 234b–235a) | 1 | …ake name of their sonnes, I no where finde. And Ismael also had a sonne called Thema: of whom it is no… |
-| p02333 (Book II, Part I, Chapter X, §. IV, subsection I, sig. 244a) | 1 | …erward lewes: by Esau or Edom the Idumaeans: by Ismael the eldest sonne of Abraham, the 〈◊ 〉: and by K… |
-| p02334 (Book II, Part I, Chapter X, §. IV, subsection I, sig. 244a) | 1 | …eld Idumaea, which bounded Canaan on the South. Ismael tooke from the South-east part of the Dead Sea;… |
-| p02340 (Book II, Part I, Chapter X, §. IV, subsection I, sig. 244b) | 1 | …e sonnes of Moab and Ammon, Midian, Amalek, and Ismael. Yet the reason seemeth plaine enough why Ammon… |
-| p02352 (Book II, Part I, Chapter X, §. IV, subsection III, sig. 246a) | 1 | …ch neighboureth Iudaea. For Pharan inhabited by Ismael, whose people Ptolomie calleth Pharanites, in s… |
-| p02383 (Book II, Part I, Chapter X, §. VI, sig. 249b) | 1 | …ter whose taking by Nabuchodonosor, Baalis 〈◊ 〉 Ismael of the bloud of the Kings of Iuda, to slay Geda… |
-| p02433 (Book II, Part I, Chapter XII, §. I, sig. 256a) | 1 | …t of the Iewes) he was slaine by the treason of Ismael, one of the royall bloud of Iuda, as it is Hier… |
-| p03357 (Book II, Part I, Chapter XXVIII, §. VI, sig. 380a–380b) | 1 | … by Nabuchodonosor. This practice and intent of Ismael had beene formerly discouered vnto 〈◊ 〉 by Ioha… |
-| p03358 (Book II, Part I, Chapter XXVIII, §. VI, sig. 380b) | 1 | Iudaea being now left without a Gouernour( for Ismael durst not take it vpon him, but retired himself… |
-| p03399 (Book III, Part I, Chapter I, §. VII, sig. 388a) | 1 | …d of Baalis King of the Ammonites, when he sent Ismael, a Prince of the bloud of Iuda, to 〈◊ 〉 Gedalia… |
 
 ### Hezekiah
 
@@ -2918,43 +3949,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02655 (Book II, Part I, Chapter XVI, §. V, sig. 289b–290a) | 1 | … only by his wicked Edomite Doeg murthered this Abimelech and 85. Priests of Nob. but also he destroyed t… |
 | p02741 (Book II, Part I, Chapter XVII, §. X, sig. 301b) | 1 | …tims, which the Scriptures haue named, was that Abimelech which loued Sara, Abrahams wife. |
 | p02742 (Book II, Part I, Chapter XVII, §. X, sig. 301b) | 3 | The second Abimelech liued at once with Isaac, to whom Isaac repaire… |
-
-### Demetrius
-
-- Occurrences: 32
-- Candidates: demetrius (Demetrius); demetrius-son-of-antiochus-the-great (Demetrius); demtrius (Demetrius)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:antiochus-son-of-demetrius:description | 1 | …ry of the World (1617). The Antiochus, sonne of Demetrius, who pursued Tryphon and besieged him in Dor. N… |
-| note:person:demetrius-phalereus:description | 1 | Named in Raleigh's History of the World (1617). Demetrius Phalereus, whose statues Plinie numbers. Not th… |
-| note:person:demetrius-son-of-antiochus-the-great:description | 2 | …d in Raleigh's History of the World (1617). The Demetrius he calls one of the sonnes of Antiochus the gre… |
-| note:person:demetrius-son-of-antiochus-the-great:summary | 1 | Raleigh names Demetrius in the History of the World (1617). |
-| note:person:demetrius:name-form:0:citation | 1 | …nological Table, sig. 793a. The passage prints “Demetrius”. |
-| note:person:demetrius:summary | 1 | Demetrius is dated in Raleigh's chronological table (1617… |
-| note:person:demtrius:summary | 1 | Demetrius is dated in Raleigh's chronological table (1617… |
-| note:person:nicanor-lieutenant-of-demetrius:description | 1 | …ory of the World (1617). Nicanor, Lieutenant to Demetrius, overthrown by Iudas Macchabaeus. Not Seleucus … |
-| p00686 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | …aza, which Ptolemie and Seleucus wanne, against Demetrius the sonne of Antigonus. |
-| p00688 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | …tie enterprizes, taken in hand by Antigonus and Demetrius, with ill successe. |
-| p00690 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | §. X. How Demetrius, the sonne of Antigonus, gaue libertie to Athen… |
-| p00691 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 2 | §. XI. The great victorie of Demetrius against Ptolemie in Cyprus. How Antigonus and D… |
-| p00694 (Contents, Book IV, Part I, Chapter VI, sig. 38a) | 1 | §. II. How the Citie of Rhodes was besieged by Demetrius. |
-| p00695 (Contents, Book IV, Part I, Chapter VI, sig. 38a) | 1 | §. III. How Demetrius preuailed in Greece. Cassander desires peace of… |
-| p00697 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | §. V. How Demetrius, forsaken by the Athenians after his ouerthrow,… |
-| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 2 | …s in Macedon. The death of Cassanders children. Demetrius gets the Kingdome of Macedon, 〈◊ 〉 in warre aga… |
-| p00700 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | §. VIII. How Demetrius, gathering forces, enterprised many things with… |
-| p00706 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | §. IIII. How Antigonus, the sonne of Demetrius deliuered Macedon from the Gaules. How Pyrrhus … |
-| p00763 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | §. III. Philip, at the perswasion of Demetrius Pharius, enters into League with Hannibal again… |
-| p00764 (Contents, Book V, Part I, Chapter IIII, sig. 40b) | 1 | …to his naturall vices, being therein soothed by Demetrius Pharius. His desire to tyrannize vpon the free … |
-| p00787 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | … for warre, obtaines peace at Rome by his sonne Demetrius; of whom thenceforth he becomes iealous. |
-| p00789 (Contents, Book V, Part I, Chapter VI, sig. 42a) | 1 | … 〉. His crueltie. He suspecteth his sonne 〈◊ 〉. Demetrius 〈◊ 〉 by his brother 〈◊ 〉; and shortly after sla… |
-| p02057 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b) | 1 | …as the aforesaid Alexander in the warre against Demetrius one of the sonnes of Antiochus the great with w… |
-| p02072 (Book II, Part I, Chapter VII, §. III, subsection VII, sig. 223a) | 1 | …hat Ionathas Machabaeus ouer-threw the Armie of Demetrius. |
-| p02102 (Book II, Part I, Chapter VII, §. IV, subsection V, sig. 226a) | 1 | …re f Ionathas Macchabaeus attended the Armie of Demetrius, who fled from him, and remoued by night. |
-| p02167 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a) | 1 | …ereof, Tryphon fled from Antiochus the sonne of Demetrius: where he was by the same Antiochus besieged wi… |
-| p02169 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a–231b) | 1 | …w a part of the Armie of Nicanor, Lieutenant to Demetrius: an armie drawn into Iudaea by a traiterous Iew… |
-| p02282 (Book II, Part I, Chapter X, §. I, sig. 240b) | 1 | …ne by Bacchides and Alcimus, the Lieutenants of Demetrius. Afterward it was taken by Ionathas: and the re… |
 
 ### Amos
 
@@ -3045,6 +4039,39 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02824 (Book II, Part I, Chapter XIX, §. III, sig. 309a–309b) | 1 | …teritie, for the golden Calues that he erected. Ioram had all his sonnes slaine by the Philistims, an… |
 | p02847 (Book II, Part I, Chapter XIX, §. VII, sig. 313a) | 1 | …saphat visited at Samaria, and caused his sonne Ioram to marrie Athalia, this Achabs daughter. |
 | p02966 (Book II, Part I, Chapter XXII, §. VII, sig. 329b) | 1 | … succeeded vnto Elias, about the first yeere of Ioram the sonne of Ahab King of Israel, dyed( as some… |
+
+### Eurydice
+
+- Occurrences: 28
+- Candidates: eurydice-of-macedon (Eurydice of Macedon); eurydice-wife-of-aridaeus (Eurydice wife of Aridaeus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:alexander-ii-of-macedon:description | 1 | …17). Alexander the second, sonne of Amyntas and Eurydice, who raigned not much aboue one yeere. He is no… |
+| note:person:aridaeus:description | 1 | …eus, Philips base sonne by Philinna, married to Eurydice, whom Olympias put to death. The printed spelli… |
+| note:person:eurydice-of-macedon:description | 1 | Named in Raleigh's History of the World (1617). Eurydice the Illyrian, wife of Amyntas the second, mothe… |
+| note:person:eurydice-of-macedon:name-form:0:citation | 1 | …Chapter I, §. I, sig. 461a. The passage prints “Eurydice”. |
+| note:person:eurydice-wife-of-aridaeus:description | 1 | Named in Raleigh's History of the World (1617). Eurydice, Daughter of Cyna and Amyntas, married to Phili… |
+| note:person:eurydice-wife-of-aridaeus:name-form:0:citation | 1 | …r I, §. IX, sig. 464b–465a. The passage prints “Eurydice”. |
+| note:person:euryone:description | 1 | …ne or Exione, Daughter of Amyntas the second by Eurydice. The two names were left as one woman. No yeere… |
+| p00656 (Contents, Book IV, Part I, Chapter III, sig. 37a–37b) | 1 | §. X. Quarrels betweene Eurydice the Queene, and Python the Protector. Python re… |
+| p00665 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | … affected mutually. Olympias takes Aridaeus and Eurydice, whom she 〈◊ 〉 puts to death. |
+| p00669 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | …ssander celebrates the funerall of Aridaeus and Eurydice; and seekes to make himselfe King of Macedon. |
+| p03879 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | Amyntas the second had by his Wife Eurydice, the Illyrian, three Sonnes; Alexander the seco… |
+| p03881 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | … affirmeth, that he perished by the practice of Eurydice his Mother, as Alexander did. |
+| p03883 (Book IV, Part I, Chapter I, §. II, sig. 461a–461b) | 1 | …LIP the second, the yongest sonne of Amyntas by Eurydice, hauing beene instructed in all knowledge requi… |
+| p03910 (Book IV, Part I, Chapter I, §. IX, sig. 464b–465a) | 2 | …aughter Cyna, who 〈◊ 〉 by him a Daughter called Eurydice, who was married to Philips base sonne Aridaeus… |
+| p04094 (Book IV, Part I, Chapter III, §. I, sig. 488a) | 1 | …ander in the beginning of his raigne. Wherefore Eurydice the sole issue of his marriage, ought in reason… |
+| p04096 (Book IV, Part I, Chapter III, §. I, sig. 488b) | 1 | …cubine of no account) who had married the Ladie Eurydice before mentioned, were next in course. Of Cleop… |
+| p04157 (Book IV, Part I, Chapter III, §. X, sig. 497a) | 1 | …oo weake to sustaine so important a charge. For Eurydice, wife to King Aridaeus, was come to her husband… |
+| p04158 (Book IV, Part I, Chapter III, §. X, sig. 497a–497b) | 3 | …her selfe, had slaine her. Shee brought vp this Eurydice in the same vnwomanly art of warre, who now amo… |
+| p04189 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | …d affected mutually. OLYMPIAS takes ARIDEVS and EVRYDICE, whom shee cruelly puts to death. |
+| p04193 (Book IV, Part I, Chapter III, §. XIX, sig. 502b) | 1 | Eurydice the Queene discouering plainely this intent, an… |
+| p04199 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | Eurydice hearing these newes, wrote very earnestly to Ca… |
+| p04200 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 2 | …e stricken, by the reuolt of those who followed Eurydice. For as soone as the Macedonians beheld Olympia… |
+| p04201 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | … who tooke away his life by cruell torments: to Eurydice she sent a sword, a halter, and a cup of poyson… |
+| p04212 (Book IV, Part I, Chapter III, §. XX, subsection IV, sig. 504b) | 1 | …ssander gaue honourable buriall to Aridaeus and Eurydice, among their Progenitors, Kings of Macedon. And… |
 
 ### Iair
 
@@ -3157,6 +4184,36 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02524 (Book II, Part I, Chapter XIII, §. VI, sig. 268b–269a) | 1 | …d of wearinesse in the flight, and pursuit. But Apollonius saith that the Harpyes did couenant with the yo… |
 | p03365 (Book III, Part I, Chapter I, §. II, sig. 382b) | 1 | … Epiphanes. This fond supposition of his, 〈◊ 〉, Apollonius, and others, haue sufficiently answered. For th… |
 
+### Solinus
+
+- Occurrences: 24
+- Candidates: solinus (Solinus); solinus-of-aegialia (Solinus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:helice:description | 1 | …y of the World (1617). Helice, daughter of King Solinus, whom Ion married, and by whose name he built a… |
+| note:person:iphitus:description | 1 | …gh's History of the World (1617). Iphitus, whom Solinus calleth Iphiclus, who instituted the Olympiads.… |
+| note:person:solinus-of-aegialia:description | 2 | Named in Raleigh's History of the World (1617). Solinus, who raigned in Aegialia and gaue his daughter … |
+| note:person:solinus-of-aegialia:summary | 1 | Raleigh names Solinus in the History of the World (1617). |
+| note:person:solinus:description | 1 | Named in Raleigh's History of the World (1617). Solinus, who confirms that Bethsan was Nysa. No yeere o… |
+| note:person:solinus:summary | 1 | Raleigh names Solinus in the History of the World (1617). |
+| p00938 (Book I, Part I, Chapter III, §. VII, sig. 64b–65a) | 1 | … the celestiall Paradise, and not this of Eden. Solinus, I grant, reporteth, that there is a place exce… |
+| p01111 (Book I, Part I, Chapter VII, §. II, sig. 94b–95a) | 1 | … or the 〈◊ 〉 Sea. For whereas Mela, Plinie, and Solinus witnesse, that the Citie of Ioppe in Iudaea was… |
+| p01118 (Book I, Part I, Chapter VII, §. III, sig. 95b–96a) | 2 | …e of Thessalie( of all other the highest, sayth Solinus) was by reason thereof( as Strabo witnesseth) s… |
+| p01385 (Book I, Part I, Chapter VIII, §. XV, subsection V, sig. 135a–135b) | 2 | … of gold are kept by Griffins: which Mountaynes Solinus affirmeth to be in Scythia Asiatica, in these w… |
+| p02146 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 229b) | 1 | …his Nurse there buried, of the same name; which Solinus confirmes. Afterward when the 〈◊ 〉 inuaded Asia… |
+| p02276 (Book II, Part I, Chapter X, §. I, sig. 240a) | 1 | …le( for so I take it) is confirmed by Iosephus, Solinus, and Plinie. Marcus Scaurus during his office o… |
+| p02579 (Book II, Part I, Chapter XIV, §. I, sig. 279a) | 1 | …, accounts it 432. later then the fall of Troy. Solinus in expresse wordes, makes the institution of th… |
+| p02661 (Book II, Part I, Chapter XVI, §. VI, sig. 290b–291a) | 1 | …called Aegialos, or Aegialia: In which Countrie Solinus then raigning, thought it safer to giue his Dau… |
+| p03062 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 1 | …om Dionysius Halicarnassaeus, Diodorus Siculus, Solinus, and many others adhere. |
+| p03092 (Book II, Part I, Chapter XXIII, §. VII, sig. 345a) | 1 | …ere of the sixth Olympiad. But Halicarnassaeus, Solinus Antiochenus, Clemens Alexandrinus, and Eusebius… |
+| p03124 (Book II, Part I, Chapter XXIV, §. V, sig. 349a) | 1 | …o draue the Tuscans out of that 〈◊ 〉, built it. Solinus bestowes the honour of building Rome vpon 〈◊ 〉,… |
+| p03500 (Book III, Part I, Chapter III, §. V, sig. 399b–400a) | 1 | …lous: for besides the reports of Saint Heirome, Solinus, and Orosius, Aristotle in the third of his Pol… |
+| p03866 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | … valour, and many other vertues, much renowned. Solinus, Plinie, Iustine, Eusebius, 〈◊ 〉, Antiochenus, … |
+| p03981 (Book IV, Part I, Chapter II, §. VII, sig. 474a) | 1 | …int Augustine, by Didore, Herodotns, 〈◊ 〉, 〈◊ 〉 Solinus, Arrianus, 〈◊ 〉, and others, and indeed our Bat… |
+| p04030 (Book IV, Part I, Chapter II, §. XV, sig. 479b) | 1 | …no, there were any such kinde of people. Iulius Solinus seates them in the North parts of Asia the less… |
+
 ### Hermes
 
 - Occurrences: 23
@@ -3210,35 +4267,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03184 (Book II, Part I, Chapter XXVI, §. III, sig. 357a) | 1 | …d in this age; but that Armeus, was Danaus; and Ramesses, Aegyptus; is more then Reineccius beleeues: he… |
 | p03187 (Book II, Part I, Chapter XXVI, §. III, sig. 357a–357b) | 1 | After Ramesses, his sonne Amenophis held the Kingdome fortie y… |
 
-### Solinus
-
-- Occurrences: 23
-- Candidates: solinus (Solinus); solinus-of-aegialia (Solinus)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:helice:description | 1 | …y of the World (1617). Helice, daughter of King Solinus, whom Ion married, and by whose name he built a… |
-| note:person:iphitus:description | 1 | …gh's History of the World (1617). Iphitus, whom Solinus calleth Iphiclus, who instituted the Olympiads.… |
-| note:person:solinus-of-aegialia:description | 2 | Named in Raleigh's History of the World (1617). Solinus, who raigned in Aegialia and gaue his daughter … |
-| note:person:solinus-of-aegialia:summary | 1 | Raleigh names Solinus in the History of the World (1617). |
-| note:person:solinus:description | 1 | Named in Raleigh's History of the World (1617). Solinus, who confirms that Bethsan was Nysa. No yeere o… |
-| note:person:solinus:summary | 1 | Raleigh names Solinus in the History of the World (1617). |
-| p00938 (Book I, Part I, Chapter III, §. VII, sig. 64b–65a) | 1 | … the celestiall Paradise, and not this of Eden. Solinus, I grant, reporteth, that there is a place exce… |
-| p01111 (Book I, Part I, Chapter VII, §. II, sig. 94b–95a) | 1 | … or the 〈◊ 〉 Sea. For whereas Mela, Plinie, and Solinus witnesse, that the Citie of Ioppe in Iudaea was… |
-| p01118 (Book I, Part I, Chapter VII, §. III, sig. 95b–96a) | 2 | …e of Thessalie( of all other the highest, sayth Solinus) was by reason thereof( as Strabo witnesseth) s… |
-| p01385 (Book I, Part I, Chapter VIII, §. XV, subsection V, sig. 135a–135b) | 2 | … of gold are kept by Griffins: which Mountaynes Solinus affirmeth to be in Scythia Asiatica, in these w… |
-| p02146 (Book II, Part I, Chapter VII, §. VII, subsection I, sig. 229b) | 1 | …his Nurse there buried, of the same name; which Solinus confirmes. Afterward when the 〈◊ 〉 inuaded Asia… |
-| p02276 (Book II, Part I, Chapter X, §. I, sig. 240a) | 1 | …le( for so I take it) is confirmed by Iosephus, Solinus, and Plinie. Marcus Scaurus during his office o… |
-| p02579 (Book II, Part I, Chapter XIV, §. I, sig. 279a) | 1 | …, accounts it 432. later then the fall of Troy. Solinus in expresse wordes, makes the institution of th… |
-| p02661 (Book II, Part I, Chapter XVI, §. VI, sig. 290b–291a) | 1 | …called Aegialos, or Aegialia: In which Countrie Solinus then raigning, thought it safer to giue his Dau… |
-| p03062 (Book II, Part I, Chapter XXIII, §. V, sig. 342b) | 1 | …om Dionysius Halicarnassaeus, Diodorus Siculus, Solinus, and many others adhere. |
-| p03092 (Book II, Part I, Chapter XXIII, §. VII, sig. 345a) | 1 | …ere of the sixth Olympiad. But Halicarnassaeus, Solinus Antiochenus, Clemens Alexandrinus, and Eusebius… |
-| p03124 (Book II, Part I, Chapter XXIV, §. V, sig. 349a) | 1 | …o draue the Tuscans out of that 〈◊ 〉, built it. Solinus bestowes the honour of building Rome vpon 〈◊ 〉,… |
-| p03500 (Book III, Part I, Chapter III, §. V, sig. 399b–400a) | 1 | …lous: for besides the reports of Saint Heirome, Solinus, and Orosius, Aristotle in the third of his Pol… |
-| p03866 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | … valour, and many other vertues, much renowned. Solinus, Plinie, Iustine, Eusebius, 〈◊ 〉, Antiochenus, … |
-| p03981 (Book IV, Part I, Chapter II, §. VII, sig. 474a) | 1 | …int Augustine, by Didore, Herodotns, 〈◊ 〉, 〈◊ 〉 Solinus, Arrianus, 〈◊ 〉, and others, and indeed our Bat… |
-
 ### Tantalus
 
 - Occurrences: 23
@@ -3268,6 +4296,34 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02481 (Book II, Part I, Chapter XIII, §. II, sig. 264a) | 1 | …hers expound this fable otherwise and say, That Tantalus, though he excelled in riches, yet being thirst… |
 | p02482 (Book II, Part I, Chapter XIII, §. II, sig. 264a) | 1 | Others conceiue where it is fained of Tantalus, that he gaue the Nectar and Ambrosia of the Go… |
 
+### Cassanders
+
+- Occurrences: 21
+- Candidates: cassander (Cassander); cassander-of-caria (Cassander of Caria)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:aeacides:description | 1 | …ns against Cassander, and was killed by Philip, Cassanders Lieutenant, an unfortunate Prince who perished … |
+| note:person:cassander-of-caria:name-form:0:citation | 1 | …hapter V, §. IV, sig. 511b. The passage prints “Cassanders”. |
+| note:person:cassander:name-form:1:citation | 1 | …II, §. XIV, sig. 499a–499b. The passage prints “Cassanders”. |
+| note:person:philip-lieutenant-of-cassander:description | 1 | … Raleigh's History of the World (1617). Philip, Cassanders Lieutenant, who wasted the Country of the Aetol… |
+| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | …yrrhus, and his doings in Macedon. The death of Cassanders children. Demetrius gets the Kingdome of Macedo… |
+| p04168 (Book IV, Part I, Chapter III, §. XIV, sig. 499a–499b) | 2 | … needed no other instructions to informe him of Cassanders drift, than the newes of his departure. He was … |
+| p04173 (Book IV, Part I, Chapter III, §. XV, sig. 500a) | 1 | …in theirs; yet rather wished in theirs, than in Cassanders. His sonne Alexander not ignorant of this, made… |
+| p04205 (Book IV, Part I, Chapter III, §. XX, subsection I, sig. 503b) | 1 | …t finding certaine passages taken in the way by Cassanders men, they called vpon him to retire, and quit t… |
+| p04208 (Book IV, Part I, Chapter III, §. XX, subsection II, sig. 504a) | 1 | …selfe great vnlikelihoods. But Olympias, to win Cassanders fauour, very earnestly required him vpon his fa… |
+| p04210 (Book IV, Part I, Chapter III, §. XX, subsection III, sig. 504a–504b) | 1 | …red of those whom she had slaine. But it was at Cassanders instigation; who( to hasten the execution) sent… |
+| p04267 (Book IV, Part I, Chapter V, §. III, sig. 511a) | 1 | In Peloponnesus, Cassanders men had, with much bloudshed, 〈◊ 〉 afflicted th… |
+| p04271 (Book IV, Part I, Chapter V, §. IV, sig. 511a–511b) | 1 | …de, and 〈◊ 〉 himselfe to beare no Armes against Cassanders friends. |
+| p04273 (Book IV, Part I, Chapter V, §. IV, sig. 511b) | 1 | …ught vpon his estates in those parts by the two Cassanders. |
+| p04277 (Book IV, Part I, Chapter V, §. V, sig. 512a) | 1 | …m his owne Bands. The like successe had Philip, Cassanders Lieutenant, against the Aetolians. For he waste… |
+| p04278 (Book IV, Part I, Chapter V, §. V, sig. 512a–512b) | 2 | …towing 〈◊ 〉 vpon all the Cities he tooke out of Cassanders hands. The whole Countrie of Peloponnesus( exce… |
+| p04310 (Book IV, Part I, Chapter V, §. IX, sig. 516b–517a) | 1 | …st one that is equall to them all in puissance, Cassanders friends had left him in an ill case; but he cou… |
+| p04323 (Book IV, Part I, Chapter V, §. X, sig. 518b) | 1 | …uen; it being thought that a fleet of Ptolomie, Cassanders good friend, had beene arriued. But when it was… |
+| p04377 (Book IV, Part I, Chapter VI, §. VII, sig. 526a) | 1 | …PYRRHVS and his doings in Macedon. The death of CASSANDERS children. DEMETRIVS gets the Kingdome of Macedo… |
+| p04379 (Book IV, Part I, Chapter VI, §. VII, sig. 526a–526b) | 1 | Antipater, the elder of Cassanders sonnes, was so farre too weake for Pyrrhus, tha… |
+
 ### Henry
 
 - Occurrences: 21
@@ -3276,11 +4332,11 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:event:death-of-henry-ii-of-france:summary | 1 | Death of King Henry II of France |
 | note:event:edict-of-nantes:chronologies:1:note | 1 | Issued by Henry IV; also p. 237. |
 | note:event:stanley-meets-mutesa:summary | 1 | Henry Morton Stanley meets King Mutesa; his appeal pr… |
 | note:event:swedish-crusade-in-finland:summary | 1 | Erik IX invades Finland with Henry of Uppsala |
 | note:event:williams-mission-to-maori:summary | 1 | Henry and William Williams begin work among the Maori |
+| note:person:henry-ii:description | 1 | Named in Raleigh's History of the World (1617). Henry the second, King of France, whose death bounds … |
 | note:person:henry-of-austria:description | 1 | Named in Raleigh's History of the World (1617). Henry Duke of Austrea, brother to Conrad the third. N… |
 | note:person:henry-of-austria:summary | 1 | Raleigh names Henry in the History of the World (1617). |
 | note:person:henry:summary | 1 | Raleigh names Henry in the History of the World (1617). |
@@ -3320,58 +4376,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02117 (Book II, Part I, Chapter VII, §. IV, subsection VI, sig. 227a–227b) | 1 | …of Sisara Lieutenant of the Armie of the second Iabin: from whence not farre off towards the Sea of G… |
 | p02495 (Book II, Part I, Chapter XIII, §. IV, sig. 265b) | 2 | …n their sinnes were againe ripe for punishment, Iabin King of Hazor, after the death of Ehud, inuaded… |
 | p02496 (Book II, Part I, Chapter XIII, §. IV, sig. 265b–266a) | 1 | …ime of subiection, to hold correspondencie with Iabin the Canaanite, yet when occasion offered them m… |
-
-### Perdiccas
-
-- Occurrences: 20
-- Candidates: perdiccas-i (Perdiccas the first); perdiccas-ii (Perdiccas the second); perdiccas-iii (Perdiccas the third)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:amyntas-son-of-perdiccas:description | 1 | …d (1617). Amyntas, the sonne of Philips Brother Perdiccas, of whom Philip had the protection, who had the… |
-| note:person:cleopatra-of-macedon:description | 1 | …(1617). Cleopatra, the Mother of the young King Perdiccas, to whom Archelaus excused the drowning. She is… |
-| note:person:perdiccas-i:description | 1 | Named in Raleigh's History of the World (1617). Perdiccas the first, the sonne of Tyrimas, who appointed … |
-| note:person:perdiccas-i:name-form:0:citation | 1 | …Chapter I, §. I, sig. 460a. The passage prints “Perdiccas”. |
-| note:person:perdiccas-ii:description | 1 | Named in Raleigh's History of the World (1617). Perdiccas the second, the sonne of Alexander, who liued i… |
-| note:person:perdiccas-ii:name-form:0:citation | 1 | …Chapter I, §. I, sig. 460b. The passage prints “Perdiccas”. |
-| note:person:perdiccas-iii:name-form:0:citation | 1 | …Chapter I, §. I, sig. 460b. The passage prints “Perdiccas”. |
-| note:person:ptolemy-alorites:description | 1 | …who slue Alexander the second and was slaine by Perdiccas. He is not Ptolemy Lagus. The one-word title wo… |
-| p00650 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. IIII. How Perdiccas employed his Armie. |
-| p00654 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. VIII. Perdiccas his Voyage into Egypt; and his dèath. |
-| p00657 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | …him in Nora. Hee vanquisheth other followers of Perdiccas. |
-| p03866 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | Perdiccas the first, the sonne of Tyrimas, gouerned one a… |
-| p03867 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 1 | Argoeus succeeded vnto Perdiccas, and ruled eight and twentie yeeres. |
-| p03873 (Book IV, Part I, Chapter I, §. I, sig. 460b) | 1 | …st sixe bookes. Hee left behind him two sonnes; Perdiccas, who was very yong, and Archelaus who was base … |
-| p03878 (Book IV, Part I, Chapter I, §. I, sig. 460b–461a) | 2 | …◊ 〉 the sonne of Philip, the sonne of the first Perdiccas, the sonne of Alexander the Rich; which Philip … |
-| p03880 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | …for three yeeres, but was soone after slaine by Perdiccas the brother of Alexander. Diodor hath it otherw… |
-| p03883 (Book IV, Part I, Chapter I, §. II, sig. 461a–461b) | 1 | … enough. For, not withstanding that his brother Perdiccas had his death accompanied with 〈◊ 〉 thousand Ma… |
-| p03910 (Book IV, Part I, Chapter I, §. IX, sig. 464b–465a) | 1 | …e thereof: for Amyntas the sonne of his Brother Perdiccas( of whom he had the protection during his infan… |
-| p04002 (Book IV, Part I, Chapter II, §. X, sig. 476a) | 1 | …ns, in all this terrible 〈◊ 〉, 〈◊ 〉, That 〈◊ 〉, Perdiccas and others of name 〈◊ 〉 wounded. Arriannus find… |
-
-### Pyrrhus
-
-- Occurrences: 20
-- Candidates: pyrrhus (Pyrrhus); pyrrhus-son-of-achilles (Pyrrhus)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:penthesilea:description | 1 | … Amazons, who arriued at Troy and was slaine by Pyrrhus. No yeere of the World was taken for her. Displ… |
-| note:person:pyrrhus-son-of-achilles:description | 2 | Named in Raleigh's History of the World (1617). Pyrrhus, the sonne of Achilles, who slew Penthesilea at… |
-| note:person:pyrrhus-son-of-achilles:summary | 1 | Raleigh names Pyrrhus in the History of the World (1617). |
-| note:person:pyrrhus:summary | 1 | Raleigh names Pyrrhus in the History of the World (1617). |
-| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 4 | §. VII. Of Pyrrhus, and his doings in Macedon. The death of Cassan… |
-| p00703 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | …tilius, vnto such time as they were assayled by Pyrrhus. |
-| p00704 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | §. II. How Pyrrhus warred vpon the Romans, and vanquished them in … |
-| p00705 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 2 | …I. The great troubles in Macedon and Sicil. How Pyrrhus, being inuited into Sicil, forsooke Italie; wan… |
-| p00706 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | …emetrius deliuered Macedon from the Gaules. How Pyrrhus wonne the Kingdome of Macedon from Antigonus. |
-| p00707 (Contents, Book IV, Part I, Chapter VII, sig. 38b) | 1 | §. V. How Pyrrhus assayled Sparta without successe. His enterpris… |
-| p00733 (Contents, Book V, Part I, Chapter II, sig. 39b) | 1 | §. VI. The estate of Greece from the death of Pyrrhus, to the reigne of Philip the sonne of Demerrius… |
-| p01098 (Book I, Part I, Chapter VI, §. VIII, sig. 93a) | 1 | …ly, by the Phlegians vtterly sackt: Thirdly, by Pyrrhus the sonne of Achilles: Fourthly, by the Armie o… |
-| p02599 (Book II, Part I, Chapter XIV, §. IV, sig. 282a) | 1 | … some proofe giuen of her valour, was slaine by Pyrrhus the sonne of Achilles. |
-| p02607 (Book II, Part I, Chapter XIV, §. VI, sig. 283a) | 1 | They who returned safe were Nestor, and Pyrrhus, whom Orestes afterward slew: also Idomeneus, a… |
-| p03963 (Book IV, Part I, Chapter II, §. IV, sig. 471a–471b) | 1 | …s, after that they had receiued an ouerthrow by Pyrrhus, returned him a more 〈◊ 〉 answere vpon the offe… |
 
 ### CYRIL
 
@@ -3447,6 +4451,28 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02608 (Book II, Part I, Chapter XIV, §. VI, sig. 283a–283b) | 1 | Aiax the sonne 〈◊ 〉 was drowned; 〈◊ 〉 fled into Cypr… |
 | p02974 (Book II, Part I, Chapter XXII, §. VIII, sig. 330b–331a) | 1 | It is by Sophocles reported of Aiax, that when, going to the warre of Troy, his fat… |
 
+### Caranus
+
+- Occurrences: 18
+- Candidates: caranus (Caranus); caranus-son-of-philip (Caranus son of Philip)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:caranus-son-of-philip:description | 2 | Named in Raleigh's History of the World (1617). Caranus, whom others call Philip, sonne of Philip by Cl… |
+| note:person:caranus-son-of-philip:name-form:0:citation | 1 | …hapter I, §. IX, sig. 465a. The passage prints “Caranus”. |
+| note:person:caranus:description | 1 | Named in Raleigh's History of the World (1617). Caranus of Argos, who followed a heard of Goats to Edes… |
+| note:person:caranus:summary | 1 | Raleigh names Caranus in the History of the World (1617). |
+| note:person:carranus-the-captain:description | 2 | Named in Raleigh's History of the World (1617). Caranus, by whose industry and valour with Erigyius Ale… |
+| note:person:cenus:description | 1 | …e is not Coenus, King of Macedon, who succeeded Caranus. The printed spelling is kept. No yeere of the … |
+| note:person:cisseus-of-macedon:description | 1 | …gh's History of the World (1617). Cisseus, whom Caranus ouerthrew when he became Lord of the rest of Ma… |
+| note:person:cleopatra-niece-of-attalus:description | 1 | …the Neece of Attalus, wife of Philip, mother of Caranus and Europa, whom Olympias murdered. She is not … |
+| note:person:coenus:description | 1 | …tory of the World (1617). Coenus, who succeeded Caranus and raigned twelue yeeres. The printed spelling… |
+| note:person:erigyius:description | 1 | …7). Erigyius, by whose industry and valour with Caranus Alexander subdued again the Arians. The printed… |
+| p03865 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 4 | … Assyrian Empire, Arbaces then gouerning Media; Caranus of Argos, commanded by an Oracle, to lead a Col… |
+| p03914 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | By Cleopatra, the 〈◊ 〉 of Attalus, he had Caranus, whom others call Philip: him, Olympias, the Mo… |
+| p04050 (Book IV, Part I, Chapter II, §. XVIII, sig. 482b–483a) | 1 | …e subdued againe by the industrie and valour of Caranus and Erigius; And now heresolues to finde out th… |
+
 ### Eleazar
 
 - Occurrences: 18
@@ -3487,31 +4513,27 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p01244 (Book I, Part I, Chapter VIII, §. VII, sig. 118a) | 1 | …th sonne of IAPHETH: and of MESCH, of ARAM, and MESHECH of IAPHETH. |
 | p01247 (Book I, Part I, Chapter VIII, §. VII, sig. 118b–119a) | 5 | The sixth sonne of Iapheth was Meshech, whom the Septuagint cal Mosoch: ( a part of th… |
 
-### Antipater
+### Phoenix
 
-- Occurrences: 17
-- Candidates: antipater (Antipater); antipater-father-of-herod (Antipater)
+- Occurrences: 18
+- Candidates: phoenix (Phoenix); phoenix-tutor-of-achilles (Phoenix)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:person:antipater-father-of-herod:description | 1 | Named in Raleigh's History of the World (1617). Antipater, father of the first Herod. No yeere of the Wor… |
-| note:person:antipater-father-of-herod:summary | 1 | Raleigh names Antipater in the History of the World (1617). |
-| note:person:antipater:description | 1 | Named in Raleigh's History of the World (1617). Antipater, Fatherin-law of Thessalonica, who put her to d… |
-| note:person:antipater:summary | 1 | Raleigh names Antipater in the History of the World (1617). |
-| note:person:thessalonica:description | 1 | …om Cassander married, afterward put to death by Antipater. The printed spelling is kept. No yeere of the … |
-| p00652 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. VI. Of the Peace granted to Athens by Antipater. Of Demosthenes his death. |
-| p00653 (Contents, Book IV, Part I, Chapter III, sig. 37a) | 1 | §. VII. How Craterus and Antipater were drawne from their Aetolian Warres into Asi… |
-| p00658 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | …. 〈◊ 〉 winnes Syria and Phoenicia. The death of Antipater. |
-| p00659 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | §. XIII. Of Polysperchon, who succeeded vnto Antipater in the Protectorship. The insurrection of Cassa… |
-| p02226 (Book II, Part I, Chapter IX, §. I, sig. 236a) | 1 | …tored and built by the first Herod the sonne of Antipater: who to flatter Caesar called it Sebaste. Herei… |
-| p02353 (Book II, Part I, Chapter X, §. IV, subsection III, sig. 246a) | 1 | …mpregnable, he was content by the perswasion of Antipater, to take a composition of monie, and to quit it… |
-| p02872 (Book II, Part I, Chapter XX, §. III, sig. 315b–316a) | 1 | … Iewes by sundry Nations had beene brought low; Antipater the Edomite, with Herod his Sonne, and others o… |
-| p03913 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | …ied, but shee was afterward by her Fatherin-law Antipater put to death. |
-| p03922 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | …andoned should haue made, demanded Philotas and Antipater to bee deliuered vnto them; as if Thebes alone,… |
-| p03926 (Book IV, Part I, Chapter II, §. II, sig. 466b) | 1 | … at home, Alexander, committing to the trust of Antipater both Greece and Macedon, in the first of the Sp… |
-| p03935 (Book IV, Part I, Chapter II, §. III, sig. 468a) | 1 | …ile gotten, hee sent threescore talents more to Antipater his Lieutenant in 〈◊ 〉 and Macedon. From Celena… |
-| p03960 (Book IV, Part I, Chapter II, §. IV, sig. 471a) | 1 | …leauied; the Lacedaemonians that warred against Antipater were beaten; foure thousand of those Greeks whi… |
+| note:person:phoenix-of-tenedos:description | 2 | Named in Raleigh's History of the World (1617). Phoenix a Tenedian, who with Artabazus had the leading … |
+| note:person:phoenix-of-thebes:description | 2 | Named in Raleigh's History of the World (1617). Phoenix, whom with Prothytes Alexander required the The… |
+| note:person:phoenix-tutor-of-achilles:description | 2 | Named in Raleigh's History of the World (1617). Phoenix, Tutor of Achilles at Troy. He is not Phoenix t… |
+| note:person:phoenix-tutor-of-achilles:summary | 1 | Raleigh names Phoenix in the History of the World (1617). |
+| note:person:phoenix:summary | 1 | Raleigh names Phoenix in the History of the World (1617). |
+| note:person:prothytes:description | 1 | …story of the World (1617). Prothytes, whom with Phoenix Alexander required the Thebans to deliuer. The … |
+| p02014 (Book II, Part I, Chapter VI, §. VIII, sig. 216b–217a) | 1 | … the tale be true. There liued also with Iosua, Phoenix and Cadmus, and neere the end of Iosuas life, I… |
+| p02177 (Book II, Part I, Chapter VIII, §. I, sig. 232a) | 1 | …d in Egypt, came thence with his sonnes Cadmus, Phoenix, Cyrus, and clilix, ( say Cedrenus and Curtius)… |
+| p02182 (Book II, Part I, Chapter VIII, §. I, sig. 232b) | 1 | …n their coasts, yet for my selfe I take it that Phoenix the sonne of Agenor gaue it that name. But that… |
+| p02190 (Book II, Part I, Chapter VIII, §. II, sig. 233a) | 2 | …nor liued at once with Iosua, to whom succeeded Phoenix, of whom that part of Canaan, and so farre towa… |
+| p02591 (Book II, Part I, Chapter XIV, §. III, sig. 280b–281a) | 1 | …he Greekes, his friend Patroclus, and his Tutor Phoenix; Aiax and Teucer, the sonnes of Telamon; Idomen… |
+| p03922 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | …sion, if they would only deliuer into his hands Phoenix and Prothytes, the stirrers vp of the Rebellion… |
+| p04154 (Book IV, Part I, Chapter III, §. VI, sig. 496a–496b) | 2 | …d fellow-souldiers, of whom hee could see none. Phoenix a Tenidian, and Artabazus a Persian, had the le… |
 
 ### Archelaus
 
@@ -3582,6 +4604,26 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02663 (Book II, Part I, Chapter XVI, §. VI, sig. 291a–291b) | 1 | …e: The eighth was the taking of the Mares which Diomedes King of Thrace fed with humane flesh: The ninth… |
 | p03124 (Book II, Part I, Chapter XXIV, §. V, sig. 349a) | 1 | …es and Circe; Romus the sonne of Emathion, whom Diomedes sent thither from Troy; or that one Romus, a Ty… |
 
+### Nachor
+
+- Occurrences: 16
+- Candidates: nachor-brother-of-abraham (Nachor); nahor (Nahor (son of Serug))
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:buz:description | 1 | …d (1617). Buz, the brother of Hus, the sonne of Nachor, from whom Elihu is called a Buzite. No yeere o… |
+| note:person:hus-son-of-nachor:description | 1 | …s History of the World (1617). Hus the sonne of Nachor, Abrahams brother. Kept apart from Hus the sonn… |
+| note:person:nachor-brother-of-abraham:description | 1 | Named in Raleigh's History of the World (1617). Nachor, Abrahams brother, whose sonne Hus Raleigh pref… |
+| note:person:nachor-brother-of-abraham:summary | 1 | Raleigh names Nachor in the History of the World (1617). |
+| note:person:nahor:name-form:2:citation | 1 | …vidual Nahor@Gen.11.22-Luk, prints the English “Nachor” beside Hebrew נָחוֹר (H5152G). A verse it list… |
+| p01571 (Book II, Part I, Chapter I, §. V, sig. 160b–161a) | 2 | …here it is said, That Moses had no respect vnto Nachor and Haran, because they were out of the Church,… |
+| p01575 (Book II, Part I, Chapter I, §. VI, sig. 161a–161b) | 1 | …t Sonnes, himselfe being begotten by his Father Nachor at 29. as other his Ancestors were at 30. The l… |
+| p01583 (Book II, Part I, Chapter I, §. VI, sig. 163a) | 1 | …y opinion affirme) that Moses had no respect of Nachor and Haran, who were not withstanding the parent… |
+| p02398 (Book II, Part I, Chapter X, §. VII, sig. 251b) | 5 | …te vpon Gen. 10. 23. or rather Hus the sonne of Nachor, Abrahams brother, the question is doubtfull. F… |
+| p02399 (Book II, Part I, Chapter X, §. VII, sig. 251b) | 1 | …ing of the Syrian Familie, or of the Familie of Nachor) it is implied that they were of other kindreds… |
+| p04145 (Book IV, Part I, Chapter III, §. VI, sig. 495a–495b) | 1 | …t Sonnes, himselfe being begotten by his Father Nachor at 29. as other his Ancestors were at 30. The l… |
+
 ### Telephus
 
 - Occurrences: 16
@@ -3623,6 +4665,25 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02207 (Book II, Part I, Chapter VIII, §. II, sig. 234a) | 1 | Ithobalus( or Iuthobalus, in Theophilus) son to the third brother Astarimus, who was th… |
 | p02760 (Book II, Part I, Chapter XVIII, §. I, sig. 302b) | 1 | …ntment of God: hee was also called Iediddia, or Theophilus, by Nathan, because the Lord loued him. |
 
+### Decius
+
+- Occurrences: 15
+- Candidates: decius-the-elder (Decius the Elder); decius-the-younger (Decius the Younger)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:decius-becomes-emperor:summary | 1 | Decius becomes Roman emperor (persecution follows) |
+| note:event:persecution-under-decius:summary | 1 | Persecution under Decius |
+| note:event:valerian-becomes-emperor:chronologies:1:note | 1 | …rinted as 253-260, two years after the death of Decius. |
+| note:person:decius-mus:description | 1 | Named in Raleigh's History of the World (1617). Decius Mus, Tribune of the people, who in their behalf… |
+| note:person:decius-the-elder:description | 2 | Named in Raleigh's History of the World (1617). Decius the Elder, Consul with Manlius Torquatus in the… |
+| note:person:decius-the-elder:name-form:0:citation | 1 | …apter VII, §. I, sig. 531b. The passage prints “Decius”. |
+| note:person:decius-the-younger:description | 2 | Named in Raleigh's History of the World (1617). Decius the Younger, son of Decius the Elder, who being… |
+| note:person:decius-the-younger:name-form:0:citation | 1 | …apter VII, §. I, sig. 531b. The passage prints “Decius”. |
+| note:person:manlius-torquatus:description | 1 | …1617). Manlius Torquatus, Consul with the elder Decius in the Latin war, who forbade any one to forsak… |
+| p04416 (Book IV, Part I, Chapter VII, §. I, sig. 531b) | 4 | Manlius Torquatus, and the elder Decius, were then Consulls, whom the Soothsayers aduer… |
+
 ### Eupolemus
 
 - Occurrences: 15
@@ -3642,29 +4703,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02764 (Book II, Part I, Chapter XVIII, §. I, sig. 303a–303b) | 1 | … King of Aegypt to Wife: for so Eusebius out of Eupolemus calls him. 〈◊ 〉 offered a thousand Sacrifices a… |
 | p02768 (Book II, Part I, Chapter XVIII, §. II, sig. 303b) | 1 | … measures of pure oyle yeerely. Eusebius out of Eupolemus in the ninth booke of his preparation the last … |
 | p02773 (Book II, Part I, Chapter XVIII, §. II, sig. 304a) | 1 | …erwise deliuered in the Scriptures, than either Eupolemus or Iosephus set it downe, but so, that in subst… |
-
-### Eurydice
-
-- Occurrences: 15
-- Candidates: eurydice-of-macedon (Eurydice of Macedon); eurydice-wife-of-aridaeus (Eurydice wife of Aridaeus)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:alexander-ii-of-macedon:description | 1 | …17). Alexander the second, sonne of Amyntas and Eurydice, who raigned not much aboue one yeere. He is no… |
-| note:person:aridaeus:description | 1 | …eus, Philips base sonne by Philinna, married to Eurydice, whom Olympias put to death. The printed spelli… |
-| note:person:eurydice-of-macedon:description | 1 | Named in Raleigh's History of the World (1617). Eurydice the Illyrian, wife of Amyntas the second, mothe… |
-| note:person:eurydice-of-macedon:name-form:0:citation | 1 | …Chapter I, §. I, sig. 461a. The passage prints “Eurydice”. |
-| note:person:eurydice-wife-of-aridaeus:description | 1 | Named in Raleigh's History of the World (1617). Eurydice, Daughter of Cyna and Amyntas, married to Phili… |
-| note:person:eurydice-wife-of-aridaeus:name-form:0:citation | 1 | …r I, §. IX, sig. 464b–465a. The passage prints “Eurydice”. |
-| note:person:euryone:description | 1 | …ne or Exione, Daughter of Amyntas the second by Eurydice. The two names were left as one woman. No yeere… |
-| p00656 (Contents, Book IV, Part I, Chapter III, sig. 37a–37b) | 1 | §. X. Quarrels betweene Eurydice the Queene, and Python the Protector. Python re… |
-| p00665 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | … affected mutually. Olympias takes Aridaeus and Eurydice, whom she 〈◊ 〉 puts to death. |
-| p00669 (Contents, Book IV, Part I, Chapter III, sig. 37b) | 1 | …ssander celebrates the funerall of Aridaeus and Eurydice; and seekes to make himselfe King of Macedon. |
-| p03879 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | Amyntas the second had by his Wife Eurydice, the Illyrian, three Sonnes; Alexander the seco… |
-| p03881 (Book IV, Part I, Chapter I, §. I, sig. 461a) | 1 | … affirmeth, that he perished by the practice of Eurydice his Mother, as Alexander did. |
-| p03883 (Book IV, Part I, Chapter I, §. II, sig. 461a–461b) | 1 | …LIP the second, the yongest sonne of Amyntas by Eurydice, hauing beene instructed in all knowledge requi… |
-| p03910 (Book IV, Part I, Chapter I, §. IX, sig. 464b–465a) | 2 | …aughter Cyna, who 〈◊ 〉 by him a Daughter called Eurydice, who was married to Philips base sonne Aridaeus… |
 
 ### Ioel
 
@@ -3706,25 +4744,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02501 (Book II, Part I, Chapter XIII, §. IV, sig. 266b) | 1 | … 〉, 〈◊ 〉, Triopas, Crotopus, Sthenelus, Danaus, Lynceus, Abas, Acrisius, Pelops. |
 | p02522 (Book II, Part I, Chapter XIII, §. VI, sig. 268b) | 2 | …f Vlysses, Atalanta a warlike virgine, Idas and Lynceus the sonnes of 〈◊ 〉, who afterwards in fight wit… |
 | p03183 (Book II, Part I, Chapter XXVI, §. III, sig. 357a) | 1 | …tra, one of his Daughters, did saue her husband Lynceus, and suffered him to escape; finally, That for … |
-
-### Nachor
-
-- Occurrences: 15
-- Candidates: nachor-brother-of-abraham (Nachor); nahor (Nahor (son of Serug))
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:buz:description | 1 | …d (1617). Buz, the brother of Hus, the sonne of Nachor, from whom Elihu is called a Buzite. No yeere o… |
-| note:person:hus-son-of-nachor:description | 1 | …s History of the World (1617). Hus the sonne of Nachor, Abrahams brother. Kept apart from Hus the sonn… |
-| note:person:nachor-brother-of-abraham:description | 1 | Named in Raleigh's History of the World (1617). Nachor, Abrahams brother, whose sonne Hus Raleigh pref… |
-| note:person:nachor-brother-of-abraham:summary | 1 | Raleigh names Nachor in the History of the World (1617). |
-| note:person:nahor:name-form:2:citation | 1 | …vidual Nahor@Gen.11.22-Luk, prints the English “Nachor” beside Hebrew נָחוֹר (H5152G). A verse it list… |
-| p01571 (Book II, Part I, Chapter I, §. V, sig. 160b–161a) | 2 | …here it is said, That Moses had no respect vnto Nachor and Haran, because they were out of the Church,… |
-| p01575 (Book II, Part I, Chapter I, §. VI, sig. 161a–161b) | 1 | …t Sonnes, himselfe being begotten by his Father Nachor at 29. as other his Ancestors were at 30. The l… |
-| p01583 (Book II, Part I, Chapter I, §. VI, sig. 163a) | 1 | …y opinion affirme) that Moses had no respect of Nachor and Haran, who were not withstanding the parent… |
-| p02398 (Book II, Part I, Chapter X, §. VII, sig. 251b) | 5 | …te vpon Gen. 10. 23. or rather Hus the sonne of Nachor, Abrahams brother, the question is doubtfull. F… |
-| p02399 (Book II, Part I, Chapter X, §. VII, sig. 251b) | 1 | …ing of the Syrian Familie, or of the Familie of Nachor) it is implied that they were of other kindreds… |
 
 ### Anna
 
@@ -3779,26 +4798,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03589 (Book III, Part I, Chapter V, §. VI, sig. 406b–407a) | 1 | …Anthosthenes. 〈◊ 〉. Miltiades. Damasias. Draco. Megacles. Solon, and others, who are the lesse to bee re… |
 | p03590 (Book III, Part I, Chapter V, §. VI, sig. 407a–407b) | 5 | … Citizens distracted into two factions, whereof Megacles and Lycurgus two Citizens of noble Families wer… |
 
-### Phoenix
-
-- Occurrences: 14
-- Candidates: phoenix (Phoenix); phoenix-tutor-of-achilles (Phoenix)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:phoenix-of-thebes:description | 2 | Named in Raleigh's History of the World (1617). Phoenix, whom with Prothytes Alexander required the The… |
-| note:person:phoenix-tutor-of-achilles:description | 2 | Named in Raleigh's History of the World (1617). Phoenix, Tutor of Achilles at Troy. He is not Phoenix t… |
-| note:person:phoenix-tutor-of-achilles:summary | 1 | Raleigh names Phoenix in the History of the World (1617). |
-| note:person:phoenix:summary | 1 | Raleigh names Phoenix in the History of the World (1617). |
-| note:person:prothytes:description | 1 | …story of the World (1617). Prothytes, whom with Phoenix Alexander required the Thebans to deliuer. The … |
-| p02014 (Book II, Part I, Chapter VI, §. VIII, sig. 216b–217a) | 1 | … the tale be true. There liued also with Iosua, Phoenix and Cadmus, and neere the end of Iosuas life, I… |
-| p02177 (Book II, Part I, Chapter VIII, §. I, sig. 232a) | 1 | …d in Egypt, came thence with his sonnes Cadmus, Phoenix, Cyrus, and clilix, ( say Cedrenus and Curtius)… |
-| p02182 (Book II, Part I, Chapter VIII, §. I, sig. 232b) | 1 | …n their coasts, yet for my selfe I take it that Phoenix the sonne of Agenor gaue it that name. But that… |
-| p02190 (Book II, Part I, Chapter VIII, §. II, sig. 233a) | 2 | …nor liued at once with Iosua, to whom succeeded Phoenix, of whom that part of Canaan, and so farre towa… |
-| p02591 (Book II, Part I, Chapter XIV, §. III, sig. 280b–281a) | 1 | …he Greekes, his friend Patroclus, and his Tutor Phoenix; Aiax and Teucer, the sonnes of Telamon; Idomen… |
-| p03922 (Book IV, Part I, Chapter II, §. I, sig. 466a) | 1 | …sion, if they would only deliuer into his hands Phoenix and Prothytes, the stirrers vp of the Rebellion… |
-
 ### Richard
 
 - Occurrences: 14
@@ -3819,6 +4818,27 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p01383 (Book I, Part I, Chapter VIII, §. XV, subsection V, sig. 134b–135a) | 1 | …apned among the English, which I sent vnder Sir Richard Greeneuile to inhabite Virginia. For when some … |
 | p02058 (Book II, Part I, Chapter VII, §. III, subsection IV, sig. 221b–222a) | 1 | …t, one thousand one hundred ninetie and one, by Richard King of England, and Philip King of France it w… |
 | p02295 (Book II, Part I, Chapter X, §. II, sig. 241a–241b) | 1 | …after that when it was by the Saladine defaced, Richard King of England, while he made Warre in the hol… |
+
+### Agrippa
+
+- Occurrences: 13
+- Candidates: agrippa-ii (Agrippa); agrippa-of-augustus (Agrippa)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:paul-before-festus-and-agrippa:description | 1 | Paul is heard by Festus and Agrippa (Acts 25:23). The year is the Appendix F figure… |
+| note:event:paul-before-festus-and-agrippa:summary | 1 | Paul is heard by Festus and Agrippa (Acts 25:23). |
+| note:person:agrippa-ii:description | 1 | Named in Raleigh's History of the World (1617). Agrippa, who commanded Chalcis and adorned Caesaria Phi… |
+| note:person:agrippa-ii:summary | 1 | Raleigh names Agrippa in the History of the World (1617). |
+| note:person:agrippa-of-augustus:description | 2 | Named in Raleigh's History of the World (1617). Agrippa, the fauourite of Augustus, after whom Herod ca… |
+| note:person:agrippa-of-augustus:summary | 1 | Raleigh names Agrippa in the History of the World (1617). |
+| note:person:berenice-i:description | 1 | …erenice already on record, named with Herod and Agrippa over Chalcis. The one-word title would fold ont… |
+| note:person:berenice-queen:description | 1 | …617). Berenice the Queene, named with Herod and Agrippa over Chalcis. The city Berenice was not attache… |
+| note:person:herod-agrippa:description | 1 | …in Raleigh's History of the World (1617). Herod Agrippa, stricken with an Angell at Caesaria. Kept apar… |
+| p00985 (Book I, Part I, Chapter III, §. XIV, sig. 73a–73b) | 1 | …the Desarts thereof, sayth Plinie out of Homer, Agrippa, and Iuba; which Regions indeede( I meane that … |
+| p02094 (Book II, Part I, Chapter VII, §. IV, subsection III, sig. 225a) | 1 | … of the first Cities of Decapolis. And being by Agrippa in the succeeding age greatly adorned: by him i… |
+| p02300 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | … Herod, and called Agrippias, after the name of Agrippa, the fauourite of Augustus. |
 
 ### Argus
 
@@ -3854,23 +4874,24 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:bnon:dates:reign:2:note | 2 | He identifies Bnon, sometimes written Beon, with Benjamin through … |
 | note:person:rachel:dates:birth:1:note | 2 | He names Apachnas after Bnon, and Rachel’s name Ben-Oni as the bridge to Bno… |
 
-### Caranus
+### Brennus
 
 - Occurrences: 13
-- Candidates: caranus (Caranus); caranus-son-of-philip (Caranus son of Philip)
+- Candidates: brennus (Brennus); brennus-of-macedon (Brennus of Macedon)
 - Reason: This token matches more than one person. No context rule or override selects one.
 
 | Unit | Count | Excerpt |
 |---|---|---|
-| note:person:caranus-son-of-philip:description | 2 | Named in Raleigh's History of the World (1617). Caranus, whom others call Philip, sonne of Philip by Cl… |
-| note:person:caranus-son-of-philip:name-form:0:citation | 1 | …hapter I, §. IX, sig. 465a. The passage prints “Caranus”. |
-| note:person:caranus:description | 1 | Named in Raleigh's History of the World (1617). Caranus of Argos, who followed a heard of Goats to Edes… |
-| note:person:caranus:summary | 1 | Raleigh names Caranus in the History of the World (1617). |
-| note:person:cisseus-of-macedon:description | 1 | …gh's History of the World (1617). Cisseus, whom Caranus ouerthrew when he became Lord of the rest of Ma… |
-| note:person:cleopatra-niece-of-attalus:description | 1 | …the Neece of Attalus, wife of Philip, mother of Caranus and Europa, whom Olympias murdered. She is not … |
-| note:person:coenus:description | 1 | …tory of the World (1617). Coenus, who succeeded Caranus and raigned twelue yeeres. The printed spelling… |
-| p03865 (Book IV, Part I, Chapter I, §. I, sig. 460a) | 4 | … Assyrian Empire, Arbaces then gouerning Media; Caranus of Argos, commanded by an Oracle, to lead a Col… |
-| p03914 (Book IV, Part I, Chapter I, §. IX, sig. 465a) | 1 | By Cleopatra, the 〈◊ 〉 of Attalus, he had Caranus, whom others call Philip: him, Olympias, the Mo… |
+| note:person:brennus-of-macedon:description | 2 | Named in Raleigh's History of the World (1617). Brennus, another Captain of the Gauls, who with a hundr… |
+| note:person:brennus-of-macedon:name-form:0:citation | 1 | …ter VII, §. III, sig. 534a. The passage prints “Brennus”. |
+| note:person:brennus:description | 2 | Named in Raleigh's History of the World (1617). Brennus, Captain of the Gauls, who took and burnt the C… |
+| note:person:brennus:summary | 1 | Raleigh names Brennus in the History of the World (1617). |
+| note:person:sosthenes:description | 1 | …t with the name of a General, and was beaten by Brennus. The printed spelling is kept. No yeere of the … |
+| p01182 (Book I, Part I, Chapter VII, §. X, subsection VIII, sig. 105b) | 1 | …, and Saturnus into Latium: yea at such time as Brennus and the Gaules inuaded Italie, there were few o… |
+| p04409 (Book IV, Part I, Chapter VII, §. I, sig. 531a) | 1 | …open insolencie, made their waights too heauie: Brennus, their Captaine, casting his sword into the bal… |
+| p04437 (Book IV, Part I, Chapter VII, §. III, sig. 533b) | 1 | …e new seates in that great expedition, where in Brennus tooke and burnt the Citie of Rome. They had diu… |
+| p04439 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 1 | …) the good successe of Belgius, drew into 〈◊ 〉, Brennus, another Captaine of the Gaules, with an hundre… |
+| p04447 (Book IV, Part I, Chapter VII, §. IV, sig. 534b–535a) | 2 | …st Belgius, failing him in his attempts against Brennus: the Macedonians were no lesse glad to submit t… |
 
 ### King Edward
 
@@ -3931,26 +4952,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02823 (Book II, Part I, Chapter XIX, §. III, sig. 309a) | 3 | ABIJAH the Sonne of Rehoboam, inherited his Fathers Ki… |
 | p02824 (Book II, Part I, Chapter XIX, §. III, sig. 309a–309b) | 1 | …end him from the Aegyptian Sesac. For the sonne Abijah was able to leuie foure hundred thousand men, a… |
 | p02826 (Book II, Part I, Chapter XIX, §. IV, sig. 309b) | 1 | TO Abijah succeeded Asa, who enioyed peace for his first … |
-
-### Agrippa
-
-- Occurrences: 12
-- Candidates: agrippa-ii (Agrippa); agrippa-of-augustus (Agrippa)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:event:paul-before-festus-and-agrippa:description | 1 | Paul is heard by Festus and Agrippa (Acts 25:23). The year is the Appendix F figure… |
-| note:event:paul-before-festus-and-agrippa:summary | 1 | Paul is heard by Festus and Agrippa (Acts 25:23). |
-| note:person:agrippa-ii:description | 1 | Named in Raleigh's History of the World (1617). Agrippa, who commanded Chalcis and adorned Caesaria Phi… |
-| note:person:agrippa-ii:summary | 1 | Raleigh names Agrippa in the History of the World (1617). |
-| note:person:agrippa-of-augustus:description | 2 | Named in Raleigh's History of the World (1617). Agrippa, the fauourite of Augustus, after whom Herod ca… |
-| note:person:agrippa-of-augustus:summary | 1 | Raleigh names Agrippa in the History of the World (1617). |
-| note:person:berenice-queen:description | 1 | …617). Berenice the Queene, named with Herod and Agrippa over Chalcis. The city Berenice was not attache… |
-| note:person:herod-agrippa:description | 1 | …in Raleigh's History of the World (1617). Herod Agrippa, stricken with an Angell at Caesaria. Kept apar… |
-| p00985 (Book I, Part I, Chapter III, §. XIV, sig. 73a–73b) | 1 | …the Desarts thereof, sayth Plinie out of Homer, Agrippa, and Iuba; which Regions indeede( I meane that … |
-| p02094 (Book II, Part I, Chapter VII, §. IV, subsection III, sig. 225a) | 1 | … of the first Cities of Decapolis. And being by Agrippa in the succeeding age greatly adorned: by him i… |
-| p02300 (Book II, Part I, Chapter X, §. II, sig. 241b) | 1 | … Herod, and called Agrippias, after the name of Agrippa, the fauourite of Augustus. |
 
 ### Eliphaz
 
@@ -4151,6 +5152,25 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02470 (Book II, Part I, Chapter XIII, §. IV, sig. 262b) | 1 | Ida and Dactylus flourished in this age, who are sa… |
 | p02577 (Book II, Part I, Chapter XIV, §. I, sig. 277b–278a) | 1 | … which report he was the Sonne of Scamander and Ida, Lord of the Countrie, not founder of the Citie… |
 
+### Iolaus
+
+- Occurrences: 10
+- Candidates: iolaus (Iolaus); jolaus (Jolaus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:iolaus:description | 1 | Named in Raleigh's History of the World (1617). Iolaus, who drawes the Iewes from a named line whose p… |
+| note:person:iolaus:summary | 1 | Raleigh names Iolaus in the History of the World (1617). |
+| note:person:jolaus:description | 1 | Named in Raleigh's History of the World (1617). Jolaus, the son of Antipater, and brother of Cassander… |
+| note:person:jolaus:summary | 1 | Raleigh names Jolaus in the History of the World (1617). |
+| note:person:sparton:description | 1 | …ed with Thebis as parent of the line from which Iolaus drawes the Iewes. No yeere of the World was tak… |
+| note:person:thebis:description | 1 | …d with Sparton as parent of the line from which Iolaus drawes the Iewes. No yeere of the World was tak… |
+| p02459 (Book II, Part I, Chapter XII, §. IV, sig. 258b–259a) | 1 | 〈◊ 〉 Iolaus drawes them from 〈◊ 〉, whose parents were Spart… |
+| p02663 (Book II, Part I, Chapter XVI, §. VI, sig. 291a–291b) | 1 | …them ayd, wherewith they encountred Eurystheus. Iolaus the brothers sonne of Hercules, who had assiste… |
+| p04108 (Book IV, Part I, Chapter III, §. III, sig. 490a–490b) | 1 | …rst the Kings death by poison, giuen by his Son Iolaus, Alexanders cup-bearer; or whether it brake not… |
+| p04201 (Book IV, Part I, Chapter III, §. XIX, sig. 503a) | 1 | …ll whom she commanded to be slaine. His brother Iolaus that was alreadie dead and buried, shee accused… |
+
 ### Strato
 
 - Occurrences: 10
@@ -4239,6 +5259,22 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02248 (Book II, Part I, Chapter IX, §. II, sig. 237b–238a) | 1 | …eople to worship( an imitation of the Aegyptian Apis, saith S. Ambrose, or rather of Aarons Calfe in… |
 | p03556 (Book III, Part I, Chapter IV, §. III, sig. 403b) | 1 | …turne from the attempt of Aethiopia, hee caused Apis the Aegyptian Bull, worshipped by that Nation a… |
 
+### Appius Claudius
+
+- Occurrences: 9
+- Candidates: appius-claudius (Appius Claudius); appius-claudius-caecus (Appius Claudius Caecus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:appius-claudius-caecus:description | 2 | Named in Raleigh's History of the World (1617). Appius Claudius, an old and blind Senator, whose vehement exhor… |
+| note:person:appius-claudius-caecus:name-form:0:citation | 1 | …VII, §. II, sig. 532b–533a. The passage prints “Appius Claudius”. |
+| note:person:appius-claudius:description | 2 | Named in Raleigh's History of the World (1617). Appius Claudius, one of the ten men chosen Governors of the Sta… |
+| note:person:appius-claudius:summary | 1 | Raleigh names Appius Claudius in the History of the World (1617). |
+| note:person:virginia:description | 1 | … of Titus Virginius, Captain of a Company, whom Appius Claudius would have ravished. The printed spelling is ke… |
+| p04406 (Book IV, Part I, Chapter VII, §. I, sig. 530b) | 1 | …continuance of this Volscian warre it was, that Appius Claudius, one of the ten men, whom they had two yeares b… |
+| p04430 (Book IV, Part I, Chapter VII, §. II, sig. 532b–533a) | 1 | …e them to peace, as the vehement exhortation of Appius Claudius, an old and blinde Senator, did stirre them vp … |
+
 ### Argoeus
 
 - Occurrences: 9
@@ -4288,23 +5324,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:tholmay-king-of-gessur:description | 1 | …World (1617). Tholmay King of Gessur, father of Mahaca. He is not Talmai the sonne of Anak. No yeere o… |
 | p02088 (Book II, Part I, Chapter VII, §. IV, subsection I, sig. 224a) | 2 | …l for distinction sake it is written, Abel Beth-Mahaca, ( for belike it was the Towne of Mahaca, the W… |
 | p02402 (Book II, Part I, Chapter X, §. VII, sig. 252a) | 1 | …was of might, it appeares in that Dauid married Mahaca the Daughter of Tholmay King of Gessur: by whom… |
-
-### Nicanor
-
-- Occurrences: 9
-- Candidates: nicanor (Nicanor); nicanor-lieutenant-of-demetrius (Nicanor)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:arcadion:description | 1 | …istory of the World (1617). Arcadion, whom with Nicanor Philips familiars would haue put to death for e… |
-| note:person:nicanor-lieutenant-of-demetrius:description | 1 | Named in Raleigh's History of the World (1617). Nicanor, Lieutenant to Demetrius, overthrown by Iudas M… |
-| note:person:nicanor-lieutenant-of-demetrius:summary | 1 | Raleigh names Nicanor in the History of the World (1617). |
-| note:person:nicanor:description | 1 | Named in Raleigh's History of the World (1617). Nicanor, named with Arcadion, whom Philip relieued afte… |
-| note:person:nicanor:summary | 1 | Raleigh names Nicanor in the History of the World (1617). |
-| p02169 (Book II, Part I, Chapter VII, §. VII, subsection II, sig. 231a–231b) | 2 | …as Macchabaeus ouerthrew a part of the Armie of Nicanor, Lieutenant to Demetrius: an armie drawn into I… |
-| p02236 (Book II, Part I, Chapter IX, §. I, sig. 237a) | 1 | …ccabeus with 3000. Iewes ouerthrew the Armie of Nicanor, Lieutenant of Syria; neere to Gaser or Gezer w… |
-| p03909 (Book IV, Part I, Chapter I, §. IX, sig. 464b) | 1 | … good example in his dealing with Arcadion, and Nicanor; whom, when for their euill speech of Philip, h… |
 
 ### Romus
 
@@ -4370,6 +5389,23 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p02287 (Book II, Part I, Chapter X, §. I, sig. 240b–241a) | 1 | … slaine betweene the Temple and the Altar: also Vrias whom Ioachim King of Hierusalem slaughtered as … |
 | p02376 (Book II, Part I, Chapter X, §. V, sig. 249a) | 1 | …y diuers torments. At the first assault thereof Vrias was shot to death, hauing been by direction fro… |
 
+### Agathocles
+
+- Occurrences: 8
+- Candidates: agathocles (Agathocles); agathocles-son-of-lysimachus (Agathocles son of Lysimachus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:agathocles-son-of-lysimachus:description | 1 | Named in Raleigh's History of the World (1617). Agathocles, the eldest son of Lysimachus, whom his father … |
+| note:person:agathocles-son-of-lysimachus:name-form:0:citation | 1 | …I, §. VIII, sig. 527b–528a. The passage prints “Agathocles”. |
+| note:person:agathocles:description | 1 | Named in Raleigh's History of the World (1617). Agathocles, who reigned over the whole Island of Sicily, a… |
+| note:person:agathocles:summary | 1 | Raleigh names Agathocles in the History of the World (1617). |
+| p04388 (Book IV, Part I, Chapter VI, §. VIII, sig. 527b–528a) | 1 | …panies, and treasures. But it was not long, ere Agathocles the sonne of Lysimachus, came vpon him, with an… |
+| p04392 (Book IV, Part I, Chapter VI, §. IX, sig. 528a) | 1 | …many of his Nobles, together with his poisoning Agathocles his eldest sonne: whose wife and children fled … |
+| p04393 (Book IV, Part I, Chapter VI, §. IX, sig. 528a–528b) | 1 | …a mother in law, caused him to poison his Sonne Agathocles, which drew vpon him that warre, wherein( after… |
+| p04441 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 1 | …pursute of nearer hopes. For after the death of Agathocles, who ragined ouer the whole Iland, the Carthagi… |
+
 ### Ananias
 
 - Occurrences: 8
@@ -4404,22 +5440,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:diabies:dates:reign:2:note | 1 | …rd import, which gives him nineteen years after Athothes. Anno Mundi is not stored. |
 | note:person:diabies:summary | 1 | Succeeded Athothes as king of Thebes. Shuckford gives him a reign … |
 
-### Lysimachus
-
-- Occurrences: 8
-- Candidates: lysimachus (Lysimachus); lysimachus-writer (Lysimachus)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:person:lysimachus-writer:description | 2 | …d in Raleigh's History of the World (1617). The Lysimachus named with Cornelius Tacitus, who gives the Pha… |
-| note:person:lysimachus-writer:summary | 1 | Raleigh names Lysimachus in the History of the World (1617). |
-| note:person:lysimachus:name-form:0:citation | 1 | …nological Table, sig. 792b. The passage prints “Lysimachus”. |
-| note:person:lysimachus:summary | 1 | Lysimachus is dated in Raleigh's chronological table (1617… |
-| p00685 (Contents, Book IV, Part I, Chapter V, sig. 38a) | 1 | §. V. How Lysimachus and Cassander vanquished some Enemies, raysed a… |
-| p00699 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | …How all conspire against Demetrius. Pyrrhus and Lysimachus inuade him: his Armie yeelds to Pyrrhus; who sh… |
-| p00701 (Contents, Book IV, Part I, Chapter VI, sig. 38b) | 1 | §. IX. The death of Ptolemie, of Lysimachus, and of Seleucus, that was the last of Alexande… |
-
 ### Ramses
 
 - Occurrences: 8
@@ -4452,6 +5472,22 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p01661 (Book II, Part I, Chapter III, §. III, sig. 175a) | 1 | … they should be borne. To which end he sent for Sephora and Thua, women the most famous and expert amon… |
 | p02128 (Book II, Part I, Chapter VII, §. V, sig. 228a) | 1 | …us, Alphaeus, Iames and Iohn: Then Sephoris, or Sephora, according to Iosephus: Sephorum according to B… |
 | p02388 (Book II, Part I, Chapter X, §. VII, sig. 250a) | 1 | …e second, Emath or Amathus the third, 〈◊ 〉, and Sephora in Galilee, the fourth and fift. The Citizens i… |
+
+### Sosthenes
+
+- Occurrences: 8
+- Candidates: hostanes (Hostanes); sosthenes (Sosthenes)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:brennus-of-macedon:description | 1 | …nd fifteen thousand horse invaded Macedon, beat Sosthenes, and went to spoil the Temple of Apollo at Delp… |
+| note:person:hostanes:name-form:0:citation | 1 | …apter XI, §. II, sig. 149b. The passage prints “SOSTHENES”. |
+| note:person:sosthenes:description | 1 | Named in Raleigh's History of the World (1617). Sosthenes, a valiant Captain, who gathering a small army … |
+| note:person:sosthenes:summary | 1 | Raleigh names Sosthenes in the History of the World (1617). |
+| p01474 (Book I, Part I, Chapter XI, §. II, sig. 149b) | 1 | …s prodit terrenos, vagos, humanitatis inimicos; SOSTHENES( for so M. Foelix calleth him, not HOSTANES) 〈◊… |
+| p04439 (Book IV, Part I, Chapter VII, §. III, sig. 534a) | 2 | … and abandoned the whole Countrie as lost. Only Sosthenes, a valiant Captaine, animating as many as he co… |
+| p04447 (Book IV, Part I, Chapter VII, §. IV, sig. 534b–535a) | 1 | THe vertue of Sosthenes being too weake, to defend the Kingdome of Mace… |
 
 ### Uenephes
 
@@ -4725,6 +5761,19 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:akenchres-jos:dates:reign:1:note | 1 | Not Acherrhes of the eighteenth dynasty. |
 | note:person:cherres:dates:reign:1:note | 1 | …ears are Cherres. Acherres’s eight is stored on acherrhes. |
 
+### Demaratus
+
+- Occurrences: 5
+- Candidates: demantus (Demantus); demaratus (Demaratus)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:demantus:name-form:0:citation | 1 | …VI, §. III, sig. 412b–413a. The passage prints “Demaratus”. |
+| note:person:demaratus:description | 1 | Named in Raleigh's History of the World (1617). Demaratus, a Corinthian, father of Lucius Tarquinius Pris… |
+| note:person:demaratus:summary | 1 | Raleigh names Demaratus in the History of the World (1617). |
+| p03635 (Book III, Part I, Chapter VI, §. III, sig. 412b–413a) | 2 | …aken in his further proceedings. The opinion of Demaratus was, That all the Land-forces would assemble to… |
+
 ### Heraclides
 
 - Occurrences: 5
@@ -4857,6 +5906,19 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | note:person:muthis:summary | 1 | Muthis is named in Cory, Ancient Fragments (1876, ed. … |
 | note:person:thermutis:name-form:6:citation | 1 | …II, §. VII, sig. 171b–172b. The passage prints “Muthis”. |
 | p01635 (Book II, Part I, Chapter II, §. VII, sig. 171b–172b) | 1 | … 12. yeeres: Her name was Thermutis Phareis, or Muthis according to Cedrenus: 〈◊ 〉. cals her Acencris:… |
+
+### Priam
+
+- Occurrences: 4
+- Candidates: priam (Priam); priamus (Priam)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:person:helenus-son-of-pyrrhus:description | 1 | …him home into Epirus. He is not Helenus, son of Priam, already on record. The one-word title would fo… |
+| note:person:priam:description | 1 | Named in Raleigh's History of the World (1617). Priam, King of Troy, to whose succour Penthesilea cam… |
+| note:person:priam:summary | 1 | Raleigh names Priam in the History of the World (1617). |
+| note:person:priamus:summary | 1 | Priam is dated in Raleigh's chronological table (1617… |
 
 ### Psammuthis
 
@@ -5151,799 +6213,848 @@ A name here is a capitalized word of at least three letters, not a function word
 
 | Name | Occurrences | Kinds | Example unit |
 |---|---|---|---|
-| God | 1639 | prose 36, raleigh 1603 | p01686 |
-| King | 1631 | prose 399, raleigh 1232 | p02248 |
-| Citie | 887 | prose 13, raleigh 874 | p01882 |
-| Kings | 808 | raleigh 808 | p01880 |
-| Aegypt | 604 | prose 23, raleigh 581 | p01871 |
-| Sea | 603 | prose 11, raleigh 592 | p01686 |
-| Armie | 466 | prose 22, raleigh 444 | p01867 |
-| Babylon | 423 | prose 256, raleigh 167 | p02213 |
-| Asia | 399 | prose 160, raleigh 239 | p01296 |
-| Land | 388 | prose 4, raleigh 384 | p01880 |
-| Egypt | 385 | prose 320, raleigh 65 | p01632 |
-| Kingdome | 366 | prose 18, raleigh 348 | p02353 |
-| Cities | 359 | prose 2, raleigh 357 | p02497 |
-| Nations | 354 | prose 3, raleigh 351 | p02457 |
-| Countrie | 349 | prose 5, raleigh 344 | p01871 |
-| Greekes | 334 | prose 21, raleigh 313 | p02570 |
-| Greece | 321 | prose 13, raleigh 308 | p02153 |
-| Athenians | 316 | prose 16, raleigh 300 | p01111 |
-| East | 305 | prose 3, raleigh 302 | p01867 |
-| Riuer | 302 | prose 9, raleigh 293 | p00985 |
-| Lord | 294 | prose 28, raleigh 266 | p01871 |
-| Athens | 283 | prose 61, raleigh 222 | p02819 |
-| Princes | 282 | prose 15, raleigh 267 | p01871 |
-| Father | 275 | raleigh 275 | p01871 |
-| Gods | 274 | prose 4, raleigh 270 | p01882 |
-| Nation | 260 | prose 1, raleigh 259 | p01882 |
-| Temple | 248 | prose 44, raleigh 204 | p01867 |
-| Warre | 246 | prose 10, raleigh 236 | p02570 |
-| World | 238 | raleigh 238 | p01025 |
-| North | 236 | prose 31, raleigh 205 | p01867 |
-| Persian | 235 | prose 23, raleigh 212 | p02353 |
-| Africa | 234 | prose 197, raleigh 37 | p01018 |
-| Scriptures | 231 | prose 1, raleigh 230 | p01025 |
-| South | 224 | prose 30, raleigh 194 | p01867 |
-| Lacedaemonians | 217 | prose 11, raleigh 206 | p03635 |
-| Arabia | 214 | prose 2, raleigh 212 | p01871 |
-| Empire | 214 | prose 26, raleigh 188 | p01296 |
-| Prophet | 207 | prose 16, raleigh 191 | p02248 |
-| Law | 200 | prose 4, raleigh 196 | p02457 |
+| King | 1819 | prose 430, raleigh 1389 | p02248 |
+| God | 1659 | prose 37, raleigh 1622 | p01686 |
+| Citie | 987 | prose 13, raleigh 974 | p01882 |
+| Kings | 900 | raleigh 900 | p01880 |
+| Sea | 644 | prose 13, raleigh 631 | p01686 |
+| Armie | 638 | prose 22, raleigh 616 | p01867 |
+| Aegypt | 629 | prose 23, raleigh 606 | p01871 |
+| Asia | 476 | prose 163, raleigh 313 | p01296 |
+| Babylon | 463 | prose 262, raleigh 201 | p02213 |
+| Kingdome | 422 | prose 18, raleigh 404 | p02353 |
+| Countrie | 417 | prose 5, raleigh 412 | p01871 |
+| Land | 403 | prose 4, raleigh 399 | p01880 |
+| Greece | 391 | prose 17, raleigh 374 | p02153 |
+| Egypt | 387 | prose 322, raleigh 65 | p01632 |
+| Cities | 385 | prose 2, raleigh 383 | p02497 |
+| Nations | 383 | prose 4, raleigh 379 | p02457 |
+| Greekes | 364 | prose 21, raleigh 343 | p02570 |
+| Athenians | 350 | prose 21, raleigh 329 | p01111 |
+| Riuer | 350 | prose 13, raleigh 337 | p04068 |
+| Princes | 331 | prose 17, raleigh 314 | p01871 |
+| Lord | 325 | prose 28, raleigh 297 | p01871 |
+| East | 322 | prose 5, raleigh 317 | p01867 |
+| Athens | 313 | prose 64, raleigh 249 | p02819 |
+| Father | 299 | raleigh 299 | p01871 |
+| Gods | 283 | prose 4, raleigh 279 | p01882 |
+| Warre | 279 | prose 10, raleigh 269 | p02570 |
+| Nation | 275 | prose 1, raleigh 274 | p01882 |
+| Empire | 261 | prose 28, raleigh 233 | p01296 |
+| Persian | 261 | prose 27, raleigh 234 | p02353 |
+| Temple | 257 | prose 47, raleigh 210 | p01867 |
+| World | 249 | raleigh 249 | p01025 |
+| North | 238 | prose 31, raleigh 207 | p01867 |
+| Africa | 236 | prose 198, raleigh 38 | p01018 |
+| Scriptures | 232 | prose 1, raleigh 231 | p01025 |
+| South | 229 | prose 30, raleigh 199 | p01867 |
+| Lacedaemonians | 222 | prose 11, raleigh 211 | p03635 |
+| Prince | 222 | prose 10, raleigh 212 | p01686 |
+| Arabia | 215 | prose 2, raleigh 213 | p01871 |
+| Countries | 212 | prose 2, raleigh 210 | p04068 |
+| Prophet | 208 | prose 16, raleigh 192 | p02248 |
+| Law | 206 | prose 4, raleigh 202 | p02457 |
+| Syria | 203 | prose 15, raleigh 188 | p02823 |
+| Sonne | 198 | prose 21, raleigh 177 | p01882 |
 | Assyria | 193 | prose 79, raleigh 114 | p02542 |
+| Aegyptians | 191 | prose 2, raleigh 189 | p02457 |
 | Akkad | 191 | prose 191 | note:person:abirattash:description |
-| Aegyptians | 190 | prose 2, raleigh 188 | p02457 |
+| Persians | 191 | prose 6, raleigh 185 | p00949 |
 | Israelites | 189 | prose 2, raleigh 187 | p01871 |
-| Prince | 188 | prose 7, raleigh 181 | p01686 |
-| Sonne | 183 | prose 21, raleigh 162 | p01882 |
-| Iewes | 179 | prose 13, raleigh 166 | p02457 |
+| Souldiers | 189 | prose 2, raleigh 187 | p02655 |
+| Iewes | 180 | prose 13, raleigh 167 | p02457 |
 | Ierusalem | 177 | prose 33, raleigh 144 | p02837 |
-| Countries | 175 | prose 2, raleigh 173 | p01564 |
-| Floud | 172 | raleigh 172 | p01296 |
-| Persians | 172 | prose 6, raleigh 166 | p00949 |
-| Syria | 171 | prose 14, raleigh 157 | p02823 |
-| Troy | 171 | prose 53, raleigh 118 | p02542 |
-| Region | 169 | prose 1, raleigh 168 | p01018 |
+| Troy | 177 | prose 57, raleigh 120 | p02542 |
+| Romans | 175 | prose 15, raleigh 160 | p01223 |
+| Floud | 173 | raleigh 173 | p01296 |
+| Towne | 173 | prose 1, raleigh 172 | p02153 |
+| Region | 171 | prose 1, raleigh 170 | p01018 |
 | Sumer | 168 | prose 168 | note:person:abirattash:description |
-| Sparta | 161 | prose 15, raleigh 146 | p02819 |
-| Tyre | 157 | prose 42, raleigh 115 | note:person:abbarus:summary |
+| Sparta | 166 | prose 16, raleigh 150 | p02819 |
+| Captaines | 163 | prose 1, raleigh 162 | p04068 |
+| Tyre | 158 | prose 42, raleigh 116 | note:person:abbarus:summary |
+| Rome | 156 | prose 42, raleigh 114 | p01111 |
 | Eden | 155 | prose 1, raleigh 154 | p01016 |
+| Italie | 155 | prose 10, raleigh 145 | p02542 |
 | Paradise | 154 | raleigh 154 | p01018 |
 | Arke | 153 | prose 4, raleigh 149 | p01876 |
 | Tribe | 152 | prose 2, raleigh 150 | p01686 |
+| Persia | 150 | prose 26, raleigh 124 | p02213 |
+| Mountaines | 149 | raleigh 149 | p01871 |
 | Earth | 148 | prose 3, raleigh 145 | p03015 |
 | Philistims | 148 | prose 1, raleigh 147 | p02617 |
-| Mountaines | 143 | raleigh 143 | p01871 |
-| Aegyptian | 141 | prose 4, raleigh 137 | p02248 |
+| Aegyptian | 145 | prose 4, raleigh 141 | p02248 |
+| Fathers | 143 | prose 6, raleigh 137 | p01882 |
+| India | 142 | prose 37, raleigh 105 | p01296 |
+| West | 142 | prose 4, raleigh 138 | p01867 |
 | Sunne | 137 | prose 1, raleigh 136 | p03015 |
-| West | 137 | prose 3, raleigh 134 | p01867 |
-| Towne | 133 | prose 1, raleigh 132 | p02153 |
-| Italie | 132 | prose 10, raleigh 122 | p02542 |
 | Assyrian | 131 | prose 31, raleigh 100 | p02353 |
-| Persia | 127 | prose 24, raleigh 103 | p02213 |
-| Scripture | 126 | prose 14, raleigh 112 | p01871 |
-| Fathers | 125 | prose 5, raleigh 120 | p01882 |
+| Euphrates | 130 | prose 5, raleigh 125 | p00949 |
+| Scripture | 128 | prose 14, raleigh 114 | p01871 |
+| Armenia | 126 | prose 6, raleigh 120 | p01296 |
 | Moab | 125 | prose 9, raleigh 116 | p02353 |
-| Romans | 125 | prose 9, raleigh 116 | p01223 |
-| Armenia | 123 | prose 5, raleigh 118 | p01296 |
-| India | 123 | prose 31, raleigh 92 | p01296 |
-| Euphrates | 122 | prose 3, raleigh 119 | p00949 |
+| Queene | 125 | prose 18, raleigh 107 | p04068 |
+| Roman | 125 | prose 39, raleigh 86 | p02353 |
+| Townes | 125 | prose 1, raleigh 124 | p04068 |
+| CHAP | 124 | raleigh 124 | p01547 |
 | Iordan | 122 | raleigh 122 | p02353 |
-| Rome | 121 | prose 36, raleigh 85 | p01111 |
-| CHAP | 119 | raleigh 119 | p01547 |
+| Macedonians | 119 | prose 3, raleigh 116 | p04068 |
+| Thebes | 118 | prose 41, raleigh 77 | p02153 |
+| Citizens | 117 | prose 3, raleigh 114 | p02196 |
+| Thebans | 117 | prose 4, raleigh 113 | p03858 |
 | Babel | 116 | prose 10, raleigh 106 | p01296 |
 | Hierusalem | 116 | prose 5, raleigh 111 | p02248 |
-| Thebans | 116 | prose 4, raleigh 112 | p03858 |
 | Kish | 115 | prose 115 | note:person:agga:summary |
-| Souldiers | 113 | prose 2, raleigh 111 | p02655 |
-| Thebes | 113 | prose 41, raleigh 72 | p02153 |
-| Greeke | 109 | prose 15, raleigh 94 | p02353 |
-| Tribes | 109 | prose 1, raleigh 108 | p01867 |
-| First | 108 | prose 71, raleigh 37 | p01710 |
+| Daughter | 114 | raleigh 114 | p01871 |
+| Greeke | 113 | prose 15, raleigh 98 | p02353 |
+| First | 110 | prose 71, raleigh 39 | p01710 |
+| Tribes | 110 | prose 1, raleigh 109 | p01867 |
+| Tigris | 107 | prose 2, raleigh 105 | p04068 |
 | Assyrians | 106 | prose 5, raleigh 101 | p00250 |
+| Christian | 105 | prose 52, raleigh 53 | p01407 |
 | Hebrewes | 105 | raleigh 105 | p01686 |
+| Nature | 105 | raleigh 105 | p00885 |
+| State | 105 | prose 2, raleigh 103 | p01430 |
 | Aethiopia | 104 | prose 1, raleigh 103 | p02826 |
-| Captaines | 104 | prose 1, raleigh 103 | p01865 |
+| Authors | 104 | prose 5, raleigh 99 | p02727 |
+| Historie | 104 | prose 2, raleigh 102 | p01359 |
 | Red | 104 | prose 5, raleigh 99 | p01686 |
-| Tigris | 104 | prose 2, raleigh 102 | p00949 |
-| Christian | 103 | prose 51, raleigh 52 | p01407 |
-| Nature | 103 | raleigh 103 | p00885 |
-| Queene | 103 | prose 18, raleigh 85 | p01206 |
 | Morecraft | 102 | prose 102 | note:person:charles-i-of-england:description |
-| Roman | 102 | prose 36, raleigh 66 | p02353 |
-| Townes | 102 | prose 1, raleigh 101 | p02837 |
-| Daughter | 101 | raleigh 101 | p01871 |
+| Scythians | 102 | prose 4, raleigh 98 | p01296 |
 | Hebrew | 101 | prose 5, raleigh 96 | p02617 |
-| Historie | 101 | prose 2, raleigh 99 | p01359 |
-| Booke | 99 | prose 5, raleigh 94 | p00985 |
-| Authors | 98 | prose 5, raleigh 93 | p02727 |
+| Booke | 100 | prose 5, raleigh 95 | p00985 |
+| Captaine | 98 | prose 12, raleigh 86 | p01624 |
 | Chapter | 98 | raleigh 98 | p01025 |
-| Priest | 96 | prose 16, raleigh 80 | p01867 |
+| Priest | 97 | prose 16, raleigh 81 | p01867 |
+| Peloponnesus | 96 | prose 8, raleigh 88 | p01111 |
+| Prouince | 96 | prose 1, raleigh 95 | p00949 |
+| Iudges | 95 | prose 24, raleigh 71 | p01871 |
 | Medes | 95 | prose 15, raleigh 80 | p01296 |
+| Sonnes | 95 | prose 2, raleigh 93 | p02226 |
 | Ammonites | 93 | prose 5, raleigh 88 | note:person:abishai:description |
-| Citizens | 93 | prose 2, raleigh 91 | p02196 |
-| Iudges | 93 | prose 24, raleigh 69 | p01871 |
-| Sonnes | 93 | prose 2, raleigh 91 | p02226 |
-| Scythians | 92 | prose 4, raleigh 88 | p01296 |
+| Prouinces | 93 | prose 3, raleigh 90 | p00949 |
 | Genesis | 90 | prose 48, raleigh 42 | p01025 |
+| Media | 90 | prose 9, raleigh 81 | p01296 |
 | Ussher | 89 | prose 89 | note:person:arphaxad:description |
+| Regions | 88 | prose 1, raleigh 87 | p02457 |
 | Uruk | 88 | prose 88 | note:person:aidara:summary |
 | Heauen | 87 | raleigh 87 | p01882 |
-| State | 87 | prose 1, raleigh 86 | p01430 |
+| Lieutenant | 87 | prose 25, raleigh 62 | p01624 |
+| Priests | 87 | prose 2, raleigh 85 | p02248 |
 | Deuill | 85 | prose 2, raleigh 83 | p02532 |
 | Iudaea | 85 | raleigh 85 | p01111 |
 | Kassite | 85 | prose 85 | note:person:abirattash:summary |
-| Priests | 85 | prose 2, raleigh 83 | p02248 |
 | Babylonian | 83 | prose 21, raleigh 62 | p01430 |
-| Regions | 83 | raleigh 83 | p02457 |
+| Religion | 83 | prose 5, raleigh 78 | p02457 |
+| Phoenicia | 82 | prose 8, raleigh 74 | p01342 |
 | Prophets | 82 | prose 4, raleigh 78 | note:person:abdia:description |
-| Religion | 81 | prose 5, raleigh 76 | p02457 |
+| Territorie | 82 | prose 1, raleigh 81 | p02497 |
+| Master | 80 | prose 4, raleigh 76 | p01296 |
 | Desart | 79 | prose 1, raleigh 78 | p01686 |
 | Storie | 79 | raleigh 79 | p02617 |
+| Horse | 78 | prose 5, raleigh 73 | p04068 |
 | Moone | 78 | prose 1, raleigh 77 | p01895 |
-| Phoenicia | 77 | prose 8, raleigh 69 | p01342 |
-| Territorie | 77 | prose 1, raleigh 76 | p02497 |
-| Age | 75 | prose 11, raleigh 64 | p01036 |
-| Arabians | 74 | prose 1, raleigh 73 | p02353 |
-| Image | 74 | raleigh 74 | p00884 |
+| Arabians | 77 | prose 1, raleigh 76 | p02353 |
+| Age | 76 | prose 11, raleigh 65 | p01036 |
+| Mother | 76 | raleigh 76 | p01759 |
+| Image | 75 | raleigh 75 | p00884 |
+| Mesopotamia | 75 | prose 2, raleigh 73 | p00949 |
+| English | 74 | prose 26, raleigh 48 | p01044 |
+| Mountaine | 74 | prose 2, raleigh 72 | p01871 |
 | Canaanites | 73 | prose 4, raleigh 69 | p00985 |
-| Prouince | 73 | raleigh 73 | p00949 |
-| English | 72 | prose 25, raleigh 47 | p01044 |
-| Mountaine | 72 | prose 2, raleigh 70 | p01871 |
-| Peloponnesus | 72 | prose 4, raleigh 68 | p01111 |
-| Mesopotamia | 70 | prose 2, raleigh 68 | p00949 |
+| Generall | 73 | prose 13, raleigh 60 | p01865 |
+| Kingdomes | 73 | raleigh 73 | p01296 |
+| Campe | 72 | prose 1, raleigh 71 | p01876 |
+| Countrey | 71 | prose 2, raleigh 69 | p01222 |
+| Dominion | 70 | prose 1, raleigh 69 | p02837 |
+| Iland | 70 | raleigh 70 | p03635 |
 | Moabites | 70 | prose 1, raleigh 69 | p02846 |
-| Countrey | 69 | prose 2, raleigh 67 | p01222 |
+| Crowne | 69 | prose 2, raleigh 67 | p03105 |
+| Gouernour | 69 | prose 10, raleigh 59 | p03449 |
+| Heathen | 69 | prose 3, raleigh 66 | p02622 |
+| Historians | 69 | prose 2, raleigh 67 | p01111 |
+| Histories | 69 | prose 26, raleigh 43 | p02509 |
 | Ios | 69 | raleigh 69 | p02239 |
-| Heathen | 68 | prose 3, raleigh 65 | p02622 |
-| Media | 68 | prose 5, raleigh 63 | p01296 |
+| Lake | 69 | prose 3, raleigh 66 | p02400 |
 | White | 68 | prose 64, raleigh 4 | p03694 |
-| Histories | 67 | prose 26, raleigh 41 | p02509 |
-| Kingdomes | 67 | raleigh 67 | p01296 |
-| Lake | 66 | prose 2, raleigh 64 | p02400 |
-| Mother | 66 | raleigh 66 | p01759 |
-| Writers | 66 | prose 2, raleigh 64 | p00949 |
+| Writers | 67 | prose 2, raleigh 65 | p00949 |
+| Athenian | 66 | prose 14, raleigh 52 | p03635 |
+| Author | 65 | prose 2, raleigh 63 | p01222 |
 | Tyrians | 65 | prose 4, raleigh 61 | note:person:abibalus:description |
+| Castle | 64 | prose 7, raleigh 57 | p01342 |
+| Desarts | 64 | raleigh 64 | p01871 |
+| England | 64 | prose 25, raleigh 39 | p02373 |
 | Griffith | 64 | prose 64 | note:person:adad-nirari-iii:description |
 | Lawes | 64 | prose 3, raleigh 61 | p01296 |
-| Lieutenant | 64 | prose 18, raleigh 46 | p01624 |
+| Argiues | 63 | prose 11, raleigh 52 | p02679 |
 | Raigne | 63 | raleigh 63 | p01296 |
 | Samaria | 63 | prose 10, raleigh 53 | note:person:abdias-the-prophet:description |
-| Desarts | 62 | raleigh 62 | p01871 |
-| England | 62 | prose 25, raleigh 37 | p02373 |
-| Iland | 62 | raleigh 62 | p03635 |
+| Embassadours | 62 | prose 1, raleigh 61 | p02699 |
+| Hereupon | 62 | raleigh 62 | p03015 |
 | Integrated | 62 | prose 62 | note:person:amenemhat-i:description |
 | Judg | 62 | prose 49, raleigh 13 | p02150 |
 | Niniue | 62 | prose 2, raleigh 60 | p01218 |
 | Reply | 62 | prose 61, raleigh 1 | note:person:adad-nirari-iii:description |
 | Sam | 62 | prose 41, raleigh 21 | p02410 |
 | Valley | 62 | prose 1, raleigh 61 | p02353 |
-| Athenian | 61 | prose 13, raleigh 48 | p03635 |
-| Author | 61 | prose 2, raleigh 59 | p01222 |
+| Wife | 62 | raleigh 62 | p02764 |
 | Babylonia | 61 | raleigh 61 | p01296 |
 | Beckman | 61 | prose 61 | note:person:adad-nirari-iii:description |
-| Crowne | 61 | prose 2, raleigh 59 | p03105 |
 | Giants | 61 | raleigh 61 | p01046 |
-| Argiues | 60 | prose 11, raleigh 49 | p02679 |
-| Historians | 60 | prose 2, raleigh 58 | p01111 |
+| Lords | 61 | raleigh 61 | p02655 |
+| Church | 60 | prose 15, raleigh 45 | p01876 |
+| Oracle | 60 | prose 5, raleigh 55 | p02655 |
 | Amorites | 59 | prose 3, raleigh 56 | p02536 |
-| Church | 59 | prose 15, raleigh 44 | p01876 |
-| Dominion | 59 | prose 1, raleigh 58 | p02837 |
+| Man | 59 | raleigh 59 | p04068 |
 | Text | 59 | raleigh 59 | p01018 |
 | Antiquities | 58 | prose 37, raleigh 21 | p01118 |
-| Captaine | 58 | prose 12, raleigh 46 | p01624 |
+| France | 58 | prose 11, raleigh 47 | p01624 |
 | Graecians | 58 | prose 7, raleigh 51 | p01753 |
-| Master | 58 | prose 2, raleigh 56 | p01296 |
-| Wife | 58 | raleigh 58 | p02764 |
 | Hales | 57 | prose 57 | note:person:abijah-of-judah:summary |
-| Man | 57 | raleigh 57 | p00049 |
-| Horse | 56 | prose 2, raleigh 54 | p02490 |
-| Olympiad | 56 | prose 2, raleigh 54 | p01118 |
-| Syrians | 56 | prose 4, raleigh 52 | p02413 |
+| Latines | 57 | prose 13, raleigh 44 | p02819 |
+| Olympiad | 57 | prose 2, raleigh 55 | p01118 |
+| Syrians | 57 | prose 4, raleigh 53 | p02413 |
+| Thrace | 57 | prose 12, raleigh 45 | p02542 |
+| Gouernours | 56 | prose 11, raleigh 45 | p02819 |
 | Acts | 55 | prose 37, raleigh 18 | p00907 |
-| Generall | 55 | prose 13, raleigh 42 | p01865 |
 | Mari | 55 | prose 55 | note:person:adad-nirari-iii:description |
+| Saint | 55 | prose 7, raleigh 48 | p01882 |
+| Spirit | 55 | raleigh 55 | p01871 |
+| Chaldaeans | 54 | raleigh 54 | p01430 |
 | Idolatrie | 54 | raleigh 54 | p01914 |
-| Saint | 54 | prose 7, raleigh 47 | p01882 |
-| Spirit | 54 | raleigh 54 | p01871 |
+| Macedonian | 54 | prose 7, raleigh 47 | p04068 |
+| Mount | 54 | prose 5, raleigh 49 | note:person:aaron:summary |
 | Christians | 53 | prose 8, raleigh 45 | p02353 |
 | Galilee | 53 | prose 2, raleigh 51 | p01605 |
 | Moneth | 53 | raleigh 53 | p01882 |
 | Aramites | 52 | prose 2, raleigh 50 | p02413 |
-| Gouernour | 52 | prose 10, raleigh 42 | p03449 |
-| Oracle | 52 | prose 4, raleigh 48 | p02655 |
+| Attica | 52 | prose 4, raleigh 48 | p01111 |
+| Commanders | 52 | prose 11, raleigh 41 | p01867 |
+| Dei | 52 | raleigh 52 | p01016 |
+| Latine | 52 | raleigh 52 | p02353 |
+| Scythia | 52 | raleigh 52 | p01296 |
 | Septuagint | 52 | raleigh 52 | p01018 |
-| Dei | 51 | raleigh 51 | p01016 |
+| Cilicia | 51 | prose 6, raleigh 45 | p01222 |
+| Enemies | 51 | raleigh 51 | p03083 |
 | Kgs | 51 | prose 51 | note:person:solomon:summary |
-| Latines | 51 | prose 13, raleigh 38 | p02819 |
-| Scythia | 51 | raleigh 51 | p01296 |
+| Nobilitie | 51 | raleigh 51 | p04009 |
+| Argos | 50 | prose 13, raleigh 37 | note:person:abas:summary |
+| Armies | 50 | raleigh 50 | p01867 |
 | Arnon | 50 | prose 1, raleigh 49 | p02353 |
-| Chaldaeans | 50 | raleigh 50 | p01430 |
-| Latine | 50 | raleigh 50 | p02353 |
-| Mount | 50 | prose 4, raleigh 46 | note:person:aaron:summary |
-| Castle | 49 | prose 5, raleigh 44 | p01342 |
-| Embassadours | 49 | prose 1, raleigh 48 | p02699 |
-| Lastly | 49 | raleigh 49 | p02727 |
+| Eastward | 50 | raleigh 50 | p01876 |
+| Gaza | 50 | prose 4, raleigh 46 | p01313 |
+| Lastly | 50 | raleigh 50 | p02727 |
+| Saturne | 50 | prose 1, raleigh 49 | p01118 |
 | Poets | 49 | prose 5, raleigh 44 | p01001 |
-| Saturne | 49 | prose 1, raleigh 48 | p01118 |
-| France | 48 | prose 8, raleigh 40 | p01624 |
-| Hereupon | 48 | raleigh 48 | p03015 |
+| Carthage | 48 | prose 17, raleigh 31 | p02210 |
+| Elephants | 48 | prose 6, raleigh 42 | p04068 |
+| Fortune | 48 | raleigh 48 | p00885 |
+| French | 48 | prose 9, raleigh 39 | p02679 |
+| Memphis | 48 | prose 30, raleigh 18 | p03694 |
 | Secondly | 48 | raleigh 48 | p01018 |
 | Starres | 48 | raleigh 48 | p02625 |
-| Thrace | 48 | prose 12, raleigh 36 | p02542 |
-| Attica | 47 | prose 4, raleigh 43 | p01111 |
-| Memphis | 47 | prose 30, raleigh 17 | p03694 |
-| Prouinces | 47 | prose 1, raleigh 46 | p00949 |
-| Campe | 46 | prose 1, raleigh 45 | p01876 |
-| Carthage | 46 | prose 17, raleigh 29 | p02210 |
-| Eastward | 46 | raleigh 46 | p01876 |
-| Gouernours | 46 | prose 11, raleigh 35 | p02819 |
-| Lords | 46 | raleigh 46 | p02655 |
-| Spaine | 46 | prose 2, raleigh 44 | p01222 |
-| Angels | 45 | raleigh 45 | p01016 |
-| Ile | 45 | prose 3, raleigh 42 | p02528 |
+| Chariots | 47 | prose 3, raleigh 44 | p01871 |
+| Children | 47 | raleigh 47 | p01296 |
+| Cyprus | 47 | prose 7, raleigh 40 | p03694 |
+| Spaine | 47 | prose 2, raleigh 45 | p01222 |
+| Angels | 46 | raleigh 46 | p01016 |
+| Country | 46 | prose 10, raleigh 36 | p04068 |
+| Egyptian | 46 | prose 37, raleigh 9 | p01036 |
+| Fleet | 46 | prose 3, raleigh 43 | p03694 |
+| Gallies | 46 | prose 3, raleigh 43 | p01223 |
+| Ile | 46 | prose 3, raleigh 43 | p02528 |
+| Spartans | 46 | prose 3, raleigh 43 | p02459 |
+| Warres | 46 | prose 1, raleigh 45 | p03451 |
+| Aetolians | 45 | prose 2, raleigh 43 | p03105 |
+| Confederates | 45 | prose 2, raleigh 43 | p02179 |
+| Corinth | 45 | prose 15, raleigh 30 | p02497 |
+| Hellespont | 45 | prose 1, raleigh 44 | p02542 |
+| Images | 45 | raleigh 45 | p00885 |
 | Isin | 45 | prose 45 | note:person:bur-sin:summary |
-| Spartans | 45 | prose 3, raleigh 42 | p02459 |
-| Egyptian | 44 | prose 36, raleigh 8 | p01036 |
+| Seas | 45 | raleigh 45 | p01222 |
+| Armes | 44 | prose 1, raleigh 43 | p03858 |
+| Army | 44 | prose 19, raleigh 25 | p04068 |
 | Gehon | 44 | raleigh 44 | p00985 |
-| Images | 44 | raleigh 44 | p00885 |
-| Macedonians | 44 | prose 1, raleigh 43 | p03971 |
 | Shinar | 44 | prose 1, raleigh 43 | p00949 |
-| Children | 43 | raleigh 43 | p01296 |
+| Babylonians | 43 | prose 2, raleigh 41 | p00920 |
+| Besides | 43 | raleigh 43 | p01871 |
 | Deus | 43 | raleigh 43 | p01048 |
-| Enemies | 43 | raleigh 43 | p03083 |
+| Men | 43 | prose 1, raleigh 42 | p01743 |
 | New | 43 | prose 26, raleigh 17 | p01001 |
 | Shinaar | 43 | raleigh 43 | p01296 |
-| Argos | 42 | prose 12, raleigh 30 | note:person:abas:summary |
 | Baal | 42 | prose 5, raleigh 37 | p02213 |
-| Chariots | 42 | prose 1, raleigh 41 | p01871 |
+| Embassadors | 42 | raleigh 42 | p04441 |
+| Estate | 42 | raleigh 42 | p02196 |
+| Libanus | 42 | prose 2, raleigh 40 | p00949 |
+| Masters | 42 | raleigh 42 | p01624 |
+| Nauie | 42 | prose 1, raleigh 41 | p01880 |
 | Petraea | 42 | prose 1, raleigh 41 | p01914 |
 | Rama | 42 | raleigh 42 | p02412 |
 | Scott | 42 | prose 42 | note:person:abisha:summary |
-| Seas | 42 | raleigh 42 | p01222 |
-| Babylonians | 41 | prose 2, raleigh 39 | p00920 |
+| Thessalie | 42 | prose 3, raleigh 39 | p01118 |
+| Tree | 42 | raleigh 42 | p01001 |
+| Bookes | 41 | raleigh 41 | p02170 |
 | Chaldaean | 41 | prose 1, raleigh 40 | p01549 |
-| Fortune | 41 | raleigh 41 | p00885 |
-| Libanus | 41 | prose 2, raleigh 39 | p00949 |
-| Nobilitie | 41 | raleigh 41 | p02976 |
-| Tree | 41 | raleigh 41 | p01001 |
+| Commander | 41 | prose 11, raleigh 30 | p02591 |
 | Verse | 41 | prose 3, raleigh 38 | p01018 |
-| Bookes | 40 | raleigh 40 | p02170 |
+| Whether | 41 | prose 2, raleigh 39 | p01563 |
 | Chaldaea | 40 | prose 2, raleigh 38 | p01564 |
-| Gaza | 40 | prose 4, raleigh 36 | p01313 |
+| Garden | 40 | prose 2, raleigh 38 | p03015 |
+| Hill | 40 | prose 1, raleigh 39 | p03015 |
 | Idoll | 40 | prose 1, raleigh 39 | p02826 |
+| Iudge | 40 | prose 5, raleigh 35 | p02625 |
 | Mediterran | 40 | raleigh 40 | p01296 |
+| One | 40 | prose 4, raleigh 36 | p01046 |
+| Phrygia | 40 | prose 4, raleigh 36 | p03784 |
 | Vulgar | 40 | prose 2, raleigh 38 | p01209 |
-| Warres | 40 | prose 1, raleigh 39 | p03451 |
 | Ahazia | 39 | prose 1, raleigh 38 | p02898 |
 | Arcadians | 39 | prose 1, raleigh 38 | p03105 |
+| Conquest | 39 | prose 1, raleigh 38 | p02735 |
 | Corinthians | 39 | raleigh 39 | p01223 |
-| Estate | 39 | raleigh 39 | p02196 |
-| Hellespont | 39 | prose 1, raleigh 38 | p02542 |
+| Daughters | 39 | raleigh 39 | p01313 |
+| Gaules | 39 | raleigh 39 | p04438 |
+| Gen | 39 | raleigh 39 | p01686 |
+| Inhabitants | 39 | raleigh 39 | p04068 |
 | Mountaynes | 39 | raleigh 39 | p00949 |
-| Thessalie | 39 | prose 3, raleigh 36 | p01118 |
-| Conquest | 38 | prose 1, raleigh 37 | p02735 |
+| Romanes | 39 | prose 2, raleigh 37 | p02679 |
+| Tyrant | 39 | prose 11, raleigh 28 | p02655 |
+| Againe | 38 | raleigh 38 | p01296 |
+| Common | 38 | prose 1, raleigh 37 | p01876 |
 | Creation | 38 | prose 1, raleigh 37 | p01044 |
-| Daughters | 38 | raleigh 38 | p01313 |
-| Gen | 38 | raleigh 38 | p01686 |
-| Iudge | 38 | prose 5, raleigh 33 | p02625 |
+| Emperour | 38 | prose 8, raleigh 30 | p02451 |
 | Madianites | 38 | raleigh 38 | p00985 |
-| Romanes | 38 | prose 2, raleigh 36 | p02679 |
-| Againe | 37 | raleigh 37 | p01296 |
-| Armies | 37 | raleigh 37 | p01867 |
+| Ocean | 38 | prose 1, raleigh 37 | p00925 |
+| Phoenicians | 38 | prose 3, raleigh 35 | p01369 |
+| Subiects | 38 | prose 1, raleigh 37 | p02810 |
+| Ages | 37 | raleigh 37 | p02735 |
 | Basan | 37 | raleigh 37 | p01057 |
 | Chronicles | 37 | prose 3, raleigh 34 | p02846 |
-| Emperour | 37 | prose 8, raleigh 29 | p02451 |
-| French | 37 | prose 9, raleigh 28 | p02679 |
-| Garden | 37 | raleigh 37 | p03015 |
-| Phoenicians | 37 | prose 3, raleigh 34 | p01369 |
+| Court | 37 | raleigh 37 | p01624 |
+| Estates | 37 | raleigh 37 | p01033 |
+| Gouernment | 37 | prose 3, raleigh 34 | p02535 |
+| Heraclidae | 37 | prose 16, raleigh 21 | p02819 |
+| Indus | 37 | prose 3, raleigh 34 | p04068 |
+| Magi | 37 | prose 5, raleigh 32 | p01206 |
+| Port | 37 | raleigh 37 | p00949 |
 | Reason | 37 | raleigh 37 | p00885 |
 | Saba | 37 | prose 1, raleigh 36 | p01206 |
-| Tyrant | 37 | prose 10, raleigh 27 | p02655 |
-| Besides | 36 | raleigh 36 | p01871 |
+| Amazons | 36 | prose 9, raleigh 27 | p02599 |
 | China | 36 | prose 36 | note:person:alopen:summary |
-| Men | 36 | prose 1, raleigh 35 | p01743 |
-| Nauie | 36 | prose 1, raleigh 35 | p01880 |
-| Ocean | 36 | prose 1, raleigh 35 | p00925 |
+| Enemie | 36 | raleigh 36 | p04068 |
+| Ganges | 36 | prose 2, raleigh 34 | p00925 |
+| Garrison | 36 | prose 2, raleigh 34 | p04011 |
+| Indies | 36 | prose 1, raleigh 35 | p01222 |
 | Palaestina | 36 | raleigh 36 | p01296 |
 | People | 36 | raleigh 36 | p01867 |
-| Port | 36 | raleigh 36 | p00949 |
+| States | 36 | prose 3, raleigh 33 | p01914 |
 | Syrian | 36 | prose 2, raleigh 34 | p02457 |
 | Whiston | 36 | prose 36 | note:person:aram:description |
-| Ages | 35 | raleigh 35 | p02735 |
-| Cilicia | 35 | prose 5, raleigh 30 | p01222 |
-| Common | 35 | prose 1, raleigh 34 | p01876 |
+| Easterne | 35 | raleigh 35 | p01296 |
 | Edomites | 35 | raleigh 35 | p01912 |
-| Fleet | 35 | prose 3, raleigh 32 | p03694 |
-| Gallies | 35 | prose 3, raleigh 32 | p01223 |
-| Heraclidae | 35 | prose 14, raleigh 21 | p02819 |
-| Hill | 35 | raleigh 35 | p03015 |
-| Magi | 35 | prose 5, raleigh 30 | p01206 |
-| One | 35 | prose 4, raleigh 31 | p01046 |
+| Isle | 35 | prose 1, raleigh 34 | p03694 |
+| Likewise | 35 | raleigh 35 | p01880 |
+| Magistrates | 35 | prose 7, raleigh 28 | p00049 |
+| Others | 35 | raleigh 35 | p02457 |
 | Peloponnesian | 35 | prose 4, raleigh 31 | p03858 |
 | Testament | 35 | prose 10, raleigh 25 | p01761 |
-| Whether | 35 | raleigh 35 | p01563 |
-| Armes | 34 | prose 1, raleigh 33 | p03858 |
 | Bethel | 34 | prose 5, raleigh 29 | p02248 |
-| Commanders | 34 | prose 6, raleigh 28 | p01867 |
-| Confederates | 34 | raleigh 34 | p02179 |
+| Graecian | 34 | prose 2, raleigh 32 | p02541 |
 | Heauens | 34 | raleigh 34 | p01046 |
 | Holy | 34 | prose 5, raleigh 29 | p02457 |
 | Ionians | 34 | prose 2, raleigh 32 | p02661 |
+| Island | 34 | prose 7, raleigh 27 | p02757 |
+| Iustice | 34 | raleigh 34 | p01397 |
 | Madian | 34 | raleigh 34 | p01871 |
-| Others | 34 | raleigh 34 | p02457 |
+| Nephew | 34 | prose 3, raleigh 31 | p01377 |
+| Royall | 34 | raleigh 34 | p02837 |
 | Survey | 34 | prose 34 | note:person:charles-i-of-england:description |
 | Thinis | 34 | prose 34 | note:person:athothis:summary |
-| Corinth | 33 | prose 12, raleigh 21 | p02497 |
-| Gouernment | 33 | prose 2, raleigh 31 | p02535 |
-| Indies | 33 | raleigh 33 | p01222 |
-| Iustice | 33 | raleigh 33 | p01397 |
+| Tyrants | 34 | prose 3, raleigh 31 | p01407 |
+| Families | 33 | prose 1, raleigh 32 | p01397 |
+| Idols | 33 | raleigh 33 | p01572 |
 | List | 33 | prose 31, raleigh 2 | note:person:abdon:description |
 | PROVISIONAL | 33 | prose 33 | note:person:charles-i-of-england:description |
+| Yea | 33 | raleigh 33 | p01759 |
 | Ararat | 32 | prose 1, raleigh 31 | p01206 |
 | Charran | 32 | raleigh 32 | p01564 |
-| Estates | 32 | raleigh 32 | p01033 |
 | Exod | 32 | prose 17, raleigh 15 | note:person:aaron:summary |
 | Hamath | 32 | raleigh 32 | p02698 |
-| Idols | 32 | raleigh 32 | p01572 |
 | Idumaea | 32 | raleigh 32 | p01880 |
-| Masters | 32 | raleigh 32 | p01624 |
+| Moneths | 32 | raleigh 32 | p02213 |
 | Pison | 32 | raleigh 32 | p00949 |
-| Tyrants | 32 | prose 3, raleigh 29 | p01407 |
+| Reader | 32 | raleigh 32 | p01209 |
+| Sauiour | 32 | raleigh 32 | p01209 |
+| Surely | 32 | raleigh 32 | p02837 |
 | Bishop | 31 | prose 7, raleigh 24 | p02353 |
-| Commander | 31 | prose 11, raleigh 20 | p02591 |
-| Families | 31 | prose 1, raleigh 30 | p01397 |
-| Ganges | 31 | prose 1, raleigh 30 | p00925 |
-| Graecian | 31 | prose 2, raleigh 29 | p02541 |
-| Inhabitants | 31 | raleigh 31 | p02093 |
-| Island | 31 | prose 4, raleigh 27 | p02757 |
+| Dominions | 31 | prose 2, raleigh 29 | p01914 |
+| Gouernement | 31 | raleigh 31 | p02706 |
+| Great | 31 | prose 10, raleigh 21 | p03180 |
+| Hauing | 31 | raleigh 31 | p02655 |
+| Ilands | 31 | raleigh 31 | p04068 |
+| Lacedaemonian | 31 | prose 6, raleigh 25 | p03784 |
+| Ladie | 31 | raleigh 31 | p03105 |
 | Median | 31 | prose 17, raleigh 14 | p03324 |
-| Nephew | 31 | prose 3, raleigh 28 | p01377 |
-| Phrygia | 31 | prose 3, raleigh 28 | p03784 |
-| Reader | 31 | raleigh 31 | p01209 |
+| Neighbours | 31 | prose 4, raleigh 27 | p00949 |
 | Sardis | 31 | prose 7, raleigh 24 | p03911 |
-| Sauiour | 31 | raleigh 31 | p01209 |
-| Yea | 31 | raleigh 31 | p01759 |
+| Admirall | 30 | prose 8, raleigh 22 | p03830 |
 | Caesaria | 30 | prose 11, raleigh 19 | p02170 |
-| Embassadors | 30 | raleigh 30 | p03849 |
+| City | 30 | prose 15, raleigh 15 | note:person:abulites:description |
+| Epirus | 30 | prose 7, raleigh 23 | p03911 |
 | Gath | 30 | prose 6, raleigh 24 | p02655 |
 | Gerar | 30 | prose 1, raleigh 29 | note:person:abimelech-of-gerar-ii:description |
-| Lacedaemonian | 30 | prose 6, raleigh 24 | p03784 |
+| Greeks | 30 | prose 11, raleigh 19 | p03784 |
 | Leah | 30 | prose 30 | note:person:asher:description |
-| Likewise | 30 | raleigh 30 | p01880 |
 | Magicke | 30 | raleigh 30 | p01482 |
-| Magistrates | 30 | prose 7, raleigh 23 | p00049 |
-| Moneths | 30 | raleigh 30 | p02213 |
-| States | 30 | prose 3, raleigh 27 | p01914 |
-| Surely | 30 | raleigh 30 | p02837 |
+| Poet | 30 | prose 7, raleigh 23 | p01223 |
+| Territories | 30 | raleigh 30 | p02571 |
+| Thirdly | 30 | raleigh 30 | p01624 |
 | ARJ | 29 | prose 29 | note:event:accession-of-nabopolassar:description |
+| Bactria | 29 | prose 1, raleigh 28 | p01296 |
+| Beasts | 29 | prose 1, raleigh 28 | p00898 |
+| Brother | 29 | raleigh 29 | p04068 |
+| Cappadocia | 29 | prose 4, raleigh 25 | p03457 |
 | Coelesyria | 29 | raleigh 29 | p00949 |
+| Colonie | 29 | prose 1, raleigh 28 | p01222 |
 | Commandements | 29 | raleigh 29 | p01759 |
-| Country | 29 | prose 1, raleigh 28 | p02436 |
 | Geneua | 29 | prose 4, raleigh 25 | p01209 |
 | Grand | 29 | prose 3, raleigh 26 | p02660 |
 | Hills | 29 | raleigh 29 | p02023 |
+| Palace | 29 | prose 3, raleigh 26 | p02248 |
 | Recorded | 29 | prose 29 | note:event:accession-of-nabopolassar:description |
-| Thirdly | 29 | raleigh 29 | p01624 |
+| Scythian | 29 | prose 1, raleigh 28 | p03509 |
 | Troians | 29 | prose 2, raleigh 27 | p02542 |
-| Brother | 28 | raleigh 28 | p01761 |
+| Altar | 28 | prose 4, raleigh 24 | p01871 |
 | Chron | 28 | raleigh 28 | p02436 |
-| Colonie | 28 | prose 1, raleigh 27 | p01222 |
-| Cyprus | 28 | prose 3, raleigh 25 | p03694 |
 | Diuine | 28 | raleigh 28 | p01761 |
-| Easterne | 28 | raleigh 28 | p01296 |
-| Great | 28 | prose 10, raleigh 18 | p03180 |
+| Epistle | 28 | prose 6, raleigh 22 | p01048 |
+| Hils | 28 | raleigh 28 | p00930 |
+| Howsoeuer | 28 | raleigh 28 | p03015 |
+| Lands | 28 | raleigh 28 | p01430 |
 | Merchants | 28 | raleigh 28 | p00949 |
 | Philosophers | 28 | raleigh 28 | p00049 |
 | Ptolemie | 28 | prose 1, raleigh 27 | p01018 |
-| Territories | 28 | raleigh 28 | p02571 |
+| Salamis | 28 | prose 2, raleigh 26 | p03644 |
+| Slaves | 28 | prose 22, raleigh 6 | note:person:abisha:description |
+| Susa | 28 | prose 3, raleigh 25 | note:person:abulites:description |
+| Time | 28 | raleigh 28 | p00242 |
 | Vniuersall | 28 | raleigh 28 | p02633 |
+| Wiues | 28 | raleigh 28 | p01759 |
 | Aethiopians | 27 | prose 1, raleigh 26 | p00985 |
-| Altar | 27 | prose 4, raleigh 23 | p01871 |
 | Authour | 27 | raleigh 27 | p02727 |
-| Beasts | 27 | prose 1, raleigh 26 | p00898 |
+| Companies | 27 | raleigh 27 | p02716 |
+| Concerning | 27 | raleigh 27 | p01377 |
+| Crete | 27 | prose 5, raleigh 22 | p03083 |
 | Emath | 27 | prose 1, raleigh 26 | p02424 |
 | Eponym | 27 | prose 27 | note:person:abdon:description |
-| Gouernement | 27 | raleigh 27 | p02706 |
-| Hils | 27 | raleigh 27 | p00930 |
-| Macedonian | 27 | prose 5, raleigh 22 | note:person:aeropus-the-conspirator:description |
-| Palace | 27 | prose 3, raleigh 24 | p02248 |
-| Poet | 27 | prose 6, raleigh 21 | p01223 |
 | Regall | 27 | prose 1, raleigh 26 | p02375 |
 | Sarmatia | 27 | raleigh 27 | p01175 |
+| Sicyon | 27 | prose 21, raleigh 6 | p02542 |
 | Sinai | 27 | prose 3, raleigh 24 | p01710 |
-| Time | 27 | raleigh 27 | p00242 |
+| Thracians | 27 | prose 3, raleigh 24 | p04277 |
 | Trees | 27 | raleigh 27 | p01036 |
-| Wiues | 27 | raleigh 27 | p01759 |
 | America | 26 | prose 9, raleigh 17 | note:person:acosta:description |
 | Argument | 26 | prose 11, raleigh 15 | p01209 |
+| Barbarians | 26 | raleigh 26 | p01430 |
+| Carthaginians | 26 | prose 1, raleigh 25 | p01223 |
 | Cimmerians | 26 | prose 2, raleigh 24 | p03258 |
-| Concerning | 26 | raleigh 26 | p01377 |
+| Consul | 26 | prose 12, raleigh 14 | p00783 |
 | Gilgal | 26 | prose 4, raleigh 22 | p02711 |
 | Hebron | 26 | prose 1, raleigh 25 | p01564 |
-| Howsoeuer | 26 | raleigh 26 | p03015 |
-| Ilands | 26 | raleigh 26 | p02215 |
-| Neighbours | 26 | prose 4, raleigh 22 | p00949 |
+| Historian | 26 | prose 3, raleigh 23 | p01979 |
 | Num | 26 | prose 7, raleigh 19 | note:person:aaron:summary |
 | Rawlinson | 26 | prose 26 | note:person:alyattes:description |
-| Scythian | 26 | prose 1, raleigh 25 | p03509 |
-| Slaves | 26 | prose 22, raleigh 4 | note:person:abisha:description |
-| Subiects | 26 | raleigh 26 | p02810 |
+| Sicil | 26 | prose 3, raleigh 23 | p04441 |
 | Towre | 26 | raleigh 26 | p01296 |
-| Admirall | 25 | prose 8, raleigh 17 | p03830 |
+| Troian | 26 | prose 9, raleigh 17 | p02729 |
+| Vessels | 26 | raleigh 26 | p01222 |
 | Canaanite | 25 | prose 20, raleigh 5 | p02495 |
 | Chusites | 25 | prose 1, raleigh 24 | p00985 |
-| Crete | 25 | prose 4, raleigh 21 | p03083 |
-| Enemie | 25 | raleigh 25 | p02983 |
-| Hauing | 25 | raleigh 25 | p02655 |
+| Councell | 25 | prose 2, raleigh 23 | p02014 |
+| Founder | 25 | prose 10, raleigh 15 | p01361 |
+| Garrisons | 25 | raleigh 25 | p02270 |
 | High | 25 | prose 12, raleigh 13 | p01876 |
-| Historian | 25 | prose 3, raleigh 22 | p01979 |
 | Iebusites | 25 | prose 2, raleigh 23 | p01313 |
-| Indus | 25 | prose 2, raleigh 23 | p01172 |
 | Ionia | 25 | prose 4, raleigh 21 | p02751 |
 | Lagash | 25 | prose 25 | note:person:akurgal:summary |
-| Lands | 25 | raleigh 25 | p01430 |
+| Maiestie | 25 | raleigh 25 | p03752 |
+| Peloponnesians | 25 | prose 2, raleigh 23 | p03743 |
 | Tract | 25 | raleigh 25 | p00985 |
-| Troian | 25 | prose 8, raleigh 17 | p02729 |
+| Tribute | 25 | prose 1, raleigh 24 | p02200 |
 | Truth | 25 | raleigh 25 | p00919 |
+| Worlds | 25 | raleigh 25 | p00985 |
 | Angell | 24 | prose 1, raleigh 23 | p02509 |
-| Barbarians | 24 | raleigh 24 | p01430 |
-| Carthaginians | 24 | raleigh 24 | p01223 |
+| Captain | 24 | prose 22, raleigh 2 | p04160 |
 | Cattell | 24 | raleigh 24 | p02655 |
 | Caucasus | 24 | raleigh 24 | p02525 |
 | Chronologers | 24 | prose 2, raleigh 22 | p02542 |
 | Chronologie | 24 | raleigh 24 | p01296 |
+| Colonies | 24 | prose 2, raleigh 22 | p01239 |
 | Commandement | 24 | raleigh 24 | p01407 |
-| Court | 24 | raleigh 24 | p01624 |
-| Epistle | 24 | prose 3, raleigh 21 | p01048 |
+| Ephesus | 24 | prose 6, raleigh 18 | p02751 |
 | Exodus | 24 | prose 11, raleigh 13 | p01896 |
-| Founder | 24 | prose 10, raleigh 14 | p01361 |
+| Hauen | 24 | prose 2, raleigh 22 | p03105 |
 | Hyksos | 24 | prose 24 | note:person:apachnan:summary |
 | Ismaelites | 24 | raleigh 24 | p00985 |
+| Lacedaemon | 24 | prose 7, raleigh 17 | p02660 |
 | Leaders | 24 | prose 1, raleigh 23 | p01871 |
-| Peloponnesians | 24 | prose 2, raleigh 22 | p03743 |
+| Lieutenants | 24 | prose 1, raleigh 23 | p02229 |
+| Neighbour | 24 | raleigh 24 | p03824 |
 | Pontus | 24 | raleigh 24 | p01296 |
+| Spaniards | 24 | raleigh 24 | p01222 |
 | Succoth | 24 | raleigh 24 | p02509 |
 | Tabernacle | 24 | prose 6, raleigh 18 | p01867 |
-| Tribute | 24 | prose 1, raleigh 23 | p02200 |
 | True | 24 | raleigh 24 | p02723 |
-| Vessels | 24 | raleigh 24 | p01222 |
-| Worlds | 24 | raleigh 24 | p00985 |
-| Aetolians | 23 | raleigh 23 | p03105 |
+| Whereupon | 24 | raleigh 24 | p02704 |
 | Authours | 23 | raleigh 23 | p01118 |
 | Centre | 23 | prose 22, raleigh 1 | p00928 |
-| Colonies | 23 | prose 2, raleigh 21 | p01239 |
 | Contemporaries | 23 | raleigh 23 | p03082 |
-| Dominions | 23 | prose 1, raleigh 22 | p01914 |
 | Elders | 23 | raleigh 23 | p01397 |
 | Faith | 23 | raleigh 23 | p00049 |
-| Greeks | 23 | prose 9, raleigh 14 | p03784 |
-| Isle | 23 | prose 1, raleigh 22 | p03694 |
+| Familie | 23 | prose 2, raleigh 21 | p01430 |
+| Horses | 23 | raleigh 23 | p01563 |
 | Ius | 23 | raleigh 23 | p01852 |
 | Messenians | 23 | prose 5, raleigh 18 | p03858 |
+| Metropolis | 23 | raleigh 23 | p01654 |
 | Phocians | 23 | prose 2, raleigh 21 | p03105 |
 | Ramoth | 23 | prose 1, raleigh 22 | p02413 |
-| Royall | 23 | raleigh 23 | p02837 |
 | Sacrifice | 23 | raleigh 23 | p02617 |
-| Salamis | 23 | prose 2, raleigh 21 | p03644 |
 | Saracens | 23 | raleigh 23 | p01615 |
-| Spaniards | 23 | raleigh 23 | p01222 |
-| Whereupon | 23 | raleigh 23 | p02704 |
+| Turkes | 23 | prose 3, raleigh 20 | p02618 |
+| Wildernesse | 23 | raleigh 23 | p01882 |
+| Alba | 22 | prose 3, raleigh 19 | p02667 |
+| Ancestors | 22 | raleigh 22 | p03015 |
+| Chaldean | 22 | prose 21, raleigh 1 | note:person:alaparus:summary |
 | Chr | 22 | prose 21, raleigh 1 | p02436 |
-| Companies | 22 | raleigh 22 | p02716 |
 | Continent | 22 | raleigh 22 | p03635 |
 | Dynasties | 22 | raleigh 22 | p01624 |
 | Earle | 22 | prose 2, raleigh 20 | p02406 |
-| Familie | 22 | prose 2, raleigh 20 | p01430 |
-| Garrison | 22 | raleigh 22 | p02179 |
+| Expedition | 22 | prose 1, raleigh 21 | p01057 |
+| Hammon | 22 | raleigh 22 | p01627 |
 | Hor | 22 | prose 2, raleigh 20 | note:person:aaron:summary |
+| Ioppe | 22 | prose 1, raleigh 21 | p01111 |
 | Kenites | 22 | raleigh 22 | p01704 |
-| Lacedaemon | 22 | prose 5, raleigh 17 | p02660 |
-| Metropolis | 22 | raleigh 22 | p01654 |
+| Mars | 22 | prose 5, raleigh 17 | p02526 |
+| Old | 22 | prose 3, raleigh 19 | p01001 |
+| Persepolis | 22 | prose 5, raleigh 17 | p04009 |
+| Protector | 22 | prose 6, raleigh 16 | p03883 |
 | Prouidence | 22 | raleigh 22 | p00058 |
 | Ptolomais | 22 | prose 7, raleigh 15 | p02060 |
 | Sur | 22 | raleigh 22 | p00985 |
 | Tiberias | 22 | prose 2, raleigh 20 | p02400 |
-| Turkes | 22 | prose 3, raleigh 19 | p02618 |
+| Women | 22 | raleigh 22 | p01001 |
 | Zidonians | 22 | prose 3, raleigh 19 | p01912 |
-| Alba | 21 | prose 3, raleigh 18 | p02667 |
 | Arcadia | 21 | prose 7, raleigh 14 | p03105 |
 | Berossus | 21 | prose 21 | note:person:alaparus:summary |
 | Caliph | 21 | prose 3, raleigh 18 | p03181 |
-| Cappadocia | 21 | prose 3, raleigh 18 | p03457 |
-| Chaldean | 21 | prose 21 | note:person:alaparus:summary |
+| Ciuill | 21 | raleigh 21 | p02838 |
 | Coast | 21 | raleigh 21 | p03635 |
 | Creatures | 21 | raleigh 21 | p02517 |
-| Curtius | 21 | prose 2, raleigh 19 | note:person:abdolominus:description |
 | Deuils | 21 | raleigh 21 | p01443 |
 | Emperor | 21 | prose 12, raleigh 9 | p03816 |
-| Expedition | 21 | prose 1, raleigh 20 | p01057 |
+| Finally | 21 | raleigh 21 | p04277 |
+| Idolater | 21 | prose 1, raleigh 20 | p02837 |
 | Idolaters | 21 | raleigh 21 | p01561 |
-| Ioppe | 21 | prose 1, raleigh 20 | p01111 |
-| Maiestie | 21 | raleigh 21 | p03752 |
-| Mars | 21 | prose 5, raleigh 16 | p02526 |
+| Indian | 21 | prose 5, raleigh 16 | p04068 |
+| Ladies | 21 | prose 3, raleigh 18 | p03584 |
 | Mitspa | 21 | raleigh 21 | p02627 |
-| Neighbour | 21 | raleigh 21 | p03824 |
-| Old | 21 | prose 3, raleigh 18 | p01001 |
+| Office | 21 | prose 3, raleigh 18 | p04163 |
 | Olympiads | 21 | prose 1, raleigh 20 | p03065 |
-| Sicyon | 21 | prose 20, raleigh 1 | p02542 |
+| Spartan | 21 | prose 8, raleigh 13 | p03247 |
+| Successour | 21 | prose 4, raleigh 17 | p03571 |
 | Territory | 21 | raleigh 21 | p02655 |
 | Villages | 21 | raleigh 21 | p02150 |
-| Wildernesse | 21 | raleigh 21 | p01882 |
 | Arabian | 20 | prose 2, raleigh 18 | p02307 |
 | Ascalon | 20 | prose 5, raleigh 15 | p02091 |
 | Behold | 20 | raleigh 20 | p01430 |
 | Beth | 20 | prose 1, raleigh 19 | p02353 |
 | Canneh | 20 | raleigh 20 | p00949 |
-| Councell | 20 | prose 2, raleigh 18 | p02014 |
+| Captains | 20 | prose 13, raleigh 7 | note:person:agathon:description |
+| Companions | 20 | raleigh 20 | p03015 |
 | Dead | 20 | raleigh 20 | p01931 |
+| Duke | 20 | prose 6, raleigh 14 | p02406 |
 | Eleans | 20 | prose 1, raleigh 19 | p03105 |
 | Firmament | 20 | raleigh 20 | p00803 |
+| Gentleman | 20 | prose 6, raleigh 14 | p03248 |
+| Heire | 20 | prose 1, raleigh 19 | p01033 |
 | Knowledge | 20 | raleigh 20 | p00127 |
 | Letters | 20 | raleigh 20 | p01303 |
 | Lydians | 20 | prose 3, raleigh 17 | note:person:aciamus:description |
+| Monarchie | 20 | raleigh 20 | p02424 |
 | Parents | 20 | raleigh 20 | p01397 |
+| Philosopher | 20 | prose 4, raleigh 16 | p02036 |
 | Philosophie | 20 | raleigh 20 | p02215 |
 | Psalme | 20 | prose 1, raleigh 19 | p01686 |
 | Reconstructed | 20 | prose 20 | note:person:abdon:description |
 | Reg | 20 | raleigh 20 | p02436 |
 | REL | 20 | prose 20 | note:person:abdon:description |
+| Samnites | 20 | prose 4, raleigh 16 | p01118 |
 | Soule | 20 | raleigh 20 | p00885 |
-| Spartan | 20 | prose 7, raleigh 13 | p03247 |
-| Successour | 20 | prose 4, raleigh 16 | p03571 |
+| Talents | 20 | prose 2, raleigh 18 | p02735 |
+| Traitor | 20 | prose 2, raleigh 18 | p02824 |
+| Vertue | 20 | raleigh 20 | p00898 |
 | Waters | 20 | raleigh 20 | p01111 |
+| Well | 20 | prose 3, raleigh 17 | p01571 |
 | Westward | 20 | raleigh 20 | p00949 |
-| Ancestors | 19 | raleigh 19 | p03015 |
+| Winter | 20 | raleigh 20 | p01118 |
 | Ayre | 19 | raleigh 19 | p01496 |
+| Azotus | 19 | prose 2, raleigh 17 | p02465 |
+| Bactrians | 19 | prose 3, raleigh 16 | p01296 |
 | Bible | 19 | prose 16, raleigh 3 | note:person:adoniram-judson:summary |
 | Bishops | 19 | raleigh 19 | p02165 |
-| Ciuill | 19 | raleigh 19 | p02838 |
+| Concubines | 19 | prose 2, raleigh 17 | p02762 |
 | Deuteronomie | 19 | raleigh 19 | p02625 |
-| Duke | 19 | prose 6, raleigh 13 | p02406 |
 | Geth | 19 | raleigh 19 | p02674 |
-| Hammon | 19 | raleigh 19 | p01627 |
+| Gold | 19 | prose 1, raleigh 18 | p01259 |
+| Greek | 19 | prose 18, raleigh 1 | p03823 |
+| Herein | 19 | raleigh 19 | p02226 |
 | Japan | 19 | prose 18, raleigh 1 | p01166 |
-| Idolater | 19 | prose 1, raleigh 18 | p02837 |
-| Ladie | 19 | raleigh 19 | p03105 |
-| Lieutenants | 19 | prose 1, raleigh 18 | p02229 |
+| Latium | 19 | raleigh 19 | p03105 |
 | Magicians | 19 | raleigh 19 | p01040 |
 | Mercurie | 19 | prose 1, raleigh 18 | p01970 |
-| Monarchie | 19 | raleigh 19 | p02424 |
 | Morall | 19 | raleigh 19 | p01761 |
+| Neere | 19 | raleigh 19 | p01867 |
+| Peru | 19 | prose 2, raleigh 17 | p02343 |
 | Seir | 19 | raleigh 19 | p01361 |
-| Sicil | 19 | prose 3, raleigh 16 | p03745 |
 | Solution | 19 | prose 19 | note:person:intef-the-elder:description |
+| Souldier | 19 | prose 1, raleigh 18 | p04009 |
 | Theban | 19 | prose 2, raleigh 17 | p03858 |
-| Vertue | 19 | raleigh 19 | p00898 |
-| Women | 19 | raleigh 19 | p01001 |
+| Vncle | 19 | prose 2, raleigh 17 | p03911 |
 | Adads | 18 | prose 2, raleigh 16 | p02823 |
 | Akšak | 18 | prose 18 | note:person:isu-il:summary |
-| Azotus | 18 | prose 2, raleigh 16 | p02465 |
+| Alexandria | 18 | prose 7, raleigh 11 | p01303 |
+| Altars | 18 | raleigh 18 | p01111 |
 | Battle | 18 | prose 18 | note:person:shalmaneser-iii:description |
 | Beda | 18 | prose 1, raleigh 17 | p01046 |
 | Bilhah | 18 | prose 18 | note:person:asher:description |
 | Corrected | 18 | prose 18 | note:person:ahmose-i:description |
 | Deo | 18 | raleigh 18 | p01048 |
 | Deum | 18 | raleigh 18 | p01979 |
-| Ephesus | 18 | prose 5, raleigh 13 | p02751 |
-| Greek | 18 | prose 17, raleigh 1 | p03823 |
+| Further | 18 | raleigh 18 | p02457 |
+| Hereof | 18 | raleigh 18 | p02707 |
 | Honour | 18 | raleigh 18 | p02196 |
 | Horeb | 18 | prose 1, raleigh 17 | p02248 |
 | Idumaeans | 18 | raleigh 18 | p01880 |
+| Illyrians | 18 | prose 2, raleigh 16 | p03878 |
+| Indians | 18 | prose 4, raleigh 14 | p04068 |
 | Ireland | 18 | prose 10, raleigh 8 | p01018 |
 | Marathon | 18 | prose 9, raleigh 9 | p03613 |
 | Midianites | 18 | prose 1, raleigh 17 | p01704 |
 | Monarch | 18 | raleigh 18 | p01614 |
 | Mountayne | 18 | raleigh 18 | p01206 |
-| Neere | 18 | raleigh 18 | p01867 |
 | Philistines | 18 | prose 12, raleigh 6 | note:person:abimelech-of-gerar:description |
 | Plants | 18 | raleigh 18 | p00898 |
 | Pylus | 18 | raleigh 18 | p03731 |
 | Shuckford | 18 | prose 18 | note:person:danaus:summary |
-| Talents | 18 | prose 2, raleigh 16 | p02735 |
-| Thracians | 18 | prose 3, raleigh 15 | p03878 |
-| Vncle | 18 | prose 2, raleigh 16 | p03911 |
+| Viceroy | 18 | prose 2, raleigh 16 | p03694 |
 | Wisedome | 18 | raleigh 18 | p01001 |
 | Zilpah | 18 | prose 18 | note:person:asher:summary |
 | Achaeans | 17 | raleigh 17 | p02661 |
 | Aegina | 17 | prose 2, raleigh 15 | p02529 |
 | Antiquitie | 17 | raleigh 17 | p01046 |
 | Apostle | 17 | prose 9, raleigh 8 | p02165 |
-| Bactria | 17 | raleigh 17 | p01296 |
 | Bel | 17 | raleigh 17 | p02347 |
 | British | 17 | prose 14, raleigh 3 | p03323 |
+| Caria | 17 | prose 3, raleigh 14 | p02751 |
 | Diuines | 17 | raleigh 17 | p02559 |
-| Gold | 17 | raleigh 17 | p01259 |
-| Herein | 17 | raleigh 17 | p02226 |
-| Horses | 17 | raleigh 17 | p01563 |
+| Epistles | 17 | raleigh 17 | p00961 |
+| Idolatrous | 17 | raleigh 17 | p01407 |
 | Islands | 17 | prose 1, raleigh 16 | p01252 |
-| Ladies | 17 | prose 3, raleigh 14 | p03584 |
-| Latium | 17 | raleigh 17 | p03105 |
 | Mankind | 17 | raleigh 17 | p01032 |
 | Mens | 17 | raleigh 17 | p00906 |
+| Messengers | 17 | raleigh 17 | p03843 |
 | Patriarchs | 17 | raleigh 17 | p01048 |
 | Pelusium | 17 | raleigh 17 | p01303 |
 | Pope | 17 | prose 3, raleigh 14 | p01046 |
+| Rhodes | 17 | prose 2, raleigh 15 | p03900 |
+| Ships | 17 | raleigh 17 | p01222 |
+| Sister | 17 | prose 4, raleigh 13 | p01070 |
 | Soldan | 17 | prose 3, raleigh 14 | p03170 |
-| Viceroy | 17 | prose 2, raleigh 15 | p03694 |
-| Well | 17 | prose 2, raleigh 15 | p01571 |
+| Spirits | 17 | raleigh 17 | p00898 |
+| War | 17 | prose 14, raleigh 3 | p01223 |
+| Wine | 17 | raleigh 17 | p01206 |
 | Aethiopian | 16 | raleigh 16 | p02827 |
 | Aire | 16 | raleigh 16 | p00839 |
-| Altars | 16 | raleigh 16 | p01111 |
 | Anakims | 16 | prose 1, raleigh 15 | p01342 |
 | Astronomie | 16 | prose 1, raleigh 15 | p01482 |
-| Concubines | 16 | prose 2, raleigh 14 | p02762 |
+| Birds | 16 | prose 1, raleigh 15 | p03125 |
+| Black | 16 | prose 12, raleigh 4 | p01338 |
+| Boeotians | 16 | raleigh 16 | p03843 |
+| Consuls | 16 | prose 2, raleigh 14 | p03090 |
 | Edumaea | 16 | raleigh 16 | p01914 |
-| Epistles | 16 | raleigh 16 | p00961 |
-| Hereof | 16 | raleigh 16 | p02707 |
 | House | 16 | prose 1, raleigh 15 | p02216 |
-| Idolatrous | 16 | raleigh 16 | p01407 |
-| Illyrians | 16 | prose 2, raleigh 14 | p03878 |
-| Indians | 16 | prose 4, raleigh 12 | p00778 |
+| Kingdom | 16 | prose 8, raleigh 8 | p02820 |
 | Life | 16 | raleigh 16 | p01001 |
 | Masius | 16 | raleigh 16 | p01010 |
 | Nauigation | 16 | raleigh 16 | p01222 |
-| Peru | 16 | raleigh 16 | p02343 |
-| Philosopher | 16 | prose 2, raleigh 14 | p02036 |
+| Noble | 16 | raleigh 16 | p01443 |
+| Northerne | 16 | raleigh 16 | p01018 |
+| Officers | 16 | raleigh 16 | p02720 |
+| Onely | 16 | raleigh 16 | p01624 |
 | Prophecie | 16 | raleigh 16 | p01029 |
 | Psalmes | 16 | prose 3, raleigh 13 | p02727 |
-| Ships | 16 | raleigh 16 | p01222 |
-| Spirits | 16 | raleigh 16 | p00898 |
+| Queen | 16 | prose 13, raleigh 3 | p03784 |
+| Sanctuarie | 16 | prose 1, raleigh 15 | p01871 |
 | Story | 16 | raleigh 16 | p01025 |
 | Streights | 16 | prose 1, raleigh 15 | p01222 |
 | Summer | 16 | raleigh 16 | p02542 |
 | Sunnes | 16 | prose 1, raleigh 15 | p03132 |
 | Temples | 16 | raleigh 16 | p02413 |
+| Throne | 16 | raleigh 16 | p01625 |
+| Title | 16 | raleigh 16 | p01111 |
 | Touching | 16 | raleigh 16 | p02395 |
 | Tower | 16 | raleigh 16 | p02153 |
+| Treason | 16 | prose 1, raleigh 15 | p04023 |
 | Village | 16 | raleigh 16 | p02239 |
 | Yeares | 16 | raleigh 16 | p02272 |
-| Alexandria | 15 | prose 7, raleigh 8 | p01303 |
-| Amazons | 15 | prose 2, raleigh 13 | p02599 |
 | Arts | 15 | raleigh 15 | p02457 |
-| Birds | 15 | prose 1, raleigh 14 | p03125 |
-| Black | 15 | prose 11, raleigh 4 | p01338 |
-| Boeotians | 15 | raleigh 15 | p03843 |
 | Cedar | 15 | raleigh 15 | p00049 |
+| Certainely | 15 | raleigh 15 | p00990 |
 | Chalne | 15 | raleigh 15 | p00949 |
-| City | 15 | prose 2, raleigh 13 | p03090 |
+| Cosmographers | 15 | raleigh 15 | p02405 |
 | Creator | 15 | raleigh 15 | p01048 |
 | Eshnunna | 15 | prose 15 | note:person:dadusha:summary |
-| Further | 15 | raleigh 15 | p02457 |
 | Galaad | 15 | raleigh 15 | p01941 |
-| Gaules | 15 | raleigh 15 | p01120 |
-| Gentleman | 15 | prose 5, raleigh 10 | p03248 |
 | Goropius | 15 | raleigh 15 | p00907 |
 | Hell | 15 | raleigh 15 | p03183 |
+| Italian | 15 | prose 2, raleigh 13 | p02810 |
+| Italy | 15 | prose 7, raleigh 8 | p02604 |
+| Labyrinth | 15 | prose 5, raleigh 10 | p02538 |
+| Laconia | 15 | prose 1, raleigh 14 | note:person:achaeus:description |
+| Leader | 15 | prose 1, raleigh 14 | p01686 |
 | Magistrate | 15 | raleigh 15 | p01876 |
 | Messene | 15 | prose 1, raleigh 14 | p03845 |
-| Messengers | 15 | raleigh 15 | p03843 |
+| Monster | 15 | prose 3, raleigh 12 | p02490 |
 | Numbers | 15 | raleigh 15 | p01867 |
-| Officers | 15 | raleigh 15 | p02720 |
 | Palestina | 15 | raleigh 15 | p01206 |
 | Persecution | 15 | prose 15 | note:event:great-persecution-of-diocletian:summary |
 | Phoenician | 15 | prose 5, raleigh 10 | p03694 |
+| Places | 15 | raleigh 15 | p01430 |
 | Plaines | 15 | raleigh 15 | p01704 |
 | Polyhistor | 15 | prose 13, raleigh 2 | p01654 |
 | Romane | 15 | prose 3, raleigh 12 | p02170 |
 | Scotland | 15 | prose 8, raleigh 7 | p00990 |
+| Sepulchre | 15 | prose 1, raleigh 14 | p01882 |
+| Siluer | 15 | prose 2, raleigh 13 | p01259 |
 | Spring | 15 | raleigh 15 | p00961 |
+| Thessalians | 15 | raleigh 15 | p03832 |
+| Tombe | 15 | prose 1, raleigh 14 | p00470 |
+| Towers | 15 | raleigh 15 | p01430 |
 | Traconitis | 15 | prose 1, raleigh 14 | p01361 |
-| Winter | 15 | raleigh 15 | p01118 |
+| Water | 15 | prose 2, raleigh 13 | p00884 |
 | Word | 15 | raleigh 15 | p00931 |
 | Apostles | 14 | prose 1, raleigh 13 | p02727 |
-| Army | 14 | prose 1, raleigh 13 | p03828 |
+| Arbela | 14 | prose 1, raleigh 13 | p04010 |
+| Archers | 14 | prose 1, raleigh 13 | p04068 |
 | Baris | 14 | raleigh 14 | p00931 |
+| Brethren | 14 | prose 1, raleigh 13 | p00951 |
 | Catalogue | 14 | raleigh 14 | p03180 |
 | Cedars | 14 | raleigh 14 | p02344 |
 | Ceremoniall | 14 | raleigh 14 | p01871 |
+| Certaine | 14 | raleigh 14 | p02735 |
 | Citizen | 14 | prose 4, raleigh 10 | p02196 |
-| Consul | 14 | prose 1, raleigh 13 | p00783 |
 | Deut | 14 | prose 1, raleigh 13 | p02375 |
 | Edumaeans | 14 | prose 1, raleigh 13 | p01914 |
 | Esth | 14 | prose 14 | note:event:ahasuerus-feast:summary |
-| Finally | 14 | raleigh 14 | p02601 |
+| Gates | 14 | raleigh 14 | p01303 |
 | Golden | 14 | raleigh 14 | p01070 |
+| Governor | 14 | prose 9, raleigh 5 | p03090 |
+| Gouernors | 14 | prose 3, raleigh 11 | p01549 |
 | Gulfe | 14 | raleigh 14 | p00949 |
-| Hauen | 14 | prose 2, raleigh 12 | p03105 |
 | Hazor | 14 | prose 2, raleigh 12 | p02495 |
 | Heliopolis | 14 | prose 3, raleigh 11 | p01654 |
 | Hermon | 14 | raleigh 14 | p01562 |
+| History | 14 | raleigh 14 | p01549 |
 | Iberia | 14 | raleigh 14 | p01180 |
 | Irish | 14 | prose 11, raleigh 3 | p01018 |
 | Ituraea | 14 | prose 1, raleigh 13 | p02288 |
 | Judea | 14 | prose 12, raleigh 2 | p02827 |
-| Labyrinth | 14 | prose 4, raleigh 10 | p02538 |
-| Laconia | 14 | prose 1, raleigh 13 | note:person:achaeus:description |
+| Kingly | 14 | raleigh 14 | p01844 |
+| Lady | 14 | prose 2, raleigh 12 | p02591 |
 | Line | 14 | raleigh 14 | p01032 |
 | Mansion | 14 | raleigh 14 | p01882 |
 | Mantinaea | 14 | prose 1, raleigh 13 | p03858 |
 | Messenian | 14 | prose 2, raleigh 12 | p03247 |
 | Mycenae | 14 | prose 9, raleigh 5 | p02570 |
 | Nephewes | 14 | raleigh 14 | p01397 |
-| Northerne | 14 | raleigh 14 | p01018 |
-| Places | 14 | raleigh 14 | p01430 |
 | Plantation | 14 | raleigh 14 | p00985 |
 | Posteritie | 14 | raleigh 14 | p01313 |
 | Priesthood | 14 | prose 7, raleigh 7 | p02617 |
-| Sanctuarie | 14 | prose 1, raleigh 13 | p01871 |
+| Rulers | 14 | raleigh 14 | p02732 |
 | Schoole | 14 | raleigh 14 | p00875 |
+| Senate | 14 | prose 3, raleigh 11 | p01844 |
+| Serpent | 14 | prose 1, raleigh 13 | p00906 |
+| Soueraigne | 14 | raleigh 14 | p02840 |
 | Steward | 14 | prose 3, raleigh 11 | note:person:abdia:description |
+| Straights | 14 | prose 2, raleigh 12 | note:person:abrocomas:description |
+| Successors | 14 | prose 1, raleigh 13 | p02034 |
 | Table | 14 | raleigh 14 | p01627 |
-| Throne | 14 | raleigh 14 | p01625 |
-| Title | 14 | raleigh 14 | p01111 |
-| Tombe | 14 | prose 1, raleigh 13 | p00470 |
+| Thermopylae | 14 | prose 3, raleigh 11 | p03635 |
 | Torrent | 14 | raleigh 14 | p01710 |
 | Tradition | 14 | raleigh 14 | p01759 |
+| Two | 14 | raleigh 14 | p02703 |
 | Vine | 14 | raleigh 14 | p01206 |
 | Vmbri | 14 | raleigh 14 | p01118 |
-| War | 14 | prose 12, raleigh 2 | p01223 |
-| Water | 14 | prose 2, raleigh 12 | p00884 |
-| Wine | 14 | raleigh 14 | p01206 |
 | African | 13 | prose 8, raleigh 5 | p02577 |
+| Afterward | 13 | raleigh 13 | p02548 |
 | Almightie | 13 | raleigh 13 | p03974 |
 | Ambition | 13 | raleigh 13 | p01016 |
 | Armenian | 13 | prose 5, raleigh 8 | p01159 |
 | Boeotia | 13 | prose 1, raleigh 12 | p02660 |
-| Brethren | 13 | prose 1, raleigh 12 | p00951 |
-| Certaine | 13 | raleigh 13 | p02735 |
+| Brothers | 13 | raleigh 13 | p01016 |
+| Chariot | 13 | raleigh 13 | p02599 |
 | Chinese | 13 | prose 13 | note:person:confucius:summary |
-| Companions | 13 | raleigh 13 | p03015 |
-| Cosmographers | 13 | raleigh 13 | p02405 |
 | Countrimen | 13 | raleigh 13 | p03784 |
+| Crownes | 13 | raleigh 13 | p03908 |
 | Decapolis | 13 | prose 2, raleigh 11 | p02091 |
 | Egyptians | 13 | prose 1, raleigh 12 | p01287 |
+| Euboea | 13 | prose 1, raleigh 12 | p03635 |
 | Fables | 13 | raleigh 13 | p01070 |
 | Family | 13 | raleigh 13 | p01222 |
 | Flood | 13 | prose 13 | note:person:arphaxad:summary |
+| Fourthly | 13 | raleigh 13 | p01557 |
+| Furthermore | 13 | raleigh 13 | p01057 |
 | Gades | 13 | prose 1, raleigh 12 | p02663 |
-| Garrisons | 13 | raleigh 13 | p02270 |
-| Gates | 13 | raleigh 13 | p01303 |
 | Gospell | 13 | raleigh 13 | p01561 |
-| History | 13 | raleigh 13 | p01549 |
+| Hereunto | 13 | raleigh 13 | p02215 |
 | Humane | 13 | raleigh 13 | p01753 |
 | Ilanders | 13 | raleigh 13 | p01166 |
-| Indian | 13 | prose 3, raleigh 10 | p01003 |
 | Iudiciall | 13 | raleigh 13 | p01857 |
 | Last | 13 | prose 13 | note:person:astyages:summary |
 | Light | 13 | raleigh 13 | p01495 |
 | Manetho | 13 | prose 8, raleigh 5 | p01627 |
+| Megara | 13 | prose 4, raleigh 9 | p02540 |
 | Minerua | 13 | raleigh 13 | p01223 |
 | Missionary | 13 | prose 13 | note:person:aidan:summary |
 | Nod | 13 | prose 1, raleigh 12 | p01016 |
 | Notwithstanding | 13 | raleigh 13 | p00906 |
-| Onely | 13 | raleigh 13 | p01624 |
 | Paraphrast | 13 | raleigh 13 | p02627 |
 | Philippi | 13 | prose 3, raleigh 10 | note:person:agrippa-ii:description |
 | Protestant | 13 | prose 9, raleigh 4 | p01587 |
-| Rhodes | 13 | prose 2, raleigh 11 | p03900 |
+| Ptolemies | 13 | prose 10, raleigh 3 | note:person:cilles:description |
 | Scottish | 13 | prose 13 | note:person:alexander-duff:summary |
 | Seleucia | 13 | raleigh 13 | p00949 |
-| Sepulchre | 13 | raleigh 13 | p01882 |
-| Serpent | 13 | prose 1, raleigh 12 | p00906 |
-| Successors | 13 | prose 1, raleigh 12 | p02034 |
-| Afterward | 12 | raleigh 12 | p02548 |
+| Southward | 13 | raleigh 13 | p01239 |
+| Susiana | 13 | raleigh 13 | p00990 |
+| Treasure | 13 | prose 2, raleigh 11 | p04009 |
+| Woman | 13 | raleigh 13 | p04068 |
 | Allies | 12 | raleigh 12 | p03858 |
-| Archers | 12 | prose 1, raleigh 11 | p02845 |
+| Ancesters | 12 | raleigh 12 | p01287 |
+| Asse | 12 | raleigh 12 | p02655 |
+| Associates | 12 | raleigh 12 | p03830 |
 | Bethsaida | 12 | prose 2, raleigh 10 | note:person:andrew-apostle:description |
 | Bethsan | 12 | prose 2, raleigh 10 | p02353 |
 | Britain | 12 | prose 12 | note:person:george-whitefield:summary |
-| Brothers | 12 | raleigh 12 | p01016 |
-| Caria | 12 | prose 2, raleigh 10 | p02751 |
 | Contemporary | 12 | prose 12 | note:person:agum-ii-kakrime:description |
 | Creatour | 12 | raleigh 12 | p00834 |
+| Cyrene | 12 | raleigh 12 | p04132 |
 | Don | 12 | prose 1, raleigh 11 | p00041 |
 | Dynastie | 12 | raleigh 12 | p01291 |
 | Edict | 12 | prose 2, raleigh 10 | p02553 |
 | Esiongaber | 12 | raleigh 12 | p01880 |
-| Euboea | 12 | prose 1, raleigh 11 | p03635 |
 | Fate | 12 | raleigh 12 | p00070 |
-| Fourthly | 12 | raleigh 12 | p01557 |
-| Furthermore | 12 | raleigh 12 | p01057 |
 | Gentiles | 12 | raleigh 12 | p01448 |
 | Ghost | 12 | raleigh 12 | p01044 |
 | Gibeonites | 12 | prose 4, raleigh 8 | p02439 |
-| Heire | 12 | prose 1, raleigh 11 | p01033 |
 | Heracleopolis | 12 | prose 12 | note:person:meryabra-khety:summary |
 | Heuites | 12 | raleigh 12 | p01313 |
 | Iaboc | 12 | raleigh 12 | p02375 |
@@ -5951,179 +7062,191 @@ A name here is a capitalized word of at least three letters, not a function word
 | Iles | 12 | raleigh 12 | p03835 |
 | Imaus | 12 | raleigh 12 | p01180 |
 | Indeed | 12 | raleigh 12 | p02682 |
-| Italy | 12 | prose 6, raleigh 6 | p02604 |
 | Lachis | 12 | prose 1, raleigh 11 | p01934 |
 | Locrians | 12 | raleigh 12 | p03828 |
 | Lyon | 12 | raleigh 12 | p02248 |
 | Mantinaeans | 12 | raleigh 12 | p03845 |
+| Mercinaries | 12 | raleigh 12 | p03762 |
 | Miletus | 12 | prose 1, raleigh 11 | p03933 |
-| Monster | 12 | prose 3, raleigh 9 | p02490 |
-| Noble | 12 | raleigh 12 | p01443 |
+| Monument | 12 | prose 1, raleigh 11 | p02353 |
+| Mothers | 12 | prose 1, raleigh 11 | p02210 |
+| Northward | 12 | raleigh 12 | p01342 |
 | Parliament | 12 | prose 6, raleigh 6 | p02720 |
 | Proposed | 12 | prose 12 | note:person:achoris:description |
+| Ptolemy | 12 | prose 12 | note:person:cassander-of-caria:description |
 | Rabba | 12 | prose 1, raleigh 11 | p02375 |
+| Rebellion | 12 | prose 4, raleigh 8 | p03922 |
+| Regiment | 12 | prose 2, raleigh 10 | p02120 |
 | Rule | 12 | raleigh 12 | p03883 |
 | Second | 12 | prose 9, raleigh 3 | note:person:alaparus:summary |
+| Serpents | 12 | prose 1, raleigh 11 | p00898 |
 | Sinope | 12 | prose 1, raleigh 11 | p03808 |
-| Sister | 12 | prose 2, raleigh 10 | p01070 |
+| Soone | 12 | raleigh 12 | p02703 |
 | Soueraignetie | 12 | raleigh 12 | p03584 |
-| Souldier | 12 | prose 1, raleigh 11 | p03975 |
-| Southward | 12 | raleigh 12 | p01239 |
 | Species | 12 | raleigh 12 | p01001 |
+| Springs | 12 | raleigh 12 | p01912 |
 | Sues | 12 | raleigh 12 | p01688 |
-| Susa | 12 | raleigh 12 | p03816 |
+| Syracuse | 12 | prose 5, raleigh 7 | p01150 |
 | Telassar | 12 | raleigh 12 | p00949 |
 | Tents | 12 | raleigh 12 | p01206 |
-| Thermopylae | 12 | prose 3, raleigh 9 | p03635 |
-| Towers | 12 | raleigh 12 | p01430 |
+| Terahs | 12 | raleigh 12 | p01574 |
 | Translation | 12 | prose 1, raleigh 11 | p00985 |
+| Turke | 12 | raleigh 12 | p01624 |
 | Tyrian | 12 | prose 5, raleigh 7 | p01443 |
+| Wee | 12 | raleigh 12 | p03015 |
 | Whereas | 12 | raleigh 12 | p02598 |
-| Woman | 12 | raleigh 12 | p01761 |
 | Abila | 11 | prose 4, raleigh 7 | p02347 |
-| Ancesters | 11 | raleigh 11 | p01287 |
+| Africk | 11 | raleigh 11 | p02551 |
+| Amphipolis | 11 | prose 4, raleigh 7 | p03880 |
 | Aradus | 11 | prose 2, raleigh 9 | p02215 |
 | Argonauts | 11 | prose 6, raleigh 5 | p02591 |
-| Asse | 11 | raleigh 11 | p02655 |
-| Associates | 11 | raleigh 11 | p03830 |
 | Cairo | 11 | prose 5, raleigh 6 | p01624 |
+| Camels | 11 | raleigh 11 | p02827 |
 | Carians | 11 | prose 1, raleigh 10 | p02751 |
 | Chamath | 11 | raleigh 11 | p00949 |
 | Chaos | 11 | raleigh 11 | p01001 |
 | Chison | 11 | raleigh 11 | p02075 |
 | Commaunders | 11 | raleigh 11 | p02716 |
+| Conquerour | 11 | raleigh 11 | p04068 |
+| Corne | 11 | raleigh 11 | p03322 |
 | Council | 11 | prose 11 | note:person:athanasius-of-alexandria:summary |
-| Crownes | 11 | raleigh 11 | p03908 |
 | Damasco | 11 | prose 2, raleigh 9 | p01614 |
 | Diuinitie | 11 | raleigh 11 | p01029 |
 | Dor | 11 | prose 1, raleigh 10 | p02166 |
 | Dores | 11 | prose 3, raleigh 8 | p02660 |
 | Ecclesiasticall | 11 | raleigh 11 | p01876 |
-| Epirus | 11 | prose 3, raleigh 8 | p03911 |
+| Embassadour | 11 | prose 1, raleigh 10 | p02551 |
+| Friends | 11 | raleigh 11 | p02179 |
+| Generalls | 11 | prose 2, raleigh 9 | p03743 |
 | Gilehad | 11 | raleigh 11 | p02373 |
-| Gouernors | 11 | prose 1, raleigh 10 | p01549 |
+| Goddesse | 11 | prose 2, raleigh 9 | p02591 |
+| Grecian | 11 | prose 1, raleigh 10 | p02226 |
 | Heden | 11 | raleigh 11 | p00918 |
 | Hiddekel | 11 | raleigh 11 | p00961 |
 | Hittites | 11 | prose 3, raleigh 8 | p01313 |
 | Iesrael | 11 | prose 1, raleigh 10 | p02328 |
 | Iewish | 11 | prose 1, raleigh 10 | p02625 |
 | Issus | 11 | prose 4, raleigh 7 | p03975 |
-| Italian | 11 | prose 1, raleigh 10 | p02810 |
+| Isthmus | 11 | raleigh 11 | p03635 |
 | Iud | 11 | raleigh 11 | p02571 |
-| Leader | 11 | prose 1, raleigh 10 | p01686 |
 | Liber | 11 | prose 2, raleigh 9 | p01975 |
+| Lordship | 11 | raleigh 11 | p03858 |
 | Loys | 11 | raleigh 11 | p00030 |
 | Millions | 11 | raleigh 11 | p01296 |
 | Ministers | 11 | raleigh 11 | p01876 |
-| Mothers | 11 | prose 1, raleigh 10 | p02210 |
 | Naturall | 11 | raleigh 11 | p00057 |
-| Northward | 11 | raleigh 11 | p01342 |
-| Office | 11 | prose 2, raleigh 9 | p02984 |
+| Non | 11 | raleigh 11 | p02542 |
+| Nora | 11 | prose 1, raleigh 10 | p04068 |
 | Passeouer | 11 | raleigh 11 | p01871 |
 | Pheres | 11 | prose 6, raleigh 5 | p03880 |
+| Phocis | 11 | prose 1, raleigh 10 | p03828 |
+| Piraeus | 11 | prose 2, raleigh 9 | p03842 |
 | Princesse | 11 | raleigh 11 | p02442 |
-| Queen | 11 | prose 8, raleigh 3 | p03784 |
+| Prisoner | 11 | prose 2, raleigh 9 | p04022 |
+| Pydna | 11 | prose 1, raleigh 10 | p04204 |
+| Queenes | 11 | raleigh 11 | p03180 |
 | Raama | 11 | raleigh 11 | p00949 |
 | Sacred | 11 | raleigh 11 | p03135 |
 | Sargon | 11 | prose 11 | note:person:humbanigash:description |
 | Schoolemen | 11 | raleigh 11 | p01744 |
-| Serpents | 11 | prose 1, raleigh 10 | p00898 |
+| Scribe | 11 | prose 2, raleigh 9 | p03339 |
+| Seruants | 11 | raleigh 11 | p04023 |
 | Sodome | 11 | raleigh 11 | p00885 |
-| Soueraigne | 11 | raleigh 11 | p02840 |
-| Springs | 11 | raleigh 11 | p01912 |
 | Stories | 11 | raleigh 11 | p02574 |
 | Trachonitis | 11 | prose 1, raleigh 10 | p02398 |
-| Treasure | 11 | prose 2, raleigh 9 | p03694 |
-| Turke | 11 | raleigh 11 | p01624 |
-| Two | 11 | raleigh 11 | p02703 |
 | Tyrius | 11 | raleigh 11 | p01654 |
+| Vassals | 11 | raleigh 11 | p02824 |
 | Verses | 11 | raleigh 11 | p03248 |
-| Wee | 11 | raleigh 11 | p03015 |
+| Wall | 11 | prose 1, raleigh 10 | p02153 |
 | Worke | 11 | raleigh 11 | p01222 |
 | Zoan | 11 | prose 3, raleigh 8 | p01654 |
 | Zoba | 11 | prose 2, raleigh 9 | p02410 |
 | Abydenus | 10 | prose 7, raleigh 3 | p01979 |
-| Africk | 10 | raleigh 10 | p02551 |
 | Argo | 10 | prose 4, raleigh 6 | p02526 |
 | Argonautes | 10 | raleigh 10 | p02526 |
 | Arguments | 10 | raleigh 10 | p03388 |
 | Astrologie | 10 | raleigh 10 | p01482 |
-| Bactrians | 10 | prose 1, raleigh 9 | p01296 |
 | Batanea | 10 | raleigh 10 | p00949 |
 | Bizantium | 10 | prose 3, raleigh 7 | p03584 |
+| Camp | 10 | prose 1, raleigh 9 | p04000 |
+| Canon | 10 | prose 6, raleigh 4 | p02972 |
+| Cape | 10 | prose 5, raleigh 5 | p04272 |
 | Captiuitie | 10 | prose 1, raleigh 9 | p02429 |
-| Certainely | 10 | raleigh 10 | p00990 |
+| Chalcis | 10 | prose 4, raleigh 6 | note:person:agrippa-ii:description |
 | Chapters | 10 | raleigh 10 | p01025 |
-| Chariot | 10 | raleigh 10 | p02599 |
 | Churches | 10 | raleigh 10 | p02618 |
 | Colchos | 10 | prose 2, raleigh 8 | p02522 |
+| Concubine | 10 | prose 3, raleigh 7 | p02532 |
 | Couenant | 10 | prose 1, raleigh 9 | p01571 |
-| Cyrene | 10 | raleigh 10 | p03405 |
+| Counsell | 10 | prose 2, raleigh 8 | p02522 |
 | Danites | 10 | raleigh 10 | p02093 |
 | Edward | 10 | prose 2, raleigh 8 | p00030 |
-| Embassadour | 10 | prose 1, raleigh 9 | p02551 |
 | Ephori | 10 | prose 1, raleigh 9 | p03090 |
 | Etham | 10 | raleigh 10 | p01696 |
 | Fig | 10 | raleigh 10 | p00919 |
-| Generalls | 10 | prose 2, raleigh 8 | p03743 |
+| Foot | 10 | prose 1, raleigh 9 | note:person:agrammes:description |
+| General | 10 | prose 5, raleigh 5 | p04160 |
 | Generations | 10 | raleigh 10 | p01033 |
 | Gergesites | 10 | raleigh 10 | p01313 |
-| Goddesse | 10 | prose 2, raleigh 8 | p02591 |
+| Giant | 10 | raleigh 10 | p02655 |
 | Gordiaei | 10 | raleigh 10 | p00163 |
 | Gospel | 10 | raleigh 10 | p02727 |
 | Happie | 10 | raleigh 10 | p01941 |
-| Hereunto | 10 | raleigh 10 | p02215 |
 | Hierapolis | 10 | raleigh 10 | p01228 |
+| Husband | 10 | raleigh 10 | p03957 |
 | Iabes | 10 | prose 1, raleigh 9 | p02388 |
 | Jews | 10 | prose 10 | note:person:antiochus-iv-epiphanes:summary |
+| Indeede | 10 | raleigh 10 | p03858 |
 | Interpreters | 10 | raleigh 10 | p01253 |
-| Isthmus | 10 | raleigh 10 | p03635 |
 | Kadesh | 10 | prose 5, raleigh 5 | p01882 |
 | Kept | 10 | prose 10 | note:person:agrippa-ii:description |
-| Kingly | 10 | raleigh 10 | p01844 |
+| Kindred | 10 | prose 1, raleigh 9 | p02216 |
 | Kir | 10 | raleigh 10 | p02367 |
-| Lady | 10 | prose 1, raleigh 9 | p02591 |
 | Lakes | 10 | raleigh 10 | p00980 |
 | League | 10 | raleigh 10 | p01296 |
+| Leagues | 10 | raleigh 10 | p01222 |
 | Leuctra | 10 | prose 2, raleigh 8 | p03843 |
 | Lex | 10 | raleigh 10 | p00058 |
 | Lunarie | 10 | raleigh 10 | p01036 |
-| Megara | 10 | prose 4, raleigh 6 | p02540 |
+| Macedonia | 10 | prose 1, raleigh 9 | p01260 |
+| Macedons | 10 | raleigh 10 | p04068 |
 | Moores | 10 | raleigh 10 | p01688 |
 | Mosal | 10 | raleigh 10 | p00962 |
 | Moschici | 10 | raleigh 10 | p01247 |
 | Mysia | 10 | prose 2, raleigh 8 | p01252 |
+| Name | 10 | raleigh 10 | p01571 |
 | Niniuie | 10 | prose 1, raleigh 9 | p02270 |
-| Non | 10 | raleigh 10 | p02542 |
 | Obelisk | 10 | prose 10 | note:person:bali-mazer:summary |
 | Olynthus | 10 | raleigh 10 | p03908 |
 | Order | 10 | prose 2, raleigh 8 | p01876 |
+| Otherwise | 10 | raleigh 10 | p02676 |
 | Oxe | 10 | prose 3, raleigh 7 | p02655 |
 | Paradisum | 10 | raleigh 10 | p00919 |
 | Parent | 10 | raleigh 10 | p01025 |
 | Pater | 10 | prose 1, raleigh 9 | p01095 |
 | Petra | 10 | prose 1, raleigh 9 | p02353 |
 | Phocian | 10 | prose 2, raleigh 8 | p03828 |
-| Phocis | 10 | prose 1, raleigh 9 | p03828 |
 | Potamos | 10 | prose 2, raleigh 8 | p00949 |
 | Prescience | 10 | raleigh 10 | p00858 |
-| Prisoner | 10 | prose 2, raleigh 8 | p03339 |
+| President | 10 | prose 3, raleigh 7 | p02165 |
+| Prouinciall | 10 | raleigh 10 | p01549 |
 | Pyramides | 10 | raleigh 10 | p01546 |
 | Race | 10 | raleigh 10 | p01420 |
-| Regiment | 10 | prose 1, raleigh 9 | p02120 |
+| Rebels | 10 | raleigh 10 | p04277 |
 | Reseph | 10 | raleigh 10 | p00949 |
-| Rulers | 10 | raleigh 10 | p02732 |
-| Scribe | 10 | prose 2, raleigh 8 | p03339 |
+| Rex | 10 | raleigh 10 | p01296 |
 | Scythopolis | 10 | raleigh 10 | p02353 |
 | Soba | 10 | prose 1, raleigh 9 | p02405 |
-| Soone | 10 | raleigh 10 | p02703 |
-| Straights | 10 | prose 1, raleigh 9 | note:person:abrocomas:description |
+| Successor | 10 | prose 1, raleigh 9 | p03015 |
 | Successours | 10 | raleigh 10 | p03449 |
-| Susiana | 10 | raleigh 10 | p00990 |
 | Tale | 10 | raleigh 10 | p01222 |
-| Treason | 10 | raleigh 10 | p03012 |
+| Tent | 10 | prose 2, raleigh 8 | p01567 |
+| Traitors | 10 | raleigh 10 | p04009 |
+| Treatie | 10 | raleigh 10 | p03823 |
+| Tygris | 10 | raleigh 10 | p03986 |
 | Wisemen | 10 | raleigh 10 | p01332 |
 | Witches | 10 | raleigh 10 | p01511 |
+| Wolfe | 10 | prose 1, raleigh 9 | p03125 |
 | Xenophons | 10 | raleigh 10 | p03451 |
 | Abarim | 9 | raleigh 9 | p01907 |
 | Accad | 9 | raleigh 9 | p01430 |
@@ -6131,24 +7254,23 @@ A name here is a capitalized word of at least three letters, not a function word
 | Aegos | 9 | prose 2, raleigh 7 | p03830 |
 | Aeolians | 9 | prose 3, raleigh 6 | p02660 |
 | Ammonite | 9 | prose 2, raleigh 7 | p02559 |
-| Amphipolis | 9 | prose 3, raleigh 6 | p03880 |
 | Ancestor | 9 | raleigh 9 | p03971 |
+| Anchor | 9 | prose 4, raleigh 5 | p04340 |
+| Ancients | 9 | raleigh 9 | p00898 |
 | Asiatica | 9 | raleigh 9 | p01385 |
 | Bay | 9 | prose 1, raleigh 8 | p00949 |
+| Bull | 9 | raleigh 9 | p02177 |
 | Cades | 9 | raleigh 9 | p01876 |
 | Caesarea | 9 | raleigh 9 | p01342 |
 | Calues | 9 | raleigh 9 | p02248 |
-| Canon | 9 | prose 6, raleigh 3 | p02972 |
-| Cape | 9 | prose 5, raleigh 4 | p01688 |
+| Caspian | 9 | raleigh 9 | p04026 |
 | Cattaile | 9 | prose 1, raleigh 8 | p03180 |
 | Certainly | 9 | raleigh 9 | p00049 |
 | Ceteans | 9 | prose 3, raleigh 6 | p03105 |
-| Chalcis | 9 | prose 3, raleigh 6 | note:person:agrippa-ii:description |
 | Chronicle | 9 | prose 9 | note:person:humbanigash:description |
 | Colchis | 9 | raleigh 9 | p01180 |
+| Confederate | 9 | raleigh 9 | p04068 |
 | Conquests | 9 | raleigh 9 | p01296 |
-| Corne | 9 | raleigh 9 | p03322 |
-| Counsell | 9 | prose 2, raleigh 7 | p02522 |
 | Cubit | 9 | raleigh 9 | p01152 |
 | Cushite | 9 | prose 8, raleigh 1 | p01239 |
 | Dart | 9 | prose 1, raleigh 8 | p03926 |
@@ -6160,64 +7282,72 @@ A name here is a capitalized word of at least three letters, not a function word
 | Elis | 9 | prose 3, raleigh 6 | note:person:aetolus:description |
 | Euery | 9 | raleigh 9 | p00057 |
 | Fleece | 9 | prose 2, raleigh 7 | p02526 |
-| Friends | 9 | raleigh 9 | p02179 |
 | Gadara | 9 | raleigh 9 | p02389 |
 | Germanie | 9 | prose 1, raleigh 8 | p01253 |
-| Giant | 9 | raleigh 9 | p02655 |
 | Gibha | 9 | raleigh 9 | p02439 |
 | Hammath | 9 | raleigh 9 | p02108 |
 | Harpyes | 9 | prose 3, raleigh 6 | p02524 |
+| Heereupon | 9 | raleigh 9 | p02687 |
+| Hetruria | 9 | raleigh 9 | p03189 |
 | Homers | 9 | prose 1, raleigh 8 | p00985 |
-| Husband | 9 | raleigh 9 | p03957 |
+| IEHOVAH | 9 | raleigh 9 | p01571 |
 | Jer | 9 | prose 9 | note:event:jeremiah-begins-to-prophesy:summary |
 | Iobs | 9 | prose 1, raleigh 8 | p01666 |
 | Ionian | 9 | prose 1, raleigh 8 | p02665 |
-| Leagues | 9 | raleigh 9 | p01222 |
+| Italians | 9 | raleigh 9 | p01622 |
 | Libya | 9 | prose 2, raleigh 7 | p01443 |
 | March | 9 | prose 1, raleigh 8 | p01994 |
+| Mariners | 9 | raleigh 9 | p03762 |
 | Martyr | 9 | raleigh 9 | p01016 |
-| Mercinaries | 9 | raleigh 9 | p03762 |
 | Milesians | 9 | prose 2, raleigh 7 | p03322 |
-| Monument | 9 | raleigh 9 | p02353 |
 | Monuments | 9 | raleigh 9 | p01303 |
 | Mosel | 9 | raleigh 9 | p00961 |
 | Mosera | 9 | raleigh 9 | p01883 |
+| Mouse | 9 | raleigh 9 | p01509 |
+| Nam | 9 | raleigh 9 | p01605 |
+| Names | 9 | raleigh 9 | p01338 |
+| Necessitie | 9 | raleigh 9 | p04379 |
 | Nob | 9 | prose 2, raleigh 7 | p02655 |
 | Olympian | 9 | prose 2, raleigh 7 | p03821 |
 | Palaestinae | 9 | raleigh 9 | p01342 |
 | Perath | 9 | raleigh 9 | p00961 |
 | Pharan | 9 | raleigh 9 | p01876 |
 | Planets | 9 | raleigh 9 | p00892 |
-| Protector | 9 | prose 2, raleigh 7 | p03883 |
-| Prouinciall | 9 | raleigh 9 | p01549 |
-| Rex | 9 | raleigh 9 | p01296 |
+| Rhodians | 9 | prose 1, raleigh 8 | p04272 |
+| Rocke | 9 | raleigh 9 | p01882 |
 | Sabaei | 9 | raleigh 9 | p01377 |
-| Senate | 9 | prose 2, raleigh 7 | p01844 |
+| Sacrifices | 9 | raleigh 9 | p02248 |
+| Samos | 9 | raleigh 9 | p02751 |
+| Sardes | 9 | raleigh 9 | p03823 |
+| Ship | 9 | raleigh 9 | p01223 |
 | Sicilia | 9 | raleigh 9 | p02542 |
+| Soldiers | 9 | prose 5, raleigh 4 | p04240 |
+| Spanish | 9 | prose 3, raleigh 6 | p03052 |
 | Stone | 9 | raleigh 9 | p02036 |
-| Successor | 9 | prose 1, raleigh 8 | p03015 |
+| Sure | 9 | raleigh 9 | p01222 |
 | Tabernacles | 9 | prose 2, raleigh 7 | p01222 |
 | Tabor | 9 | prose 1, raleigh 8 | p02509 |
+| Tarentines | 9 | raleigh 9 | p04430 |
 | Tetrarch | 9 | prose 3, raleigh 6 | p02094 |
-| Thessalians | 9 | raleigh 9 | p03832 |
-| Treatie | 9 | raleigh 9 | p03823 |
+| Thracian | 9 | prose 3, raleigh 6 | p04117 |
 | Tributaries | 9 | raleigh 9 | p01342 |
 | Tubalines | 9 | raleigh 9 | p01206 |
-| Vassals | 9 | raleigh 9 | p02824 |
+| Vines | 9 | raleigh 9 | p04068 |
 | Vineyard | 9 | prose 1, raleigh 8 | p02632 |
-| Wall | 9 | prose 1, raleigh 8 | p02153 |
 | Walls | 9 | raleigh 9 | p02047 |
 | Woods | 9 | raleigh 9 | p01222 |
 | Zin | 9 | prose 2, raleigh 7 | p01882 |
+| Acesines | 8 | raleigh 8 | p00907 |
 | Albania | 8 | raleigh 8 | p01180 |
-| Arbela | 8 | prose 1, raleigh 7 | p00961 |
+| Antipaters | 8 | raleigh 8 | p04160 |
 | Arcadian | 8 | prose 1, raleigh 7 | p03105 |
 | Arte | 8 | raleigh 8 | p02540 |
+| Astrologer | 8 | raleigh 8 | p03027 |
 | Bethlehem | 8 | prose 5, raleigh 3 | p02437 |
 | Bird | 8 | raleigh 8 | p03975 |
 | Bithynia | 8 | raleigh 8 | p01252 |
-| Camels | 8 | raleigh 8 | p02827 |
 | Capharnaum | 8 | raleigh 8 | p02123 |
+| Cappadocians | 8 | prose 1, raleigh 7 | p03960 |
 | Carduchi | 8 | raleigh 8 | p03799 |
 | Carey | 8 | prose 8 | note:event:agri-horticultural-society:summary |
 | Chaldees | 8 | prose 1, raleigh 7 | p01430 |
@@ -6226,93 +7356,116 @@ A name here is a capitalized word of at least three letters, not a function word
 | Chorseus | 8 | prose 1, raleigh 7 | p02166 |
 | Cittie | 8 | raleigh 8 | p01332 |
 | Coasts | 8 | raleigh 8 | p01118 |
-| Concubine | 8 | prose 3, raleigh 5 | p02532 |
+| Congo | 8 | prose 6, raleigh 2 | note:person:ct-studd:summary |
+| Conqueror | 8 | prose 1, raleigh 7 | p04068 |
 | Constantine | 8 | prose 5, raleigh 3 | p02318 |
 | Constantinople | 8 | prose 3, raleigh 5 | p03755 |
-| Consuls | 8 | raleigh 8 | p03090 |
+| Contrariwise | 8 | raleigh 8 | p01587 |
 | Coronels | 8 | prose 1, raleigh 7 | p02716 |
 | Crosse | 8 | raleigh 8 | p01008 |
 | Crusade | 8 | prose 8 | note:event:albigensian-crusade:summary |
 | Cycle | 8 | prose 1, raleigh 7 | p01676 |
 | Danes | 8 | prose 1, raleigh 7 | p03323 |
+| Delphos | 8 | prose 1, raleigh 7 | p04447 |
 | Diodor | 8 | prose 1, raleigh 7 | p01118 |
 | Dutch | 8 | prose 3, raleigh 5 | p02036 |
 | Eagle | 8 | raleigh 8 | p00049 |
 | Eloth | 8 | raleigh 8 | p01880 |
+| Embassage | 8 | raleigh 8 | p02343 |
+| Engines | 8 | raleigh 8 | p04324 |
 | Epiphania | 8 | raleigh 8 | p02108 |
+| Euxine | 8 | raleigh 8 | p03934 |
 | Ezek | 8 | prose 4, raleigh 4 | p02402 |
 | Fable | 8 | raleigh 8 | p02528 |
 | Fall | 8 | prose 8 | note:event:dispersion:description |
 | Florence | 8 | prose 6, raleigh 2 | note:person:charles-the-eighth:description |
+| Fountaines | 8 | raleigh 8 | p04046 |
 | Fragment | 8 | raleigh 8 | p00930 |
+| Gardens | 8 | prose 1, raleigh 7 | p04068 |
+| Gauls | 8 | prose 8 | note:person:belgius:description |
 | Genealogie | 8 | raleigh 8 | p01033 |
 | Geographers | 8 | raleigh 8 | p00080 |
 | Geometricall | 8 | raleigh 8 | p01150 |
 | Gessur | 8 | prose 3, raleigh 5 | p02402 |
 | Giscala | 8 | prose 2, raleigh 6 | p02440 |
-| Grecian | 8 | prose 1, raleigh 7 | p02226 |
 | Grecians | 8 | prose 1, raleigh 7 | p01211 |
+| Hang | 8 | prose 4, raleigh 4 | p04376 |
 | Haroher | 8 | raleigh 8 | p02366 |
 | Hebrews | 8 | prose 1, raleigh 7 | p01586 |
-| Heereupon | 8 | raleigh 8 | p02687 |
 | Hesbon | 8 | raleigh 8 | p02375 |
+| Horsemen | 8 | raleigh 8 | p01296 |
+| Hyrcania | 8 | prose 1, raleigh 7 | p03372 |
 | Idolatry | 8 | raleigh 8 | p02248 |
 | Inchanters | 8 | raleigh 8 | p01975 |
-| Indeede | 8 | raleigh 8 | p03858 |
 | Inter | 8 | raleigh 8 | p01359 |
 | Iosephs | 8 | prose 1, raleigh 7 | p01625 |
 | Isles | 8 | prose 1, raleigh 7 | p00949 |
-| Kindred | 8 | raleigh 8 | p02216 |
 | Larthes | 8 | raleigh 8 | p03189 |
 | Lesbos | 8 | prose 2, raleigh 6 | p02757 |
-| Lordship | 8 | raleigh 8 | p03858 |
+| Lycia | 8 | raleigh 8 | p02490 |
 | Macc | 8 | raleigh 8 | p02436 |
 | Magus | 8 | raleigh 8 | p01474 |
-| Mariners | 8 | raleigh 8 | p03762 |
 | Midianite | 8 | prose 8 | note:person:dathan-ancestor-of-jethro:description |
 | Monarchies | 8 | raleigh 8 | p00080 |
-| Mouse | 8 | raleigh 8 | p01509 |
+| Moreouer | 8 | raleigh 8 | p01057 |
+| Munychia | 8 | prose 1, raleigh 7 | p04173 |
 | Mycale | 8 | raleigh 8 | p03664 |
 | Nabis | 8 | raleigh 8 | p00780 |
-| Nam | 8 | raleigh 8 | p01605 |
-| Name | 8 | raleigh 8 | p01571 |
-| Names | 8 | raleigh 8 | p01338 |
-| Necessitie | 8 | raleigh 8 | p00865 |
 | Neece | 8 | prose 4, raleigh 4 | p01931 |
+| Netherlands | 8 | prose 3, raleigh 5 | p03040 |
 | Nineveh | 8 | prose 8 | note:person:asshur:summary |
 | Nysa | 8 | prose 2, raleigh 6 | p01084 |
+| Officer | 8 | prose 2, raleigh 6 | p01624 |
 | Olympus | 8 | raleigh 8 | p01252 |
-| Otherwise | 8 | raleigh 8 | p02676 |
+| Omnia | 8 | raleigh 8 | p02639 |
+| Part | 8 | raleigh 8 | p01003 |
 | Parthians | 8 | prose 3, raleigh 5 | p00778 |
+| Particularly | 8 | raleigh 8 | p01057 |
 | Patriarch | 8 | raleigh 8 | p01895 |
+| Person | 8 | raleigh 8 | p02983 |
 | Philadelphia | 8 | raleigh 8 | p02375 |
+| Phrygians | 8 | prose 2, raleigh 6 | p01069 |
+| Pietie | 8 | raleigh 8 | p01397 |
+| Plaine | 8 | raleigh 8 | p02239 |
+| Planet | 8 | raleigh 8 | p03199 |
+| Plataea | 8 | prose 3, raleigh 5 | p03858 |
 | Predestination | 8 | raleigh 8 | p01896 |
 | Preface | 8 | prose 1, raleigh 7 | p01659 |
-| President | 8 | prose 2, raleigh 6 | p02165 |
-| Rebellion | 8 | prose 2, raleigh 6 | p03922 |
+| Priscus | 8 | prose 5, raleigh 3 | p04398 |
+| Quod | 8 | raleigh 8 | p04090 |
+| Rebell | 8 | prose 1, raleigh 7 | p03858 |
 | Regents | 8 | raleigh 8 | p01624 |
 | Regma | 8 | raleigh 8 | p01332 |
+| Rockes | 8 | prose 1, raleigh 7 | p04040 |
+| Royal | 8 | prose 5, raleigh 3 | p02915 |
 | Sacae | 8 | prose 2, raleigh 6 | note:person:amorges-the-rebel:description |
-| Sacrifices | 8 | raleigh 8 | p02248 |
 | Saga | 8 | raleigh 8 | p01175 |
 | Salem | 8 | raleigh 8 | p02353 |
 | Seeing | 8 | raleigh 8 | p02979 |
+| Senators | 8 | raleigh 8 | p03090 |
 | Sephar | 8 | prose 2, raleigh 6 | p01206 |
 | Sephoris | 8 | prose 3, raleigh 5 | p02128 |
-| Seruants | 8 | raleigh 8 | p03174 |
+| Seuentie | 8 | raleigh 8 | p01018 |
 | Sicilie | 8 | prose 1, raleigh 7 | p02528 |
+| Sicyonians | 8 | prose 2, raleigh 6 | p01118 |
+| Son | 8 | raleigh 8 | p02509 |
 | Soothsayer | 8 | prose 2, raleigh 6 | p02596 |
-| Spanish | 8 | prose 3, raleigh 5 | p03052 |
 | Standard | 8 | raleigh 8 | p01867 |
 | Suph | 8 | raleigh 8 | p01892 |
 | Swallow | 8 | prose 2, raleigh 6 | p01496 |
+| Sword | 8 | raleigh 8 | p04068 |
+| Tarentum | 8 | prose 2, raleigh 6 | p03277 |
+| Theeues | 8 | raleigh 8 | p02663 |
 | Thersa | 8 | raleigh 8 | p02253 |
 | Thoron | 8 | prose 3, raleigh 5 | p02069 |
+| Timber | 8 | raleigh 8 | p02036 |
 | Titanes | 8 | raleigh 8 | p01084 |
 | Trade | 8 | prose 1, raleigh 7 | p01430 |
+| Tragedie | 8 | raleigh 8 | p02910 |
 | Treatise | 8 | raleigh 8 | p00949 |
-| Vines | 8 | raleigh 8 | p02732 |
+| Vassalls | 8 | raleigh 8 | p02270 |
 | Virgin | 8 | prose 2, raleigh 6 | p02060 |
+| Virgins | 8 | prose 3, raleigh 5 | p03121 |
 | Vranus | 8 | raleigh 8 | p01136 |
 | Westerne | 8 | raleigh 8 | p02915 |
 | Whence | 8 | raleigh 8 | p02665 |
@@ -6324,17 +7477,18 @@ A name here is a capitalized word of at least three letters, not a function word
 | Acziba | 7 | prose 1, raleigh 6 | p02062 |
 | Adar | 7 | raleigh 7 | p02413 |
 | Aequinoctiall | 7 | raleigh 7 | p00944 |
+| Aetolian | 7 | prose 1, raleigh 6 | p02550 |
 | Affrica | 7 | raleigh 7 | p01615 |
+| Alpes | 7 | raleigh 7 | p03931 |
 | Amalech | 7 | raleigh 7 | p02676 |
 | Ancester | 7 | raleigh 7 | p02047 |
-| Anchor | 7 | prose 4, raleigh 3 | p00051 |
-| Ancients | 7 | raleigh 7 | p00898 |
 | Antioch | 7 | prose 1, raleigh 6 | p01328 |
 | Aphek | 7 | prose 2, raleigh 5 | p02064 |
 | Aquinas | 7 | raleigh 7 | p00803 |
 | Aramite | 7 | raleigh 7 | p02880 |
+| Articles | 7 | prose 1, raleigh 6 | p03843 |
+| Asian | 7 | prose 1, raleigh 6 | p03877 |
 | Asses | 7 | prose 1, raleigh 6 | p03387 |
-| Astrologer | 7 | raleigh 7 | p03027 |
 | Bastard | 7 | prose 1, raleigh 6 | p02153 |
 | Beersheba | 7 | prose 4, raleigh 3 | note:person:abijah-son-of-samuel:description |
 | Beniamites | 7 | raleigh 7 | p02429 |
@@ -6343,26 +7497,37 @@ A name here is a capitalized word of at least three letters, not a function word
 | Bethoron | 7 | prose 3, raleigh 4 | p02229 |
 | Bitumen | 7 | raleigh 7 | p01188 |
 | Bridge | 7 | raleigh 7 | p03628 |
+| Byzantium | 7 | prose 1, raleigh 6 | p03833 |
 | Cabala | 7 | prose 1, raleigh 6 | p01759 |
-| Cappadocians | 7 | prose 1, raleigh 6 | p03960 |
 | Cardinall | 7 | prose 1, raleigh 6 | p03239 |
+| Cart | 7 | prose 2, raleigh 5 | p02622 |
 | Catarractae | 7 | raleigh 7 | p01133 |
 | Chaldoea | 7 | prose 1, raleigh 6 | p01419 |
 | Chaldoeans | 7 | raleigh 7 | p01430 |
 | Chesbon | 7 | raleigh 7 | p02373 |
+| Cilicians | 7 | raleigh 7 | p01430 |
 | Clay | 7 | raleigh 7 | p00885 |
 | Climate | 7 | raleigh 7 | p01217 |
+| Coelosyria | 7 | raleigh 7 | p02375 |
 | Commentaries | 7 | raleigh 7 | p00949 |
-| Conquerour | 7 | raleigh 7 | p02655 |
+| Companie | 7 | raleigh 7 | p04392 |
+| Conquerours | 7 | raleigh 7 | p02375 |
+| Conspirators | 7 | prose 1, raleigh 6 | p03752 |
+| Consulls | 7 | raleigh 7 | p04416 |
 | Copies | 7 | raleigh 7 | p02727 |
+| Corinthian | 7 | prose 3, raleigh 4 | p01223 |
+| Counsaile | 7 | raleigh 7 | p01871 |
+| Darts | 7 | raleigh 7 | p00885 |
 | Debonaire | 7 | raleigh 7 | p00030 |
-| Delphos | 7 | prose 1, raleigh 6 | p01098 |
 | Delta | 7 | prose 4, raleigh 3 | p01303 |
 | Deluge | 7 | raleigh 7 | p01622 |
 | Deuills | 7 | raleigh 7 | p01474 |
+| Dictator | 7 | prose 2, raleigh 5 | p04406 |
 | Diocesse | 7 | raleigh 7 | p02058 |
+| Diuers | 7 | raleigh 7 | p03041 |
 | Doue | 7 | raleigh 7 | p01966 |
 | Dragon | 7 | raleigh 7 | p02526 |
+| During | 7 | raleigh 7 | p01637 |
 | Ecclesiastes | 7 | prose 1, raleigh 6 | p00049 |
 | Eclipse | 7 | prose 1, raleigh 6 | p03137 |
 | Edenites | 7 | raleigh 7 | p00956 |
@@ -6373,18 +7538,19 @@ A name here is a capitalized word of at least three letters, not a function word
 | Era | 7 | prose 1, raleigh 6 | p03252 |
 | Essebon | 7 | raleigh 7 | p01934 |
 | Est | 7 | raleigh 7 | p01105 |
-| Euxine | 7 | raleigh 7 | p03934 |
+| Eunuches | 7 | raleigh 7 | p03824 |
 | Fire | 7 | raleigh 7 | p01303 |
 | Firstborn | 7 | prose 7 | note:person:cush:summary |
 | Fish | 7 | raleigh 7 | p02034 |
-| Fountaines | 7 | raleigh 7 | p00848 |
 | Fountayne | 7 | raleigh 7 | p00934 |
 | Fountaynes | 7 | raleigh 7 | p01132 |
 | Fowles | 7 | raleigh 7 | p01496 |
 | Gaber | 7 | raleigh 7 | p02159 |
-| Gardens | 7 | prose 1, raleigh 6 | p01654 |
+| Galley | 7 | raleigh 7 | p01222 |
 | Gaul | 7 | prose 7 | note:person:columbanus:summary |
+| Generals | 7 | prose 1, raleigh 6 | p03975 |
 | Geographie | 7 | prose 1, raleigh 6 | p01175 |
+| Germans | 7 | prose 2, raleigh 5 | note:person:ariovistus:description |
 | Gertoux | 7 | prose 7 | note:person:assur-etel-ilani:summary |
 | Gibeon | 7 | prose 2, raleigh 5 | p02764 |
 | Gosen | 7 | raleigh 7 | p01653 |
@@ -6394,63 +7560,56 @@ A name here is a capitalized word of at least three letters, not a function word
 | Heards | 7 | raleigh 7 | p01222 |
 | Heraclea | 7 | raleigh 7 | p03808 |
 | Hierosolymitanus | 7 | raleigh 7 | p00949 |
-| Horsemen | 7 | raleigh 7 | p01296 |
 | Host | 7 | raleigh 7 | p02216 |
-| IEHOVAH | 7 | raleigh 7 | p01571 |
 | Iericho | 7 | prose 3, raleigh 4 | p02348 |
-| Italians | 7 | raleigh 7 | p01622 |
+| Illyria | 7 | prose 1, raleigh 6 | p04378 |
 | Iudaean | 7 | prose 3, raleigh 4 | p02248 |
 | Iulias | 7 | raleigh 7 | p02369 |
-| Kingdom | 7 | prose 1, raleigh 6 | p02820 |
 | Libanon | 7 | prose 1, raleigh 6 | p01328 |
 | Libna | 7 | raleigh 7 | p02873 |
 | Lidda | 7 | prose 2, raleigh 5 | p02230 |
 | Linage | 7 | raleigh 7 | p03137 |
 | Lyons | 7 | prose 3, raleigh 4 | p00898 |
 | Maggeddo | 7 | raleigh 7 | p02174 |
+| Mamre | 7 | raleigh 7 | p01564 |
+| Mart | 7 | raleigh 7 | p00949 |
 | Masoretic | 7 | prose 7 | note:person:arphaxad:description |
 | Mauritania | 7 | raleigh 7 | p03405 |
 | Merom | 7 | raleigh 7 | p02116 |
 | Milan | 7 | prose 5, raleigh 2 | p03931 |
 | Millo | 7 | raleigh 7 | p02240 |
 | Moones | 7 | prose 1, raleigh 6 | note:person:antimachus:description |
-| Moreouer | 7 | raleigh 7 | p01057 |
 | Musicke | 7 | prose 2, raleigh 5 | p01029 |
-| Netherlands | 7 | prose 3, raleigh 4 | p03040 |
+| Naples | 7 | prose 1, raleigh 6 | p04370 |
+| Natures | 7 | raleigh 7 | p01046 |
+| Next | 7 | raleigh 7 | p02135 |
 | Neyther | 7 | raleigh 7 | p01296 |
+| Nihil | 7 | raleigh 7 | p04088 |
+| Nothing | 7 | raleigh 7 | p04108 |
 | Nymph | 7 | prose 4, raleigh 3 | p03266 |
-| Officer | 7 | prose 2, raleigh 5 | p01624 |
+| Olynthians | 7 | prose 2, raleigh 5 | p03878 |
 | Ordinances | 7 | raleigh 7 | p01397 |
 | Padan | 7 | raleigh 7 | p01359 |
 | Palmyrena | 7 | raleigh 7 | p01562 |
 | Paphlagonia | 7 | prose 1, raleigh 6 | p03944 |
 | Paphlagonians | 7 | prose 2, raleigh 5 | p03960 |
 | Parnassus | 7 | raleigh 7 | p01118 |
-| Part | 7 | raleigh 7 | p01003 |
-| Particularly | 7 | raleigh 7 | p01057 |
 | Pastor | 7 | prose 7 | note:person:cyprian-of-carthage:summary |
 | Peace | 7 | raleigh 7 | p02495 |
 | Peka | 7 | prose 1, raleigh 6 | p03083 |
+| Pella | 7 | raleigh 7 | p02387 |
+| Perhaps | 7 | raleigh 7 | p04158 |
 | Perinthus | 7 | prose 1, raleigh 6 | p03754 |
-| Pietie | 7 | raleigh 7 | p01397 |
-| Piraeus | 7 | prose 2, raleigh 5 | p03842 |
-| Plaine | 7 | raleigh 7 | p02239 |
-| Planet | 7 | raleigh 7 | p03199 |
-| Plataea | 7 | prose 2, raleigh 5 | p03858 |
 | Predecessors | 7 | raleigh 7 | p02194 |
 | Princeps | 7 | raleigh 7 | p01443 |
 | Prophetesse | 7 | prose 1, raleigh 6 | p02495 |
-| Quod | 7 | raleigh 7 | p00829 |
 | Rabbah | 7 | raleigh 7 | p02100 |
 | Records | 7 | raleigh 7 | p01620 |
 | Reguli | 7 | raleigh 7 | p02292 |
 | Reliques | 7 | raleigh 7 | p01359 |
 | Robert | 7 | prose 4, raleigh 3 | p00030 |
-| Rocke | 7 | raleigh 7 | p01882 |
-| Royal | 7 | prose 4, raleigh 3 | p02915 |
 | Russia | 7 | prose 2, raleigh 5 | p01254 |
 | Saints | 7 | raleigh 7 | p02060 |
-| Samos | 7 | raleigh 7 | p02751 |
 | Samuels | 7 | raleigh 7 | p02627 |
 | Sarepta | 7 | prose 1, raleigh 6 | p02051 |
 | Sarmatians | 7 | prose 1, raleigh 6 | p01254 |
@@ -6460,60 +7619,63 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sepulchers | 7 | raleigh 7 | p03180 |
 | Seuen | 7 | prose 2, raleigh 5 | p03414 |
 | Seueneh | 7 | raleigh 7 | p01272 |
-| Seuentie | 7 | raleigh 7 | p01018 |
-| Ship | 7 | raleigh 7 | p01223 |
+| Sheepe | 7 | raleigh 7 | p04295 |
 | Sin | 7 | raleigh 7 | p01876 |
-| Son | 7 | raleigh 7 | p02509 |
+| Sir | 7 | prose 3, raleigh 4 | p02920 |
 | Soueraigntie | 7 | raleigh 7 | p02532 |
 | Sphinx | 7 | prose 2, raleigh 5 | p02518 |
 | Starre | 7 | raleigh 7 | p01113 |
 | Station | 7 | raleigh 7 | p01882 |
-| Sure | 7 | raleigh 7 | p01222 |
-| Sword | 7 | raleigh 7 | p03141 |
 | Tables | 7 | prose 3, raleigh 4 | p01844 |
-| Terahs | 7 | raleigh 7 | p01574 |
+| Targets | 7 | raleigh 7 | p01005 |
+| Tarquinius | 7 | prose 3, raleigh 4 | p04398 |
+| Tegea | 7 | prose 1, raleigh 6 | p03828 |
 | Thebanes | 7 | prose 2, raleigh 5 | p02535 |
+| Three | 7 | prose 1, raleigh 6 | p02571 |
 | Towards | 7 | raleigh 7 | p02821 |
 | Towres | 7 | raleigh 7 | p02451 |
-| Tygris | 7 | raleigh 7 | p03986 |
+| Vice | 7 | prose 1, raleigh 6 | p00898 |
+| Whatsoeuer | 7 | raleigh 7 | p02762 |
 | Writer | 7 | prose 1, raleigh 6 | p01430 |
 | Zamzummims | 7 | raleigh 7 | p01057 |
 | Zealand | 7 | prose 6, raleigh 1 | note:person:henry-williams:summary |
 | Aeoles | 6 | prose 1, raleigh 5 | p02660 |
 | Aeolis | 6 | prose 1, raleigh 5 | p02752 |
+| Aera | 6 | raleigh 6 | p03539 |
 | Albanes | 6 | raleigh 6 | p03121 |
-| Alpes | 6 | raleigh 6 | p03931 |
 | Amalek | 6 | prose 2, raleigh 4 | note:person:achan:description |
 | Amalekite | 6 | prose 3, raleigh 3 | p02682 |
+| Anarchie | 6 | raleigh 6 | p03007 |
+| Ancient | 6 | raleigh 6 | p02075 |
 | Antediluvian | 6 | prose 6 | note:person:amillarus:summary |
 | Anthedon | 6 | prose 1, raleigh 5 | note:person:agrippa-of-augustus:description |
 | Apollonia | 6 | raleigh 6 | p02281 |
 | Armenians | 6 | raleigh 6 | p01296 |
 | Aroer | 6 | raleigh 6 | p02367 |
-| Articles | 6 | prose 1, raleigh 5 | p03843 |
+| Arrowes | 6 | raleigh 6 | p03984 |
+| Artificers | 6 | raleigh 6 | p01222 |
 | Assembly | 6 | prose 3, raleigh 3 | p01865 |
 | Asserites | 6 | raleigh 6 | p02056 |
 | Astaroth | 6 | raleigh 6 | p02038 |
+| Astrologers | 6 | raleigh 6 | p03992 |
 | Athos | 6 | raleigh 6 | p01191 |
 | Beast | 6 | raleigh 6 | p02495 |
-| Bull | 6 | raleigh 6 | p02177 |
-| Byzantium | 6 | raleigh 6 | p03833 |
 | Cambridge | 6 | prose 6 | note:person:charles-simeon:summary |
-| Camp | 6 | raleigh 6 | p04000 |
-| Caspian | 6 | raleigh 6 | p01174 |
+| Capua | 6 | raleigh 6 | p00750 |
+| Carts | 6 | raleigh 6 | p04022 |
 | Cedes | 6 | prose 1, raleigh 5 | note:person:belforest:description |
 | Ceremonies | 6 | prose 1, raleigh 5 | p01867 |
 | Chapel | 6 | prose 6 | note:person:charles-spurgeon:summary |
 | Christs | 6 | raleigh 6 | p00915 |
-| Cilicians | 6 | raleigh 6 | p01430 |
 | Circle | 6 | raleigh 6 | p00920 |
+| Citadell | 6 | raleigh 6 | p02439 |
+| Coffin | 6 | raleigh 6 | p03509 |
 | Conducter | 6 | raleigh 6 | p01686 |
-| Congo | 6 | prose 5, raleigh 1 | note:person:ct-studd:summary |
+| Confederacie | 6 | raleigh 6 | p03733 |
 | Congregation | 6 | raleigh 6 | p01867 |
-| Conspirators | 6 | prose 1, raleigh 5 | p03752 |
+| Consull | 6 | raleigh 6 | p04430 |
 | Corcyra | 6 | raleigh 6 | p02529 |
 | Cosen | 6 | prose 1, raleigh 5 | p03874 |
-| Counsaile | 6 | raleigh 6 | p01871 |
 | Courts | 6 | raleigh 6 | p02388 |
 | Crowther | 6 | prose 6 | note:event:crowther-baptized:summary |
 | Cubites | 6 | raleigh 6 | p01152 |
@@ -6521,10 +7683,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Damascenus | 6 | raleigh 6 | p00912 |
 | Degrees | 6 | raleigh 6 | p01222 |
 | Deorum | 6 | raleigh 6 | p02038 |
+| Deputie | 6 | prose 1, raleigh 5 | p03826 |
 | Deserta | 6 | raleigh 6 | p01018 |
 | Deuil | 6 | raleigh 6 | p02655 |
-| Diuers | 6 | raleigh 6 | p03041 |
+| Dogges | 6 | raleigh 6 | p03975 |
 | Domini | 6 | prose 1, raleigh 5 | p01654 |
+| Dukes | 6 | raleigh 6 | p00049 |
 | Dur | 6 | prose 6 | note:event:dur-sharrukin-completed:summary |
 | Ecclesiasticus | 6 | raleigh 6 | p02848 |
 | Edessa | 6 | prose 1, raleigh 5 | p01228 |
@@ -6534,25 +7698,25 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ellassar | 6 | prose 1, raleigh 5 | p01602 |
 | Emperours | 6 | raleigh 6 | p01222 |
 | Erec | 6 | raleigh 6 | p01235 |
+| Especially | 6 | raleigh 6 | p04459 |
 | Euangelist | 6 | prose 3, raleigh 3 | p01033 |
 | Eunuch | 6 | prose 2, raleigh 4 | p03997 |
 | Euxinus | 6 | raleigh 6 | p01231 |
 | Feast | 6 | prose 2, raleigh 4 | p03474 |
 | Felix | 6 | prose 6 | note:event:felix-made-procurator:summary |
 | Festus | 6 | prose 6 | note:event:festus-procurator:summary |
-| Foot | 6 | raleigh 6 | p02632 |
+| Fort | 6 | prose 2, raleigh 4 | p02240 |
 | Founding | 6 | prose 5, raleigh 1 | p01431 |
 | Fountaine | 6 | raleigh 6 | p02094 |
+| Frankincense | 6 | raleigh 6 | p01876 |
 | Frier | 6 | prose 1, raleigh 5 | p02913 |
-| Galley | 6 | raleigh 6 | p01222 |
+| Gate | 6 | raleigh 6 | p03971 |
 | Generation | 6 | raleigh 6 | p01036 |
 | Genes | 6 | raleigh 6 | p01359 |
 | German | 6 | prose 5, raleigh 1 | note:person:achsah:description |
 | Germane | 6 | raleigh 6 | p01252 |
-| Germans | 6 | prose 2, raleigh 4 | note:person:ariovistus:description |
 | Good | 6 | prose 1, raleigh 5 | p02983 |
 | Gordiaean | 6 | raleigh 6 | p01206 |
-| Gouernor | 6 | prose 2, raleigh 4 | p03090 |
 | Grace | 6 | prose 1, raleigh 5 | p01784 |
 | Granick | 6 | prose 1, raleigh 5 | p03929 |
 | Halys | 6 | raleigh 6 | p03323 |
@@ -6562,83 +7726,92 @@ A name here is a capitalized word of at least three letters, not a function word
 | Heneti | 6 | raleigh 6 | p01254 |
 | Henochij | 6 | raleigh 6 | p01069 |
 | Hesperides | 6 | raleigh 6 | p01001 |
+| Hitherto | 6 | raleigh 6 | p04273 |
 | Hopkins | 6 | raleigh 6 | p00949 |
+| Hostages | 6 | raleigh 6 | p02982 |
 | Iew | 6 | prose 2, raleigh 4 | note:person:alcimus:description |
+| Iewels | 6 | raleigh 6 | p03957 |
 | Josh | 6 | prose 6 | note:event:crossing-the-jordan:summary |
+| Ipsus | 6 | prose 2, raleigh 4 | p04378 |
 | Israclites | 6 | raleigh 6 | p01688 |
 | Iulia | 6 | prose 1, raleigh 5 | p01627 |
+| Kinsmen | 6 | raleigh 6 | p04137 |
 | Kiriath | 6 | prose 3, raleigh 3 | p02439 |
 | Lachish | 6 | prose 6 | note:event:dur-sharrukin-completed:description |
 | Lampsacus | 6 | prose 1, raleigh 5 | p03590 |
 | Language | 6 | raleigh 6 | p01420 |
 | Lemnian | 6 | prose 3, raleigh 3 | p03635 |
+| Like | 6 | raleigh 6 | p02883 |
 | Lombard | 6 | raleigh 6 | p00875 |
 | Lothaire | 6 | raleigh 6 | p00031 |
 | Loue | 6 | raleigh 6 | p01905 |
+| Lucius | 6 | prose 4, raleigh 2 | p00784 |
 | Lybanus | 6 | raleigh 6 | p02023 |
 | Lybians | 6 | raleigh 6 | p03694 |
-| Lycia | 6 | raleigh 6 | p02490 |
 | Mac | 6 | raleigh 6 | p02375 |
 | Macchabees | 6 | raleigh 6 | p02618 |
 | Magick | 6 | raleigh 6 | p01466 |
 | Maiesty | 6 | raleigh 6 | p00003 |
 | Maine | 6 | raleigh 6 | p03965 |
-| Mamre | 6 | raleigh 6 | p01564 |
+| Maracanda | 6 | prose 3, raleigh 3 | p04063 |
 | Maritimate | 6 | raleigh 6 | p03908 |
-| Mart | 6 | raleigh 6 | p00949 |
+| Market | 6 | raleigh 6 | p03762 |
 | Matt | 6 | prose 4, raleigh 2 | p02437 |
+| Messenger | 6 | raleigh 6 | p02885 |
 | Million | 6 | prose 1, raleigh 5 | p01871 |
 | Minni | 6 | raleigh 6 | p01253 |
 | Moabite | 6 | prose 1, raleigh 5 | p02353 |
+| Murderers | 6 | prose 2, raleigh 4 | p04048 |
 | Mursilis | 6 | prose 6 | note:event:death-of-gyges:summary |
-| Natures | 6 | raleigh 6 | p01046 |
 | Neh | 6 | prose 6 | note:event:artaxerxes-decree:summary |
 | Nemaean | 6 | prose 2, raleigh 4 | p02550 |
-| Next | 6 | raleigh 6 | p02135 |
-| Nihil | 6 | raleigh 6 | p00834 |
 | Niphates | 6 | raleigh 6 | p01159 |
 | Nisan | 6 | prose 2, raleigh 4 | p01994 |
 | Note | 6 | raleigh 6 | p02064 |
 | Numb | 6 | raleigh 6 | p02402 |
+| Offices | 6 | raleigh 6 | p03180 |
 | Olympic | 6 | prose 6 | note:person:eric-liddell:summary |
-| Olynthians | 6 | prose 2, raleigh 4 | p03878 |
-| Omnia | 6 | raleigh 6 | p02639 |
 | Oracles | 6 | raleigh 6 | p02620 |
+| Oration | 6 | raleigh 6 | p01235 |
+| Oxen | 6 | raleigh 6 | p04295 |
+| Oxus | 6 | raleigh 6 | p04050 |
 | Palaestine | 6 | raleigh 6 | p02388 |
 | Palme | 6 | raleigh 6 | p02347 |
 | Paran | 6 | raleigh 6 | p01880 |
+| Parthia | 6 | raleigh 6 | p04026 |
 | Parthian | 6 | prose 2, raleigh 4 | p02447 |
-| Person | 6 | raleigh 6 | p02983 |
-| Phrygians | 6 | prose 1, raleigh 5 | p01069 |
+| Persons | 6 | raleigh 6 | p04324 |
 | Pileser | 6 | prose 6 | note:person:phul-belochus:description |
+| Pillars | 6 | raleigh 6 | p00930 |
 | Pintus | 6 | raleigh 6 | p01338 |
+| Pisidia | 6 | prose 1, raleigh 5 | p03933 |
 | Plataeans | 6 | raleigh 6 | p03658 |
 | Plough | 6 | raleigh 6 | p03582 |
+| Portugals | 6 | raleigh 6 | p01688 |
 | Power | 6 | raleigh 6 | p03794 |
 | Predecessour | 6 | raleigh 6 | p02413 |
 | Predecessours | 6 | raleigh 6 | p03858 |
+| Princely | 6 | raleigh 6 | p02632 |
 | Prophecies | 6 | raleigh 6 | p02436 |
 | Prouerbs | 6 | prose 1, raleigh 5 | p00865 |
-| Ptolemies | 6 | prose 3, raleigh 3 | p01333 |
 | Punicke | 6 | raleigh 6 | p01443 |
 | Pyramis | 6 | raleigh 6 | p03210 |
 | Pythagor | 6 | prose 1, raleigh 5 | p02183 |
-| Queenes | 6 | raleigh 6 | p03180 |
+| Quintius | 6 | raleigh 6 | p00780 |
 | Rabbines | 6 | raleigh 6 | p02509 |
 | Ramases | 6 | raleigh 6 | p01651 |
 | Readers | 6 | raleigh 6 | p01615 |
-| Rebell | 6 | prose 1, raleigh 5 | p03858 |
-| Rockes | 6 | prose 1, raleigh 5 | p03890 |
+| Regiments | 6 | raleigh 6 | p01863 |
 | Sabaeans | 6 | raleigh 6 | p01377 |
-| Sardes | 6 | raleigh 6 | p03823 |
+| Sabines | 6 | prose 2, raleigh 4 | p01118 |
+| Satrapa | 6 | prose 1, raleigh 5 | p01615 |
 | Saue | 6 | raleigh 6 | p02353 |
 | Scribes | 6 | raleigh 6 | p03394 |
 | Sephet | 6 | raleigh 6 | p02100 |
 | Sharrukin | 6 | prose 6 | note:event:dur-sharrukin-completed:summary |
-| Sheepe | 6 | raleigh 6 | p01154 |
-| Sicyonians | 6 | raleigh 6 | p01118 |
 | Siklag | 6 | raleigh 6 | p02743 |
-| Siluer | 6 | raleigh 6 | p01259 |
+| Slaue | 6 | prose 2, raleigh 4 | p00885 |
+| Sogdians | 6 | prose 2, raleigh 4 | p00640 |
 | Sorcerers | 6 | raleigh 6 | p01975 |
 | Sorted | 6 | prose 6 | note:event:cambyses-conquers-egypt:description |
 | Southwest | 6 | raleigh 6 | p03864 |
@@ -6646,19 +7819,21 @@ A name here is a capitalized word of at least three letters, not a function word
 | Stars | 6 | raleigh 6 | p00852 |
 | Subiect | 6 | raleigh 6 | p02895 |
 | Sun | 6 | raleigh 6 | p01377 |
-| Syracuse | 6 | prose 1, raleigh 5 | p01150 |
+| Switzers | 6 | prose 1, raleigh 5 | p03975 |
 | Tabal | 6 | prose 6 | note:event:sargon-against-tabal:summary |
-| Theeues | 6 | raleigh 6 | p02663 |
-| Thracian | 6 | prose 2, raleigh 4 | p03886 |
-| Timber | 6 | raleigh 6 | p02036 |
+| Therfore | 6 | raleigh 6 | p01625 |
+| Thither | 6 | raleigh 6 | p02433 |
 | Titan | 6 | prose 1, raleigh 5 | p01112 |
-| Traitor | 6 | raleigh 6 | p02824 |
+| Titles | 6 | raleigh 6 | p00885 |
+| Trades | 6 | raleigh 6 | p02036 |
 | Translators | 6 | raleigh 6 | p02029 |
+| Turkish | 6 | raleigh 6 | p03180 |
 | Tutor | 6 | prose 3, raleigh 3 | p02591 |
 | Vallies | 6 | raleigh 6 | p01914 |
-| Vassalls | 6 | raleigh 6 | p02270 |
-| Vice | 6 | prose 1, raleigh 5 | p00898 |
 | Viceroyes | 6 | raleigh 6 | p03180 |
+| Victories | 6 | raleigh 6 | p04279 |
+| Victors | 6 | raleigh 6 | p04297 |
+| Volsci | 6 | prose 1, raleigh 5 | p04406 |
 | Vrbs | 6 | raleigh 6 | p02304 |
 | Whale | 6 | prose 1, raleigh 5 | p02169 |
 | Wolues | 6 | raleigh 6 | p00898 |
@@ -6667,16 +7842,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Zobah | 6 | raleigh 6 | p02412 |
 | Abela | 5 | prose 2, raleigh 3 | p02116 |
 | Abydus | 5 | raleigh 5 | p03826 |
-| Acesines | 5 | raleigh 5 | p00907 |
+| According | 5 | raleigh 5 | p02665 |
 | Achaei | 5 | raleigh 5 | p02661 |
 | Aegialia | 5 | prose 2, raleigh 3 | p02661 |
-| Aetolian | 5 | prose 1, raleigh 4 | p02550 |
 | Agents | 5 | raleigh 5 | p03808 |
 | Allegoricall | 5 | raleigh 5 | p00906 |
 | Allegorie | 5 | raleigh 5 | p01001 |
 | Amalechites | 5 | raleigh 5 | p00985 |
-| Anarchie | 5 | raleigh 5 | p03007 |
-| Ancient | 5 | raleigh 5 | p02075 |
+| Amazones | 5 | prose 1, raleigh 4 | p02587 |
 | Anima | 5 | raleigh 5 | p00873 |
 | Anno | 5 | raleigh 5 | p01222 |
 | Anti | 5 | raleigh 5 | p02230 |
@@ -6687,13 +7860,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Arch | 5 | raleigh 5 | p01430 |
 | Archbishop | 5 | raleigh 5 | p02406 |
 | Archon | 5 | prose 1, raleigh 4 | p03080 |
+| Arians | 5 | prose 3, raleigh 2 | p03989 |
 | Arimaspi | 5 | raleigh 5 | p01385 |
 | Ark | 5 | prose 5 | note:person:eli:summary |
-| Arrowes | 5 | raleigh 5 | p03984 |
-| Artificers | 5 | raleigh 5 | p01222 |
-| Asian | 5 | prose 1, raleigh 4 | p03877 |
-| Astrologers | 5 | raleigh 5 | p03992 |
+| Assistants | 5 | raleigh 5 | p03853 |
 | Attur | 5 | raleigh 5 | p00961 |
+| August | 5 | raleigh 5 | p01650 |
 | Balsamum | 5 | raleigh 5 | p01654 |
 | Basilius | 5 | raleigh 5 | p00978 |
 | Beel | 5 | raleigh 5 | p01443 |
@@ -6701,21 +7873,26 @@ A name here is a capitalized word of at least three letters, not a function word
 | Beniamite | 5 | prose 3, raleigh 2 | p02711 |
 | Bethsemes | 5 | raleigh 5 | p03086 |
 | Biscay | 5 | raleigh 5 | p01222 |
+| Boat | 5 | raleigh 5 | p01223 |
 | Boate | 5 | raleigh 5 | p01023 |
+| Boy | 5 | raleigh 5 | p03339 |
 | Brittaine | 5 | raleigh 5 | p00021 |
 | Bythinia | 5 | raleigh 5 | p02524 |
 | Cadesbarne | 5 | raleigh 5 | p01887 |
 | Calpas | 5 | raleigh 5 | p03812 |
+| Campania | 5 | raleigh 5 | p01120 |
 | Cancer | 5 | raleigh 5 | p01128 |
 | Canne | 5 | raleigh 5 | p00949 |
 | Canonicall | 5 | raleigh 5 | p01046 |
 | Captiues | 5 | raleigh 5 | p01407 |
-| Capua | 5 | raleigh 5 | p00750 |
+| Carthaginian | 5 | prose 1, raleigh 4 | p01443 |
 | Castile | 5 | prose 1, raleigh 4 | p00930 |
 | Castles | 5 | raleigh 5 | p01873 |
 | Cattle | 5 | raleigh 5 | p01564 |
 | Caucasi | 5 | raleigh 5 | p01191 |
 | Chalcedon | 5 | raleigh 5 | p03833 |
+| Champion | 5 | prose 1, raleigh 4 | p02655 |
+| Chappell | 5 | raleigh 5 | p02069 |
 | Charitie | 5 | raleigh 5 | p00877 |
 | Chilmad | 5 | raleigh 5 | p00949 |
 | Chronologicall | 5 | raleigh 5 | p01642 |
@@ -6724,53 +7901,48 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ciuitas | 5 | raleigh 5 | p00930 |
 | Ciuitate | 5 | raleigh 5 | p02389 |
 | Clemens | 5 | prose 1, raleigh 4 | p01118 |
-| Coelosyria | 5 | raleigh 5 | p02375 |
+| Coach | 5 | prose 1, raleigh 4 | p02540 |
 | Come | 5 | raleigh 5 | p01571 |
 | Commaunder | 5 | raleigh 5 | p02706 |
 | Commonwealth | 5 | prose 1, raleigh 4 | p02410 |
 | Compasse | 5 | raleigh 5 | p01206 |
-| Confederacie | 5 | raleigh 5 | p03733 |
-| Conqueror | 5 | raleigh 5 | p03180 |
-| Conquerours | 5 | raleigh 5 | p02375 |
 | Constable | 5 | prose 1, raleigh 4 | p02840 |
 | Contents | 5 | raleigh 5 | p00082 |
-| Contrariwise | 5 | raleigh 5 | p01587 |
 | Cottages | 5 | raleigh 5 | p02226 |
 | Counsellors | 5 | prose 2, raleigh 3 | p03348 |
+| Cousin | 5 | prose 1, raleigh 4 | p02703 |
+| Cow | 5 | prose 1, raleigh 4 | p03414 |
 | Creature | 5 | raleigh 5 | p00934 |
+| Crueltie | 5 | raleigh 5 | p00898 |
 | Cubits | 5 | raleigh 5 | p01222 |
 | Damascens | 5 | raleigh 5 | p02228 |
-| Darts | 5 | raleigh 5 | p00885 |
-| Deputie | 5 | prose 1, raleigh 4 | p03826 |
 | Dibon | 5 | raleigh 5 | p02373 |
 | Disciples | 5 | raleigh 5 | p01205 |
 | Discipline | 5 | raleigh 5 | p01876 |
 | Doctor | 5 | raleigh 5 | p01010 |
-| Dogges | 5 | raleigh 5 | p03975 |
 | Dominus | 5 | raleigh 5 | p02727 |
 | Dorians | 5 | raleigh 5 | p02658 |
 | Dreame | 5 | raleigh 5 | p01496 |
-| Dukes | 5 | raleigh 5 | p00049 |
-| During | 5 | raleigh 5 | p01637 |
+| Edicts | 5 | raleigh 5 | p01844 |
 | Edition | 5 | raleigh 5 | p02883 |
 | Elements | 5 | raleigh 5 | p00999 |
-| Embassage | 5 | raleigh 5 | p02343 |
 | Empires | 5 | raleigh 5 | p00080 |
 | Engaddi | 5 | raleigh 5 | p02674 |
 | Englished | 5 | raleigh 5 | p01430 |
+| Ensignes | 5 | raleigh 5 | p04285 |
+| Epirot | 5 | raleigh 5 | p04394 |
 | Equinoctiall | 5 | raleigh 5 | p00065 |
 | Erech | 5 | raleigh 5 | p01430 |
 | Eretria | 5 | prose 2, raleigh 3 | p03607 |
 | Ethan | 5 | prose 3, raleigh 2 | note:person:chalcal:description |
 | Eugubinus | 5 | raleigh 5 | p01095 |
-| Eunuches | 5 | raleigh 5 | p03824 |
 | Ficus | 5 | raleigh 5 | p01003 |
 | Fields | 5 | raleigh 5 | p02632 |
 | Fons | 5 | raleigh 5 | p01654 |
-| Fort | 5 | prose 2, raleigh 3 | p02240 |
-| Frankincense | 5 | raleigh 5 | p01876 |
 | Frogges | 5 | raleigh 5 | p01518 |
+| Funerall | 5 | raleigh 5 | p03117 |
 | Gebah | 5 | raleigh 5 | p02439 |
+| Gentlemen | 5 | raleigh 5 | p01040 |
 | Gerasa | 5 | raleigh 5 | p01319 |
 | Geserta | 5 | raleigh 5 | p00962 |
 | Gibbethon | 5 | raleigh 5 | p02838 |
@@ -6778,47 +7950,56 @@ A name here is a capitalized word of at least three letters, not a function word
 | Gileadite | 5 | prose 2, raleigh 3 | p02536 |
 | Gileadites | 5 | raleigh 5 | p02495 |
 | Glasse | 5 | raleigh 5 | p02075 |
+| Goats | 5 | prose 1, raleigh 4 | p03865 |
 | Greckes | 5 | raleigh 5 | p03107 |
 | Greenland | 5 | prose 5 | note:person:hans-egede:summary |
 | Griffins | 5 | raleigh 5 | p01385 |
 | Harlot | 5 | prose 1, raleigh 4 | p03125 |
+| Hauens | 5 | raleigh 5 | p04173 |
 | Hauila | 5 | raleigh 5 | p00923 |
+| Head | 5 | raleigh 5 | p01876 |
 | Hebrides | 5 | prose 5 | note:person:john-paton:summary |
 | Herbes | 5 | raleigh 5 | p01495 |
+| Hetrurians | 5 | raleigh 5 | p03189 |
+| Historic | 5 | raleigh 5 | p02400 |
 | Holie | 5 | raleigh 5 | p02006 |
+| Honours | 5 | raleigh 5 | p03957 |
 | Horma | 5 | raleigh 5 | p02465 |
 | Houses | 5 | raleigh 5 | p01914 |
 | Iarmuth | 5 | raleigh 5 | p01934 |
 | Iaua | 5 | prose 5 | note:event:black-obelisk-erected:summary |
 | Ierico | 5 | raleigh 5 | p02344 |
-| Iewels | 5 | raleigh 5 | p03957 |
-| Illyria | 5 | raleigh 5 | p01040 |
 | Imperiall | 5 | raleigh 5 | p01615 |
 | Indica | 5 | raleigh 5 | p01003 |
+| Infant | 5 | prose 1, raleigh 4 | note:person:aeacides:description |
 | Infants | 5 | raleigh 5 | p02902 |
 | Interregnum | 5 | prose 2, raleigh 3 | p02985 |
+| Inuader | 5 | raleigh 5 | p03938 |
 | Inuenter | 5 | raleigh 5 | p01466 |
 | Ionathas | 5 | prose 2, raleigh 3 | p02329 |
 | Issues | 5 | raleigh 5 | p01420 |
 | Iudgement | 5 | raleigh 5 | p02433 |
 | Iune | 5 | raleigh 5 | p01873 |
 | Kades | 5 | raleigh 5 | p01873 |
+| Kalendar | 5 | raleigh 5 | p04408 |
 | Kardu | 5 | raleigh 5 | p01159 |
 | Kedesh | 5 | raleigh 5 | p02239 |
+| Keeper | 5 | prose 1, raleigh 4 | p01252 |
 | Kenath | 5 | prose 1, raleigh 4 | p02367 |
 | Kent | 5 | prose 1, raleigh 4 | p02846 |
-| Kinsmen | 5 | raleigh 5 | p02311 |
 | Korean | 5 | prose 5 | note:person:kim-yoonsup:summary |
 | Krishna | 5 | prose 5 | note:event:baptism-of-krishna-pal:summary |
 | Kuruman | 5 | prose 5 | note:person:robert-moffat:summary |
+| Lamian | 5 | raleigh 5 | p04114 |
 | Languages | 5 | raleigh 5 | p01218 |
+| Latin | 5 | prose 5 | note:person:decius-mus:description |
 | Latini | 5 | raleigh 5 | p03105 |
 | Latitude | 5 | raleigh 5 | p01688 |
 | Letter | 5 | prose 1, raleigh 4 | p03105 |
 | Libani | 5 | raleigh 5 | p02075 |
 | Libyans | 5 | raleigh 5 | p01338 |
-| Like | 5 | raleigh 5 | p02883 |
 | Lod | 5 | prose 1, raleigh 4 | p02429 |
+| Lordly | 5 | raleigh 5 | p03858 |
 | Lubar | 5 | raleigh 5 | p01159 |
 | Machaerus | 5 | prose 1, raleigh 4 | p02343 |
 | Magnesia | 5 | prose 1, raleigh 4 | p03635 |
@@ -6826,6 +8007,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mahanaim | 5 | prose 1, raleigh 4 | p02706 |
 | Maister | 5 | raleigh 5 | p00063 |
 | Male | 5 | raleigh 5 | p02295 |
+| Manifest | 5 | raleigh 5 | p04251 |
 | Mare | 5 | prose 1, raleigh 4 | p01381 |
 | Martius | 5 | raleigh 5 | p00793 |
 | Martyrdom | 5 | prose 5 | note:event:martyrdom-of-adalbert:summary |
@@ -6839,10 +8021,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Metropolitan | 5 | prose 3, raleigh 2 | p00961 |
 | Miracles | 5 | raleigh 5 | p03018 |
 | Moffat | 5 | prose 5 | note:event:death-of-mary-moffat:summary |
+| Molossians | 5 | prose 2, raleigh 3 | p03911 |
 | Moravian | 5 | prose 5 | note:person:zinzendorf:summary |
+| Moriah | 5 | prose 1, raleigh 4 | p01564 |
 | Muslims | 5 | prose 5 | note:person:raymond-lull:summary |
+| Mutiners | 5 | raleigh 5 | p01865 |
 | Nabathea | 5 | raleigh 5 | p01931 |
-| Naples | 5 | prose 1, raleigh 4 | p02977 |
 | Nationall | 5 | raleigh 5 | p01725 |
 | Natura | 5 | raleigh 5 | p00058 |
 | Nectar | 5 | prose 2, raleigh 3 | p01001 |
@@ -6850,15 +8034,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Neque | 5 | raleigh 5 | p01407 |
 | Nestorian | 5 | prose 1, raleigh 4 | p00961 |
 | Newton | 5 | prose 5 | note:event:newton-at-st-mary-woolnoth:summary |
+| Nobles | 5 | raleigh 5 | p04392 |
 | Nomades | 5 | raleigh 5 | p01018 |
-| Nothing | 5 | raleigh 5 | p00808 |
 | Oath | 5 | raleigh 5 | p02307 |
 | Obedience | 5 | raleigh 5 | p01397 |
 | Oliue | 5 | raleigh 5 | p01975 |
-| Oration | 5 | raleigh 5 | p01235 |
+| Ordinance | 5 | raleigh 5 | p03479 |
 | Othoniels | 5 | prose 2, raleigh 3 | p02564 |
-| Oxen | 5 | raleigh 5 | p01137 |
 | Pagan | 5 | prose 2, raleigh 3 | p02373 |
+| Pannonia | 5 | prose 1, raleigh 4 | p03883 |
+| Paphos | 5 | prose 2, raleigh 3 | p04331 |
 | Paragraphes | 5 | raleigh 5 | p00082 |
 | Paria | 5 | raleigh 5 | p01382 |
 | Paryardes | 5 | raleigh 5 | p01242 |
@@ -6868,114 +8053,107 @@ A name here is a capitalized word of at least three letters, not a function word
 | Paulus | 5 | raleigh 5 | p01111 |
 | Pedigree | 5 | raleigh 5 | p02604 |
 | Pegasus | 5 | raleigh 5 | p02490 |
-| Pella | 5 | raleigh 5 | p02387 |
 | Peraea | 5 | raleigh 5 | p02369 |
 | Perah | 5 | prose 1, raleigh 4 | p02026 |
-| Perhaps | 5 | raleigh 5 | p01635 |
 | Perizzites | 5 | raleigh 5 | p01313 |
-| Persepolis | 5 | prose 1, raleigh 4 | p00634 |
-| Persons | 5 | raleigh 5 | p03936 |
 | Phyla | 5 | prose 1, raleigh 4 | p03777 |
 | Pihacheroth | 5 | raleigh 5 | p01696 |
 | Pipen | 5 | raleigh 5 | p00030 |
 | Policie | 5 | raleigh 5 | p01622 |
-| Polysperchon | 5 | raleigh 5 | p00683 |
-| Portugals | 5 | raleigh 5 | p01688 |
 | Presbyterian | 5 | prose 5 | note:person:george-leslie-mackay:summary |
 | Presidents | 5 | prose 2, raleigh 3 | p03821 |
 | Principium | 5 | raleigh 5 | p00824 |
+| Progenitors | 5 | raleigh 5 | p04212 |
 | Promontorie | 5 | raleigh 5 | p01159 |
+| Propontis | 5 | prose 1, raleigh 4 | p03900 |
+| Protectors | 5 | raleigh 5 | p03849 |
+| Protectorship | 5 | prose 1, raleigh 4 | p04137 |
 | Psal | 5 | raleigh 5 | p02200 |
-| Ptolemy | 5 | prose 5 | note:person:ptolemy-of-mendes:description |
-| Pydna | 5 | raleigh 5 | p03885 |
 | Qui | 5 | raleigh 5 | p01482 |
-| Quintius | 5 | raleigh 5 | p00780 |
 | Ramath | 5 | raleigh 5 | p02651 |
 | Ramatha | 5 | prose 1, raleigh 4 | p02374 |
 | Raphaei | 5 | raleigh 5 | p02393 |
-| Rebels | 5 | raleigh 5 | p02872 |
+| Rather | 5 | raleigh 5 | p02983 |
 | Reformed | 5 | prose 5 | note:person:samuel-zwemer:summary |
 | Reges | 5 | raleigh 5 | p01492 |
-| Regiments | 5 | raleigh 5 | p01863 |
 | Regio | 5 | raleigh 5 | p02302 |
 | Reubenites | 5 | raleigh 5 | p02373 |
 | Rhegma | 5 | raleigh 5 | p01377 |
-| Rhodians | 5 | raleigh 5 | p00793 |
 | Right | 5 | raleigh 5 | p01401 |
+| Robes | 5 | raleigh 5 | p03972 |
 | Samians | 5 | raleigh 5 | p03664 |
 | Sampsons | 5 | raleigh 5 | p02564 |
 | Sandalium | 5 | raleigh 5 | p02062 |
 | Sapience | 5 | raleigh 5 | p00906 |
 | Saracen | 5 | prose 1, raleigh 4 | p02058 |
 | Sardinia | 5 | raleigh 5 | p02528 |
-| Satrapa | 5 | prose 1, raleigh 4 | p01615 |
 | Scepter | 5 | raleigh 5 | p02838 |
+| Scholler | 5 | raleigh 5 | p04163 |
 | Sciences | 5 | raleigh 5 | p02183 |
 | Seate | 5 | raleigh 5 | p03180 |
+| Secretarie | 5 | raleigh 5 | p04050 |
 | Sections | 5 | raleigh 5 | p00082 |
 | Sed | 5 | raleigh 5 | p00940 |
 | Seldius | 5 | raleigh 5 | p00047 |
-| Senators | 5 | raleigh 5 | p03090 |
 | Sepher | 5 | raleigh 5 | p01876 |
 | Sheep | 5 | raleigh 5 | p01222 |
 | Sic | 5 | raleigh 5 | p02559 |
+| Sicily | 5 | prose 3, raleigh 2 | note:person:agathocles:description |
 | Siculus | 5 | raleigh 5 | p01385 |
 | Sicyonia | 5 | prose 1, raleigh 4 | p02543 |
 | Silo | 5 | raleigh 5 | p02433 |
-| Sir | 5 | prose 2, raleigh 3 | p02920 |
-| Slaue | 5 | prose 2, raleigh 3 | p00885 |
 | Sodom | 5 | prose 1, raleigh 4 | p02353 |
+| Sogdiana | 5 | raleigh 5 | p04050 |
 | Soldans | 5 | raleigh 5 | p01624 |
 | Solis | 5 | raleigh 5 | p01654 |
 | Sophena | 5 | raleigh 5 | p02093 |
+| Spain | 5 | prose 4, raleigh 1 | note:person:don-pedro-de-navarra:description |
 | Spiritus | 5 | raleigh 5 | p00824 |
 | Spurgeon | 5 | prose 5 | note:event:spurgeon-conversion:summary |
+| Stage | 5 | raleigh 5 | p04316 |
 | Statue | 5 | raleigh 5 | p00884 |
 | Stoicks | 5 | raleigh 5 | p01095 |
+| Superior | 5 | raleigh 5 | p02116 |
 | Superiour | 5 | raleigh 5 | p03908 |
 | Swine | 5 | raleigh 5 | p00898 |
-| Switzers | 5 | prose 1, raleigh 4 | p03975 |
-| Tent | 5 | raleigh 5 | p01567 |
 | Ter | 5 | raleigh 5 | p01970 |
 | Thanis | 5 | prose 4, raleigh 1 | note:person:anthonie:description |
+| Thessaly | 5 | prose 2, raleigh 3 | note:person:acastus:description |
+| Third | 5 | prose 4, raleigh 1 | p04104 |
 | Thornes | 5 | raleigh 5 | p02347 |
-| Three | 5 | prose 1, raleigh 4 | p02571 |
 | Tigrim | 5 | raleigh 5 | p00961 |
 | Titea | 5 | raleigh 5 | p01084 |
-| Titles | 5 | raleigh 5 | p00885 |
 | Togormians | 5 | raleigh 5 | p01226 |
 | Toparchies | 5 | raleigh 5 | p02430 |
 | Tours | 5 | prose 5 | note:person:alcuin:summary |
 | Trachones | 5 | raleigh 5 | p02102 |
-| Trades | 5 | raleigh 5 | p02036 |
-| Traitors | 5 | raleigh 5 | p03957 |
+| Tragedies | 5 | raleigh 5 | p02625 |
 | Tributarie | 5 | raleigh 5 | p03184 |
 | Tripolis | 5 | raleigh 5 | p01321 |
 | Truce | 5 | raleigh 5 | p03823 |
 | Twelve | 5 | prose 3, raleigh 2 | p01600 |
+| Veij | 5 | prose 1, raleigh 4 | note:person:camillus:description |
 | Venetians | 5 | prose 1, raleigh 4 | p02075 |
 | Vessells | 5 | raleigh 5 | p03113 |
-| Victors | 5 | raleigh 5 | p00783 |
 | Vnderstanding | 5 | raleigh 5 | p00906 |
 | Vnus | 5 | raleigh 5 | p00873 |
 | Voyage | 5 | raleigh 5 | p00610 |
 | Vtica | 5 | prose 2, raleigh 3 | p01146 |
-| Whatsoeuer | 5 | raleigh 5 | p02762 |
+| Wars | 5 | prose 4, raleigh 1 | p04070 |
+| Wherfore | 5 | raleigh 5 | p03812 |
 | Whosoeuer | 5 | raleigh 5 | p01615 |
 | William | 5 | prose 5 | note:person:henry-williams:summary |
-| Wolfe | 5 | prose 1, raleigh 4 | p03125 |
 | Wood | 5 | raleigh 5 | p01180 |
 | Abib | 4 | raleigh 4 | p01695 |
 | Absaloms | 4 | prose 1, raleigh 3 | p02239 |
 | Accession | 4 | prose 4 | note:event:accession-of-petubast-i:summary |
-| According | 4 | raleigh 4 | p02665 |
 | Actes | 4 | raleigh 4 | p02627 |
 | Adades | 4 | prose 1, raleigh 3 | p02269 |
 | Adioyning | 4 | raleigh 4 | p02402 |
+| Admiral | 4 | prose 3, raleigh 1 | note:person:clitus:description |
 | Aegyptios | 4 | raleigh 4 | p01483 |
 | Aegyptius | 4 | raleigh 4 | p01627 |
 | Aemylius | 4 | raleigh 4 | p00794 |
-| Aera | 4 | raleigh 4 | p03539 |
 | Aether | 4 | raleigh 4 | p00828 |
 | Africke | 4 | raleigh 4 | p00759 |
 | Albans | 4 | prose 2, raleigh 2 | p02957 |
@@ -6984,6 +8162,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Americans | 4 | prose 2, raleigh 2 | p02737 |
 | Amoreus | 4 | raleigh 4 | p01316 |
 | Angel | 4 | prose 1, raleigh 3 | p01915 |
+| Antigonians | 4 | raleigh 4 | p04272 |
 | Aphec | 4 | raleigh 4 | p02413 |
 | April | 4 | prose 1, raleigh 3 | p03132 |
 | Arab | 4 | prose 4 | note:event:fall-of-akkad:summary |
@@ -6992,18 +8171,23 @@ A name here is a capitalized word of at least three letters, not a function word
 | Areopagites | 4 | raleigh 4 | p01090 |
 | Argiue | 4 | prose 3, raleigh 1 | note:person:hippomedon:description |
 | Argonaut | 4 | prose 4 | note:person:achilles:description |
+| Argyraspides | 4 | raleigh 4 | p04187 |
+| Aria | 4 | raleigh 4 | p01287 |
 | Armour | 4 | raleigh 4 | p02329 |
 | Arragon | 4 | prose 1, raleigh 3 | p00040 |
+| Arrhidaeus | 4 | prose 4 | note:person:arrhidaeus-the-captain:description |
 | Artemisium | 4 | raleigh 4 | p03635 |
 | Artes | 4 | raleigh 4 | p01633 |
+| Article | 4 | raleigh 4 | p04308 |
 | Ascania | 4 | raleigh 4 | p01252 |
 | Ashdod | 4 | prose 4 | note:event:ashdod-falls-to-sargon:summary |
+| Asiatique | 4 | raleigh 4 | p04130 |
 | Asiongaber | 4 | raleigh 4 | p01880 |
 | Asor | 4 | raleigh 4 | p02091 |
+| Assailants | 4 | raleigh 4 | p03971 |
 | Astronomers | 4 | raleigh 4 | p01487 |
 | Astronomicall | 4 | raleigh 4 | p03539 |
 | Aswan | 4 | prose 4 | note:person:merenre-i:summary |
-| August | 4 | raleigh 4 | p01650 |
 | Authoritie | 4 | raleigh 4 | p01296 |
 | Baals | 4 | prose 1, raleigh 3 | p02038 |
 | Baalzephon | 4 | raleigh 4 | p01692 |
@@ -7017,28 +8201,27 @@ A name here is a capitalized word of at least three letters, not a function word
 | Belike | 4 | raleigh 4 | p02983 |
 | Berotha | 4 | raleigh 4 | p02116 |
 | Berytus | 4 | raleigh 4 | p02060 |
-| Bessus | 4 | raleigh 4 | p00636 |
 | Beyond | 4 | raleigh 4 | p02123 |
 | Boats | 4 | raleigh 4 | p00538 |
 | Bore | 4 | raleigh 4 | p02549 |
-| Boy | 4 | raleigh 4 | p03339 |
 | Bozra | 4 | raleigh 4 | p02343 |
 | Brasse | 4 | raleigh 4 | p01029 |
 | Bucholzerus | 4 | raleigh 4 | p01111 |
 | Buddhism | 4 | prose 4 | note:person:asoka:summary |
 | Calfe | 4 | raleigh 4 | p01710 |
+| Calydon | 4 | prose 3, raleigh 1 | p02549 |
 | Cana | 4 | prose 2, raleigh 2 | p02072 |
 | Canticles | 4 | raleigh 4 | p02394 |
 | Caphtor | 4 | raleigh 4 | p01344 |
-| Captains | 4 | raleigh 4 | p03903 |
 | Carchemish | 4 | prose 1, raleigh 3 | p03286 |
 | Carloman | 4 | raleigh 4 | p00035 |
 | Carmel | 4 | raleigh 4 | p02166 |
 | Carnaim | 4 | raleigh 4 | p02393 |
 | Carpenters | 4 | raleigh 4 | p02201 |
-| Carthaginian | 4 | prose 1, raleigh 3 | p01443 |
 | Caspij | 4 | raleigh 4 | p00163 |
+| Cassandria | 4 | prose 1, raleigh 3 | p04212 |
 | Cattel | 4 | raleigh 4 | p01222 |
+| Caudium | 4 | prose 3, raleigh 1 | p04412 |
 | Caue | 4 | raleigh 4 | p02674 |
 | Cerberus | 4 | raleigh 4 | p01070 |
 | Chaboras | 4 | raleigh 4 | p00949 |
@@ -7052,33 +8235,36 @@ A name here is a capitalized word of at least three letters, not a function word
 | Christianity | 4 | prose 4 | note:person:clovis:summary |
 | Christmas | 4 | prose 4 | note:person:charlemagne:summary |
 | Cios | 4 | prose 1, raleigh 3 | p01252 |
-| Citadell | 4 | raleigh 4 | p02439 |
 | Ciuile | 4 | raleigh 4 | p01721 |
 | Ciuitatem | 4 | raleigh 4 | p00961 |
 | Climates | 4 | raleigh 4 | p03858 |
-| Coach | 4 | prose 1, raleigh 3 | p02540 |
 | Commaundement | 4 | raleigh 4 | p02655 |
 | Commentators | 4 | raleigh 4 | p02764 |
 | Commestor | 4 | raleigh 4 | p01430 |
+| Commonaltie | 4 | raleigh 4 | p03752 |
 | Commonweale | 4 | raleigh 4 | p03479 |
-| Companie | 4 | raleigh 4 | p03855 |
+| Company | 4 | prose 2, raleigh 2 | p03669 |
 | Confirmation | 4 | prose 4 | note:event:dur-sharrukin-completed:description |
+| Conquerors | 4 | raleigh 4 | p04040 |
 | Copie | 4 | raleigh 4 | p00985 |
 | Corazin | 4 | raleigh 4 | p02400 |
 | Coronea | 4 | raleigh 4 | p03832 |
-| Cousin | 4 | prose 1, raleigh 3 | p02703 |
-| Cow | 4 | prose 1, raleigh 3 | p03414 |
+| Coronus | 4 | raleigh 4 | p04042 |
+| Counsellers | 4 | raleigh 4 | p03955 |
 | Cursed | 4 | raleigh 4 | p01761 |
 | Cyclades | 4 | raleigh 4 | p01258 |
 | Cymmerians | 4 | prose 1, raleigh 3 | p01241 |
 | Cyprians | 4 | raleigh 4 | p02551 |
 | Damascena | 4 | raleigh 4 | p02410 |
 | Dardania | 4 | raleigh 4 | p01642 |
+| Dardanians | 4 | raleigh 4 | p03117 |
 | Day | 4 | prose 4 | note:person:charlemagne:summary |
 | Decalogue | 4 | raleigh 4 | p00288 |
 | Decapolitan | 4 | raleigh 4 | p00949 |
+| Deified | 4 | raleigh 4 | p04066 |
 | Deitie | 4 | raleigh 4 | p02458 |
 | Deos | 4 | raleigh 4 | p01095 |
+| Deputies | 4 | raleigh 4 | p03845 |
 | Der | 4 | prose 4 | note:person:humbanigash:summary |
 | Destinie | 4 | raleigh 4 | p00864 |
 | Diaphanous | 4 | raleigh 4 | p00828 |
@@ -7088,9 +8274,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dogs | 4 | raleigh 4 | p03212 |
 | Doliones | 4 | prose 1, raleigh 3 | note:person:cyzicus:description |
 | Dust | 4 | raleigh 4 | p00885 |
+| Eares | 4 | prose 1, raleigh 3 | p04015 |
 | Early | 4 | prose 3, raleigh 1 | p03810 |
+| Ebbe | 4 | raleigh 4 | p00892 |
 | Eclipses | 4 | raleigh 4 | p03066 |
-| Edicts | 4 | raleigh 4 | p01844 |
 | Ekron | 4 | raleigh 4 | p02622 |
 | Eldership | 4 | raleigh 4 | p01423 |
 | Eleutherus | 4 | prose 1, raleigh 3 | p02075 |
@@ -7102,65 +8289,66 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ephron | 4 | raleigh 4 | p02239 |
 | Erat | 4 | raleigh 4 | p01222 |
 | Eremite | 4 | prose 1, raleigh 3 | note:person:antonius:description |
-| Especially | 4 | raleigh 4 | p03835 |
 | Etymologie | 4 | raleigh 4 | p01371 |
 | Euangelists | 4 | raleigh 4 | p02097 |
+| Examples | 4 | raleigh 4 | p01039 |
 | EZECH | 4 | raleigh 4 | p01271 |
 | Ezer | 4 | prose 3, raleigh 1 | p02411 |
 | Ezion | 4 | prose 1, raleigh 3 | p02850 |
+| Fabij | 4 | prose 1, raleigh 3 | note:person:fabius-maximus:description |
+| Fabius | 4 | prose 1, raleigh 3 | note:person:fabius-maximus:description |
 | Fas | 4 | raleigh 4 | p01721 |
 | Februarie | 4 | raleigh 4 | p03539 |
 | Fishes | 4 | raleigh 4 | p01898 |
 | Flouds | 4 | raleigh 4 | p01111 |
 | Followers | 4 | raleigh 4 | p03762 |
+| Foure | 4 | raleigh 4 | p04015 |
 | Fourth | 4 | prose 3, raleigh 1 | note:person:judah:summary |
 | Frog | 4 | raleigh 4 | p03582 |
 | Frontier | 4 | raleigh 4 | p00985 |
 | Fruits | 4 | raleigh 4 | p00918 |
-| Funerall | 4 | raleigh 4 | p03117 |
 | Galgala | 4 | raleigh 4 | p02646 |
 | Games | 4 | prose 1, raleigh 3 | p01676 |
 | Garments | 4 | raleigh 4 | p01882 |
-| Gate | 4 | raleigh 4 | p03971 |
-| General | 4 | prose 1, raleigh 3 | p03709 |
-| Generals | 4 | prose 1, raleigh 3 | p03975 |
-| Gentlemen | 4 | raleigh 4 | p01040 |
 | Georgians | 4 | raleigh 4 | p01229 |
 | Gerassa | 4 | prose 2, raleigh 2 | note:person:baldwin-king-of-damascus:description |
 | Germany | 4 | prose 2, raleigh 2 | p01232 |
 | Gessuri | 4 | raleigh 4 | p01903 |
 | Gezer | 4 | raleigh 4 | p02795 |
 | Gloucester | 4 | raleigh 4 | p00020 |
-| Goats | 4 | prose 1, raleigh 3 | p03865 |
 | Goodnesse | 4 | raleigh 4 | p00877 |
 | Gosan | 4 | raleigh 4 | p00949 |
 | Goths | 4 | raleigh 4 | p01252 |
+| Gouernments | 4 | raleigh 4 | p02281 |
+| Grammarian | 4 | prose 1, raleigh 3 | p02459 |
+| Grecce | 4 | raleigh 4 | p04174 |
 | Greekish | 4 | raleigh 4 | p03123 |
 | Guide | 4 | raleigh 4 | p01222 |
 | Gyants | 4 | raleigh 4 | p01342 |
 | Haie | 4 | raleigh 4 | p01564 |
+| Harlots | 4 | raleigh 4 | p01088 |
 | Haruest | 4 | raleigh 4 | p03853 |
 | Hasan | 4 | prose 2, raleigh 2 | note:person:abisha:summary |
 | Hawaii | 4 | prose 4 | note:person:obookiah:summary |
-| Head | 4 | raleigh 4 | p01876 |
 | Heads | 4 | raleigh 4 | p01871 |
+| Heathenish | 4 | raleigh 4 | p02150 |
 | Heathens | 4 | raleigh 4 | p01867 |
+| Heires | 4 | raleigh 4 | p02898 |
 | Helam | 4 | prose 1, raleigh 3 | p02700 |
 | Hellenes | 4 | raleigh 4 | p02658 |
 | Heshbon | 4 | prose 3, raleigh 1 | p02561 |
 | Hindu | 4 | prose 4 | note:event:kali-yuga-era:summary |
 | Hippo | 4 | prose 4 | note:person:augustine-of-hippo:summary |
 | Hippus | 4 | raleigh 4 | p02023 |
-| Historic | 4 | raleigh 4 | p02400 |
 | Historicall | 4 | raleigh 4 | p02920 |
-| Hitherto | 4 | raleigh 4 | p03405 |
+| Hoc | 4 | raleigh 4 | p00907 |
 | Homo | 4 | raleigh 4 | p00877 |
-| Honours | 4 | raleigh 4 | p03957 |
 | Horatij | 4 | raleigh 4 | p02679 |
 | Horites | 4 | raleigh 4 | p01912 |
 | Hoste | 4 | raleigh 4 | p01624 |
 | Hunter | 4 | raleigh 4 | p01418 |
 | Husbandman | 4 | raleigh 4 | p01136 |
+| Hydaspis | 4 | raleigh 4 | p00975 |
 | Ice | 4 | prose 4 | note:event:flood-of-ogyges:summary |
 | Iebus | 4 | raleigh 4 | p01323 |
 | Ietabata | 4 | raleigh 4 | p01878 |
@@ -7169,7 +8357,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Iona | 4 | prose 4 | note:person:aidan:summary |
 | Iron | 4 | raleigh 4 | p01029 |
 | Isa | 4 | prose 4 | note:event:fifteenth-jubilee:summary |
-| Kalendar | 4 | raleigh 4 | p01676 |
+| Ismaels | 4 | raleigh 4 | p01577 |
 | Kali | 4 | prose 4 | note:event:death-of-krishna:summary |
 | Kevin | 4 | prose 4 | note:event:antiochus-plunders-the-temple:description |
 | Kine | 4 | raleigh 4 | p02622 |
@@ -7183,12 +8371,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Learning | 4 | raleigh 4 | p02183 |
 | Lebna | 4 | raleigh 4 | p01656 |
 | Lemnos | 4 | raleigh 4 | p03835 |
-| Lordly | 4 | raleigh 4 | p03858 |
+| Little | 4 | raleigh 4 | p04121 |
 | Louers | 4 | raleigh 4 | p03247 |
 | Low | 4 | raleigh 4 | p03235 |
 | Lucide | 4 | raleigh 4 | p00830 |
 | Lycians | 4 | raleigh 4 | p02490 |
-| Macedonia | 4 | prose 1, raleigh 3 | p01260 |
+| Machabees | 4 | raleigh 4 | p02075 |
 | Magdala | 4 | raleigh 4 | p02093 |
 | Magdalum | 4 | prose 1, raleigh 3 | p02131 |
 | Magellan | 4 | prose 1, raleigh 3 | p03052 |
@@ -7201,12 +8389,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Malachi | 4 | prose 4 | note:event:malachi-end-of-the-old-testament:summary |
 | Malefici | 4 | raleigh 4 | p01475 |
 | Manichees | 4 | raleigh 4 | p00907 |
-| Manifest | 4 | raleigh 4 | p03262 |
+| Mans | 4 | raleigh 4 | p04060 |
 | Maori | 4 | prose 4 | note:person:henry-williams:summary |
 | Map | 4 | raleigh 4 | p02353 |
 | Marble | 4 | raleigh 4 | p02286 |
 | Mariandyni | 4 | prose 3, raleigh 1 | p02525 |
-| Market | 4 | raleigh 4 | p03762 |
 | Masse | 4 | raleigh 4 | p00930 |
 | Mathematicall | 4 | raleigh 4 | p02541 |
 | Meale | 4 | raleigh 4 | p01136 |
@@ -7222,23 +8409,27 @@ A name here is a capitalized word of at least three letters, not a function word
 | Minerals | 4 | raleigh 4 | p00828 |
 | Minister | 4 | raleigh 4 | p00850 |
 | Mission | 4 | prose 4 | note:person:hudson-taylor:summary |
-| Molossians | 4 | prose 1, raleigh 3 | p03911 |
 | Mongol | 4 | prose 4 | note:person:genghis-khan:summary |
+| Monsters | 4 | raleigh 4 | p02663 |
 | Mordecai | 4 | prose 4 | note:event:deliverance-of-the-jews:summary |
-| Moriah | 4 | prose 1, raleigh 3 | p01564 |
 | Mountainous | 4 | raleigh 4 | p02343 |
+| Mules | 4 | raleigh 4 | p04005 |
+| Muster | 4 | raleigh 4 | p03784 |
 | Mutesa | 4 | prose 4 | note:person:alexander-mackay:summary |
-| Mutiners | 4 | raleigh 4 | p01865 |
+| Myrrhe | 4 | raleigh 4 | p04301 |
 | Mysians | 4 | raleigh 4 | p03794 |
 | Naharaijm | 4 | raleigh 4 | p01359 |
 | Nebo | 4 | raleigh 4 | p02348 |
+| Nec | 4 | raleigh 4 | p01575 |
 | Negro | 4 | raleigh 4 | p00987 |
 | Nehem | 4 | raleigh 4 | p02429 |
 | Nemaea | 4 | prose 3, raleigh 1 | p02550 |
+| Nineue | 4 | prose 1, raleigh 3 | p03141 |
 | Nisibis | 4 | raleigh 4 | p01427 |
 | Norman | 4 | raleigh 4 | p00015 |
 | Normandy | 4 | prose 2, raleigh 2 | p00015 |
 | Northeast | 4 | raleigh 4 | p01313 |
+| Northern | 4 | prose 1, raleigh 3 | p04068 |
 | Northwest | 4 | raleigh 4 | p01206 |
 | Nouarra | 4 | prose 3, raleigh 1 | p03975 |
 | Nurse | 4 | raleigh 4 | p02498 |
@@ -7246,38 +8437,44 @@ A name here is a capitalized word of at least three letters, not a function word
 | October | 4 | prose 1, raleigh 3 | p01126 |
 | Ogygia | 4 | raleigh 4 | p01111 |
 | Oile | 4 | raleigh 4 | p00892 |
+| Omne | 4 | raleigh 4 | p01749 |
 | Omnis | 4 | raleigh 4 | p01854 |
 | Ono | 4 | prose 1, raleigh 3 | p02429 |
 | Oppressors | 4 | raleigh 4 | p00898 |
+| Orators | 4 | raleigh 4 | p03924 |
 | Orchard | 4 | raleigh 4 | p01001 |
-| Ordinance | 4 | raleigh 4 | p03479 |
 | Organum | 4 | raleigh 4 | p00880 |
 | Orientem | 4 | raleigh 4 | p00912 |
 | Orthographie | 4 | raleigh 4 | p02328 |
 | Orthosia | 4 | raleigh 4 | p02174 |
 | Oyle | 4 | raleigh 4 | p01975 |
 | Pagans | 4 | raleigh 4 | p01867 |
+| Pages | 4 | raleigh 4 | p04102 |
 | Pagnin | 4 | raleigh 4 | p01654 |
 | Palaces | 4 | raleigh 4 | p02446 |
 | Panacte | 4 | raleigh 4 | p03735 |
+| Parasites | 4 | prose 1, raleigh 3 | p02974 |
 | Paropanisus | 4 | raleigh 4 | p01175 |
+| Parthenia | 4 | prose 3, raleigh 1 | p04026 |
 | Parthenians | 4 | prose 2, raleigh 2 | p03247 |
-| Parthia | 4 | raleigh 4 | p01188 |
 | Pastorall | 4 | raleigh 4 | p00269 |
 | Peloponesus | 4 | raleigh 4 | p02751 |
 | Peor | 4 | raleigh 4 | p01443 |
 | Pepin | 4 | raleigh 4 | p00034 |
 | Pergamus | 4 | raleigh 4 | p00784 |
 | Phaeaces | 4 | prose 1, raleigh 3 | p02529 |
+| Phalanx | 4 | raleigh 4 | p04104 |
 | Pharos | 4 | prose 2, raleigh 2 | note:person:cetes:description |
+| Philadelphus | 4 | prose 3, raleigh 1 | p03176 |
 | Philopator | 4 | raleigh 4 | p00778 |
 | Philopoemen | 4 | raleigh 4 | p00782 |
 | Physician | 4 | raleigh 4 | p00852 |
-| Pillars | 4 | raleigh 4 | p00930 |
+| Pikes | 4 | raleigh 4 | p04068 |
 | Piso | 4 | raleigh 4 | p00978 |
 | Plant | 4 | raleigh 4 | p01692 |
 | Plataeae | 4 | raleigh 4 | p03664 |
 | Pleasure | 4 | raleigh 4 | p00885 |
+| Pleiades | 4 | raleigh 4 | p04345 |
 | Plotinus | 4 | raleigh 4 | p00828 |
 | Point | 4 | prose 4 | note:event:dispersion:description |
 | Polonia | 4 | raleigh 4 | p01126 |
@@ -7285,18 +8482,21 @@ A name here is a capitalized word of at least three letters, not a function word
 | Portugall | 4 | raleigh 4 | p00041 |
 | Poysoners | 4 | raleigh 4 | p01495 |
 | Precepts | 4 | raleigh 4 | p01010 |
+| Presently | 4 | raleigh 4 | p03174 |
 | Primum | 4 | raleigh 4 | p01377 |
-| Progenitors | 4 | raleigh 4 | p03024 |
+| Proclamation | 4 | prose 1, raleigh 3 | p04172 |
 | Protestants | 4 | raleigh 4 | p01587 |
 | Prouence | 4 | prose 1, raleigh 3 | p00020 |
 | Purple | 4 | raleigh 4 | p02047 |
+| Pyrates | 4 | raleigh 4 | p02550 |
 | Qatna | 4 | prose 4 | note:person:ahaziah-king-of-israel:description |
 | Questionlesse | 4 | raleigh 4 | p02829 |
+| Quid | 4 | raleigh 4 | p04046 |
 | Rabbi | 4 | raleigh 4 | p03239 |
 | Raphidim | 4 | raleigh 4 | p01875 |
-| Rather | 4 | raleigh 4 | p02983 |
 | Rauens | 4 | raleigh 4 | p02230 |
 | Realme | 4 | raleigh 4 | p03212 |
+| Reare | 4 | raleigh 4 | p04068 |
 | Rebekah | 4 | prose 4 | note:person:esau:summary |
 | Rechob | 4 | raleigh 4 | p02073 |
 | Reformation | 4 | prose 4 | note:person:martin-luther:summary |
@@ -7310,36 +8510,40 @@ A name here is a capitalized word of at least three letters, not a function word
 | Riphei | 4 | raleigh 4 | p01254 |
 | Rival | 4 | prose 4 | note:person:tibni:summary |
 | Rocks | 4 | raleigh 4 | p02276 |
+| Roiall | 4 | prose 1, raleigh 3 | p04187 |
 | Roob | 4 | raleigh 4 | p02063 |
 | Ruler | 4 | raleigh 4 | p00877 |
 | Sabbath | 4 | raleigh 4 | p01876 |
-| Sabines | 4 | prose 1, raleigh 3 | p01118 |
 | Sacrament | 4 | raleigh 4 | p00051 |
 | Sacraments | 4 | raleigh 4 | p01010 |
 | Saluages | 4 | raleigh 4 | p01382 |
+| Samarchand | 4 | prose 2, raleigh 2 | p04056 |
 | Samareus | 4 | raleigh 4 | p01326 |
+| Sanctuary | 4 | prose 2, raleigh 2 | p02723 |
 | Satrapies | 4 | raleigh 4 | p02302 |
 | Schenitae | 4 | raleigh 4 | p00949 |
-| Scholler | 4 | raleigh 4 | p01091 |
 | Sechem | 4 | raleigh 4 | p02532 |
 | Seer | 4 | raleigh 4 | p02627 |
+| Senator | 4 | prose 3, raleigh 1 | note:person:appius-claudius-caecus:description |
 | Senatours | 4 | raleigh 4 | p03125 |
 | Septentrionall | 4 | raleigh 4 | p01206 |
 | Sepulchres | 4 | raleigh 4 | p02955 |
 | Sestos | 4 | raleigh 4 | p03900 |
 | Shechem | 4 | prose 4 | note:event:abraham-enters-canaan:summary |
 | Shur | 4 | raleigh 4 | p02302 |
+| Sicill | 4 | raleigh 4 | p04433 |
 | Signorie | 4 | raleigh 4 | p03843 |
+| Signories | 4 | raleigh 4 | p03121 |
 | Sion | 4 | raleigh 4 | p02446 |
 | Sittim | 4 | raleigh 4 | p02344 |
 | Soules | 4 | raleigh 4 | p00880 |
-| Spain | 4 | prose 3, raleigh 1 | p02785 |
 | Spices | 4 | raleigh 4 | p00949 |
 | Start | 4 | prose 4 | note:event:era-of-nabonassar:summary |
 | Statua | 4 | prose 1, raleigh 3 | p02751 |
 | Statues | 4 | raleigh 4 | p02094 |
 | Studd | 4 | prose 4 | note:event:first-baptisms-congo-mission:summary |
 | Succession | 4 | raleigh 4 | p01084 |
+| Sultan | 4 | prose 1, raleigh 3 | p03175 |
 | Suppiluliuma | 4 | prose 4 | note:event:death-of-suppiluliuma-i:summary |
 | Syluij | 4 | prose 1, raleigh 3 | p02819 |
 | Synagogue | 4 | raleigh 4 | p01159 |
@@ -7347,43 +8551,48 @@ A name here is a capitalized word of at least three letters, not a function word
 | Syrens | 4 | prose 1, raleigh 3 | p02528 |
 | Take | 4 | raleigh 4 | p01571 |
 | Tanis | 4 | prose 2, raleigh 2 | p02318 |
-| Tarentum | 4 | prose 1, raleigh 3 | p03277 |
 | Tarichea | 4 | prose 1, raleigh 3 | p02135 |
-| Tegea | 4 | raleigh 4 | p03828 |
+| Tartars | 4 | raleigh 4 | p01180 |
 | Tell | 4 | prose 2, raleigh 2 | note:person:adad-nirari-iii:summary |
 | Tempe | 4 | raleigh 4 | p00793 |
 | Testaments | 4 | prose 1, raleigh 3 | p02898 |
 | Thadmor | 4 | raleigh 4 | p02777 |
+| Theater | 4 | raleigh 4 | p03905 |
 | Thebaida | 4 | raleigh 4 | p01303 |
+| Theefe | 4 | prose 1, raleigh 3 | p04044 |
 | Theologie | 4 | raleigh 4 | p01074 |
 | Thessalia | 4 | raleigh 4 | p01118 |
-| Third | 4 | prose 4 | note:person:esau:description |
+| Tiber | 4 | prose 2, raleigh 2 | p03121 |
 | Timaeo | 4 | raleigh 4 | p01124 |
 | Times | 4 | raleigh 4 | p00500 |
 | Toledo | 4 | prose 1, raleigh 3 | p00043 |
 | Tongue | 4 | raleigh 4 | p03669 |
 | Toro | 4 | raleigh 4 | p01689 |
+| Town | 4 | prose 3, raleigh 1 | p03252 |
 | Traconi | 4 | raleigh 4 | p02023 |
-| Tragedie | 4 | raleigh 4 | p02910 |
-| Tragedies | 4 | raleigh 4 | p02625 |
 | Traitour | 4 | raleigh 4 | p03828 |
 | Trauailers | 4 | raleigh 4 | p02075 |
+| Traytors | 4 | raleigh 4 | p02955 |
+| Treasurer | 4 | prose 1, raleigh 3 | p04084 |
 | Treasurers | 4 | raleigh 4 | p03681 |
 | Treasures | 4 | raleigh 4 | p03047 |
+| Tribune | 4 | prose 3, raleigh 1 | p04404 |
+| Tribunes | 4 | raleigh 4 | p03090 |
 | Trinitie | 4 | raleigh 4 | p01987 |
 | Troupe | 4 | raleigh 4 | p03628 |
 | Turin | 4 | prose 4 | note:person:nebka:summary |
+| Tuscans | 4 | prose 1, raleigh 3 | p04398 |
 | Tyrannie | 4 | raleigh 4 | p03681 |
+| Valerius | 4 | prose 1, raleigh 3 | p01385 |
 | Valour | 4 | raleigh 4 | p03789 |
 | Vessell | 4 | raleigh 4 | p03183 |
 | Viceroies | 4 | raleigh 4 | p03849 |
-| Victories | 4 | raleigh 4 | p00385 |
-| Virgins | 4 | prose 1, raleigh 3 | p03121 |
+| Virago | 4 | prose 2, raleigh 2 | p02210 |
 | Vnion | 4 | prose 1, raleigh 3 | p02810 |
 | United | 4 | prose 4 | note:event:iwakura-embassy:summary |
 | Vria | 4 | raleigh 4 | p03296 |
+| Waggons | 4 | raleigh 4 | p01168 |
 | Waldensians | 4 | prose 4 | note:event:council-of-verona-1184:summary |
-| Wars | 4 | prose 4 | note:event:boer-wars:summary |
 | Weapons | 4 | raleigh 4 | p03789 |
 | Wessex | 4 | prose 4 | note:person:alfred-the-great:summary |
 | Westminster | 4 | prose 4 | note:person:martyn-lloyd-jones:summary |
@@ -7399,6 +8608,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Abidus | 3 | raleigh 3 | p03833 |
 | Achaia | 3 | raleigh 3 | p01111 |
 | Adab | 3 | prose 3 | note:person:lugal-ane-mundu:summary |
+| Adherents | 3 | raleigh 3 | p04107 |
+| Aduersitie | 3 | raleigh 3 | p04243 |
 | Adulterie | 3 | raleigh 3 | p01761 |
 | Aegaean | 3 | raleigh 3 | p03878 |
 | Aegean | 3 | raleigh 3 | p03864 |
@@ -7418,13 +8629,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Alimis | 3 | raleigh 3 | p02375 |
 | Allegories | 3 | raleigh 3 | p00919 |
 | Alpheus | 3 | prose 1, raleigh 2 | p02663 |
-| Amazones | 3 | prose 1, raleigh 2 | p02587 |
+| Amazonian | 3 | raleigh 3 | p01005 |
 | Ambrosia | 3 | raleigh 3 | p01001 |
 | Amilcar | 3 | raleigh 3 | p00747 |
 | Amor | 3 | raleigh 3 | p00860 |
 | Amphyctiones | 3 | raleigh 3 | p03889 |
 | Anakim | 3 | raleigh 3 | p01313 |
 | Anchors | 3 | raleigh 3 | p03808 |
+| Ancus | 3 | prose 1, raleigh 2 | p03335 |
 | Andes | 3 | raleigh 3 | p01387 |
 | Angelicall | 3 | raleigh 3 | p00049 |
 | Angells | 3 | raleigh 3 | p00049 |
@@ -7439,6 +8651,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Arabum | 3 | raleigh 3 | p01332 |
 | Araxea | 3 | raleigh 3 | p01175 |
 | Arca | 3 | raleigh 3 | p01150 |
+| Ardea | 3 | prose 1, raleigh 2 | p04398 |
 | Arginusae | 3 | prose 1, raleigh 2 | note:person:callicraditas:description |
 | Argob | 3 | raleigh 3 | p02401 |
 | Arioli | 3 | raleigh 3 | p01475 |
@@ -7448,10 +8661,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Arroer | 3 | raleigh 3 | p02336 |
 | Asdod | 3 | raleigh 3 | p02282 |
 | Ashurbanipal | 3 | prose 3 | note:event:death-of-gyges:summary |
+| Asians | 3 | raleigh 3 | p03951 |
 | Askenaz | 3 | raleigh 3 | p01253 |
 | Asophon | 3 | prose 2, raleigh 1 | p02150 |
 | Asphaltitis | 3 | raleigh 3 | p02355 |
-| Assistants | 3 | raleigh 3 | p03853 |
 | Assyriorum | 3 | raleigh 3 | p01430 |
 | Assyrius | 3 | raleigh 3 | p02665 |
 | Astrologians | 3 | raleigh 3 | p03495 |
@@ -7461,6 +8674,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ausones | 3 | raleigh 3 | p03095 |
 | Australia | 3 | prose 3 | note:event:cook-reaches-australia:summary |
 | Azzah | 3 | raleigh 3 | p01307 |
+| Bacon | 3 | prose 1, raleigh 2 | p04088 |
 | Bald | 3 | raleigh 3 | p00035 |
 | Baltick | 3 | raleigh 3 | p01254 |
 | Basis | 3 | raleigh 3 | p00940 |
@@ -7472,6 +8686,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Beginning | 3 | prose 1, raleigh 2 | note:event:kali-yuga-era:summary |
 | Beijing | 3 | prose 3 | note:event:first-christian-contact-korea:summary |
 | Ben | 3 | prose 1, raleigh 2 | note:person:ben-hadad-son-of-hazael:summary |
+| Benefactor | 3 | prose 1, raleigh 2 | p04434 |
 | Berim | 3 | raleigh 3 | p02116 |
 | Bethshemesh | 3 | prose 1, raleigh 2 | p02622 |
 | Bethsur | 3 | prose 1, raleigh 2 | note:person:antiochus-eupator:description |
@@ -7497,10 +8712,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Bythinians | 3 | raleigh 3 | p03812 |
 | Cabalists | 3 | raleigh 3 | p00919 |
 | Calabar | 3 | prose 3 | note:person:mary-slessor:summary |
+| CALLISTHENEM | 3 | raleigh 3 | p04066 |
 | Calphas | 3 | prose 1, raleigh 2 | p03810 |
-| Calydon | 3 | prose 2, raleigh 1 | p02549 |
 | Camerina | 3 | raleigh 3 | p01564 |
-| Campania | 3 | raleigh 3 | p01120 |
 | Canadian | 3 | prose 3 | note:person:george-leslie-mackay:summary |
 | Cannae | 3 | raleigh 3 | p00743 |
 | Canticorum | 3 | prose 1, raleigh 2 | p01898 |
@@ -7508,26 +8722,29 @@ A name here is a capitalized word of at least three letters, not a function word
 | Captayne | 3 | raleigh 3 | p01120 |
 | Cariath | 3 | raleigh 3 | p02304 |
 | Carioth | 3 | prose 1, raleigh 2 | p02314 |
-| Carts | 3 | raleigh 3 | p01023 |
+| Carriages | 3 | raleigh 3 | p04022 |
 | Casbon | 3 | raleigh 3 | p02373 |
 | Cassiotis | 3 | raleigh 3 | p01328 |
 | Castrum | 3 | raleigh 3 | p02058 |
 | Celenas | 3 | raleigh 3 | p03934 |
+| Celestiall | 3 | raleigh 3 | p00828 |
 | Centrites | 3 | raleigh 3 | p03799 |
 | Century | 3 | prose 3 | note:person:hammurabi-i-of-yamhad:description |
 | Chabol | 3 | prose 1, raleigh 2 | p02071 |
+| Chaldea | 3 | raleigh 3 | p01577 |
 | Chaldeans | 3 | raleigh 3 | p01979 |
 | Chalneh | 3 | raleigh 3 | p01430 |
 | Chalybes | 3 | raleigh 3 | p03803 |
 | Chamber | 3 | raleigh 3 | p03839 |
 | Channell | 3 | raleigh 3 | p03984 |
-| Chappell | 3 | raleigh 3 | p02069 |
 | Charets | 3 | raleigh 3 | p03219 |
 | Charity | 3 | raleigh 3 | p00003 |
 | Chedorl | 3 | raleigh 3 | p01600 |
 | Chedumim | 3 | raleigh 3 | p02075 |
+| Child | 3 | raleigh 3 | p04068 |
 | Christus | 3 | raleigh 3 | p02752 |
 | Chusite | 3 | raleigh 3 | p00985 |
+| Cimerians | 3 | raleigh 3 | p04030 |
 | Ciuilitie | 3 | raleigh 3 | p02183 |
 | Clement | 3 | raleigh 3 | p01423 |
 | Coelesyrians | 3 | raleigh 3 | p01206 |
@@ -7536,7 +8753,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Comagena | 3 | raleigh 3 | p01427 |
 | Combat | 3 | raleigh 3 | p02679 |
 | Commaundements | 3 | raleigh 3 | p02703 |
-| Commonaltie | 3 | raleigh 3 | p03752 |
+| Comming | 3 | raleigh 3 | p04068 |
 | Communist | 3 | prose 3 | note:person:john-and-betty-stam:summary |
 | Companion | 3 | raleigh 3 | p01012 |
 | Competitor | 3 | raleigh 3 | p02835 |
@@ -7544,37 +8761,41 @@ A name here is a capitalized word of at least three letters, not a function word
 | Concharis | 3 | prose 3 | note:event:death-of-concharis:summary |
 | Conduct | 3 | raleigh 3 | p03858 |
 | Conductor | 3 | raleigh 3 | p01222 |
-| Confederate | 3 | raleigh 3 | p01914 |
 | Coniuring | 3 | raleigh 3 | p01473 |
+| Considering | 3 | raleigh 3 | p02215 |
 | Constitutions | 3 | raleigh 3 | p03502 |
+| Consulters | 3 | raleigh 3 | p04327 |
 | Contemporarie | 3 | raleigh 3 | p03858 |
 | Cor | 3 | raleigh 3 | p02639 |
 | Cordiaei | 3 | raleigh 3 | p01159 |
-| Corinthian | 3 | prose 1, raleigh 2 | p01223 |
-| Coronus | 3 | raleigh 3 | p01199 |
+| Corps | 3 | raleigh 3 | p03812 |
 | Cotyora | 3 | raleigh 3 | p03806 |
+| Counsailors | 3 | raleigh 3 | p01624 |
 | Counseller | 3 | raleigh 3 | p01012 |
-| Counsellers | 3 | raleigh 3 | p03955 |
+| Counsellor | 3 | prose 1, raleigh 2 | p01624 |
+| Countric | 3 | raleigh 3 | p04271 |
 | Cradle | 3 | prose 2, raleigh 1 | note:person:aimoinus:description |
 | Cressie | 3 | prose 2, raleigh 1 | p03943 |
 | Creta | 3 | raleigh 3 | p02586 |
 | Cretians | 3 | raleigh 3 | p01069 |
+| Crocodiles | 3 | raleigh 3 | p02539 |
 | Crowes | 3 | raleigh 3 | p01496 |
+| Crown | 3 | prose 2, raleigh 1 | p04068 |
 | Cùm | 3 | raleigh 3 | p00823 |
+| Cups | 3 | raleigh 3 | p01871 |
 | Curatij | 3 | raleigh 3 | p03268 |
 | Curetes | 3 | raleigh 3 | p01084 |
 | Cymbals | 3 | raleigh 3 | p03083 |
 | Czech | 3 | prose 3 | note:person:john-huss:summary |
+| Dahans | 3 | prose 1, raleigh 2 | p04068 |
 | Dalmanutha | 3 | raleigh 3 | p02093 |
 | Danubius | 3 | raleigh 3 | p00978 |
-| Dardanians | 3 | raleigh 3 | p03117 |
 | Decemviri | 3 | raleigh 3 | p03590 |
 | Delos | 3 | raleigh 3 | p01112 |
 | Demi | 3 | prose 1, raleigh 2 | p03656 |
-| Deputies | 3 | raleigh 3 | p03845 |
+| Dependants | 3 | raleigh 3 | p04349 |
 | Dialect | 3 | raleigh 3 | p03096 |
 | Diblathaim | 3 | raleigh 3 | p01892 |
-| Dictator | 3 | prose 1, raleigh 2 | p01423 |
 | Dina | 3 | raleigh 3 | p01761 |
 | Directiue | 3 | raleigh 3 | p01848 |
 | Diuell | 3 | raleigh 3 | p02551 |
@@ -7586,10 +8807,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dorbeta | 3 | raleigh 3 | p00960 |
 | Dragons | 3 | prose 1, raleigh 2 | p03975 |
 | Dynastia | 3 | raleigh 3 | p01291 |
-| Eares | 3 | prose 1, raleigh 2 | p03669 |
 | Earles | 3 | raleigh 3 | p01040 |
 | Easter | 3 | prose 1, raleigh 2 | p01654 |
-| Ebbe | 3 | raleigh 3 | p00892 |
 | Ebenezer | 3 | prose 2, raleigh 1 | p02628 |
 | Edenis | 3 | raleigh 3 | p00949 |
 | Edrai | 3 | raleigh 3 | p01361 |
@@ -7598,7 +8817,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Elath | 3 | raleigh 3 | p02419 |
 | Election | 3 | raleigh 3 | p03883 |
 | Element | 3 | raleigh 3 | p00940 |
-| Elephants | 3 | raleigh 3 | p01259 |
 | Eleusina | 3 | prose 2, raleigh 1 | p02470 |
 | Eleusine | 3 | raleigh 3 | p03777 |
 | Elim | 3 | raleigh 3 | p01697 |
@@ -7609,13 +8827,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Empedocles | 3 | raleigh 3 | p00058 |
 | End | 3 | prose 3 | note:event:end-of-egypt-dynasty-12:description |
 | Endor | 3 | raleigh 3 | p02147 |
-| Engines | 3 | raleigh 3 | p02996 |
 | Enuie | 3 | raleigh 3 | p00885 |
 | Epact | 3 | raleigh 3 | p01678 |
 | Ephemerides | 3 | prose 2, raleigh 1 | p01496 |
 | Ephram | 3 | raleigh 3 | p00935 |
 | Epicurus | 3 | raleigh 3 | p00829 |
 | Epidaurians | 3 | raleigh 3 | p03706 |
+| Epirotes | 3 | prose 1, raleigh 2 | p04277 |
 | Episcopus | 3 | raleigh 3 | p00961 |
 | Equatorial | 3 | prose 3 | note:event:equatorial-guinea-civil-war:summary |
 | Esion | 3 | raleigh 3 | p01259 |
@@ -7624,22 +8842,25 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ethnickes | 3 | raleigh 3 | p01070 |
 | Euangelica | 3 | raleigh 3 | p02727 |
 | Euboeans | 3 | raleigh 3 | p03830 |
+| Eunuchs | 3 | raleigh 3 | p04021 |
 | Europaean | 3 | raleigh 3 | p04001 |
-| Examples | 3 | raleigh 3 | p01039 |
-| Fabius | 3 | raleigh 3 | p00742 |
 | Fatherin | 3 | prose 1, raleigh 2 | p01632 |
+| Few | 3 | raleigh 3 | p04108 |
 | Field | 3 | raleigh 3 | p00877 |
 | Figures | 3 | raleigh 3 | p01001 |
+| Fiue | 3 | raleigh 3 | p02060 |
 | Fleete | 3 | raleigh 3 | p00975 |
+| Flemings | 3 | raleigh 3 | p04061 |
 | Flies | 3 | raleigh 3 | p01443 |
 | Florida | 3 | raleigh 3 | p00911 |
 | Flowers | 3 | raleigh 3 | p00892 |
+| Foord | 3 | raleigh 3 | p01684 |
 | Foords | 3 | raleigh 3 | p00949 |
 | Forefathers | 3 | raleigh 3 | p01222 |
 | Forrest | 3 | raleigh 3 | p00990 |
 | Fortitude | 3 | raleigh 3 | p02663 |
 | Founders | 3 | raleigh 3 | p01389 |
-| Foure | 3 | raleigh 3 | p03044 |
+| Foxe | 3 | raleigh 3 | p04463 |
 | Fraunce | 3 | prose 1, raleigh 2 | p02706 |
 | Frenzie | 3 | prose 2, raleigh 1 | note:person:asclepius-the-physician:description |
 | Fruit | 3 | raleigh 3 | p01222 |
@@ -7670,11 +8891,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Gomorha | 3 | raleigh 3 | p01602 |
 | Gopher | 3 | raleigh 3 | p01146 |
 | Gordaei | 3 | raleigh 3 | p01159 |
-| Gouernments | 3 | raleigh 3 | p02281 |
 | Graecos | 3 | raleigh 3 | p01979 |
-| Grammarian | 3 | raleigh 3 | p02459 |
 | Granado | 3 | raleigh 3 | p01222 |
-| Grecce | 3 | raleigh 3 | p03885 |
 | Gregory | 3 | prose 3 | note:person:augustine-of-canterbury:summary |
 | Groues | 3 | raleigh 3 | p02845 |
 | Guinea | 3 | prose 3 | note:event:equatorial-guinea-civil-war:summary |
@@ -7690,25 +8908,24 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hanothoth | 3 | raleigh 3 | p02439 |
 | Haram | 3 | raleigh 3 | p02369 |
 | Hare | 3 | raleigh 3 | p02663 |
-| Harlots | 3 | raleigh 3 | p01088 |
 | Harpe | 3 | raleigh 3 | p02488 |
 | Hataroth | 3 | raleigh 3 | p02368 |
 | Hauoth | 3 | prose 2, raleigh 1 | p01903 |
 | Heardsmen | 3 | raleigh 3 | p01222 |
-| Heathenish | 3 | raleigh 3 | p02150 |
 | Heauenly | 3 | raleigh 3 | p00049 |
+| Heereof | 3 | raleigh 3 | p04026 |
 | Heereunto | 3 | raleigh 3 | p02586 |
-| Heires | 3 | raleigh 3 | p02898 |
 | Hen | 3 | raleigh 3 | p02135 |
 | Heniochi | 3 | raleigh 3 | p01023 |
 | Henochians | 3 | raleigh 3 | p01019 |
 | Herd | 3 | prose 1, raleigh 2 | note:person:admetus:description |
+| Hereat | 3 | raleigh 3 | p04158 |
 | Herewithall | 3 | raleigh 3 | p03855 |
-| Hetruria | 3 | raleigh 3 | p03189 |
-| Hetrurians | 3 | raleigh 3 | p03189 |
+| Heroes | 3 | raleigh 3 | p01070 |
 | Heuite | 3 | prose 1, raleigh 2 | p01915 |
+| Hic | 3 | raleigh 3 | p04048 |
+| Hides | 3 | raleigh 3 | p04050 |
 | Hierom | 3 | prose 2, raleigh 1 | p02396 |
-| Hoc | 3 | raleigh 3 | p00907 |
 | Holinesse | 3 | raleigh 3 | p00882 |
 | Hope | 3 | prose 1, raleigh 2 | p01278 |
 | Horatius | 3 | raleigh 3 | p03268 |
@@ -7719,17 +8936,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hundreds | 3 | raleigh 3 | p01865 |
 | Huss | 3 | prose 3 | note:event:huss-exile:summary |
 | Hyades | 3 | raleigh 3 | p01137 |
-| Hydaspis | 3 | raleigh 3 | p00975 |
 | Hydra | 3 | raleigh 3 | p02519 |
-| Hyrcania | 3 | raleigh 3 | p03372 |
 | Iahzer | 3 | raleigh 3 | p02372 |
 | Iapheths | 3 | raleigh 3 | p01430 |
+| Iaxartes | 3 | raleigh 3 | p04056 |
 | Idolls | 3 | raleigh 3 | p03086 |
 | Jehoiachin | 3 | prose 3 | note:person:jehoiachin:summary |
 | Jephunneh | 3 | prose 3 | note:person:caleb:summary |
 | Ilalah | 3 | prose 1, raleigh 2 | p01688 |
 | Illyrian | 3 | prose 2, raleigh 1 | p03879 |
-| Infant | 3 | raleigh 3 | p03869 |
+| Immediately | 3 | raleigh 3 | p03766 |
+| Imperium | 3 | raleigh 3 | p02810 |
 | Infidels | 3 | raleigh 3 | p02006 |
 | Inquisition | 3 | prose 1, raleigh 2 | p01090 |
 | Insula | 3 | raleigh 3 | p00961 |
@@ -7738,7 +8955,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Johnson | 3 | prose 3 | note:person:naamah:description |
 | Ionick | 3 | raleigh 3 | p03584 |
 | Ishtar | 3 | prose 3 | note:person:naamah:description |
-| Ismaels | 3 | raleigh 3 | p01577 |
 | Israels | 3 | raleigh 3 | p02571 |
 | Ister | 3 | raleigh 3 | p03582 |
 | Isthmos | 3 | prose 1, raleigh 2 | p02540 |
@@ -7751,28 +8967,34 @@ A name here is a capitalized word of at least three letters, not a function word
 | Knights | 3 | raleigh 3 | p02036 |
 | Lacedamonians | 3 | raleigh 3 | p03821 |
 | Lamentation | 3 | raleigh 3 | p03104 |
+| Lamia | 3 | prose 1, raleigh 2 | p04109 |
 | Lancaster | 3 | raleigh 3 | p00021 |
 | Laodicea | 3 | raleigh 3 | p01328 |
 | Latona | 3 | prose 1, raleigh 2 | p01112 |
 | Lawe | 3 | raleigh 3 | p02541 |
 | Learned | 3 | raleigh 3 | p03909 |
+| Leauing | 3 | raleigh 3 | p04212 |
 | Leges | 3 | raleigh 3 | p01844 |
 | Leone | 3 | prose 3 | note:person:granville-sharp:summary |
 | Libertie | 3 | raleigh 3 | p03950 |
 | Libnah | 3 | raleigh 3 | p01876 |
 | Libyan | 3 | raleigh 3 | p01084 |
-| Little | 3 | raleigh 3 | p03251 |
+| Lion | 3 | raleigh 3 | p02983 |
+| Lions | 3 | raleigh 3 | p00027 |
 | Liuias | 3 | prose 1, raleigh 2 | p02343 |
 | Lloyd | 3 | prose 3 | note:event:lloyd-jones-at-westminster-chapel:summary |
 | Lodunois | 3 | raleigh 3 | p01846 |
+| London | 3 | raleigh 3 | p04070 |
 | Long | 3 | raleigh 3 | p02048 |
 | Longitude | 3 | raleigh 3 | p01206 |
+| Lucanians | 3 | raleigh 3 | p04423 |
 | Lull | 3 | prose 3 | note:event:lull-completes-book-against-islam:summary |
+| Lumbardie | 3 | raleigh 3 | p04300 |
 | Lumen | 3 | raleigh 3 | p00850 |
 | Lutheran | 3 | prose 2, raleigh 1 | note:person:hans-egede:summary |
+| Luxurie | 3 | raleigh 3 | p04039 |
 | Luz | 3 | raleigh 3 | p02465 |
 | Maccabees | 3 | raleigh 3 | p01260 |
-| Machabees | 3 | raleigh 3 | p02075 |
 | Machanaijm | 3 | raleigh 3 | p02373 |
 | Machati | 3 | raleigh 3 | p01903 |
 | Mackay | 3 | prose 3 | note:event:mackay-leaves-uganda:summary |
@@ -7785,9 +9007,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Maiesties | 3 | raleigh 3 | p00029 |
 | Manilia | 3 | raleigh 3 | p02780 |
 | Mankinde | 3 | raleigh 3 | p01587 |
+| Manlius | 3 | raleigh 3 | p04416 |
 | Mann | 3 | raleigh 3 | p00949 |
-| Mans | 3 | raleigh 3 | p00828 |
 | Maps | 3 | raleigh 3 | p03052 |
+| Margarita | 3 | prose 1, raleigh 2 | p04040 |
 | Margiana | 3 | raleigh 3 | p01202 |
 | Marishes | 3 | raleigh 3 | p01239 |
 | Masons | 3 | raleigh 3 | p02201 |
@@ -7798,12 +9021,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Maurya | 3 | prose 3 | note:person:chandragupta-maurya:summary |
 | Medina | 3 | prose 2, raleigh 1 | p01046 |
 | Medus | 3 | raleigh 3 | p00978 |
+| Megalopolis | 3 | raleigh 3 | p04177 |
 | Megarians | 3 | raleigh 3 | p03706 |
 | Megiddo | 3 | raleigh 3 | p02777 |
 | Melqart | 3 | prose 3 | note:person:bali-mazer:summary |
 | Memorie | 3 | raleigh 3 | p00874 |
 | Mercie | 3 | raleigh 3 | p02553 |
 | Mercinarie | 3 | raleigh 3 | p03339 |
+| Messapians | 3 | raleigh 3 | p04423 |
 | Messeniack | 3 | prose 2, raleigh 1 | p03080 |
 | Metall | 3 | raleigh 3 | p01029 |
 | Mexicans | 3 | prose 1, raleigh 2 | p02535 |
@@ -7814,47 +9039,44 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mind | 3 | raleigh 3 | p00882 |
 | Mistresse | 3 | raleigh 3 | p03181 |
 | Moeander | 3 | raleigh 3 | p01188 |
+| Mogor | 3 | prose 1, raleigh 2 | p00975 |
+| Monarchs | 3 | raleigh 3 | p03362 |
 | Money | 3 | raleigh 3 | p02939 |
 | Monke | 3 | raleigh 3 | p02093 |
 | Mons | 3 | raleigh 3 | p01191 |
-| Monsters | 3 | raleigh 3 | p02663 |
 | Moseroth | 3 | raleigh 3 | p01877 |
 | Motions | 3 | raleigh 3 | p01692 |
 | Mozal | 3 | raleigh 3 | p00960 |
-| Mules | 3 | raleigh 3 | p03387 |
 | Multitude | 3 | raleigh 3 | p02983 |
 | Murder | 3 | raleigh 3 | p00865 |
 | Murther | 3 | raleigh 3 | p02663 |
 | Musician | 3 | raleigh 3 | p02673 |
 | Mwanga | 3 | prose 3 | note:person:alexander-mackay:summary |
 | Mycenaean | 3 | prose 3 | note:person:agamemnon-of-corinth:description |
-| Myrrhe | 3 | raleigh 3 | p00955 |
 | Nabuchadnezzars | 3 | raleigh 3 | p03385 |
 | Naid | 3 | raleigh 3 | p01018 |
 | Native | 3 | prose 2, raleigh 1 | p02286 |
 | Naturalists | 3 | raleigh 3 | p00058 |
+| Nauy | 3 | prose 1, raleigh 2 | p03635 |
 | Naxos | 3 | raleigh 3 | p03607 |
 | Nay | 3 | raleigh 3 | p00038 |
 | Nebka | 3 | prose 3 | note:person:nebka:summary |
 | Nebuchadnezzars | 3 | raleigh 3 | p03423 |
-| Nec | 3 | raleigh 3 | p01575 |
 | Necromancie | 3 | raleigh 3 | p01475 |
 | Neighboring | 3 | prose 3 | note:person:hammurabi-i-of-yamhad:description |
 | Nephews | 3 | raleigh 3 | p01615 |
 | Nephtalims | 3 | raleigh 3 | p01323 |
 | Nestorians | 3 | raleigh 3 | p00961 |
-| Nicaea | 3 | prose 3 | note:person:athanasius-of-alexandria:summary |
 | Nicene | 3 | raleigh 3 | p01676 |
 | Nicholaus | 3 | raleigh 3 | p01105 |
 | Nile | 3 | prose 3 | note:person:jochebed:summary |
 | Niliaca | 3 | raleigh 3 | p01124 |
 | Nimra | 3 | raleigh 3 | p02353 |
 | Nimrud | 3 | prose 3 | note:event:black-obelisk-erected:summary |
-| Nineue | 3 | prose 1, raleigh 2 | p03141 |
+| Nisa | 3 | raleigh 3 | p04068 |
 | Nobility | 3 | raleigh 3 | p00038 |
 | Normandie | 3 | raleigh 3 | p01847 |
 | Northerly | 3 | raleigh 3 | p01688 |
-| Northern | 3 | prose 1, raleigh 2 | p00027 |
 | Northren | 3 | raleigh 3 | p02147 |
 | Norway | 3 | prose 3 | note:person:olaf-tryggvason:summary |
 | Nose | 3 | prose 1, raleigh 2 | p03669 |
@@ -7862,32 +9084,31 @@ A name here is a capitalized word of at least three letters, not a function word
 | Nunne | 3 | raleigh 3 | p03121 |
 | Nymphes | 3 | prose 1, raleigh 2 | p01084 |
 | Nymphs | 3 | prose 1, raleigh 2 | p03656 |
+| Oathes | 3 | raleigh 3 | p03793 |
 | Ocila | 3 | raleigh 3 | p01159 |
 | Oenotria | 3 | raleigh 3 | p03095 |
-| Offices | 3 | raleigh 3 | p03180 |
 | Olynthian | 3 | raleigh 3 | p03839 |
-| Omne | 3 | raleigh 3 | p01749 |
 | Oppression | 3 | raleigh 3 | p01016 |
-| Orators | 3 | raleigh 3 | p03924 |
+| Orator | 3 | prose 2, raleigh 1 | p04121 |
 | Orbe | 3 | raleigh 3 | p00937 |
 | Orbes | 3 | raleigh 3 | p00063 |
 | Organ | 3 | raleigh 3 | p00828 |
 | Ortygia | 3 | raleigh 3 | p01112 |
 | Ose | 3 | raleigh 3 | p01430 |
 | Oxford | 3 | prose 3 | note:person:john-wycliffe:summary |
-| Oxus | 3 | raleigh 3 | p01021 |
 | Oysters | 3 | raleigh 3 | p01004 |
 | Painters | 3 | prose 1, raleigh 2 | p03052 |
 | Palissadoes | 3 | raleigh 3 | p03639 |
 | Palmyra | 3 | raleigh 3 | p02777 |
 | Pamphilia | 3 | raleigh 3 | p03933 |
-| Pannonia | 3 | prose 1, raleigh 2 | p03883 |
 | Pantibiblon | 3 | prose 3 | note:person:daonus:summary |
 | Papers | 3 | raleigh 3 | p02075 |
 | Paradiso | 3 | raleigh 3 | p00923 |
 | Paradisus | 3 | raleigh 3 | p00912 |
+| Parentage | 3 | raleigh 3 | p04264 |
 | Park | 3 | prose 3 | note:person:charles-spurgeon:summary |
 | Paros | 3 | prose 2, raleigh 1 | note:person:ceres:description |
+| Pasargada | 3 | prose 1, raleigh 2 | p04082 |
 | Passages | 3 | prose 2, raleigh 1 | p01873 |
 | Passion | 3 | raleigh 3 | p03018 |
 | Pastores | 3 | raleigh 3 | p01018 |
@@ -7897,54 +9118,49 @@ A name here is a capitalized word of at least three letters, not a function word
 | Peking | 3 | prose 3 | note:person:rabban-sauma:summary |
 | Pentapolis | 3 | raleigh 3 | p01600 |
 | Penuel | 3 | raleigh 3 | p02509 |
+| Persidis | 3 | prose 1, raleigh 2 | p04014 |
 | Petrus | 3 | raleigh 3 | p02095 |
 | Phalegs | 3 | raleigh 3 | p01366 |
 | Pharisees | 3 | raleigh 3 | p01474 |
 | Philosophi | 3 | raleigh 3 | p00805 |
+| Philosophicall | 3 | raleigh 3 | p04163 |
 | Phisician | 3 | raleigh 3 | p02541 |
 | Phrygian | 3 | raleigh 3 | p02577 |
 | Phunon | 3 | raleigh 3 | p01892 |
 | Pictures | 3 | raleigh 3 | p01454 |
 | Pilgrims | 3 | prose 2, raleigh 1 | p01342 |
 | Pillers | 3 | raleigh 3 | p01303 |
-| Pisidia | 3 | raleigh 3 | p03933 |
 | Platonist | 3 | raleigh 3 | p01091 |
 | Playne | 3 | raleigh 3 | p01206 |
-| Pleiades | 3 | raleigh 3 | p01963 |
-| Pliny | 3 | prose 3 | note:event:founding-of-utica:description |
 | Plurall | 3 | raleigh 3 | p00965 |
 | Poems | 3 | raleigh 3 | p02590 |
 | Poeonians | 3 | prose 1, raleigh 2 | p03584 |
 | Poetae | 3 | raleigh 3 | p01124 |
 | Poeticall | 3 | raleigh 3 | p02920 |
 | Poitiers | 3 | prose 2, raleigh 1 | p03943 |
+| Popular | 3 | raleigh 3 | p04168 |
 | Portugal | 3 | prose 1, raleigh 2 | p01222 |
 | Portuguese | 3 | prose 3 | note:person:henry-the-navigator:summary |
-| Porus | 3 | raleigh 3 | p01003 |
 | Potest | 3 | raleigh 3 | p01411 |
 | Prague | 3 | prose 3 | note:person:john-huss:summary |
 | Prayers | 3 | raleigh 3 | p01407 |
 | Predecessor | 3 | raleigh 3 | p02358 |
-| Presently | 3 | raleigh 3 | p03174 |
 | Prester | 3 | raleigh 3 | p00985 |
-| Princely | 3 | raleigh 3 | p02632 |
 | Principalitie | 3 | raleigh 3 | p03451 |
+| Principalities | 3 | raleigh 3 | p02424 |
 | Principes | 3 | raleigh 3 | p03460 |
 | Printing | 3 | raleigh 3 | p01164 |
+| Prisoners | 3 | raleigh 3 | p00626 |
 | Probable | 3 | raleigh 3 | p03007 |
 | Prophesie | 3 | raleigh 3 | p01260 |
-| Propontis | 3 | raleigh 3 | p03900 |
-| Protectors | 3 | raleigh 3 | p03849 |
+| Prouided | 3 | raleigh 3 | p00049 |
 | Prudence | 3 | raleigh 3 | p02663 |
 | Punic | 3 | prose 3 | note:event:punic-wars:summary |
 | Punick | 3 | raleigh 3 | p01223 |
 | Pyramid | 3 | prose 3 | note:person:cheops:summary |
-| Pyrates | 3 | raleigh 3 | p02550 |
-| Python | 3 | raleigh 3 | p01112 |
 | Quae | 3 | raleigh 3 | p00808 |
 | Quantum | 3 | raleigh 3 | p01430 |
 | Quia | 3 | raleigh 3 | p02433 |
-| Quid | 3 | raleigh 3 | p00868 |
 | Quos | 3 | raleigh 3 | p01447 |
 | Rabbath | 3 | raleigh 3 | p02375 |
 | Rages | 3 | raleigh 3 | p02270 |
@@ -7957,8 +9173,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Recem | 3 | raleigh 3 | p02351 |
 | Redemption | 3 | raleigh 3 | p01126 |
 | Reedes | 3 | raleigh 3 | p01239 |
+| Rege | 3 | raleigh 3 | p01176 |
+| Repentance | 3 | raleigh 3 | p03223 |
 | Rephaims | 3 | raleigh 3 | p01057 |
 | Republic | 3 | prose 3 | note:person:julius-caesar:summary |
+| Returning | 3 | raleigh 3 | p04301 |
 | Rhodius | 3 | prose 1, raleigh 2 | note:person:apollonius-against-porphyrie:description |
 | Rhodoginus | 3 | raleigh 3 | p01123 |
 | Riches | 3 | raleigh 3 | p00885 |
@@ -7970,18 +9189,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sages | 3 | prose 2, raleigh 1 | p03335 |
 | Samothrace | 3 | prose 1, raleigh 2 | p02577 |
 | San | 3 | prose 3 | note:person:girolamo-savonarola:summary |
-| Sanctuary | 3 | prose 1, raleigh 2 | p02723 |
 | Sanir | 3 | raleigh 3 | p01247 |
 | Sapientes | 3 | raleigh 3 | p01975 |
 | Sapientia | 3 | raleigh 3 | p00903 |
 | Sapientiam | 3 | raleigh 3 | p01975 |
+| Satrapae | 3 | raleigh 3 | p04297 |
 | Saxons | 3 | raleigh 3 | p03323 |
 | Scepsis | 3 | raleigh 3 | p03819 |
 | Seacoast | 3 | raleigh 3 | p02136 |
 | Searchers | 3 | raleigh 3 | p01057 |
 | Seat | 3 | raleigh 3 | p03027 |
 | Sebaste | 3 | raleigh 3 | p02226 |
-| Secretarie | 3 | raleigh 3 | p02977 |
 | Sectators | 3 | raleigh 3 | p00865 |
 | Selah | 3 | raleigh 3 | p01296 |
 | Seleucis | 3 | raleigh 3 | p01231 |
@@ -7990,6 +9208,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | September | 3 | prose 1, raleigh 2 | p02542 |
 | Sestus | 3 | raleigh 3 | p03762 |
 | Setim | 3 | raleigh 3 | p02344 |
+| Sextus | 3 | prose 1, raleigh 2 | p04398 |
 | Shanghai | 3 | prose 3 | note:event:burns-moves-to-shanghai:summary |
 | Shebans | 3 | raleigh 3 | p00949 |
 | Shems | 3 | raleigh 3 | p01209 |
@@ -7997,13 +9216,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Shilo | 3 | raleigh 3 | p02617 |
 | Shiloh | 3 | prose 3 | note:person:eli:summary |
 | Shirion | 3 | raleigh 3 | p01903 |
+| Shortly | 3 | raleigh 3 | p03755 |
 | Sicani | 3 | raleigh 3 | p01120 |
 | Sichor | 3 | raleigh 3 | p00985 |
-| Sicily | 3 | prose 1, raleigh 2 | note:person:archias:description |
+| Sicilians | 3 | raleigh 3 | p00080 |
 | Siddim | 3 | raleigh 3 | p01600 |
 | Sierra | 3 | prose 3 | note:person:granville-sharp:summary |
 | Signes | 3 | raleigh 3 | p01010 |
-| Signories | 3 | raleigh 3 | p03121 |
 | Siracuse | 3 | raleigh 3 | p03747 |
 | Slavery | 3 | prose 3 | note:person:john-wesley:summary |
 | Smyrna | 3 | prose 2, raleigh 1 | p03258 |
@@ -8013,22 +9232,24 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sooth | 3 | prose 1, raleigh 2 | p03808 |
 | Sophister | 3 | prose 1, raleigh 2 | p02519 |
 | Sorek | 3 | prose 1, raleigh 2 | note:person:dalila:description |
+| Soueraignes | 3 | raleigh 3 | p02632 |
 | Southerly | 3 | raleigh 3 | p01688 |
 | Southermost | 3 | raleigh 3 | p01419 |
 | Southsayer | 3 | prose 2, raleigh 1 | p02522 |
 | Southsayers | 3 | raleigh 3 | p03495 |
-| Stage | 3 | raleigh 3 | p03312 |
 | Stones | 3 | raleigh 3 | p02047 |
 | Strait | 3 | prose 1, raleigh 2 | p01382 |
+| Strange | 3 | raleigh 3 | p04188 |
 | Strangers | 3 | raleigh 3 | p01341 |
 | Stratagems | 3 | prose 2, raleigh 1 | p03910 |
 | Street | 3 | prose 3 | note:person:charles-spurgeon:summary |
 | Sua | 3 | prose 1, raleigh 2 | p02270 |
 | Sub | 3 | raleigh 3 | p01124 |
-| Superior | 3 | raleigh 3 | p02116 |
 | Supper | 3 | raleigh 3 | p03794 |
+| Supplications | 3 | raleigh 3 | p01407 |
 | Supreme | 3 | raleigh 3 | p03871 |
 | Susan | 3 | raleigh 3 | p03450 |
+| Swords | 3 | raleigh 3 | p04023 |
 | Sybils | 3 | raleigh 3 | p01188 |
 | Sydon | 3 | raleigh 3 | p00985 |
 | Syene | 3 | raleigh 3 | p01303 |
@@ -8036,61 +9257,59 @@ A name here is a capitalized word of at least three letters, not a function word
 | Syri | 3 | raleigh 3 | p00822 |
 | Syro | 3 | raleigh 3 | p01344 |
 | Tanagra | 3 | prose 1, raleigh 2 | p03697 |
-| Targets | 3 | raleigh 3 | p01005 |
+| Tarquine | 3 | raleigh 3 | p04398 |
 | Tartar | 3 | prose 1, raleigh 2 | p02407 |
-| Tartars | 3 | raleigh 3 | p01180 |
 | Tegeatae | 3 | prose 1, raleigh 2 | p02663 |
+| Tempest | 3 | raleigh 3 | p04065 |
 | Templum | 3 | raleigh 3 | p01979 |
 | Ten | 3 | prose 1, raleigh 2 | p03845 |
 | Thalmudists | 3 | raleigh 3 | p00931 |
 | Tharsus | 3 | prose 1, raleigh 2 | p02469 |
-| Theater | 3 | raleigh 3 | p03905 |
-| Theefe | 3 | prose 1, raleigh 2 | p03195 |
 | Theman | 3 | raleigh 3 | p02216 |
-| Thessaly | 3 | prose 2, raleigh 1 | note:person:acastus:description |
+| Thermodoon | 3 | raleigh 3 | p04030 |
 | Thir | 3 | raleigh 3 | p02577 |
 | Thoughts | 3 | prose 3 | note:person:john-wesley:summary |
-| Tiber | 3 | prose 1, raleigh 2 | p03121 |
 | Tigurine | 3 | raleigh 3 | p01258 |
 | Tirza | 3 | raleigh 3 | p02835 |
-| Town | 3 | prose 2, raleigh 1 | p03252 |
 | Trabizonde | 3 | raleigh 3 | p00586 |
 | Transfiguration | 3 | prose 2, raleigh 1 | p02130 |
 | Trapezus | 3 | raleigh 3 | p01191 |
-| Traytors | 3 | raleigh 3 | p02955 |
 | Trenches | 3 | raleigh 3 | p03694 |
 | Treuer | 3 | prose 2, raleigh 1 | p02088 |
 | Tribulum | 3 | raleigh 3 | p02371 |
 | Trinidado | 3 | raleigh 3 | p01382 |
 | Troupes | 3 | raleigh 3 | p01296 |
 | Tsophim | 3 | raleigh 3 | p02437 |
-| Turkish | 3 | raleigh 3 | p03180 |
+| Turkie | 3 | raleigh 3 | p01855 |
 | Vae | 3 | raleigh 3 | p01277 |
 | Valerian | 3 | prose 2, raleigh 1 | p00054 |
-| Valerius | 3 | prose 1, raleigh 2 | p01385 |
 | Valiant | 3 | raleigh 3 | p03919 |
+| Vantguard | 3 | raleigh 3 | p04068 |
+| Vassall | 3 | raleigh 3 | p00885 |
 | Venefici | 3 | raleigh 3 | p01477 |
+| Venetian | 3 | prose 1, raleigh 2 | p04300 |
 | Venetus | 3 | raleigh 3 | p01166 |
 | Vertues | 3 | raleigh 3 | p01071 |
+| Vestall | 3 | prose 1, raleigh 2 | p03121 |
 | Uganda | 3 | prose 3 | note:person:alexander-mackay:summary |
 | Vices | 3 | raleigh 3 | p02663 |
 | Victor | 3 | raleigh 3 | p01612 |
 | Victorie | 3 | raleigh 3 | p00597 |
 | Vikings | 3 | prose 3 | note:person:alfred-the-great:summary |
 | Viret | 3 | prose 3 | note:event:viret-banished-from-france:summary |
-| Virginia | 3 | prose 1, raleigh 2 | p01383 |
 | Vnitie | 3 | prose 1, raleigh 2 | p02411 |
 | Vnwritten | 3 | raleigh 3 | p01725 |
+| Volga | 3 | raleigh 3 | p04056 |
+| Volume | 3 | raleigh 3 | p01844 |
 | Volumes | 3 | raleigh 3 | p03018 |
 | Vrchoa | 3 | raleigh 3 | p01430 |
 | Vrim | 3 | prose 1, raleigh 2 | p01527 |
 | Vsurper | 3 | raleigh 3 | p02204 |
-| Waggons | 3 | raleigh 3 | p01168 |
+| Vsurpers | 3 | raleigh 3 | p04362 |
 | Wales | 3 | prose 2, raleigh 1 | p03931 |
 | Wanderer | 3 | raleigh 3 | p01018 |
 | Warlike | 3 | raleigh 3 | p02655 |
 | Western | 3 | prose 3 | note:event:fall-of-the-western-roman-empire:summary |
-| Wherfore | 3 | raleigh 3 | p03812 |
 | Widow | 3 | prose 1, raleigh 2 | p01761 |
 | Wines | 3 | raleigh 3 | p01201 |
 | Witch | 3 | raleigh 3 | p01525 |
@@ -8104,6 +9323,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Acad | 2 | raleigh 2 | p00990 |
 | Academikes | 2 | raleigh 2 | p00828 |
 | Acarnanes | 2 | raleigh 2 | p03830 |
+| Acarnania | 2 | raleigh 2 | p04379 |
 | Acarnanians | 2 | raleigh 2 | p03833 |
 | Accidents | 2 | raleigh 2 | p03988 |
 | Achad | 2 | raleigh 2 | p01235 |
@@ -8117,14 +9337,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Actors | 2 | raleigh 2 | p00021 |
 | Adada | 2 | raleigh 2 | p02411 |
 | Adamath | 2 | raleigh 2 | p00884 |
-| Adherents | 2 | raleigh 2 | p00776 |
 | Adiabene | 2 | raleigh 2 | p01188 |
 | Admah | 2 | raleigh 2 | p01307 |
 | Admiralls | 2 | raleigh 2 | p03664 |
 | Admiraltie | 2 | raleigh 2 | p02603 |
 | Adoniah | 2 | raleigh 2 | p00398 |
 | Adubens | 2 | raleigh 2 | p01943 |
-| Aduersitie | 2 | raleigh 2 | p00054 |
 | Adurbeigan | 2 | raleigh 2 | p00961 |
 | Aeea | 2 | prose 1, raleigh 1 | p02528 |
 | Aegae | 2 | prose 1, raleigh 1 | p03866 |
@@ -8133,6 +9351,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Aeginets | 2 | raleigh 2 | p03606 |
 | Aegyptiorum | 2 | raleigh 2 | p01627 |
 | Aenon | 2 | raleigh 2 | p02149 |
+| Aequi | 2 | raleigh 2 | p04403 |
 | Aequiuocation | 2 | raleigh 2 | p02001 |
 | Aethiopesse | 2 | raleigh 2 | p00182 |
 | Aetolia | 2 | raleigh 2 | p03099 |
@@ -8161,7 +9380,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Amasaes | 2 | raleigh 2 | p02328 |
 | Amathe | 2 | prose 1, raleigh 1 | note:person:hamathite:description |
 | Amathus | 2 | prose 1, raleigh 1 | p02388 |
-| Amazonian | 2 | raleigh 2 | p01005 |
 | Amenemhat | 2 | prose 2 | note:person:mentuhotep-iv:summary |
 | Americas | 2 | prose 2 | note:person:christopher-columbus:summary |
 | Amgar | 2 | raleigh 2 | p02691 |
@@ -8169,7 +9387,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Amphitheater | 2 | raleigh 2 | p02514 |
 | Amraphels | 2 | raleigh 2 | p01600 |
 | Anatolia | 2 | prose 2 | note:event:sargon-against-tabal:summary |
-| Ancus | 2 | prose 1, raleigh 1 | p03335 |
 | Andraeas | 2 | raleigh 2 | p00960 |
 | Anglesey | 2 | prose 1, raleigh 1 | p03931 |
 | Animaduersions | 2 | prose 1, raleigh 1 | p03531 |
@@ -8179,6 +9396,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Anon | 2 | raleigh 2 | p01430 |
 | Answere | 2 | raleigh 2 | p00165 |
 | Antaradus | 2 | raleigh 2 | p02051 |
+| Antigonia | 2 | raleigh 2 | p04345 |
 | Antilibanus | 2 | raleigh 2 | p00949 |
 | Antipatheticall | 2 | raleigh 2 | p01466 |
 | Antiquitez | 2 | prose 1, raleigh 1 | p03125 |
@@ -8191,36 +9409,40 @@ A name here is a capitalized word of at least three letters, not a function word
 | Apollonij | 2 | raleigh 2 | p01632 |
 | Apostate | 2 | prose 2 | note:person:iulian-jurist:description |
 | Appenine | 2 | raleigh 2 | p01118 |
+| Apulia | 2 | raleigh 2 | p02608 |
 | Aquilam | 2 | raleigh 2 | p01124 |
 | Aquileia | 2 | prose 1, raleigh 1 | p03816 |
 | Arabs | 2 | prose 2 | note:event:babylon-dynasty-5-arab:summary |
+| Arachosians | 2 | prose 1, raleigh 1 | p04050 |
 | Aramatha | 2 | raleigh 2 | p02369 |
 | Aramathia | 2 | prose 1, raleigh 1 | p02232 |
+| Araspians | 2 | prose 1, raleigh 1 | p04050 |
 | Aratus | 2 | raleigh 2 | p00808 |
 | Araxis | 2 | raleigh 2 | p01242 |
 | Arbella | 2 | raleigh 2 | p00961 |
 | Arce | 2 | prose 1, raleigh 1 | p01321 |
 | Archbishopricke | 2 | raleigh 2 | p02129 |
 | Archontes | 2 | prose 1, raleigh 1 | p02819 |
-| Aria | 2 | raleigh 2 | p01287 |
 | Ariacae | 2 | raleigh 2 | p01180 |
+| ARIDEVS | 2 | raleigh 2 | p04189 |
 | Arion | 2 | raleigh 2 | p02550 |
 | Arise | 2 | raleigh 2 | p01358 |
 | Aristocraticall | 2 | raleigh 2 | p02743 |
 | Aristotelians | 2 | raleigh 2 | p00873 |
 | Arithmeticke | 2 | raleigh 2 | p01482 |
 | Armada | 2 | prose 1, raleigh 1 | p03635 |
+| Armorie | 2 | raleigh 2 | p04043 |
+| Armours | 2 | raleigh 2 | p04073 |
 | Arpad | 2 | prose 2 | note:person:adad-nirari-iii:summary |
-| Article | 2 | raleigh 2 | p02437 |
+| Arruns | 2 | prose 2 | note:person:arruns-tarquinius:description |
 | Artificer | 2 | raleigh 2 | p00059 |
 | Aruspices | 2 | raleigh 2 | p01491 |
 | Asaphim | 2 | raleigh 2 | p01488 |
 | Ascalonitae | 2 | raleigh 2 | p02292 |
+| Ascension | 2 | raleigh 2 | p02038 |
 | Asherites | 2 | raleigh 2 | p02032 |
 | Asiae | 2 | raleigh 2 | p01180 |
-| Asians | 2 | raleigh 2 | p03951 |
 | Asiatiques | 2 | raleigh 2 | p03816 |
-| Assailants | 2 | raleigh 2 | p03971 |
 | Assedim | 2 | raleigh 2 | p01328 |
 | Assyrij | 2 | raleigh 2 | p03141 |
 | Assyrios | 2 | raleigh 2 | p00985 |
@@ -8237,6 +9459,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Augures | 2 | raleigh 2 | p01491 |
 | Augusta | 2 | raleigh 2 | p01180 |
 | Aulis | 2 | raleigh 2 | p03823 |
+| Aulus | 2 | prose 1, raleigh 1 | note:person:mamilius-tusculanus:description |
 | Auranitis | 2 | raleigh 2 | p02402 |
 | Ausitis | 2 | raleigh 2 | p02399 |
 | Ausonia | 2 | raleigh 2 | p02528 |
@@ -8250,16 +9473,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Baalberith | 2 | raleigh 2 | p02532 |
 | Babemesis | 2 | prose 1, raleigh 1 | p03971 |
 | Babylonem | 2 | raleigh 2 | p01432 |
-| Bacon | 2 | prose 1, raleigh 1 | p01484 |
 | Bal | 2 | raleigh 2 | p02365 |
 | Baldach | 2 | raleigh 2 | p03172 |
 | Balina | 2 | prose 1, raleigh 1 | p02093 |
 | Bankes | 2 | raleigh 2 | p01223 |
+| Banquet | 2 | prose 1, raleigh 1 | p04063 |
 | Barcae | 2 | prose 1, raleigh 1 | p02210 |
 | Barcephas | 2 | raleigh 2 | p00938 |
 | Barley | 2 | raleigh 2 | p02391 |
 | Barwick | 2 | raleigh 2 | p01272 |
 | Basilea | 2 | raleigh 2 | p01084 |
+| Bassaes | 2 | raleigh 2 | p03180 |
 | Bastarnae | 2 | raleigh 2 | p00793 |
 | Battalions | 2 | raleigh 2 | p03666 |
 | Bauire | 2 | raleigh 2 | p00035 |
@@ -8268,6 +9492,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Beallebeca | 2 | prose 1, raleigh 1 | note:person:leunclavius:description |
 | Beautie | 2 | raleigh 2 | p01084 |
 | Beccus | 2 | raleigh 2 | p03235 |
+| Bees | 2 | raleigh 2 | p04040 |
 | Begger | 2 | raleigh 2 | p03961 |
 | Beheshthera | 2 | raleigh 2 | p02401 |
 | Belah | 2 | raleigh 2 | p02327 |
@@ -8275,6 +9500,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Belsephon | 2 | raleigh 2 | p01443 |
 | Beni | 2 | prose 2 | note:person:abisha:summary |
 | Beque | 2 | raleigh 2 | p00035 |
+| Berjabe | 2 | raleigh 2 | p01577 |
 | Betah | 2 | raleigh 2 | p02698 |
 | Betaramptha | 2 | raleigh 2 | p02369 |
 | Bethdagon | 2 | raleigh 2 | p02073 |
@@ -8286,7 +9512,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Bit | 2 | prose 2 | note:event:sargon-fights-merodach-baladan-in-bit-yakin:summary |
 | Blacke | 2 | raleigh 2 | p01268 |
 | Blessed | 2 | raleigh 2 | p02217 |
-| Boat | 2 | raleigh 2 | p01223 |
 | Bona | 2 | raleigh 2 | p01299 |
 | Bonus | 2 | raleigh 2 | p00850 |
 | Books | 2 | prose 1, raleigh 1 | p01235 |
@@ -8309,11 +9534,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Bushments | 2 | raleigh 2 | p01217 |
 | Butis | 2 | raleigh 2 | p02100 |
 | Byblus | 2 | raleigh 2 | p02051 |
+| Cabbines | 2 | raleigh 2 | p04449 |
 | Cabbins | 2 | raleigh 2 | p03835 |
 | Cabines | 2 | raleigh 2 | p01146 |
 | Caelesyria | 2 | raleigh 2 | p01317 |
 | Cahira | 2 | prose 1, raleigh 1 | p03181 |
 | Caiphas | 2 | raleigh 2 | p02075 |
+| Calauria | 2 | prose 1, raleigh 1 | p04125 |
 | Calcutta | 2 | prose 2 | note:event:carey-arrives-in-calcutta:summary |
 | Calidon | 2 | prose 1, raleigh 1 | p02522 |
 | Caliphe | 2 | raleigh 2 | p01624 |
@@ -8323,15 +9550,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cananites | 2 | raleigh 2 | p02113 |
 | Canatha | 2 | prose 1, raleigh 1 | p02100 |
 | Candia | 2 | raleigh 2 | p01201 |
-| Captain | 2 | prose 2 | note:event:cook-discovers-new-hebrides:summary |
+| Capitoll | 2 | raleigh 2 | p04408 |
+| Cappadocian | 2 | prose 1, raleigh 1 | p04112 |
 | Captaynes | 2 | raleigh 2 | p01098 |
 | Caramania | 2 | raleigh 2 | p01199 |
+| Cardia | 2 | raleigh 2 | p03584 |
 | Care | 2 | raleigh 2 | p00858 |
 | Cariathiarim | 2 | raleigh 2 | p02287 |
+| Carmania | 2 | raleigh 2 | p04079 |
 | Caroch | 2 | prose 1, raleigh 1 | note:person:eutropius:description |
 | Carre | 2 | raleigh 2 | p02371 |
 | Carriage | 2 | raleigh 2 | p03619 |
-| Cart | 2 | raleigh 2 | p02622 |
 | Carthago | 2 | raleigh 2 | p02210 |
 | Casiotis | 2 | raleigh 2 | p02174 |
 | Caspians | 2 | raleigh 2 | p01549 |
@@ -8344,10 +9573,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Catholics | 2 | prose 2 | note:event:korean-persecution-1801:summary |
 | Cats | 2 | raleigh 2 | p00877 |
 | Caua | 2 | raleigh 2 | p00949 |
+| Caues | 2 | raleigh 2 | p04040 |
 | Cedareni | 2 | prose 1, raleigh 1 | p02395 |
 | Cedron | 2 | prose 1, raleigh 1 | note:person:cendebaeus:description |
 | Ceelata | 2 | raleigh 2 | p01876 |
-| Celestiall | 2 | raleigh 2 | p00828 |
 | Center | 2 | raleigh 2 | p01132 |
 | Centurion | 2 | prose 1, raleigh 1 | p02165 |
 | Cepha | 2 | raleigh 2 | p00930 |
@@ -8358,12 +9587,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Chaine | 2 | prose 1, raleigh 1 | note:person:ananias-the-false-prophet:description |
 | Chalanne | 2 | raleigh 2 | p00949 |
 | Chaldaei | 2 | raleigh 2 | p01475 |
-| Chaldea | 2 | raleigh 2 | p01577 |
 | Chaldoeorum | 2 | raleigh 2 | p01430 |
 | Chamatha | 2 | raleigh 2 | p02417 |
 | Chammath | 2 | raleigh 2 | p02102 |
 | Chammon | 2 | raleigh 2 | p02073 |
-| Champion | 2 | raleigh 2 | p02655 |
 | Chaonians | 2 | prose 1, raleigh 1 | p02604 |
 | Chapmen | 2 | raleigh 2 | p02631 |
 | Character | 2 | raleigh 2 | p03794 |
@@ -8394,6 +9621,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cimmerian | 2 | raleigh 2 | p03323 |
 | Cinaei | 2 | raleigh 2 | p01323 |
 | Cio | 2 | raleigh 2 | p01252 |
+| Circuite | 2 | raleigh 2 | p04006 |
 | Circumstances | 2 | raleigh 2 | p02829 |
 | Cisalpine | 2 | raleigh 2 | p00741 |
 | Cittadel | 2 | raleigh 2 | p03639 |
@@ -8402,46 +9630,49 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cleanthes | 2 | raleigh 2 | p01095 |
 | Climax | 2 | raleigh 2 | p01681 |
 | Cloudes | 2 | raleigh 2 | p01191 |
+| Clusium | 2 | raleigh 2 | p04408 |
 | Cnidus | 2 | raleigh 2 | p03830 |
 | Coatras | 2 | raleigh 2 | p01199 |
 | Coelestinus | 2 | raleigh 2 | p01420 |
 | Coeli | 2 | raleigh 2 | p00153 |
 | Coesaria | 2 | raleigh 2 | p02401 |
-| Coffin | 2 | raleigh 2 | p03509 |
 | Colchi | 2 | raleigh 2 | p03805 |
 | Collections | 2 | raleigh 2 | p01844 |
 | Collis | 2 | raleigh 2 | p02329 |
 | Colthene | 2 | raleigh 2 | p01176 |
 | Comment | 2 | raleigh 2 | p01299 |
 | Commentary | 2 | raleigh 2 | p01896 |
+| Commented | 2 | raleigh 2 | p01235 |
 | Commenters | 2 | raleigh 2 | p02644 |
 | Commentor | 2 | raleigh 2 | p01174 |
 | Commission | 2 | raleigh 2 | p03855 |
 | Commissioners | 2 | raleigh 2 | p03677 |
 | Commons | 2 | raleigh 2 | p03835 |
-| Company | 2 | raleigh 2 | p03669 |
 | Conaing | 2 | prose 2 | note:event:battle-of-conaings-tower:summary |
 | Conclusion | 2 | raleigh 2 | p01386 |
 | Conclusions | 2 | prose 2 | note:event:egyptian-cities-founded:description |
+| Confederacy | 2 | raleigh 2 | p04273 |
 | Coniectures | 2 | raleigh 2 | p03390 |
-| Considering | 2 | raleigh 2 | p02215 |
+| Conquerers | 2 | raleigh 2 | p04368 |
+| Conspiracie | 2 | raleigh 2 | p00639 |
 | Conspirator | 2 | raleigh 2 | p03562 |
 | Consuetudo | 2 | raleigh 2 | p01492 |
 | Consulship | 2 | prose 1, raleigh 1 | p02665 |
 | Contracts | 2 | raleigh 2 | p01844 |
 | Cook | 2 | prose 2 | note:event:cook-discovers-new-hebrides:summary |
 | Copper | 2 | raleigh 2 | p02094 |
+| Coprates | 2 | raleigh 2 | p04217 |
 | Corazim | 2 | raleigh 2 | p02392 |
 | Coregent | 2 | prose 2 | note:person:userkare:summary |
 | Cornelia | 2 | prose 1, raleigh 1 | note:person:iulian-jurist:description |
 | Corolarie | 2 | raleigh 2 | p02822 |
+| Corporation | 2 | raleigh 2 | p03028 |
 | Coruinus | 2 | prose 1, raleigh 1 | note:person:budaeus:description |
 | Cosmographer | 2 | raleigh 2 | p01603 |
+| Councel | 2 | raleigh 2 | p03709 |
 | Councellors | 2 | raleigh 2 | p03204 |
 | Counsailor | 2 | prose 1, raleigh 1 | p02704 |
-| Counsailors | 2 | raleigh 2 | p01624 |
 | Counsailours | 2 | raleigh 2 | p02895 |
-| Counsellor | 2 | raleigh 2 | p01624 |
 | Counsels | 2 | raleigh 2 | p03957 |
 | Courtier | 2 | raleigh 2 | p03789 |
 | Cousins | 2 | raleigh 2 | p03032 |
@@ -8451,15 +9682,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Creatorem | 2 | raleigh 2 | p01482 |
 | Creet | 2 | raleigh 2 | p01079 |
 | Creete | 2 | raleigh 2 | p03230 |
+| Cremera | 2 | prose 1, raleigh 1 | note:person:fabius-maximus:description |
 | Crocodile | 2 | raleigh 2 | p01986 |
-| Crocodiles | 2 | raleigh 2 | p02539 |
 | Croton | 2 | prose 1, raleigh 1 | p03277 |
 | Cui | 2 | raleigh 2 | p00828 |
 | Cuma | 2 | raleigh 2 | p02755 |
 | Cup | 2 | raleigh 2 | p01871 |
-| Cups | 2 | raleigh 2 | p01871 |
 | Curiatij | 2 | raleigh 2 | p02679 |
 | Cyclopes | 2 | raleigh 2 | p01385 |
+| Cyclops | 2 | prose 1, raleigh 1 | p04093 |
 | Cyrill | 2 | raleigh 2 | p01642 |
 | Cyzicens | 2 | raleigh 2 | p03810 |
 | Daemones | 2 | raleigh 2 | p00877 |
@@ -8476,15 +9707,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Decapolitana | 2 | raleigh 2 | p02100 |
 | Decelea | 2 | raleigh 2 | p03752 |
 | December | 2 | raleigh 2 | p01676 |
-| Decius | 2 | prose 2 | note:event:decius-becomes-emperor:summary |
 | Decree | 2 | prose 1, raleigh 1 | p03512 |
 | Deepe | 2 | raleigh 2 | p00818 |
 | Deere | 2 | raleigh 2 | p01737 |
-| Deified | 2 | raleigh 2 | p01447 |
+| Delphi | 2 | prose 1, raleigh 1 | p03638 |
 | Delubrum | 2 | raleigh 2 | p01979 |
+| Demetrias | 2 | raleigh 2 | p04356 |
 | Descent | 2 | raleigh 2 | p01413 |
+| Destinies | 2 | raleigh 2 | p04090 |
 | Deuter | 2 | raleigh 2 | p02694 |
 | Deuteron | 2 | raleigh 2 | p01887 |
+| Diademe | 2 | raleigh 2 | p04340 |
 | Dialogue | 2 | raleigh 2 | p01966 |
 | Dialogues | 2 | prose 1, raleigh 1 | note:person:asclepius-the-physician:description |
 | Diameter | 2 | raleigh 2 | p00940 |
@@ -8495,6 +9728,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dijs | 2 | raleigh 2 | p01979 |
 | Diocaesaria | 2 | raleigh 2 | p02128 |
 | Diphath | 2 | prose 2 | note:person:riphath:summary |
+| Director | 2 | raleigh 2 | p04347 |
 | Dis | 2 | raleigh 2 | p01233 |
 | Disciple | 2 | prose 1, raleigh 1 | p02885 |
 | Dispensation | 2 | raleigh 2 | p00043 |
@@ -8502,6 +9736,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Diuinations | 2 | raleigh 2 | p01496 |
 | Diuinity | 2 | raleigh 2 | p00808 |
 | Dobara | 2 | prose 2 | note:person:menes-abdul-noor:summary |
+| Dog | 2 | raleigh 2 | p04050 |
 | Dohnavur | 2 | prose 2 | note:person:amy-carmichael:summary |
 | Domine | 2 | raleigh 2 | p00818 |
 | Domino | 2 | raleigh 2 | p02727 |
@@ -8512,6 +9747,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Doubtlesse | 2 | raleigh 2 | p02221 |
 | Droues | 2 | raleigh 2 | p01222 |
 | Drugges | 2 | raleigh 2 | p01495 |
+| Drunkennesse | 2 | raleigh 2 | p01813 |
 | Duchie | 2 | raleigh 2 | p03931 |
 | Dum | 2 | raleigh 2 | p01105 |
 | Durandus | 2 | raleigh 2 | p00908 |
@@ -8543,16 +9779,19 @@ A name here is a capitalized word of at least three letters, not a function word
 | Elaeus | 2 | raleigh 2 | p03105 |
 | Elaia | 2 | raleigh 2 | p03105 |
 | Elamite | 2 | prose 2 | note:event:sennacherib-against-hirimma-and-hararatum:summary |
+| Elephant | 2 | raleigh 2 | p04030 |
 | Eleutheropolis | 2 | raleigh 2 | p02319 |
 | Ellipi | 2 | prose 2 | note:event:assyrian-nobles-against-ellipi:summary |
 | Eloquence | 2 | raleigh 2 | p01969 |
 | Eltekah | 2 | prose 2 | note:event:battle-of-eltekah:summary |
+| Embassy | 2 | prose 2 | note:person:demades:description |
 | Emorites | 2 | raleigh 2 | p02179 |
 | Emperors | 2 | raleigh 2 | p03189 |
 | Empirie | 2 | raleigh 2 | p01411 |
 | Empress | 2 | prose 2 | note:event:boxer-decree:summary |
 | Empyrean | 2 | raleigh 2 | p00813 |
-| Ensignes | 2 | raleigh 2 | p03819 |
+| Enemy | 2 | prose 1, raleigh 1 | note:person:abiasares:description |
+| Ensigne | 2 | raleigh 2 | p04007 |
 | Entring | 2 | raleigh 2 | p01697 |
 | Ephesians | 2 | raleigh 2 | p02752 |
 | Ephod | 2 | raleigh 2 | p02511 |
@@ -8572,10 +9811,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Esdrelon | 2 | raleigh 2 | p02136 |
 | Esquire | 2 | raleigh 2 | p02672 |
 | Ethiopians | 2 | prose 2 | note:person:cush:description |
+| Etruria | 2 | prose 2 | note:person:demaratus:description |
 | Eudes | 2 | raleigh 2 | p00035 |
 | Euening | 2 | raleigh 2 | p01961 |
 | Euerie | 2 | raleigh 2 | p03343 |
-| Eunuchs | 2 | raleigh 2 | p03950 |
 | Eupbrates | 2 | raleigh 2 | p01428 |
 | Euphrate | 2 | raleigh 2 | p01350 |
 | Eurymedon | 2 | prose 1, raleigh 1 | p03683 |
@@ -8585,6 +9824,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Exchequer | 2 | raleigh 2 | p02977 |
 | Execution | 2 | prose 2 | note:event:execution-of-lady-jane-grey:summary |
 | Experience | 2 | raleigh 2 | p02355 |
+| Extreme | 2 | raleigh 2 | p00667 |
 | Ezechia | 2 | raleigh 2 | p03087 |
 | Fabian | 2 | prose 1, raleigh 1 | p03943 |
 | Faction | 2 | raleigh 2 | p03752 |
@@ -8594,18 +9834,19 @@ A name here is a capitalized word of at least three letters, not a function word
 | Fayres | 2 | raleigh 2 | p00949 |
 | Feasts | 2 | raleigh 2 | p01676 |
 | Febris | 2 | prose 1, raleigh 1 | p03124 |
+| Fellowship | 2 | raleigh 2 | p04044 |
 | Female | 2 | raleigh 2 | p00015 |
 | Fennes | 2 | raleigh 2 | p01435 |
-| Few | 2 | raleigh 2 | p01794 |
 | Fiction | 2 | raleigh 2 | p01070 |
+| Fidenates | 2 | raleigh 2 | p03121 |
+| Fieri | 2 | raleigh 2 | p01575 |
 | Fiftly | 2 | raleigh 2 | p01650 |
 | Figure | 2 | raleigh 2 | p01449 |
-| Fiue | 2 | raleigh 2 | p02060 |
+| Finding | 2 | raleigh 2 | p04176 |
 | Flaunders | 2 | prose 1, raleigh 1 | p02406 |
 | Florentines | 2 | raleigh 2 | p02406 |
 | Following | 2 | raleigh 2 | p03206 |
 | Fomorian | 2 | prose 2 | note:event:battle-of-conaings-tower:summary |
-| Foord | 2 | raleigh 2 | p01684 |
 | Footmen | 2 | raleigh 2 | p01296 |
 | Fore | 2 | raleigh 2 | p01411 |
 | Formation | 2 | prose 1, raleigh 1 | p01895 |
@@ -8613,9 +9854,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Formosa | 2 | prose 2 | note:person:george-leslie-mackay:summary |
 | Forrests | 2 | raleigh 2 | p01622 |
 | Fortis | 2 | raleigh 2 | p00962 |
+| Fortresse | 2 | raleigh 2 | p04160 |
 | Fortresses | 2 | raleigh 2 | p00057 |
+| Fortunes | 2 | raleigh 2 | p04243 |
+| Fosterers | 2 | prose 1, raleigh 1 | p04378 |
 | Fowle | 2 | raleigh 2 | p01385 |
-| Foxe | 2 | raleigh 2 | p03250 |
+| Fox | 2 | raleigh 2 | p03793 |
 | Fractions | 2 | raleigh 2 | p02958 |
 | Frame | 2 | raleigh 2 | p01150 |
 | Francs | 2 | prose 1, raleigh 1 | p03125 |
@@ -8623,8 +9867,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Free | 2 | raleigh 2 | p01734 |
 | Friend | 2 | raleigh 2 | p03826 |
 | Frisians | 2 | prose 2 | note:person:boniface:summary |
+| Frontiers | 2 | raleigh 2 | p04121 |
 | Fuego | 2 | prose 2 | note:person:allen-gardiner:summary |
 | Fuit | 2 | raleigh 2 | p01025 |
+| Furie | 2 | raleigh 2 | p04064 |
 | Furlongs | 2 | raleigh 2 | p03500 |
 | Gabala | 2 | raleigh 2 | p02071 |
 | Gabe | 2 | raleigh 2 | p02168 |
@@ -8633,6 +9879,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Gahas | 2 | prose 1, raleigh 1 | note:person:hiddai:description |
 | Gal | 2 | prose 2 | note:event:abraham-enters-canaan:summary |
 | Galgal | 2 | raleigh 2 | p02168 |
+| Gallant | 2 | raleigh 2 | p04291 |
+| Galleys | 2 | prose 1, raleigh 1 | p01274 |
 | Gallic | 2 | prose 2 | note:person:germanus-of-auxerre:summary |
 | Gallim | 2 | raleigh 2 | p02350 |
 | Gallo | 2 | raleigh 2 | p01241 |
@@ -8689,6 +9937,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Graeciam | 2 | raleigh 2 | p01109 |
 | Graine | 2 | raleigh 2 | p03812 |
 | Grammarien | 2 | prose 1, raleigh 1 | p02665 |
+| Grandchild | 2 | raleigh 2 | p04398 |
 | Granicus | 2 | raleigh 2 | p00624 |
 | Granuile | 2 | raleigh 2 | p00043 |
 | Grapes | 2 | raleigh 2 | p01201 |
@@ -8699,6 +9948,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Greatnesse | 2 | raleigh 2 | p03174 |
 | Groecians | 2 | raleigh 2 | p01430 |
 | Groue | 2 | raleigh 2 | p02255 |
+| Guardian | 2 | raleigh 2 | p03874 |
+| Guards | 2 | raleigh 2 | p04021 |
+| Guiana | 2 | raleigh 2 | p04040 |
 | Guides | 2 | raleigh 2 | p01676 |
 | Guien | 2 | prose 1, raleigh 1 | p03943 |
 | Gul | 2 | raleigh 2 | p01137 |
@@ -8722,12 +9974,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hararatum | 2 | prose 2 | note:event:sennacherib-against-hirimma-and-hararatum:summary |
 | Harkites | 2 | raleigh 2 | p00199 |
 | Harran | 2 | prose 2 | note:event:demise-of-ashur-uballit-ii:summary |
-| Hauens | 2 | raleigh 2 | p01692 |
 | Hawaiian | 2 | prose 2 | note:person:obookiah:summary |
 | Hawke | 2 | raleigh 2 | p01986 |
 | Hearing | 2 | raleigh 2 | p03855 |
 | Heathenisme | 2 | raleigh 2 | p01096 |
 | Heb | 2 | prose 2 | note:event:binding-of-isaac:description |
+| Hec | 2 | raleigh 2 | p04174 |
 | Heereby | 2 | raleigh 2 | p02859 |
 | Hei | 2 | raleigh 2 | p01247 |
 | Helicon | 2 | raleigh 2 | p03833 |
@@ -8736,18 +9988,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Henan | 2 | raleigh 2 | p02402 |
 | Henochia | 2 | raleigh 2 | p01070 |
 | Herceios | 2 | raleigh 2 | p01069 |
-| Hereat | 2 | raleigh 2 | p03789 |
 | Heresie | 2 | raleigh 2 | p01511 |
 | Heretikes | 2 | raleigh 2 | p01046 |
 | Hereto | 2 | raleigh 2 | p03920 |
 | Hero | 2 | raleigh 2 | p01688 |
 | Herodian | 2 | raleigh 2 | p02451 |
-| Heroes | 2 | raleigh 2 | p01070 |
 | Heroical | 2 | prose 1, raleigh 1 | p02479 |
 | Herrnhut | 2 | prose 2 | note:person:zinzendorf:summary |
 | Hethites | 2 | raleigh 2 | p01313 |
-| Hic | 2 | raleigh 2 | p01266 |
-| Hides | 2 | raleigh 2 | p01542 |
 | Hieremies | 2 | raleigh 2 | p02191 |
 | Hiero | 2 | raleigh 2 | p01150 |
 | Hieroglyphicall | 2 | raleigh 2 | p00803 |
@@ -8759,6 +10007,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hirams | 2 | raleigh 2 | p02215 |
 | Hirimma | 2 | prose 2 | note:event:sennacherib-against-hirimma-and-hararatum:summary |
 | Historiographer | 2 | prose 1, raleigh 1 | note:person:caecilius:description |
+| Hiue | 2 | raleigh 2 | p04040 |
+| Hold | 2 | raleigh 2 | p04182 |
 | Holland | 2 | raleigh 2 | p01126 |
 | Honor | 2 | raleigh 2 | p01389 |
 | Horims | 2 | raleigh 2 | p02375 |
@@ -8773,6 +10023,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Huts | 2 | raleigh 2 | p02397 |
 | Hymnes | 2 | prose 1, raleigh 1 | p01083 |
 | Hyperion | 2 | raleigh 2 | p01084 |
+| Hyphasis | 2 | raleigh 2 | p04073 |
 | Iabins | 2 | raleigh 2 | p02497 |
 | Iahaz | 2 | raleigh 2 | p01903 |
 | Iain | 2 | raleigh 2 | p01136 |
@@ -8798,15 +10049,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Jeconiah | 2 | prose 2 | note:event:josiah-anoints-jeconiah:summary |
 | Iehouae | 2 | raleigh 2 | p01894 |
 | Iepthael | 2 | raleigh 2 | p02075 |
+| Iered | 2 | raleigh 2 | p01575 |
 | Jesuit | 2 | prose 2 | note:person:francis-xavier:summary |
 | Iethson | 2 | raleigh 2 | p02342 |
 | Iliades | 2 | raleigh 2 | p02667 |
 | Ilushuma | 2 | prose 2 | note:event:ilushuma-temple-of-ishtar:summary |
 | Imaum | 2 | raleigh 2 | p01180 |
 | Imitatiue | 2 | raleigh 2 | p01986 |
-| Immediately | 2 | raleigh 2 | p03766 |
 | Imperator | 2 | raleigh 2 | p03189 |
-| Imperium | 2 | raleigh 2 | p02810 |
 | Inchantment | 2 | raleigh 2 | p01188 |
 | Inchantments | 2 | raleigh 2 | p02800 |
 | Increase | 2 | raleigh 2 | p02625 |
@@ -8827,8 +10077,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Iotapata | 2 | raleigh 2 | p02100 |
 | Jotkan | 2 | prose 2 | note:person:almodad:summary |
 | Ioue | 2 | raleigh 2 | p01136 |
-| Ipsus | 2 | prose 1, raleigh 1 | note:event:battle-of-ipsus:summary |
 | Iran | 2 | prose 2 | note:event:median-dynasty-of-babylon:description |
+| Ire | 2 | raleigh 2 | p04080 |
 | Irenaeus | 2 | raleigh 2 | p00877 |
 | Iris | 2 | raleigh 2 | p03806 |
 | Ishbi | 2 | prose 2 | note:event:death-of-ibbi-sin:summary |
@@ -8854,7 +10104,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Kasr | 2 | prose 2 | note:person:menes-abdul-noor:summary |
 | Kedarens | 2 | raleigh 2 | p01247 |
 | Kedson | 2 | raleigh 2 | p02342 |
-| Keeper | 2 | raleigh 2 | p01252 |
 | Keepers | 2 | raleigh 2 | p02498 |
 | Keeping | 2 | raleigh 2 | p02367 |
 | Keila | 2 | prose 1, raleigh 1 | p02316 |
@@ -8864,9 +10113,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Khorsabad | 2 | prose 2 | note:event:dur-sharrukin-founded:summary |
 | Khumri | 2 | prose 2 | note:event:black-obelisk-erected:summary |
 | Kiev | 2 | prose 2 | note:event:baptism-of-olga:summary |
+| Kingdoms | 2 | raleigh 2 | p04369 |
 | Kinsman | 2 | raleigh 2 | p03928 |
 | Kirriath | 2 | prose 1, raleigh 1 | note:person:abinadab:description |
 | Kislev | 2 | prose 2 | note:event:temple-services-renewed:summary |
+| Kite | 2 | raleigh 2 | p01496 |
 | Knight | 2 | raleigh 2 | p02060 |
 | Kullamean | 2 | prose 2 | note:event:sennacherib-sends-nobles-against-the-kullamean:summary |
 | Kullammaean | 2 | prose 2 | note:event:sargon-ii-killed-in-tabal:summary |
@@ -8875,16 +10126,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Laconians | 2 | raleigh 2 | p03843 |
 | Laeniticum | 2 | prose 1, raleigh 1 | p01688 |
 | Lamentations | 2 | raleigh 2 | p02397 |
-| Lamian | 2 | raleigh 2 | p00649 |
 | Lapythae | 2 | raleigh 2 | p02531 |
 | Larnax | 2 | raleigh 2 | p01966 |
 | Lasa | 2 | raleigh 2 | p02343 |
 | Lasha | 2 | raleigh 2 | p01307 |
-| Latin | 2 | prose 2 | note:person:vaheb:description |
+| Latins | 2 | prose 2 | note:person:mamilius-tusculanus:description |
 | Lauinium | 2 | raleigh 2 | p02542 |
 | Lawgiuer | 2 | prose 1, raleigh 1 | p01159 |
 | Leaden | 2 | raleigh 2 | p00051 |
-| Leauing | 2 | raleigh 2 | p00844 |
 | Lechaeum | 2 | prose 1, raleigh 1 | p03833 |
 | Legends | 2 | raleigh 2 | p00137 |
 | Legio | 2 | raleigh 2 | p02128 |
@@ -8897,10 +10146,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Liberia | 2 | prose 2 | note:event:liberia-colony-founded:summary |
 | Lice | 2 | raleigh 2 | p01520 |
 | Liddell | 2 | prose 2 | note:event:liddell-goes-to-china:summary |
+| Liege | 2 | prose 1, raleigh 1 | note:person:guichardine:description |
+| Lieutenantship | 2 | raleigh 2 | p02708 |
 | Lilyboeum | 2 | raleigh 2 | p00722 |
-| Lion | 2 | raleigh 2 | p02983 |
-| Lions | 2 | raleigh 2 | p00027 |
 | Liris | 2 | prose 1, raleigh 1 | note:person:marica:description |
+| Litter | 2 | raleigh 2 | p04220 |
 | Lituania | 2 | raleigh 2 | p01254 |
 | Liues | 2 | raleigh 2 | p03789 |
 | Livingstone | 2 | prose 2 | note:event:livingstone-at-kuruman:summary |
@@ -8908,11 +10158,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Locusts | 2 | raleigh 2 | p03647 |
 | Louis | 2 | prose 2 | note:event:execution-of-louis-xvi:summary |
 | Lubaeans | 2 | raleigh 2 | p02814 |
+| Lucans | 2 | raleigh 2 | p04430 |
 | Lucifer | 2 | raleigh 2 | p03794 |
-| Lucius | 2 | prose 1, raleigh 1 | p00784 |
-| Lumbardie | 2 | raleigh 2 | p03931 |
 | Lupa | 2 | raleigh 2 | p03125 |
-| Luxurie | 2 | raleigh 2 | p03669 |
 | Lybies | 2 | raleigh 2 | p01338 |
 | Lyda | 2 | raleigh 2 | p01338 |
 | Lydi | 2 | raleigh 2 | p01338 |
@@ -8923,13 +10171,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Macau | 2 | prose 2 | note:person:william-milne:summary |
 | Maccab | 2 | raleigh 2 | p02369 |
 | Maccabean | 2 | prose 2 | note:event:intertestamental-period:summary |
-| Macedons | 2 | raleigh 2 | p03922 |
 | Machanidas | 2 | raleigh 2 | p00765 |
 | Machmas | 2 | raleigh 2 | p02646 |
 | Madianitish | 2 | raleigh 2 | p02358 |
 | Magdolus | 2 | raleigh 2 | p03292 |
 | Magedan | 2 | raleigh 2 | p02093 |
 | Magiam | 2 | raleigh 2 | p01492 |
+| Magistracy | 2 | raleigh 2 | p00882 |
 | Magistratus | 2 | raleigh 2 | p01845 |
 | Magni | 2 | raleigh 2 | p00054 |
 | Magusaei | 2 | raleigh 2 | p03460 |
@@ -8937,6 +10185,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Maide | 2 | raleigh 2 | p03247 |
 | Maides | 2 | raleigh 2 | p03839 |
 | Maiestey | 2 | raleigh 2 | p00029 |
+| Maiesticall | 2 | raleigh 2 | p04204 |
 | Maijm | 2 | raleigh 2 | p00839 |
 | Maioma | 2 | prose 1, raleigh 1 | note:person:constance-son-of-constantine:description |
 | Maior | 2 | raleigh 2 | p02072 |
@@ -8948,14 +10197,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mallae | 2 | raleigh 2 | p02375 |
 | Malta | 2 | prose 1, raleigh 1 | p01221 |
 | Mambre | 2 | prose 1, raleigh 1 | p02329 |
+| Mamertines | 2 | raleigh 2 | p04444 |
 | Manchuria | 2 | prose 2 | note:person:jonathan-goforth:summary |
-| Manlius | 2 | raleigh 2 | p00785 |
 | Mannea | 2 | prose 2 | note:event:sargon-against-mannea:summary |
 | Manus | 2 | raleigh 2 | p00889 |
+| Marchant | 2 | raleigh 2 | p04061 |
 | Marco | 2 | prose 2 | note:person:girolamo-savonarola:summary |
 | Marcus | 2 | prose 1, raleigh 1 | p01496 |
 | Maresa | 2 | prose 1, raleigh 1 | p02315 |
 | Marish | 2 | prose 1, raleigh 1 | note:person:amyrteus:description |
+| Marseilles | 2 | prose 1, raleigh 1 | note:person:charles-of-bourbon:description |
+| Marshal | 2 | prose 1, raleigh 1 | p04007 |
 | Marshall | 2 | prose 1, raleigh 1 | p03832 |
 | Marsia | 2 | raleigh 2 | p01516 |
 | Martyris | 2 | raleigh 2 | p02231 |
@@ -8984,7 +10236,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Meron | 2 | raleigh 2 | p02121 |
 | Meschech | 2 | raleigh 2 | p01242 |
 | Messena | 2 | raleigh 2 | p03083 |
-| Messenger | 2 | raleigh 2 | p02885 |
 | Metals | 2 | raleigh 2 | p03342 |
 | Metaphysiques | 2 | raleigh 2 | p01857 |
 | Metaurus | 2 | raleigh 2 | p00752 |
@@ -9003,10 +10254,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Milet | 2 | prose 1, raleigh 1 | p03582 |
 | Militarie | 2 | raleigh 2 | p03858 |
 | Milne | 2 | prose 2 | note:event:baptism-of-cai-luxing:summary |
+| Mine | 2 | raleigh 2 | p04177 |
 | Mines | 2 | raleigh 2 | p03885 |
 | Minions | 2 | raleigh 2 | p02910 |
 | Minnith | 2 | raleigh 2 | p02375 |
+| Minoritie | 2 | raleigh 2 | p03337 |
 | Minotaur | 2 | raleigh 2 | p02538 |
+| Minothea | 2 | prose 1, raleigh 1 | note:person:thalestris:description |
 | Minturnae | 2 | prose 1, raleigh 1 | note:person:marica:description |
 | Minyada | 2 | raleigh 2 | p00931 |
 | Minyadam | 2 | raleigh 2 | p00931 |
@@ -9023,8 +10277,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mona | 2 | prose 1, raleigh 1 | p03931 |
 | Monarches | 2 | raleigh 2 | p02840 |
 | Monarchicall | 2 | raleigh 2 | p01407 |
-| Monarchs | 2 | raleigh 2 | p03362 |
 | Monk | 2 | prose 2 | note:person:anskar:summary |
+| Monomotapa | 2 | prose 1, raleigh 1 | note:person:edward-lopes:description |
 | Montanists | 2 | prose 2 | note:person:tertullian:summary |
 | Montes | 2 | raleigh 2 | p00163 |
 | Montfort | 2 | raleigh 2 | p02069 |
@@ -9037,14 +10291,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mundus | 2 | raleigh 2 | p00803 |
 | Munster | 2 | raleigh 2 | p01040 |
 | Murana | 2 | raleigh 2 | p02075 |
-| Murderers | 2 | raleigh 2 | p01084 |
 | Musasir | 2 | prose 2 | note:event:sargon-against-urartu-and-musasir:summary |
 | Muscouia | 2 | raleigh 2 | p01180 |
 | Muscouians | 2 | raleigh 2 | p01180 |
 | Musicians | 2 | raleigh 2 | p01029 |
 | Musick | 2 | raleigh 2 | p01070 |
 | Muslim | 2 | prose 2 | note:event:battle-of-tours:summary |
+| Mutius | 2 | prose 1, raleigh 1 | p04402 |
 | Naar | 2 | raleigh 2 | p02075 |
+| Nabathaeans | 2 | raleigh 2 | p04301 |
 | Nabathaei | 2 | raleigh 2 | p01914 |
 | Nabulassars | 2 | raleigh 2 | p03314 |
 | Nagasaki | 2 | prose 2 | note:event:atomic-bombings:summary |
@@ -9055,8 +10310,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Narration | 2 | raleigh 2 | p03849 |
 | Naturals | 2 | raleigh 2 | p03858 |
 | Nauarre | 2 | raleigh 2 | p00040 |
+| Nauigations | 2 | raleigh 2 | p01222 |
 | Nauigators | 2 | raleigh 2 | p01259 |
-| Nauy | 2 | raleigh 2 | p03635 |
 | Nazareth | 2 | raleigh 2 | p02129 |
 | Nazianzenus | 2 | raleigh 2 | p00824 |
 | Neapolis | 2 | raleigh 2 | p02153 |
@@ -9079,7 +10334,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ninine | 2 | raleigh 2 | p02996 |
 | Niniuen | 2 | raleigh 2 | p01430 |
 | Niniues | 2 | raleigh 2 | p00961 |
-| Nisa | 2 | raleigh 2 | p01137 |
 | Nobilis | 2 | raleigh 2 | p01413 |
 | Noblemen | 2 | raleigh 2 | p01040 |
 | Noegla | 2 | raleigh 2 | p01104 |
@@ -9092,10 +10346,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Oake | 2 | prose 1, raleigh 1 | p02329 |
 | Oakes | 2 | raleigh 2 | p02386 |
 | Oares | 2 | raleigh 2 | p01223 |
-| Oathes | 2 | raleigh 2 | p03793 |
 | Oblation | 2 | raleigh 2 | p01025 |
 | Obseruances | 2 | raleigh 2 | p01773 |
 | Obseruations | 2 | raleigh 2 | p00302 |
+| Occidit | 2 | raleigh 2 | p04066 |
+| Oceano | 2 | raleigh 2 | p01223 |
 | Oceanum | 2 | raleigh 2 | p01350 |
 | Odolla | 2 | raleigh 2 | p02316 |
 | Odrysae | 2 | raleigh 2 | p02477 |
@@ -9110,7 +10365,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Olympius | 2 | raleigh 2 | p01084 |
 | Olynthans | 2 | prose 1, raleigh 1 | note:person:amyntas-father-of-philip:description |
 | Omnipotent | 2 | raleigh 2 | p00060 |
-| Onesicritus | 2 | raleigh 2 | p01004 |
 | Operation | 2 | raleigh 2 | p00826 |
 | Ophites | 2 | prose 1, raleigh 1 | p03559 |
 | Opinion | 2 | raleigh 2 | p01292 |
@@ -9123,21 +10377,30 @@ A name here is a capitalized word of at least three letters, not a function word
 | Organs | 2 | raleigh 2 | p00049 |
 | Orientali | 2 | raleigh 2 | p00913 |
 | Oriente | 2 | raleigh 2 | p00958 |
+| Orientis | 2 | raleigh 2 | p04066 |
 | Originall | 2 | raleigh 2 | p03386 |
 | ORIGINE | 2 | raleigh 2 | p01492 |
 | Origo | 2 | prose 2 | note:event:first-colony-to-origo:summary |
 | Orleans | 2 | raleigh 2 | p00039 |
+| Ornaments | 2 | raleigh 2 | p04018 |
 | Osiride | 2 | raleigh 2 | p01627 |
 | Otris | 2 | raleigh 2 | p01430 |
 | Owners | 2 | raleigh 2 | p03328 |
+| Oxydracae | 2 | prose 1, raleigh 1 | p04073 |
 | Pacific | 2 | prose 2 | note:person:james-cook:summary |
+| Padeans | 2 | prose 1, raleigh 1 | p04030 |
 | Padua | 2 | prose 1, raleigh 1 | p02604 |
-| Pages | 2 | raleigh 2 | p03384 |
+| Page | 2 | raleigh 2 | p02153 |
+| Pageant | 2 | raleigh 2 | p04340 |
+| Pageants | 2 | raleigh 2 | p04358 |
+| Palisado | 2 | raleigh 2 | p04281 |
+| Palliard | 2 | raleigh 2 | p04356 |
 | Palmes | 2 | raleigh 2 | p02430 |
 | Palmirena | 2 | raleigh 2 | p00949 |
 | Paloestina | 2 | raleigh 2 | p01605 |
 | Pamphylia | 2 | raleigh 2 | p03278 |
 | Panama | 2 | raleigh 2 | p01382 |
+| Pandeans | 2 | prose 1, raleigh 1 | p04030 |
 | Pandions | 2 | prose 1, raleigh 1 | p02477 |
 | Paneas | 2 | raleigh 2 | p02094 |
 | Panici | 2 | prose 1, raleigh 1 | p03609 |
@@ -9146,11 +10409,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Papacie | 2 | raleigh 2 | p01126 |
 | Paphlagonian | 2 | raleigh 2 | p03806 |
 | Papists | 2 | raleigh 2 | p02811 |
+| Parabol | 2 | prose 1, raleigh 1 | p04036 |
 | Paradoxe | 2 | raleigh 2 | p02216 |
 | Paramour | 2 | raleigh 2 | p03880 |
-| Parasites | 2 | raleigh 2 | p02974 |
 | Parchment | 2 | raleigh 2 | p01413 |
-| Parentage | 2 | raleigh 2 | p02731 |
 | Paroponisus | 2 | raleigh 2 | p01199 |
 | Parthenius | 2 | raleigh 2 | p02525 |
 | Parthorum | 2 | raleigh 2 | p00961 |
@@ -9162,7 +10424,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Patmos | 2 | prose 2 | note:event:john-banished-to-patmos:summary |
 | Patriarches | 2 | raleigh 2 | p01563 |
 | Patris | 2 | raleigh 2 | p01470 |
-| Patron | 2 | raleigh 2 | p02047 |
 | Pearle | 2 | raleigh 2 | p00977 |
 | Pelagianism | 2 | prose 2 | note:person:germanus-of-auxerre:summary |
 | Pelasgi | 2 | raleigh 2 | p01120 |
@@ -9173,13 +10434,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Peripateticks | 2 | prose 1, raleigh 1 | note:person:lucretius:description |
 | Peripatetikes | 2 | raleigh 2 | p00880 |
 | Perizites | 2 | raleigh 2 | p01704 |
+| Persarum | 2 | raleigh 2 | p04066 |
 | Persiae | 2 | raleigh 2 | p00915 |
 | Persicae | 2 | raleigh 2 | p01492 |
 | Pestilence | 2 | raleigh 2 | p02596 |
 | Petilia | 2 | prose 1, raleigh 1 | p02607 |
 | Petition | 2 | raleigh 2 | p00961 |
 | Petubast | 2 | prose 2 | note:event:accession-of-petubast-i:summary |
-| Peucestes | 2 | raleigh 2 | p00675 |
 | Phaenicia | 2 | raleigh 2 | p01312 |
 | Phaleghs | 2 | raleigh 2 | p01369 |
 | Pharatates | 2 | raleigh 2 | p01642 |
@@ -9190,13 +10451,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Phaselis | 2 | raleigh 2 | p03278 |
 | Phasgah | 2 | raleigh 2 | p02348 |
 | Phiale | 2 | raleigh 2 | p02391 |
-| Philadelphus | 2 | prose 1, raleigh 1 | p03176 |
 | Philippines | 2 | raleigh 2 | p01384 |
 | PHILIPPO | 2 | prose 1, raleigh 1 | note:person:aster:description |
 | Philistine | 2 | prose 2 | note:event:philistine-dominion-begins:summary |
 | Philosophiae | 2 | raleigh 2 | p01495 |
-| Philosophicall | 2 | raleigh 2 | p00057 |
 | Philosophorum | 2 | raleigh 2 | p01095 |
+| Phisicion | 2 | raleigh 2 | p04085 |
+| Phocions | 2 | raleigh 2 | p04174 |
 | Phrase | 2 | raleigh 2 | p00080 |
 | Phud | 2 | raleigh 2 | p03261 |
 | Piedmont | 2 | prose 2 | note:event:innocent-viii-attacks-waldensians:summary |
@@ -9236,16 +10497,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Presbyterians | 2 | prose 2 | note:event:jamaican-calabar-mission:summary |
 | Preseruation | 2 | raleigh 2 | p00083 |
 | Priapus | 2 | raleigh 2 | p01443 |
+| Pride | 2 | raleigh 2 | p01016 |
 | Priene | 2 | prose 1, raleigh 1 | p03258 |
 | Princess | 2 | prose 2 | note:person:queen-ahmose:summary |
 | Princeton | 2 | prose 2 | note:person:samuel-zwemer:summary |
-| Principalities | 2 | raleigh 2 | p02424 |
 | Principem | 2 | raleigh 2 | p01166 |
 | Principis | 2 | raleigh 2 | p03485 |
-| Priscus | 2 | raleigh 2 | p03590 |
-| Prisoners | 2 | raleigh 2 | p00626 |
 | Procas | 2 | prose 1, raleigh 1 | p03121 |
-| Proclamation | 2 | prose 1, raleigh 1 | p03839 |
 | Progenitor | 2 | raleigh 2 | p03105 |
 | Promise | 2 | raleigh 2 | p02291 |
 | Prooeme | 2 | raleigh 2 | p01211 |
@@ -9260,11 +10518,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Pyrenes | 2 | raleigh 2 | p01231 |
 | Quailes | 2 | raleigh 2 | p01873 |
 | Quam | 2 | raleigh 2 | p01432 |
+| Quarrels | 2 | raleigh 2 | p00656 |
 | Queens | 2 | raleigh 2 | p02905 |
 | Quem | 2 | raleigh 2 | p01958 |
 | Quemadmodum | 2 | raleigh 2 | p00923 |
 | Quis | 2 | raleigh 2 | p01006 |
 | Quo | 2 | raleigh 2 | p00908 |
+| Quotiens | 2 | raleigh 2 | p04066 |
 | Raabens | 2 | raleigh 2 | p01946 |
 | Rabsache | 2 | raleigh 2 | p00958 |
 | Ram | 2 | raleigh 2 | p02398 |
@@ -9275,11 +10535,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ratio | 2 | raleigh 2 | p00058 |
 | Rats | 2 | raleigh 2 | p03141 |
 | Rauenne | 2 | prose 1, raleigh 1 | note:person:gaston-de-foix:description |
-| Reare | 2 | raleigh 2 | p04002 |
 | Reareward | 2 | prose 1, raleigh 1 | p03950 |
 | Record | 2 | raleigh 2 | p03031 |
 | Redsea | 2 | raleigh 2 | p03928 |
-| Rege | 2 | raleigh 2 | p01176 |
 | Regent | 2 | raleigh 2 | p01635 |
 | Regina | 2 | raleigh 2 | p01084 |
 | Regium | 2 | raleigh 2 | p02069 |
@@ -9290,7 +10548,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Remphan | 2 | raleigh 2 | p02369 |
 | Rendeuous | 2 | raleigh 2 | p03810 |
 | Rendez | 2 | raleigh 2 | p03635 |
-| Repentance | 2 | raleigh 2 | p03223 |
+| Report | 2 | raleigh 2 | p01118 |
 | Reprobate | 2 | raleigh 2 | p00885 |
 | Res | 2 | raleigh 2 | p00834 |
 | Reseruation | 2 | raleigh 2 | p02002 |
@@ -9302,14 +10560,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Righteousnesse | 2 | raleigh 2 | p00882 |
 | Rimah | 2 | prose 2 | note:person:adad-nirari-iii:summary |
 | Rites | 2 | raleigh 2 | p01211 |
-| Robes | 2 | raleigh 2 | p03972 |
 | Rodanim | 2 | prose 2 | note:person:dodanim:summary |
 | Rogelim | 2 | prose 1, raleigh 1 | p02375 |
-| Roiall | 2 | prose 1, raleigh 1 | note:person:amorges-the-rebel:description |
 | Roll | 2 | raleigh 2 | p01303 |
 | Romaˉs | 2 | prose 1, raleigh 1 | p00710 |
 | Romanorum | 2 | raleigh 2 | p02231 |
 | Rootes | 2 | raleigh 2 | p01958 |
+| Ruffians | 2 | raleigh 2 | p01813 |
 | Ruis | 2 | raleigh 2 | p00038 |
 | Rumor | 2 | raleigh 2 | p00003 |
 | Running | 2 | raleigh 2 | p03073 |
@@ -9321,14 +10578,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sais | 2 | raleigh 2 | p03858 |
 | Samaritanes | 2 | raleigh 2 | p01326 |
 | Samech | 2 | raleigh 2 | p01332 |
-| Samnites | 2 | raleigh 2 | p01118 |
 | Sapiens | 2 | raleigh 2 | p00852 |
 | Sariphi | 2 | raleigh 2 | p01199 |
 | Sarona | 2 | raleigh 2 | p02230 |
 | Sarra | 2 | prose 1, raleigh 1 | p02044 |
 | Satis | 2 | raleigh 2 | p00081 |
 | Saturni | 2 | raleigh 2 | p01627 |
+| Sauages | 2 | raleigh 2 | p04073 |
 | Savonarola | 2 | prose 2 | note:event:savonarola-at-san-marco:summary |
+| Sauromatidas | 2 | raleigh 2 | p04030 |
 | Sca | 2 | raleigh 2 | p03343 |
 | Scarlet | 2 | raleigh 2 | p02047 |
 | Scenitae | 2 | raleigh 2 | p02395 |
@@ -9338,6 +10596,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Schmidt | 2 | prose 2 | note:event:georg-schmidt-mission-ends:summary |
 | Scholasticall | 2 | raleigh 2 | p03376 |
 | Scholiastes | 2 | raleigh 2 | p01632 |
+| Schollers | 2 | raleigh 2 | p04407 |
 | Scio | 2 | raleigh 2 | p03935 |
 | Scorpio | 2 | raleigh 2 | p03749 |
 | Scotus | 2 | raleigh 2 | p00942 |
@@ -9351,7 +10610,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Seale | 2 | raleigh 2 | p00882 |
 | Sebei | 2 | raleigh 2 | p02389 |
 | Sechemites | 2 | raleigh 2 | p02532 |
+| Secretary | 2 | prose 1, raleigh 1 | note:person:amenides:description |
 | Sectatours | 2 | raleigh 2 | p00058 |
+| See | 2 | prose 1, raleigh 1 | p04044 |
 | Seed | 2 | prose 2 | note:event:the-fall:summary |
 | Seigniories | 2 | raleigh 2 | p02436 |
 | Seignourie | 2 | raleigh 2 | p01392 |
@@ -9376,10 +10637,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Shew | 2 | raleigh 2 | p01392 |
 | Shipping | 2 | raleigh 2 | p01696 |
 | Shophan | 2 | raleigh 2 | p02368 |
-| Shortly | 2 | raleigh 2 | p03755 |
 | Shrub | 2 | raleigh 2 | p00049 |
 | Sibyls | 2 | raleigh 2 | p01454 |
-| Sicilians | 2 | raleigh 2 | p00080 |
 | Sidonian | 2 | prose 2 | note:event:first-colony-to-origo:summary |
 | Signall | 2 | raleigh 2 | p03660 |
 | Signiorie | 2 | raleigh 2 | p03858 |
@@ -9391,6 +10650,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Singular | 2 | raleigh 2 | p00966 |
 | Sinus | 2 | raleigh 2 | p01268 |
 | Siras | 2 | raleigh 2 | p03461 |
+| Siris | 2 | prose 1, raleigh 1 | note:person:laevinus:description |
 | Sisters | 2 | raleigh 2 | p01919 |
 | Sit | 2 | raleigh 2 | p02727 |
 | Six | 2 | prose 2 | note:person:samuel-kirkland:summary |
@@ -9399,33 +10659,33 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sixtly | 2 | raleigh 2 | p01098 |
 | Slavs | 2 | prose 2 | note:person:cyril-the-missionary:summary |
 | Sling | 2 | raleigh 2 | p03446 |
+| Snow | 2 | raleigh 2 | p04016 |
 | Societie | 2 | raleigh 2 | p02003 |
-| Sogdiana | 2 | raleigh 2 | p01023 |
 | Soile | 2 | raleigh 2 | p00990 |
 | Sole | 2 | raleigh 2 | p00865 |
 | Song | 2 | raleigh 2 | p01907 |
 | Sons | 2 | raleigh 2 | p01084 |
+| Soothsayers | 2 | raleigh 2 | p04416 |
 | Sophim | 2 | raleigh 2 | p02636 |
 | Sophists | 2 | raleigh 2 | p01975 |
 | Soria | 2 | raleigh 2 | p00949 |
-| Soueraignes | 2 | raleigh 2 | p02632 |
+| Southampton | 2 | prose 1, raleigh 1 | note:person:bevis:description |
 | Southeast | 2 | raleigh 2 | p01268 |
 | Spies | 2 | raleigh 2 | p02435 |
 | Spiritum | 2 | raleigh 2 | p00824 |
+| Spurius | 2 | prose 1, raleigh 1 | note:person:horatius-pulvillus:description |
 | Statutes | 2 | raleigh 2 | p03336 |
 | Stela | 2 | prose 2 | note:person:adad-nirari-iii:summary |
 | Stocke | 2 | raleigh 2 | p00961 |
 | Stony | 2 | raleigh 2 | p01240 |
 | Strabus | 2 | raleigh 2 | p00908 |
 | Straits | 2 | raleigh 2 | p03634 |
-| Strange | 2 | raleigh 2 | p03173 |
 | Streame | 2 | raleigh 2 | p00892 |
 | Strimon | 2 | raleigh 2 | p03885 |
 | Strong | 2 | raleigh 2 | p01704 |
 | Studds | 2 | prose 2 | note:event:studd-in-india:summary |
 | Succaeans | 2 | raleigh 2 | p02814 |
 | Suhite | 2 | prose 1, raleigh 1 | p02216 |
-| Sultan | 2 | prose 1, raleigh 1 | p03175 |
 | Sumerian | 2 | prose 2 | note:person:naamah:description |
 | Summers | 2 | raleigh 2 | p03842 |
 | Sundrie | 2 | raleigh 2 | p00783 |
@@ -9437,7 +10697,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Superstitions | 2 | raleigh 2 | p00140 |
 | Suphah | 2 | raleigh 2 | p02346 |
 | Suphene | 2 | raleigh 2 | p01171 |
-| Supplications | 2 | raleigh 2 | p01407 |
 | Surrey | 2 | prose 1, raleigh 1 | p00026 |
 | Sus | 2 | raleigh 2 | p01961 |
 | Sycionia | 2 | raleigh 2 | p02661 |
@@ -9452,7 +10711,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tanna | 2 | prose 2 | note:event:paton-on-tanna:summary |
 | Taochi | 2 | raleigh 2 | p03803 |
 | Target | 2 | raleigh 2 | p03509 |
-| Tarquinius | 2 | raleigh 2 | p03590 |
+| Tarquinii | 2 | prose 1, raleigh 1 | p04398 |
 | Tartaria | 2 | raleigh 2 | p01175 |
 | Tartarian | 2 | raleigh 2 | p01179 |
 | Tartessus | 2 | raleigh 2 | p02783 |
@@ -9463,7 +10722,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Teachers | 2 | raleigh 2 | p00961 |
 | Temanite | 2 | prose 1, raleigh 1 | p02215 |
 | Temperance | 2 | raleigh 2 | p03856 |
-| Tempest | 2 | raleigh 2 | p03627 |
 | Templo | 2 | raleigh 2 | p03141 |
 | Tems | 2 | raleigh 2 | p00990 |
 | Tenedos | 2 | raleigh 2 | p02606 |
@@ -9480,23 +10738,23 @@ A name here is a capitalized word of at least three letters, not a function word
 | Thelbe | 2 | raleigh 2 | p00949 |
 | Themanite | 2 | raleigh 2 | p02216 |
 | Theophrastus | 2 | raleigh 2 | p01958 |
-| Therfore | 2 | raleigh 2 | p01625 |
+| Theori | 2 | raleigh 2 | p04327 |
 | Thermodon | 2 | raleigh 2 | p02525 |
 | Theses | 2 | prose 2 | note:person:martin-luther:summary |
 | Thespians | 2 | raleigh 2 | p03634 |
 | Thespies | 2 | prose 1, raleigh 1 | p03839 |
 | Thimnath | 2 | raleigh 2 | p02400 |
-| Thither | 2 | raleigh 2 | p02433 |
 | Thracia | 2 | raleigh 2 | p02477 |
 | Thractans | 2 | raleigh 2 | p03810 |
+| Thrones | 2 | raleigh 2 | p04408 |
 | Thumim | 2 | prose 1, raleigh 1 | note:person:chimbi:description |
+| Thunder | 2 | raleigh 2 | p04065 |
 | Thutmose | 2 | prose 2 | note:event:shishak-sacks-the-temple:summary |
 | Tides | 2 | raleigh 2 | p02047 |
 | Tierra | 2 | prose 2 | note:person:allen-gardiner:summary |
 | Timaeus | 2 | prose 2 | note:event:first-panionia:summary |
 | Tin | 2 | raleigh 2 | p01834 |
 | Tiphsah | 2 | raleigh 2 | p03010 |
-| Tiridates | 2 | prose 2 | note:person:gregory-the-illuminator:summary |
 | Tirynthos | 2 | raleigh 2 | p02497 |
 | Titans | 2 | raleigh 2 | p01079 |
 | Tob | 2 | raleigh 2 | p02374 |
@@ -9508,6 +10766,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tory | 2 | prose 2 | note:event:battle-of-conaings-tower:summary |
 | Tota | 2 | raleigh 2 | p01667 |
 | Toward | 2 | raleigh 2 | p02159 |
+| Towns | 2 | raleigh 2 | p04459 |
 | Trabizond | 2 | raleigh 2 | p03810 |
 | Trachinia | 2 | prose 1, raleigh 1 | p02663 |
 | Traconitae | 2 | raleigh 2 | p02023 |
@@ -9515,7 +10774,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Translations | 2 | raleigh 2 | p01430 |
 | Trapezuntians | 2 | raleigh 2 | p03805 |
 | Traytour | 2 | prose 1, raleigh 1 | note:person:iabesh:description |
-| Treasurer | 2 | raleigh 2 | p00038 |
 | Treatises | 2 | raleigh 2 | p01054 |
 | Treaty | 2 | prose 1, raleigh 1 | p00026 |
 | Triangle | 2 | raleigh 2 | p00949 |
@@ -9529,55 +10787,54 @@ A name here is a capitalized word of at least three letters, not a function word
 | Trogloditae | 2 | raleigh 2 | p02814 |
 | Troglodites | 2 | raleigh 2 | p02814 |
 | Tropicall | 2 | raleigh 2 | p01986 |
+| Tropick | 2 | raleigh 2 | p00944 |
 | Tropicks | 2 | raleigh 2 | p00944 |
 | Troubles | 2 | raleigh 2 | p00606 |
 | Tsedad | 2 | raleigh 2 | p02402 |
 | Tsohar | 2 | raleigh 2 | p02327 |
 | Tugdamme | 2 | prose 2 | note:event:death-of-gyges:summary |
 | Tuiscones | 2 | raleigh 2 | p01252 |
-| Turkie | 2 | raleigh 2 | p01855 |
 | Turks | 2 | prose 1, raleigh 1 | p02054 |
+| Turret | 2 | raleigh 2 | p01211 |
 | Turrets | 2 | raleigh 2 | p02047 |
-| Tuscans | 2 | prose 1, raleigh 1 | p03124 |
 | Types | 2 | raleigh 2 | p01775 |
 | Tyrannesse | 2 | raleigh 2 | p02901 |
 | Tyrannicall | 2 | raleigh 2 | p03669 |
+| Tyrannous | 2 | raleigh 2 | p04300 |
 | Tyri | 2 | raleigh 2 | p02769 |
 | Tyrrhenus | 2 | raleigh 2 | p01120 |
 | Tyrtans | 2 | raleigh 2 | p02215 |
 | Valania | 2 | prose 1, raleigh 1 | p02075 |
 | Vally | 2 | raleigh 2 | p01206 |
 | Vandall | 2 | prose 1, raleigh 1 | p02176 |
+| Vant | 2 | raleigh 2 | p04023 |
 | Vasco | 2 | prose 2 | note:event:vasco-da-gama-east-africa:summary |
-| Vassall | 2 | raleigh 2 | p00885 |
 | Vaunt | 2 | raleigh 2 | p03787 |
 | Vauntguard | 2 | raleigh 2 | p01871 |
 | Vbi | 2 | raleigh 2 | p03141 |
-| Venetian | 2 | prose 1, raleigh 1 | p01126 |
+| Veientes | 2 | raleigh 2 | p03121 |
 | Verbum | 2 | raleigh 2 | p00822 |
 | Verdun | 2 | prose 1, raleigh 1 | p00042 |
 | Vers | 2 | raleigh 2 | p01337 |
 | Vertumnus | 2 | raleigh 2 | p01137 |
-| Vestall | 2 | prose 1, raleigh 1 | p03121 |
 | Vicegerent | 2 | raleigh 2 | p02006 |
 | Victoria | 2 | prose 1, raleigh 1 | p04001 |
 | Victorinus | 2 | raleigh 2 | p00875 |
 | Vipers | 2 | raleigh 2 | p00898 |
-| Virago | 2 | prose 1, raleigh 1 | p02210 |
 | Virginitie | 2 | raleigh 2 | p02557 |
 | Vision | 2 | raleigh 2 | p03629 |
 | Visions | 2 | raleigh 2 | p01496 |
 | Vissa | 2 | raleigh 2 | p01180 |
+| Vncles | 2 | raleigh 2 | p04299 |
 | Unification | 2 | prose 2 | note:event:unification-of-egypt:summary |
 | Vniuersitatis | 2 | raleigh 2 | p01091 |
 | Vniuersitie | 2 | raleigh 2 | p02215 |
-| Volga | 2 | raleigh 2 | p01180 |
-| Volume | 2 | raleigh 2 | p01844 |
+| Voluntaries | 2 | prose 1, raleigh 1 | p04243 |
 | Urartu | 2 | prose 2 | note:event:sargon-against-urartu-and-musasir:summary |
 | Urban | 2 | prose 1, raleigh 1 | p00038 |
 | Ushpia | 2 | prose 2 | note:event:ushpia-founds-assur:summary |
-| Vsurpers | 2 | raleigh 2 | p03772 |
 | VVhat | 2 | raleigh 2 | p00052 |
+| VVhen | 2 | raleigh 2 | p04210 |
 | VVoe | 2 | raleigh 2 | p00049 |
 | Waganda | 2 | prose 2 | note:event:eighty-waganda-baptized:summary |
 | Waggoners | 2 | raleigh 2 | p01023 |
@@ -9593,6 +10850,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Winds | 2 | raleigh 2 | p01191 |
 | Winters | 2 | raleigh 2 | p00847 |
 | Witcherie | 2 | raleigh 2 | p01515 |
+| Witnesse | 2 | raleigh 2 | p04071 |
 | Wooddie | 2 | prose 1, raleigh 1 | note:person:amyrteus:description |
 | Words | 2 | raleigh 2 | p00919 |
 | Worthies | 2 | raleigh 2 | p02716 |
@@ -9617,6 +10875,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Aaronicall | 1 | raleigh 1 | p01769 |
 | Aaronson | 1 | prose 1 | note:person:bali-mazer:description |
 | Abanah | 1 | raleigh 1 | p02406 |
+| Abanians | 1 | raleigh 1 | p04034 |
 | Abbaris | 1 | raleigh 1 | p01484 |
 | Abbey | 1 | prose 1 | note:event:westminster-assembly:summary |
 | Abbot | 1 | raleigh 1 | p02365 |
@@ -9637,8 +10896,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Academickes | 1 | raleigh 1 | p00896 |
 | Academicks | 1 | raleigh 1 | p00070 |
 | Academie | 1 | raleigh 1 | p02304 |
+| Acadera | 1 | raleigh 1 | p04068 |
 | Acanthus | 1 | raleigh 1 | p03837 |
-| Acarnania | 1 | raleigh 1 | p03255 |
 | Accabene | 1 | raleigh 1 | p01427 |
 | Accadene | 1 | raleigh 1 | p01427 |
 | Accaronitae | 1 | raleigh 1 | p01341 |
@@ -9688,12 +10947,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Adima | 1 | raleigh 1 | p02117 |
 | Adinuenta | 1 | raleigh 1 | p01958 |
 | Admath | 1 | raleigh 1 | p01602 |
+| Administrator | 1 | raleigh 1 | p04130 |
 | Adoniram | 1 | prose 1 | note:event:judsons-marry-and-sail:summary |
 | Adoption | 1 | raleigh 1 | p01794 |
 | Adrian | 1 | raleigh 1 | p02430 |
 | Adrianopolis | 1 | raleigh 1 | p02777 |
+| Adriatick | 1 | raleigh 1 | p04437 |
 | Adriaticke | 1 | raleigh 1 | p01254 |
 | Adriaticum | 1 | raleigh 1 | p01204 |
+| Adriatique | 1 | raleigh 1 | p04418 |
 | Adris | 1 | raleigh 1 | p00975 |
 | Aduerbe | 1 | raleigh 1 | p01405 |
 | Aduersity | 1 | raleigh 1 | p00003 |
@@ -9704,7 +10966,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Adulterer | 1 | raleigh 1 | p03251 |
 | Adulterijs | 1 | raleigh 1 | p01842 |
 | Aduocate | 1 | raleigh 1 | p00006 |
-| Aeacides | 1 | raleigh 1 | p00666 |
 | Aedileship | 1 | raleigh 1 | p02276 |
 | Aegaleus | 1 | raleigh 1 | p03644 |
 | Aegeon | 1 | raleigh 1 | p01223 |
@@ -9723,6 +10984,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Aeolian | 1 | raleigh 1 | p03601 |
 | Aeolic | 1 | raleigh 1 | p03096 |
 | Aeolique | 1 | raleigh 1 | p03105 |
+| Aeorpatas | 1 | raleigh 1 | p04032 |
 | Aesopus | 1 | raleigh 1 | p01083 |
 | Aethalia | 1 | raleigh 1 | p03096 |
 | Aethelflaed | 1 | prose 1 | note:event:death-of-aethelflaed:summary |
@@ -9746,7 +11008,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Agar | 1 | raleigh 1 | p01001 |
 | Agesilans | 1 | raleigh 1 | p03858 |
 | Agora | 1 | raleigh 1 | p03582 |
+| Agra | 1 | raleigh 1 | p04072 |
 | Agrabat | 1 | raleigh 1 | p02154 |
+| Agragentines | 1 | raleigh 1 | p04441 |
 | Agrani | 1 | raleigh 1 | p01428 |
 | Agreeable | 1 | raleigh 1 | p02310 |
 | Agri | 1 | prose 1 | note:event:agri-horticultural-society:summary |
@@ -9767,32 +11031,40 @@ A name here is a capitalized word of at least three letters, not a function word
 | Alamelec | 1 | raleigh 1 | p02073 |
 | Alarums | 1 | raleigh 1 | p03582 |
 | Albane | 1 | raleigh 1 | p03121 |
+| Albanians | 1 | raleigh 1 | p04034 |
 | Albigenses | 1 | prose 1 | note:event:albigensian-crusade:summary |
 | Albion | 1 | raleigh 1 | p01057 |
 | Albis | 1 | raleigh 1 | p01254 |
 | Albu | 1 | raleigh 1 | p01128 |
 | Albuquergues | 1 | raleigh 1 | p00038 |
 | Alcath | 1 | raleigh 1 | p02073 |
+| Alcet | 1 | raleigh 1 | p04141 |
 | Alchabyr | 1 | raleigh 1 | p01655 |
 | Alcuinus | 1 | raleigh 1 | p00803 |
 | Aldermen | 1 | raleigh 1 | p02375 |
 | Alema | 1 | raleigh 1 | p02375 |
 | Aleuadae | 1 | raleigh 1 | p03880 |
+| ALEXANDRI | 1 | raleigh 1 | p04066 |
 | Alexandrians | 1 | raleigh 1 | p01970 |
 | Alfonso | 1 | prose 1 | note:event:alfonso-king-of-congo:summary |
 | Alfraganus | 1 | raleigh 1 | p00940 |
 | Alfred | 1 | prose 1 | note:event:battle-of-edington:summary |
+| Algidum | 1 | raleigh 1 | p04406 |
 | Alia | 1 | raleigh 1 | p01842 |
 | Aliacensis | 1 | raleigh 1 | p01133 |
+| Alien | 1 | raleigh 1 | p04393 |
 | Alienigenae | 1 | raleigh 1 | p01341 |
 | Alinda | 1 | raleigh 1 | p03933 |
 | Allarme | 1 | raleigh 1 | p03251 |
 | Allegations | 1 | raleigh 1 | p03027 |
+| Allegiance | 1 | raleigh 1 | p04182 |
 | Allegoriae | 1 | raleigh 1 | p00919 |
 | Allegorias | 1 | raleigh 1 | p00919 |
 | Allegory | 1 | raleigh 1 | p02243 |
 | Allepo | 1 | raleigh 1 | p01228 |
+| Allia | 1 | raleigh 1 | p04408 |
 | Allied | 1 | prose 1 | note:event:d-day:summary |
+| Alliensis | 1 | raleigh 1 | p04408 |
 | Allophyli | 1 | raleigh 1 | p01341 |
 | Allypius | 1 | raleigh 1 | p01099 |
 | Almagest | 1 | raleigh 1 | p03137 |
@@ -9828,9 +11100,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Amazoniae | 1 | raleigh 1 | p01005 |
 | Amazonica | 1 | raleigh 1 | p03316 |
 | Amazonici | 1 | raleigh 1 | p01199 |
+| Ambassador | 1 | prose 1 | note:person:cyneas:description |
 | Ambassadors | 1 | raleigh 1 | p01277 |
 | Ambassage | 1 | raleigh 1 | p01280 |
 | Amber | 1 | raleigh 1 | p01335 |
+| Ambracia | 1 | raleigh 1 | p04379 |
 | Amelec | 1 | raleigh 1 | p02229 |
 | Amendment | 1 | prose 1 | note:event:thirteenth-amendment:summary |
 | Amenemhet | 1 | prose 1 | note:event:amenemhet-nubian-campaign:summary |
@@ -9886,6 +11160,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Anicius | 1 | raleigh 1 | p00798 |
 | Animalis | 1 | raleigh 1 | p00823 |
 | Animam | 1 | raleigh 1 | p00889 |
+| Animosa | 1 | raleigh 1 | p04088 |
 | Animus | 1 | raleigh 1 | p00879 |
 | Aniou | 1 | raleigh 1 | p00019 |
 | Annals | 1 | prose 1 | note:person:menander-of-ephesus:description |
@@ -9893,6 +11168,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Annotation | 1 | raleigh 1 | p00905 |
 | Annuall | 1 | raleigh 1 | p01844 |
 | Anoynted | 1 | raleigh 1 | p02984 |
+| Answerable | 1 | raleigh 1 | p04280 |
 | Answerer | 1 | raleigh 1 | p00939 |
 | Ant | 1 | raleigh 1 | p02120 |
 | Antandrus | 1 | raleigh 1 | p01191 |
@@ -9912,6 +11188,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Antwerp | 1 | raleigh 1 | p00043 |
 | Antwerpe | 1 | raleigh 1 | p03321 |
 | Apamena | 1 | raleigh 1 | p01605 |
+| Apes | 1 | raleigh 1 | p04070 |
 | Aphadana | 1 | raleigh 1 | p01359 |
 | Aphaerema | 1 | raleigh 1 | p02436 |
 | Apheca | 1 | raleigh 1 | p02135 |
@@ -9932,12 +11209,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Apostolus | 1 | raleigh 1 | p00907 |
 | Apparition | 1 | raleigh 1 | p02130 |
 | Apparitions | 1 | raleigh 1 | p01526 |
+| Appendix | 1 | raleigh 1 | p04094 |
 | Appetite | 1 | raleigh 1 | p01252 |
 | Appian | 1 | raleigh 1 | p00949 |
+| Apprentise | 1 | raleigh 1 | p04165 |
+| Appulians | 1 | raleigh 1 | p04420 |
 | Apriuate | 1 | raleigh 1 | p03422 |
 | Aproposall | 1 | raleigh 1 | p01158 |
 | Apud | 1 | raleigh 1 | p01392 |
-| Apulia | 1 | raleigh 1 | p02608 |
 | Aquas | 1 | raleigh 1 | p00818 |
 | Aquitaine | 1 | raleigh 1 | p00034 |
 | Araadi | 1 | raleigh 1 | p01309 |
@@ -9954,6 +11233,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Aradeus | 1 | raleigh 1 | p01324 |
 | Arados | 1 | raleigh 1 | p01324 |
 | Arads | 1 | raleigh 1 | p01889 |
+| Aragonians | 1 | raleigh 1 | p04370 |
 | Arama | 1 | raleigh 1 | p02114 |
 | Aramathaim | 1 | raleigh 1 | p02437 |
 | Aramea | 1 | raleigh 1 | p01358 |
@@ -9988,10 +11268,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ariadnes | 1 | raleigh 1 | p02539 |
 | Arian | 1 | raleigh 1 | p00866 |
 | Arianism | 1 | prose 1 | note:person:athanasius-of-alexandria:summary |
-| Arians | 1 | raleigh 1 | p03989 |
 | Arida | 1 | raleigh 1 | p00832 |
 | Aries | 1 | raleigh 1 | p01676 |
 | Arime | 1 | raleigh 1 | p01861 |
+| Ariobarzines | 1 | raleigh 1 | p04014 |
 | Aristeus | 1 | raleigh 1 | p01385 |
 | Aristocracie | 1 | raleigh 1 | p01402 |
 | Aristocratic | 1 | raleigh 1 | p03752 |
@@ -10013,7 +11293,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Armieto | 1 | raleigh 1 | p01992 |
 | Armodius | 1 | raleigh 1 | p00961 |
 | Armor | 1 | raleigh 1 | p01057 |
-| Armorie | 1 | raleigh 1 | p02930 |
+| Armory | 1 | prose 1 | note:person:metron:description |
 | Arnoldus | 1 | raleigh 1 | p01484 |
 | Arnonis | 1 | raleigh 1 | p01894 |
 | Arnos | 1 | raleigh 1 | p01188 |
@@ -10023,12 +11303,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Arphal | 1 | raleigh 1 | p01427 |
 | Arrian | 1 | raleigh 1 | p02231 |
 | Arriannus | 1 | raleigh 1 | p04002 |
+| Arrians | 1 | raleigh 1 | p04040 |
 | Arrow | 1 | raleigh 1 | p03984 |
+| Artacoana | 1 | raleigh 1 | p04042 |
 | Artaei | 1 | raleigh 1 | p03460 |
 | Artasigarta | 1 | raleigh 1 | p03799 |
 | Artemis | 1 | prose 1 | note:person:naamah:description |
 | Artificiall | 1 | raleigh 1 | p00070 |
 | Artillerie | 1 | raleigh 1 | p01164 |
+| Artisan | 1 | raleigh 1 | p04352 |
 | Artists | 1 | raleigh 1 | p00029 |
 | Aruadaeus | 1 | raleigh 1 | p01309 |
 | Arucas | 1 | prose 1 | note:person:arkite:description |
@@ -10042,7 +11325,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ascalonitis | 1 | raleigh 1 | p01539 |
 | Ascanians | 1 | raleigh 1 | p02577 |
 | Ascenez | 1 | raleigh 1 | p01253 |
-| Ascension | 1 | raleigh 1 | p02038 |
 | Ascensus | 1 | raleigh 1 | p02312 |
 | Aschanax | 1 | prose 1 | note:person:ashkenaz:description |
 | Aschanaxians | 1 | prose 1 | note:person:ashkenaz:description |
@@ -10055,7 +11337,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Asiaticae | 1 | raleigh 1 | p01180 |
 | Asiaticke | 1 | raleigh 1 | p03682 |
 | Asiaticus | 1 | raleigh 1 | p01231 |
-| Asiatique | 1 | raleigh 1 | p00784 |
 | Asie | 1 | raleigh 1 | p00962 |
 | Asino | 1 | raleigh 1 | p02485 |
 | Asitae | 1 | raleigh 1 | p01951 |
@@ -10063,6 +11344,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Asora | 1 | raleigh 1 | p02091 |
 | Aspendus | 1 | raleigh 1 | p03835 |
 | Asphaltes | 1 | raleigh 1 | p01146 |
+| Asphaltites | 1 | raleigh 1 | p04301 |
+| Ass | 1 | prose 1 | note:person:aesop:description |
 | Assailant | 1 | raleigh 1 | p03931 |
 | Assaron | 1 | raleigh 1 | p02230 |
 | Assassination | 1 | prose 1 | note:event:assassination-of-julius-caesar:summary |
@@ -10115,8 +11398,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Audiens | 1 | raleigh 1 | p01280 |
 | Auen | 1 | raleigh 1 | p01654 |
 | Auenis | 1 | raleigh 1 | p00949 |
+| Auentine | 1 | raleigh 1 | p04398 |
 | Aueria | 1 | raleigh 1 | p00949 |
 | Auerrois | 1 | raleigh 1 | p00844 |
+| Auians | 1 | raleigh 1 | p04053 |
 | Auicenna | 1 | raleigh 1 | p00828 |
 | Auins | 1 | raleigh 1 | p02270 |
 | Auncestors | 1 | raleigh 1 | p00010 |
@@ -10128,6 +11413,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Aurora | 1 | raleigh 1 | p02490 |
 | Aurunci | 1 | raleigh 1 | p03103 |
 | Austrian | 1 | raleigh 1 | p00040 |
+| Austrians | 1 | raleigh 1 | p04370 |
 | Authority | 1 | raleigh 1 | p01770 |
 | Autocratorida | 1 | raleigh 1 | p02128 |
 | Awakening | 1 | prose 1 | note:person:charles-wesley:summary |
@@ -10155,6 +11441,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Babyton | 1 | raleigh 1 | p00954 |
 | Baccar | 1 | raleigh 1 | p02102 |
 | Bacida | 1 | raleigh 1 | p03335 |
+| Bacteria | 1 | raleigh 1 | p04042 |
 | Bactra | 1 | raleigh 1 | p01461 |
 | Bactrian | 1 | raleigh 1 | p01469 |
 | Bactrion | 1 | raleigh 1 | p01461 |
@@ -10185,6 +11472,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Balthasars | 1 | raleigh 1 | p03386 |
 | Bambycen | 1 | raleigh 1 | p01228 |
 | Bandas | 1 | raleigh 1 | p00978 |
+| Bands | 1 | raleigh 1 | p04277 |
 | Bangor | 1 | prose 1 | note:event:bangor-abbey-founded:summary |
 | Banke | 1 | raleigh 1 | p03339 |
 | Baptisme | 1 | raleigh 1 | p01784 |
@@ -10195,6 +11483,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Barbarian | 1 | raleigh 1 | p03812 |
 | Barbarie | 1 | raleigh 1 | p01242 |
 | Barbaris | 1 | raleigh 1 | p01430 |
+| Barbarous | 1 | raleigh 1 | p04341 |
 | Barbarus | 1 | raleigh 1 | p01228 |
 | Barbary | 1 | raleigh 1 | p00038 |
 | Barbatia | 1 | raleigh 1 | p01381 |
@@ -10208,6 +11497,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Barnea | 1 | raleigh 1 | p01873 |
 | Barnes | 1 | raleigh 1 | p01868 |
 | Baron | 1 | raleigh 1 | p01847 |
+| Barre | 1 | raleigh 1 | p04095 |
 | Bartholomew | 1 | prose 1 | note:event:st-bartholomews-day-massacre:summary |
 | Bartolomeu | 1 | prose 1 | note:event:dias-rounds-cape-of-good-hope:summary |
 | Basanites | 1 | raleigh 1 | p01903 |
@@ -10218,22 +11508,25 @@ A name here is a capitalized word of at least three letters, not a function word
 | Bashan | 1 | raleigh 1 | p02386 |
 | Basile | 1 | raleigh 1 | p03386 |
 | Basilidae | 1 | raleigh 1 | p02751 |
-| Bassaes | 1 | raleigh 1 | p03180 |
 | Bastards | 1 | raleigh 1 | p00035 |
 | Bataramptha | 1 | raleigh 1 | p02369 |
 | Bathanaea | 1 | raleigh 1 | p02397 |
 | Bathes | 1 | raleigh 1 | p03981 |
 | Baths | 1 | raleigh 1 | p02343 |
 | Bathurst | 1 | prose 1 | note:event:bathurst-war:summary |
+| Battailes | 1 | raleigh 1 | p04020 |
 | Battalion | 1 | raleigh 1 | p01862 |
+| Battles | 1 | prose 1 | note:person:patron:description |
 | Bavaria | 1 | prose 1 | note:event:methodius-imprisoned:summary |
 | Bauiere | 1 | raleigh 1 | p00035 |
 | Bauiers | 1 | raleigh 1 | p00035 |
 | Bayeux | 1 | raleigh 1 | p00039 |
 | Bchold | 1 | raleigh 1 | p01227 |
 | Bdela | 1 | raleigh 1 | p00977 |
+| Beacons | 1 | raleigh 1 | p04257 |
 | Beames | 1 | raleigh 1 | p03174 |
 | Bear | 1 | prose 1 | note:event:saptarshi-era:summary |
+| Beare | 1 | raleigh 1 | p04154 |
 | Beares | 1 | raleigh 1 | p01082 |
 | Beatitude | 1 | raleigh 1 | p00045 |
 | Beatitudo | 1 | raleigh 1 | p00045 |
@@ -10244,7 +11537,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Beelsephon | 1 | raleigh 1 | p01443 |
 | Beelzebub | 1 | raleigh 1 | p01443 |
 | Beeroth | 1 | raleigh 1 | p02116 |
-| Bees | 1 | raleigh 1 | p01396 |
 | Beforetime | 1 | raleigh 1 | p02627 |
 | Began | 1 | prose 1 | note:person:egialeus:summary |
 | Beggar | 1 | raleigh 1 | p00020 |
@@ -10279,13 +11571,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Berati | 1 | raleigh 1 | p02698 |
 | Beresith | 1 | raleigh 1 | p01975 |
 | Bergues | 1 | raleigh 1 | p00043 |
-| Berjabe | 1 | raleigh 1 | p01577 |
 | Bernardum | 1 | raleigh 1 | p00032 |
 | Beroalàus | 1 | raleigh 1 | p01587 |
 | Berosian | 1 | raleigh 1 | p03386 |
 | Beroth | 1 | raleigh 1 | p01882 |
 | Berothae | 1 | raleigh 1 | p02063 |
 | Berothaes | 1 | raleigh 1 | p02116 |
+| Berrhaea | 1 | raleigh 1 | p04383 |
 | Berri | 1 | raleigh 1 | p01846 |
 | Bérsable | 1 | raleigh 1 | p01564 |
 | Berytas | 1 | raleigh 1 | p01319 |
@@ -10318,6 +11610,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Better | 1 | raleigh 1 | p01407 |
 | Bezec | 1 | raleigh 1 | p02642 |
 | Biblical | 1 | prose 1 | note:event:egyptian-cities-founded:description |
+| Bibylon | 1 | raleigh 1 | p04004 |
 | Bifrons | 1 | raleigh 1 | p01136 |
 | Bilham | 1 | raleigh 1 | p02156 |
 | Bill | 1 | raleigh 1 | p01515 |
@@ -10343,6 +11636,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Body | 1 | raleigh 1 | p00889 |
 | Boedromian | 1 | raleigh 1 | p01676 |
 | Boeotian | 1 | raleigh 1 | p03855 |
+| Boeuf | 1 | raleigh 1 | p04007 |
 | Bogges | 1 | raleigh 1 | p01622 |
 | Boij | 1 | raleigh 1 | p01254 |
 | Boll | 1 | raleigh 1 | p01871 |
@@ -10367,11 +11661,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Brauerie | 1 | raleigh 1 | p01813 |
 | Brazen | 1 | raleigh 1 | p01891 |
 | Brébeuf | 1 | prose 1 | note:event:death-of-jean-de-brebeuf:summary |
-| Brennus | 1 | raleigh 1 | p01182 |
 | Brests | 1 | raleigh 1 | p03669 |
 | Briars | 1 | raleigh 1 | p02508 |
 | Brick | 1 | raleigh 1 | p03403 |
 | Bridgroome | 1 | raleigh 1 | p03370 |
+| Bridles | 1 | raleigh 1 | p04073 |
 | Briese | 1 | raleigh 1 | p01989 |
 | Brillion | 1 | raleigh 1 | p01252 |
 | Bristol | 1 | prose 1 | note:event:whitefield-field-preaching-begins:summary |
@@ -10392,10 +11686,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Brundusium | 1 | raleigh 1 | p03096 |
 | Brutalitie | 1 | raleigh 1 | p00898 |
 | Brutall | 1 | raleigh 1 | p00891 |
+| Brutians | 1 | raleigh 1 | p04420 |
 | Bryar | 1 | raleigh 1 | p01008 |
 | Bryars | 1 | raleigh 1 | p01533 |
 | Bryers | 1 | raleigh 1 | p01622 |
 | Brzantium | 1 | raleigh 1 | p03900 |
+| Bucephalon | 1 | raleigh 1 | p04074 |
+| Bucephalus | 1 | raleigh 1 | p04074 |
 | Buchanus | 1 | raleigh 1 | p00862 |
 | Bucking | 1 | raleigh 1 | p00020 |
 | Buckinghams | 1 | raleigh 1 | p00022 |
@@ -10407,26 +11704,29 @@ A name here is a capitalized word of at least three letters, not a function word
 | Bulles | 1 | raleigh 1 | p01785 |
 | Bullion | 1 | raleigh 1 | p03957 |
 | Bulls | 1 | raleigh 1 | p01737 |
+| Bulwarks | 1 | raleigh 1 | p04177 |
 | Bura | 1 | raleigh 1 | p01111 |
 | Burg | 1 | raleigh 1 | p03589 |
 | Burge | 1 | raleigh 1 | p02098 |
 | Burgensis | 1 | raleigh 1 | p01525 |
 | Burgers | 1 | raleigh 1 | p03598 |
+| Burgesses | 1 | raleigh 1 | p04174 |
 | Burghomaster | 1 | raleigh 1 | p03090 |
 | Burgoigne | 1 | raleigh 1 | p00039 |
 | Burgundy | 1 | prose 1 | note:event:columbanus-mission-to-gaul:summary |
 | Buria | 1 | raleigh 1 | p02129 |
+| Buskins | 1 | raleigh 1 | p04034 |
 | Butcherie | 1 | raleigh 1 | p03950 |
 | Buxton | 1 | prose 1 | note:event:studd-reaches-niangara:summary |
 | Byblos | 1 | prose 1 | note:event:founding-of-babel:description |
 | Byra | 1 | raleigh 1 | p02238 |
 | Cabalistes | 1 | raleigh 1 | p01474 |
-| Cabbines | 1 | raleigh 1 | p01154 |
 | Cabir | 1 | raleigh 1 | p03190 |
 | Cabral | 1 | prose 1 | note:event:cabral-in-india:summary |
 | Cabrera | 1 | raleigh 1 | p00038 |
 | Cabrieres | 1 | raleigh 1 | p00037 |
 | Cabul | 1 | raleigh 1 | p02071 |
+| Cacique | 1 | raleigh 1 | p04038 |
 | Cadesbarre | 1 | raleigh 1 | p01057 |
 | Cadesh | 1 | raleigh 1 | p00985 |
 | Cadiz | 1 | raleigh 1 | p02220 |
@@ -10439,6 +11739,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cadyz | 1 | raleigh 1 | p02785 |
 | Cae | 1 | raleigh 1 | p01046 |
 | Caelo | 1 | raleigh 1 | p00070 |
+| Caeperat | 1 | raleigh 1 | p04082 |
 | Caeri | 1 | raleigh 1 | p01383 |
 | Caesarem | 1 | raleigh 1 | p01392 |
 | Caetera | 1 | raleigh 1 | p01667 |
@@ -10449,12 +11750,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Caldeans | 1 | raleigh 1 | p03495 |
 | Caldoean | 1 | raleigh 1 | p03383 |
 | Calena | 1 | raleigh 1 | p01018 |
+| Calends | 1 | raleigh 1 | p04408 |
 | Calicut | 1 | prose 1 | note:event:vasco-da-gama-reaches-calicut:summary |
 | Calinisis | 1 | raleigh 1 | p01428 |
 | Calis | 1 | raleigh 1 | p02783 |
 | Caliz | 1 | raleigh 1 | p02043 |
 | Callecut | 1 | raleigh 1 | p01380 |
 | Callice | 1 | raleigh 1 | p00041 |
+| CALLLISTHENES | 1 | raleigh 1 | p04066 |
 | Caluary | 1 | raleigh 1 | p00935 |
 | Camala | 1 | raleigh 1 | p02100 |
 | Camasena | 1 | raleigh 1 | p01237 |
@@ -10465,9 +11768,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Camese | 1 | raleigh 1 | p01118 |
 | Camesenes | 1 | raleigh 1 | p01118 |
 | Camest | 1 | raleigh 1 | p01413 |
-| Camillus | 1 | raleigh 1 | p01182 |
 | Cammell | 1 | raleigh 1 | p02389 |
 | Cammells | 1 | raleigh 1 | p02218 |
+| Campani | 1 | raleigh 1 | p04417 |
+| Campanians | 1 | raleigh 1 | p04411 |
+| Campes | 1 | raleigh 1 | p04237 |
 | Camps | 1 | raleigh 1 | p02655 |
 | Campsor | 1 | raleigh 1 | p01532 |
 | Canan | 1 | raleigh 1 | p01247 |
@@ -10484,6 +11789,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cão | 1 | prose 1 | note:event:diogo-cao-reaches-congo:summary |
 | CAP | 1 | raleigh 1 | p01225 |
 | Caparorsa | 1 | raleigh 1 | p01323 |
+| Capc | 1 | raleigh 1 | p04272 |
 | Capet | 1 | raleigh 1 | p00035 |
 | Capharnaims | 1 | raleigh 1 | p02123 |
 | Capharsalama | 1 | raleigh 1 | p02169 |
@@ -10491,25 +11797,27 @@ A name here is a capitalized word of at least three letters, not a function word
 | Caphtorims | 1 | raleigh 1 | p02270 |
 | Capitail | 1 | raleigh 1 | p02984 |
 | Capitall | 1 | raleigh 1 | p03322 |
+| Capitol | 1 | prose 1 | note:person:marcus-manlius:description |
 | Capitolia | 1 | raleigh 1 | p02451 |
 | Cappadocum | 1 | raleigh 1 | p01189 |
 | Cappe | 1 | raleigh 1 | p00051 |
+| Capricorn | 1 | prose 1 | note:person:scherues:description |
+| Capricorne | 1 | raleigh 1 | p04036 |
 | Captiue | 1 | raleigh 1 | p03346 |
 | Caput | 1 | raleigh 1 | p00969 |
 | Car | 1 | raleigh 1 | p03950 |
 | Carbius | 1 | raleigh 1 | p01083 |
 | Carbuncle | 1 | raleigh 1 | p01157 |
 | Card | 1 | raleigh 1 | p02901 |
-| Cardia | 1 | raleigh 1 | p03584 |
 | Cardyes | 1 | raleigh 1 | p01159 |
 | Carecter | 1 | raleigh 1 | p00080 |
+| Carefully | 1 | raleigh 1 | p04119 |
 | Carena | 1 | raleigh 1 | p01018 |
 | Cariatharbe | 1 | raleigh 1 | p02317 |
 | Caribana | 1 | raleigh 1 | p01151 |
 | Caristij | 1 | raleigh 1 | p03682 |
 | Carith | 1 | raleigh 1 | p02244 |
 | Carlile | 1 | raleigh 1 | p02566 |
-| Carmania | 1 | raleigh 1 | p01332 |
 | Carnion | 1 | raleigh 1 | p02387 |
 | Caroline | 1 | prose 1 | note:event:fort-caroline:summary |
 | Caron | 1 | raleigh 1 | p01188 |
@@ -10517,19 +11825,19 @@ A name here is a capitalized word of at least three letters, not a function word
 | Carras | 1 | raleigh 1 | p00952 |
 | Carrha | 1 | raleigh 1 | p00961 |
 | Carrhae | 1 | prose 1 | note:event:battle-of-carrhae:summary |
-| Carriages | 1 | raleigh 1 | p03627 |
 | Carrion | 1 | raleigh 1 | p03551 |
 | Carta | 1 | prose 1 | note:event:magna-carta:summary |
 | Cartha | 1 | raleigh 1 | p02128 |
 | Carthaginiaus | 1 | raleigh 1 | p00751 |
 | Carthan | 1 | raleigh 1 | p02115 |
 | Caruer | 1 | raleigh 1 | p01451 |
+| Casiander | 1 | raleigh 1 | p04208 |
 | Casius | 1 | raleigh 1 | p02099 |
 | Casleu | 1 | raleigh 1 | p01674 |
 | Casphor | 1 | raleigh 1 | p02389 |
 | Caspin | 1 | raleigh 1 | p02287 |
+| Casptan | 1 | raleigh 1 | p04030 |
 | Cassam | 1 | raleigh 1 | p01054 |
-| Cassanders | 1 | raleigh 1 | p00699 |
 | Cassiopaei | 1 | raleigh 1 | p02476 |
 | Casstotis | 1 | raleigh 1 | p01605 |
 | Cast | 1 | raleigh 1 | p00859 |
@@ -10551,7 +11859,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Catlett | 1 | prose 1 | note:event:newton-marries-polly-catlett:summary |
 | Caucaso | 1 | raleigh 1 | p01962 |
 | Caucasum | 1 | raleigh 1 | p01958 |
-| Caues | 1 | raleigh 1 | p01134 |
 | Cause | 1 | raleigh 1 | p02968 |
 | Causes | 1 | raleigh 1 | p02141 |
 | Cautions | 1 | raleigh 1 | p03629 |
@@ -10570,6 +11877,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cendeuia | 1 | raleigh 1 | p02075 |
 | Censurers | 1 | raleigh 1 | p00009 |
 | Centaures | 1 | raleigh 1 | p02535 |
+| Centuries | 1 | raleigh 1 | p04398 |
 | Cephenes | 1 | raleigh 1 | p03460 |
 | Cephisus | 1 | raleigh 1 | p02476 |
 | Cercusium | 1 | raleigh 1 | p03286 |
@@ -10579,6 +11887,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ceremony | 1 | raleigh 1 | p01772 |
 | Cereris | 1 | raleigh 1 | p00971 |
 | Cerigo | 1 | raleigh 1 | p03635 |
+| Certum | 1 | raleigh 1 | p04030 |
 | Cession | 1 | raleigh 1 | p02135 |
 | Cesternes | 1 | raleigh 1 | p02027 |
 | Cetaei | 1 | raleigh 1 | p03105 |
@@ -10592,6 +11901,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cetura | 1 | raleigh 1 | p01941 |
 | Chaco | 1 | prose 1 | note:person:wilfrid-barbrooke-grubb:summary |
 | Chadid | 1 | raleigh 1 | p02429 |
+| Chaines | 1 | raleigh 1 | p04022 |
+| Chains | 1 | prose 1 | note:person:bessus:description |
 | Chalab | 1 | raleigh 1 | p02070 |
 | Chalcidians | 1 | raleigh 1 | p00783 |
 | Chalcidica | 1 | raleigh 1 | p02087 |
@@ -10636,6 +11947,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Charriouts | 1 | raleigh 1 | p01280 |
 | Chart | 1 | prose 1 | note:event:temple-dedication:description |
 | Charta | 1 | raleigh 1 | p01847 |
+| Charter | 1 | raleigh 1 | p04177 |
 | Charters | 1 | raleigh 1 | p00017 |
 | Chartres | 1 | raleigh 1 | p00039 |
 | Chascedim | 1 | raleigh 1 | p01486 |
@@ -10655,6 +11967,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Chelcath | 1 | raleigh 1 | p02073 |
 | Chelidoniae | 1 | raleigh 1 | p03683 |
 | Chelma | 1 | raleigh 1 | p02128 |
+| Chelquera | 1 | raleigh 1 | p04082 |
 | Chemer | 1 | raleigh 1 | p02476 |
 | Chemia | 1 | raleigh 1 | p01627 |
 | Chemoth | 1 | raleigh 1 | p01502 |
@@ -10668,8 +11981,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Chethus | 1 | raleigh 1 | p01309 |
 | Chetzron | 1 | raleigh 1 | p02239 |
 | Chi | 1 | prose 1 | note:event:grand-cycle-era:summary |
-| Child | 1 | raleigh 1 | p01492 |
+| Chickins | 1 | raleigh 1 | p04463 |
 | Childe | 1 | raleigh 1 | p00043 |
+| Chiliarchi | 1 | raleigh 1 | p04007 |
 | Chimchi | 1 | raleigh 1 | p00912 |
 | Chio | 1 | raleigh 1 | p03900 |
 | Chios | 1 | raleigh 1 | p03083 |
@@ -10717,8 +12031,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cidarim | 1 | raleigh 1 | p01607 |
 | Cidissus | 1 | raleigh 1 | p02112 |
 | Cigogna | 1 | raleigh 1 | p01040 |
+| Cilician | 1 | raleigh 1 | p04163 |
 | Cimbrians | 1 | raleigh 1 | p03316 |
-| Cimerians | 1 | raleigh 1 | p03471 |
 | Ciminerians | 1 | raleigh 1 | p03320 |
 | Cini | 1 | raleigh 1 | p01323 |
 | Cinnereth | 1 | raleigh 1 | p02126 |
@@ -10727,6 +12041,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Circumueniamus | 1 | raleigh 1 | p02799 |
 | Cishton | 1 | raleigh 1 | p02135 |
 | Cisternes | 1 | raleigh 1 | p03003 |
+| Citadel | 1 | prose 1 | note:person:valerius-publicola:description |
 | Citadells | 1 | raleigh 1 | p00043 |
 | Cithaeron | 1 | raleigh 1 | p03656 |
 | Citheron | 1 | raleigh 1 | p02551 |
@@ -10752,6 +12067,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cleonae | 1 | raleigh 1 | p03626 |
 | Clermont | 1 | prose 1 | note:event:council-of-clermont:summary |
 | Clients | 1 | raleigh 1 | p02971 |
+| Cliffe | 1 | raleigh 1 | p04061 |
 | Clinton | 1 | prose 1 | note:event:reign-of-phoroneus:description |
 | Clocke | 1 | raleigh 1 | p00844 |
 | Clodius | 1 | raleigh 1 | p01083 |
@@ -10766,6 +12082,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Coas | 1 | raleigh 1 | p00975 |
 | Cobar | 1 | raleigh 1 | p00978 |
 | Cochlei | 1 | raleigh 1 | p01247 |
+| Cock | 1 | raleigh 1 | p04340 |
 | Cocytus | 1 | raleigh 1 | p03104 |
 | Cod | 1 | raleigh 1 | p02056 |
 | Code | 1 | prose 1 | note:event:code-of-hammurabi:summary |
@@ -10779,7 +12096,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cognitio | 1 | raleigh 1 | p00834 |
 | Coine | 1 | raleigh 1 | p03332 |
 | Colaxes | 1 | raleigh 1 | p01083 |
+| Cold | 1 | raleigh 1 | p04065 |
 | Colinutius | 1 | raleigh 1 | p00978 |
+| Collatines | 1 | raleigh 1 | p04398 |
 | Colleague | 1 | raleigh 1 | p02852 |
 | Colleagues | 1 | raleigh 1 | p03238 |
 | Colledge | 1 | raleigh 1 | p02439 |
@@ -10809,15 +12128,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Comestors | 1 | raleigh 1 | p00927 |
 | Comgall | 1 | prose 1 | note:event:bangor-abbey-founded:summary |
 | Commaund | 1 | raleigh 1 | p02672 |
+| Comme | 1 | raleigh 1 | p04071 |
 | Commentarie | 1 | raleigh 1 | p01175 |
 | Commentator | 1 | raleigh 1 | p03402 |
-| Commented | 1 | raleigh 1 | p01235 |
 | Commenter | 1 | raleigh 1 | p00163 |
 | Commenteth | 1 | raleigh 1 | p01970 |
 | Commentors | 1 | raleigh 1 | p02775 |
 | Commerce | 1 | raleigh 1 | p01844 |
-| Comming | 1 | raleigh 1 | p01084 |
+| Commissions | 1 | raleigh 1 | p04298 |
 | Commit | 1 | raleigh 1 | p01741 |
+| Commodities | 1 | raleigh 1 | p04061 |
 | Commodore | 1 | prose 1 | note:event:perry-visits-japan:summary |
 | Commonalty | 1 | raleigh 1 | p03752 |
 | Commonweales | 1 | raleigh 1 | p03479 |
@@ -10827,6 +12147,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Communists | 1 | prose 1 | note:event:communist-takeover-of-china:summary |
 | Complete | 1 | prose 1 | note:event:japanese-bible:summary |
 | Complexions | 1 | raleigh 1 | p00892 |
+| Complices | 1 | raleigh 1 | p04464 |
 | Conchilis | 1 | raleigh 1 | p02047 |
 | Concilium | 1 | raleigh 1 | p01392 |
 | Concludit | 1 | raleigh 1 | p01721 |
@@ -10839,7 +12160,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Conducters | 1 | raleigh 1 | p01222 |
 | Conduction | 1 | raleigh 1 | p01242 |
 | Conductors | 1 | raleigh 1 | p01875 |
-| Confederacy | 1 | raleigh 1 | p03849 |
 | Confessing | 1 | raleigh 1 | p03810 |
 | Confessio | 1 | raleigh 1 | p02676 |
 | Confession | 1 | prose 1 | note:event:westminster-confession-of-faith:summary |
@@ -10855,15 +12175,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Coniecture | 1 | raleigh 1 | p02551 |
 | Coniurers | 1 | raleigh 1 | p01511 |
 | Connath | 1 | raleigh 1 | p02155 |
-| Conquerers | 1 | raleigh 1 | p01261 |
-| Conquerors | 1 | raleigh 1 | p01280 |
+| Conquered | 1 | raleigh 1 | p04040 |
+| Conquerer | 1 | raleigh 1 | p04298 |
 | Conradus | 1 | raleigh 1 | p01164 |
 | Conscience | 1 | raleigh 1 | p01397 |
 | Consciences | 1 | raleigh 1 | p00026 |
 | Conscientiae | 1 | raleigh 1 | p00003 |
 | Consentes | 1 | raleigh 1 | p01455 |
 | Considerations | 1 | raleigh 1 | p01610 |
-| Conspiracie | 1 | raleigh 1 | p00639 |
 | Constancie | 1 | raleigh 1 | p02663 |
 | Constans | 1 | prose 1 | note:event:death-of-constans:summary |
 | Constantius | 1 | prose 1 | note:event:death-of-constans:summary |
@@ -10872,6 +12191,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Constitutio | 1 | raleigh 1 | p01845 |
 | Constitution | 1 | raleigh 1 | p01835 |
 | Consuetudines | 1 | raleigh 1 | p01831 |
+| Consular | 1 | raleigh 1 | p04411 |
+| Consultation | 1 | raleigh 1 | p04100 |
 | Consummatum | 1 | raleigh 1 | p01734 |
 | Contemplation | 1 | raleigh 1 | p03856 |
 | Contemplations | 1 | raleigh 1 | p01084 |
@@ -10882,6 +12203,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Controuersie | 1 | raleigh 1 | p01266 |
 | Controuersies | 1 | raleigh 1 | p03835 |
 | Conuallis | 1 | raleigh 1 | p00949 |
+| Convent | 1 | prose 1 | note:person:guichardine:description |
 | Conversion | 1 | prose 1 | note:event:conversion-of-wilberforce:summary |
 | Conuict | 1 | raleigh 1 | p01857 |
 | Coos | 1 | raleigh 1 | p03935 |
@@ -10897,6 +12219,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cordiaeorum | 1 | raleigh 1 | p01188 |
 | Cordis | 1 | raleigh 1 | p00028 |
 | Core | 1 | raleigh 1 | p01545 |
+| Corioli | 1 | raleigh 1 | p04403 |
 | Cormorant | 1 | raleigh 1 | p03343 |
 | Cornefields | 1 | raleigh 1 | p00972 |
 | Cornel | 1 | raleigh 1 | p00038 |
@@ -10909,8 +12232,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Corozaim | 1 | raleigh 1 | p02392 |
 | Corpora | 1 | raleigh 1 | p00849 |
 | Corporall | 1 | raleigh 1 | p00830 |
-| Corporation | 1 | raleigh 1 | p03028 |
-| Corps | 1 | raleigh 1 | p03812 |
 | Corrall | 1 | raleigh 1 | p01688 |
 | Corriuall | 1 | raleigh 1 | p03818 |
 | Corrupt | 1 | raleigh 1 | p00818 |
@@ -10921,6 +12242,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Corys | 1 | raleigh 1 | p01878 |
 | Cosluhim | 1 | raleigh 1 | p01341 |
 | Cosmographie | 1 | raleigh 1 | p00962 |
+| Cossus | 1 | raleigh 1 | p04403 |
 | Cost | 1 | raleigh 1 | p03328 |
 | Coth | 1 | raleigh 1 | p02056 |
 | Cotys | 1 | raleigh 1 | p00798 |
@@ -10928,14 +12250,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Coue | 1 | raleigh 1 | p01689 |
 | Covenanters | 1 | prose 1 | note:event:restoration-of-the-stuart-monarchy:summary |
 | Couenants | 1 | raleigh 1 | p01073 |
+| Couent | 1 | raleigh 1 | p04071 |
 | Coueting | 1 | raleigh 1 | p01815 |
 | Couetousnesse | 1 | raleigh 1 | p01410 |
-| Councel | 1 | raleigh 1 | p03709 |
 | Councellour | 1 | raleigh 1 | p02942 |
+| Councellours | 1 | raleigh 1 | p04347 |
 | Councels | 1 | raleigh 1 | p03366 |
 | Counsailer | 1 | raleigh 1 | p01970 |
 | Counsailers | 1 | raleigh 1 | p01392 |
 | Counsailes | 1 | raleigh 1 | p03565 |
+| Counsailour | 1 | raleigh 1 | p04423 |
 | Counsaylors | 1 | raleigh 1 | p00762 |
 | Counselling | 1 | raleigh 1 | p01455 |
 | Counsellours | 1 | raleigh 1 | p02880 |
@@ -10943,12 +12267,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Counter | 1 | raleigh 1 | p03351 |
 | Countie | 1 | raleigh 1 | p02846 |
 | Countreys | 1 | raleigh 1 | p02375 |
+| Countrieman | 1 | raleigh 1 | p04384 |
 | Countryes | 1 | raleigh 1 | p02597 |
 | County | 1 | raleigh 1 | p02385 |
 | Courtargue | 1 | raleigh 1 | p02907 |
 | Courteous | 1 | raleigh 1 | p00081 |
+| Courtiers | 1 | raleigh 1 | p04040 |
 | Courtney | 1 | prose 1 | note:event:wycliffe-summoned-to-london:summary |
 | Coward | 1 | raleigh 1 | p03424 |
+| Cowardes | 1 | raleigh 1 | p04021 |
 | Cowcummers | 1 | raleigh 1 | p01151 |
 | Coynes | 1 | raleigh 1 | p03096 |
 | Crabs | 1 | raleigh 1 | p01151 |
@@ -10958,10 +12285,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Craft | 1 | raleigh 1 | p01083 |
 | Crane | 1 | raleigh 1 | p01496 |
 | Cranes | 1 | raleigh 1 | p01396 |
-| Craterus | 1 | raleigh 1 | p00653 |
+| Crater | 1 | raleigh 1 | p04107 |
+| CRAYERVS | 1 | raleigh 1 | p04127 |
 | Creators | 1 | raleigh 1 | p02551 |
 | Crect | 1 | raleigh 1 | p01221 |
 | Credere | 1 | raleigh 1 | p01526 |
+| Credible | 1 | raleigh 1 | p04315 |
 | Credunt | 1 | raleigh 1 | p01526 |
 | Crenides | 1 | raleigh 1 | p03885 |
 | Crenis | 1 | raleigh 1 | p02551 |
@@ -10978,7 +12307,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Crosiers | 1 | raleigh 1 | p03126 |
 | Crosses | 1 | raleigh 1 | p03965 |
 | Crowe | 1 | raleigh 1 | p01151 |
-| Crueltie | 1 | raleigh 1 | p00898 |
+| Crudelit | 1 | raleigh 1 | p04047 |
 | Cryers | 1 | raleigh 1 | p03071 |
 | Crysopolis | 1 | raleigh 1 | p03754 |
 | Cuba | 1 | raleigh 1 | p00911 |
@@ -10997,9 +12326,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Curse | 1 | raleigh 1 | p01037 |
 | Curteous | 1 | raleigh 1 | p03856 |
 | Curtesans | 1 | raleigh 1 | p03125 |
+| Curtisans | 1 | raleigh 1 | p04040 |
 | Curtizan | 1 | raleigh 1 | p01539 |
 | Cushites | 1 | raleigh 1 | p00977 |
 | Cusites | 1 | raleigh 1 | p02352 |
+| Custome | 1 | raleigh 1 | p04096 |
 | Customes | 1 | raleigh 1 | p02736 |
 | Cuth | 1 | raleigh 1 | p01455 |
 | Cutha | 1 | raleigh 1 | p03134 |
@@ -11008,7 +12339,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cuzumbarec | 1 | raleigh 1 | p02454 |
 | Cyaneae | 1 | raleigh 1 | p03683 |
 | Cycles | 1 | raleigh 1 | p01676 |
-| Cyclops | 1 | prose 1 | note:person:polyphemus-argonaut:description |
 | Cymbaline | 1 | raleigh 1 | p01282 |
 | Cymbalo | 1 | raleigh 1 | p01282 |
 | Cymbalorum | 1 | raleigh 1 | p01277 |
@@ -11018,6 +12348,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Cymmerius | 1 | raleigh 1 | p01241 |
 | Cynics | 1 | prose 1 | note:person:diogenes-of-sinope:summary |
 | Cypriotes | 1 | raleigh 1 | p03622 |
+| Cypriots | 1 | raleigh 1 | p04333 |
 | Cyrenians | 1 | raleigh 1 | p03402 |
 | Cythera | 1 | raleigh 1 | p03635 |
 | Daberath | 1 | raleigh 1 | p02141 |
@@ -11043,6 +12374,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dana | 1 | raleigh 1 | p02093 |
 | Danai | 1 | raleigh 1 | p01287 |
 | Dando | 1 | raleigh 1 | p01040 |
+| Danger | 1 | raleigh 1 | p04357 |
 | Danis | 1 | raleigh 1 | p02284 |
 | Danish | 1 | raleigh 1 | p03323 |
 | Danna | 1 | raleigh 1 | p02314 |
@@ -11054,7 +12386,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dardanium | 1 | raleigh 1 | p01083 |
 | Dardanum | 1 | raleigh 1 | p02027 |
 | Dargans | 1 | raleigh 1 | p03170 |
+| DARIVM | 1 | raleigh 1 | p04066 |
 | Darlings | 1 | raleigh 1 | p01013 |
+| Darters | 1 | raleigh 1 | p04068 |
 | Darwin | 1 | prose 1 | note:event:darwin-visits-williams:summary |
 | Dastard | 1 | raleigh 1 | p02982 |
 | DATE | 1 | prose 1 | note:event:temple-dedication:description |
@@ -11075,8 +12409,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Deceiuers | 1 | raleigh 1 | p00898 |
 | Decem | 1 | raleigh 1 | p01844 |
 | Decennall | 1 | raleigh 1 | p03589 |
+| Decij | 1 | raleigh 1 | p04416 |
 | Declina | 1 | raleigh 1 | p01849 |
 | Decline | 1 | raleigh 1 | p01849 |
+| Decorum | 1 | raleigh 1 | p04182 |
+| Dedala | 1 | raleigh 1 | p04068 |
 | Dedanites | 1 | raleigh 1 | p01335 |
 | Dedicates | 1 | prose 1 | note:event:temple-dedication:description |
 | Dedit | 1 | raleigh 1 | p00028 |
@@ -11084,6 +12421,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Defarts | 1 | raleigh 1 | p03352 |
 | Defences | 1 | raleigh 1 | p00057 |
 | Defend | 1 | raleigh 1 | p01282 |
+| Defendants | 1 | raleigh 1 | p04177 |
 | Defender | 1 | raleigh 1 | p02047 |
 | Deiex | 1 | raleigh 1 | p01212 |
 | Deifacies | 1 | raleigh 1 | p02077 |
@@ -11094,15 +12432,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Delanguer | 1 | raleigh 1 | p01199 |
 | Dele | 1 | raleigh 1 | p01413 |
 | Delectation | 1 | raleigh 1 | p00906 |
-| Delphi | 1 | raleigh 1 | p03638 |
 | Delphin | 1 | raleigh 1 | p01976 |
 | Demaines | 1 | raleigh 1 | p03777 |
 | Demerrius | 1 | raleigh 1 | p00733 |
 | Demeter | 1 | prose 1 | note:person:naamah:description |
-| Demetrias | 1 | raleigh 1 | p00782 |
 | Demie | 1 | raleigh 1 | p03651 |
 | Democratia | 1 | raleigh 1 | p01403 |
 | Democraticall | 1 | raleigh 1 | p03688 |
+| Democratie | 1 | raleigh 1 | p04177 |
 | Demogorgon | 1 | raleigh 1 | p00820 |
 | Denis | 1 | prose 1 | note:event:denis-in-paris:summary |
 | Denizens | 1 | raleigh 1 | p03121 |
@@ -11114,9 +12451,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Derived | 1 | prose 1 | note:event:first-territorial-division:description |
 | Des | 1 | raleigh 1 | p01205 |
 | Describer | 1 | raleigh 1 | p03051 |
+| Desert | 1 | raleigh 1 | p04222 |
+| Deserts | 1 | prose 1 | note:person:nicanor-of-media:description |
 | Desire | 1 | raleigh 1 | p01071 |
 | Desperata | 1 | raleigh 1 | p03953 |
-| Destinies | 1 | raleigh 1 | p00854 |
 | Destroyer | 1 | raleigh 1 | p01431 |
 | Destroyers | 1 | raleigh 1 | p01260 |
 | Destruction | 1 | prose 1 | note:event:destruction-of-sodom:summary |
@@ -11141,6 +12479,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dieu | 1 | raleigh 1 | p00036 |
 | Diglath | 1 | raleigh 1 | p00979 |
 | Diglito | 1 | raleigh 1 | p00979 |
+| Dignities | 1 | raleigh 1 | p04398 |
 | Dilatet | 1 | raleigh 1 | p01222 |
 | Dilemma | 1 | prose 1 | note:event:battle-of-eltekah:description |
 | Dimna | 1 | raleigh 1 | p02122 |
@@ -11151,8 +12490,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dio | 1 | raleigh 1 | p03972 |
 | Diocletian | 1 | prose 1 | note:event:great-persecution-of-diocletian:summary |
 | Diogo | 1 | prose 1 | note:event:diogo-cao-reaches-congo:summary |
+| Dionysopolis | 1 | raleigh 1 | p04072 |
 | Dioscuri | 1 | prose 1 | note:person:julius-pollux:description |
-| Director | 1 | raleigh 1 | p00879 |
+| Directed | 1 | raleigh 1 | p04347 |
+| Directors | 1 | raleigh 1 | p04275 |
 | Directour | 1 | raleigh 1 | p01732 |
 | Dirumpamus | 1 | raleigh 1 | p01717 |
 | Discouerie | 1 | raleigh 1 | p00932 |
@@ -11160,6 +12501,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Discussion | 1 | raleigh 1 | p00710 |
 | Disdaine | 1 | raleigh 1 | p03010 |
 | Dissension | 1 | raleigh 1 | p00744 |
+| Disturber | 1 | raleigh 1 | p04308 |
 | Ditch | 1 | raleigh 1 | p02117 |
 | Dition | 1 | raleigh 1 | p02436 |
 | Diuel | 1 | raleigh 1 | p03638 |
@@ -11179,7 +12521,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dizahab | 1 | raleigh 1 | p02345 |
 | Dobratha | 1 | raleigh 1 | p02140 |
 | Doct | 1 | raleigh 1 | p01587 |
-| Dog | 1 | raleigh 1 | p02476 |
 | Dolopes | 1 | raleigh 1 | p03682 |
 | Dom | 1 | raleigh 1 | p01676 |
 | Domestical | 1 | raleigh 1 | p03339 |
@@ -11202,16 +12543,18 @@ A name here is a capitalized word of at least three letters, not a function word
 | Dowrie | 1 | raleigh 1 | p02372 |
 | Dracone | 1 | raleigh 1 | p02060 |
 | Dragmas | 1 | raleigh 1 | p02315 |
+| Drangiana | 1 | raleigh 1 | p04042 |
+| Drawing | 1 | raleigh 1 | p04137 |
 | Dreamers | 1 | raleigh 1 | p01496 |
 | Dressers | 1 | raleigh 1 | p03003 |
 | Driuers | 1 | raleigh 1 | p03332 |
 | Dromos | 1 | raleigh 1 | p02043 |
 | Druids | 1 | raleigh 1 | p02185 |
-| Drunkennesse | 1 | raleigh 1 | p01813 |
 | Duchesse | 1 | raleigh 1 | p00041 |
 | Ducibus | 1 | raleigh 1 | p03141 |
 | Duckes | 1 | raleigh 1 | p01496 |
 | Ducks | 1 | raleigh 1 | p00051 |
+| Ducum | 1 | raleigh 1 | p04066 |
 | Duells | 1 | raleigh 1 | p00754 |
 | Dugge | 1 | raleigh 1 | p01038 |
 | Dumeth | 1 | raleigh 1 | p01946 |
@@ -11230,9 +12573,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Eaomites | 1 | raleigh 1 | p01914 |
 | Earldome | 1 | raleigh 1 | p00023 |
 | Earledome | 1 | raleigh 1 | p00020 |
+| Earnestly | 1 | raleigh 1 | p04153 |
 | Earthquakes | 1 | raleigh 1 | p00993 |
+| Easie | 1 | raleigh 1 | p04251 |
 | Eastermost | 1 | raleigh 1 | p02024 |
 | Easternely | 1 | raleigh 1 | p00944 |
+| EastSea | 1 | raleigh 1 | p04035 |
 | Eastside | 1 | raleigh 1 | p01206 |
 | Eastwards | 1 | raleigh 1 | p00968 |
 | Ebed | 1 | raleigh 1 | p02534 |
@@ -11282,7 +12628,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Electo | 1 | raleigh 1 | p01873 |
 | Elei | 1 | raleigh 1 | p01258 |
 | Elentherus | 1 | raleigh 1 | p02080 |
-| Elephant | 1 | raleigh 1 | p01154 |
 | Eleuenth | 1 | raleigh 1 | p03354 |
 | Eleutheria | 1 | raleigh 1 | p02231 |
 | Eleutheriam | 1 | raleigh 1 | p02231 |
@@ -11309,6 +12654,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Elymeans | 1 | raleigh 1 | p01603 |
 | Emancipation | 1 | prose 1 | note:event:emancipation-proclamation:summary |
 | Emathin | 1 | raleigh 1 | p01328 |
+| Embassies | 1 | raleigh 1 | p04104 |
 | Embolismal | 1 | prose 1 | note:event:founding-of-babel:description |
 | Emim | 1 | raleigh 1 | p02348 |
 | Emissani | 1 | raleigh 1 | p01326 |
@@ -11357,7 +12703,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Erythraea | 1 | raleigh 1 | p02752 |
 | Erythraeum | 1 | raleigh 1 | p01688 |
 | Erythros | 1 | raleigh 1 | p01688 |
-| Eryx | 1 | raleigh 1 | p00723 |
 | ESA | 1 | raleigh 1 | p00945 |
 | Escol | 1 | raleigh 1 | p01201 |
 | Esek | 1 | raleigh 1 | p01010 |
@@ -11378,6 +12723,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ethiopia | 1 | prose 1 | note:event:frumentius-in-ethiopia:summary |
 | Ethiopian | 1 | prose 1 | note:person:sabacos:summary |
 | Ethnicke | 1 | raleigh 1 | p03388 |
+| Etrurian | 1 | prose 1 | note:person:decius-the-younger:description |
 | Euah | 1 | raleigh 1 | p01070 |
 | Euan | 1 | raleigh 1 | p00038 |
 | Evangelical | 1 | prose 1 | note:event:first-protestant-church-brazil:summary |
@@ -11389,10 +12735,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Eubeans | 1 | raleigh 1 | p03855 |
 | Euboean | 1 | raleigh 1 | p01098 |
 | Eubulus | 1 | raleigh 1 | p01083 |
+| Euergetae | 1 | prose 1 | note:person:amenides:description |
+| Euergitans | 1 | raleigh 1 | p04050 |
 | Evilas | 1 | prose 1 | note:person:havilah-son-of-cush:description |
 | Evileans | 1 | prose 1 | note:person:havilah-son-of-cush:description |
 | Euis | 1 | raleigh 1 | p01936 |
 | Eulaeus | 1 | raleigh 1 | p01351 |
+| Euleus | 1 | raleigh 1 | p04009 |
 | Euntibus | 1 | raleigh 1 | p00972 |
 | Euphratem | 1 | raleigh 1 | p00972 |
 | Euphratis | 1 | raleigh 1 | p01430 |
@@ -11402,6 +12751,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Eus | 1 | raleigh 1 | p01642 |
 | Eusibius | 1 | raleigh 1 | p00978 |
 | Exceeded | 1 | raleigh 1 | p01369 |
+| Excellence | 1 | raleigh 1 | p04071 |
+| Excellencie | 1 | raleigh 1 | p04071 |
 | Except | 1 | raleigh 1 | p02684 |
 | Exchange | 1 | raleigh 1 | p01430 |
 | Excrements | 1 | raleigh 1 | p01495 |
@@ -11413,7 +12764,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Expositors | 1 | raleigh 1 | p02259 |
 | Extat | 1 | raleigh 1 | p01191 |
 | Extra | 1 | raleigh 1 | p03263 |
-| Extreme | 1 | raleigh 1 | p00667 |
 | Eye | 1 | raleigh 1 | p01986 |
 | Ezekiels | 1 | raleigh 1 | p02038 |
 | Ezethiel | 1 | raleigh 1 | p01335 |
@@ -11421,12 +12771,18 @@ A name here is a capitalized word of at least three letters, not a function word
 | Fablers | 1 | raleigh 1 | p02529 |
 | Fabulantur | 1 | raleigh 1 | p01176 |
 | Factions | 1 | raleigh 1 | p03612 |
+| Factor | 1 | raleigh 1 | p04267 |
+| Factors | 1 | raleigh 1 | p04260 |
+| Faine | 1 | raleigh 1 | p04219 |
 | Falconrie | 1 | raleigh 1 | p01515 |
+| Falisci | 1 | raleigh 1 | p04407 |
 | Falls | 1 | prose 1 | note:event:livingstone-victoria-falls:summary |
+| False | 1 | raleigh 1 | p04104 |
 | Falshood | 1 | raleigh 1 | p00882 |
 | Fame | 1 | raleigh 1 | p02460 |
 | Familiar | 1 | raleigh 1 | p01511 |
 | Famine | 1 | raleigh 1 | p03629 |
+| Farre | 1 | raleigh 1 | p04172 |
 | Fascination | 1 | raleigh 1 | p01514 |
 | Fatherlesse | 1 | raleigh 1 | p00026 |
 | Fatui | 1 | raleigh 1 | p01511 |
@@ -11441,15 +12797,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Felicitas | 1 | prose 1 | note:event:martyrdom-of-perpetua-and-felicitas:summary |
 | Felicitie | 1 | raleigh 1 | p00051 |
 | Fellow | 1 | raleigh 1 | p01415 |
-| Fellowship | 1 | raleigh 1 | p02069 |
 | Feloponnesus | 1 | raleigh 1 | p03845 |
 | Fens | 1 | raleigh 1 | p01217 |
+| Fere | 1 | raleigh 1 | p04018 |
 | Fertur | 1 | raleigh 1 | p01188 |
 | Festal | 1 | prose 1 | note:event:festal-letter-39:summary |
 | Feuer | 1 | raleigh 1 | p01259 |
 | Fictions | 1 | raleigh 1 | p01447 |
-| Fidenates | 1 | raleigh 1 | p03121 |
-| Fieri | 1 | raleigh 1 | p01575 |
 | Fiery | 1 | raleigh 1 | p01988 |
 | Fifth | 1 | prose 1 | note:event:fifth-crusade:summary |
 | Fifties | 1 | raleigh 1 | p01865 |
@@ -11459,7 +12813,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Fijian | 1 | prose 1 | note:event:conversion-of-cakobau:summary |
 | Filiae | 1 | raleigh 1 | p02397 |
 | Fill | 1 | raleigh 1 | p00907 |
-| Finding | 1 | raleigh 1 | p03777 |
 | Fingers | 1 | raleigh 1 | p02325 |
 | Finis | 1 | raleigh 1 | p01717 |
 | Finland | 1 | prose 1 | note:event:swedish-crusade-in-finland:summary |
@@ -11468,8 +12821,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Fisher | 1 | raleigh 1 | p02098 |
 | Fishing | 1 | raleigh 1 | p03194 |
 | Fit | 1 | raleigh 1 | p01411 |
+| Flame | 1 | raleigh 1 | p04040 |
+| Flatterie | 1 | raleigh 1 | p04044 |
 | Flauia | 1 | raleigh 1 | p02164 |
 | Fleetes | 1 | raleigh 1 | p01878 |
+| Fleming | 1 | raleigh 1 | p04061 |
+| Flemish | 1 | raleigh 1 | p04061 |
 | Flesh | 1 | raleigh 1 | p03721 |
 | Flocke | 1 | raleigh 1 | p01268 |
 | Flocks | 1 | raleigh 1 | p03624 |
@@ -11484,11 +12841,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Flyes | 1 | raleigh 1 | p01669 |
 | Foc | 1 | raleigh 1 | p03810 |
 | Folly | 1 | raleigh 1 | p01415 |
+| Fonterabe | 1 | raleigh 1 | p04009 |
 | Foode | 1 | raleigh 1 | p03180 |
 | Foole | 1 | raleigh 1 | p03424 |
 | Foolish | 1 | raleigh 1 | p01392 |
 | Foote | 1 | raleigh 1 | p03929 |
 | Footstoole | 1 | raleigh 1 | p00054 |
+| Forbeare | 1 | raleigh 1 | p04070 |
 | Forbearing | 1 | raleigh 1 | p03851 |
 | Force | 1 | raleigh 1 | p00054 |
 | Forces | 1 | raleigh 1 | p01867 |
@@ -11497,19 +12856,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Forerunner | 1 | prose 1 | note:person:john-the-baptist:summary |
 | Forgeries | 1 | raleigh 1 | p01083 |
 | Former | 1 | prose 1 | note:person:john-newton:summary |
+| Forrainers | 1 | raleigh 1 | p04400 |
 | Forthwith | 1 | raleigh 1 | p03794 |
 | Fortiter | 1 | raleigh 1 | p02064 |
-| Fortresse | 1 | raleigh 1 | p02114 |
 | Forts | 1 | raleigh 1 | p03351 |
 | Fortunae | 1 | raleigh 1 | p00054 |
-| Fortunes | 1 | raleigh 1 | p00048 |
 | Forty | 1 | prose 1 | note:event:wilderness-wanderings:summary |
 | Fossa | 1 | raleigh 1 | p02117 |
 | Foundresse | 1 | raleigh 1 | p01432 |
 | Four | 1 | prose 1 | note:event:founding-of-babel:description |
 | Fourteene | 1 | raleigh 1 | p02369 |
 | Fourtie | 1 | raleigh 1 | p02792 |
-| Fox | 1 | raleigh 1 | p03793 |
 | Foxes | 1 | raleigh 1 | p01151 |
 | Fragments | 1 | raleigh 1 | p00076 |
 | Fran | 1 | raleigh 1 | p00905 |
@@ -11518,26 +12875,31 @@ A name here is a capitalized word of at least three letters, not a function word
 | Frankish | 1 | prose 1 | note:event:admonitio-generalis:summary |
 | Frat | 1 | raleigh 1 | p00978 |
 | Frenchman | 1 | raleigh 1 | p01164 |
+| Friars | 1 | prose 1 | note:person:guichardine:description |
 | Friendly | 1 | raleigh 1 | p00081 |
 | Frierly | 1 | raleigh 1 | p03198 |
+| Friers | 1 | raleigh 1 | p04071 |
 | Friseland | 1 | raleigh 1 | p01126 |
 | Fronow | 1 | raleigh 1 | p01180 |
-| Frontiers | 1 | raleigh 1 | p01307 |
 | Frozen | 1 | raleigh 1 | p01204 |
 | Frumentius | 1 | prose 1 | note:event:frumentius-in-ethiopia:summary |
 | Frustrà | 1 | raleigh 1 | p00887 |
+| Fuenterrabia | 1 | prose 1 | note:person:don-pedro-de-navarra:description |
 | Fuêre | 1 | raleigh 1 | p01296 |
 | Fugitiues | 1 | raleigh 1 | p03324 |
 | Fuluius | 1 | raleigh 1 | p00785 |
 | Fumes | 1 | raleigh 1 | p01516 |
 | Funeralls | 1 | raleigh 1 | p03919 |
+| Funerals | 1 | raleigh 1 | p04138 |
 | Furies | 1 | raleigh 1 | p03413 |
 | Fut | 1 | raleigh 1 | p01304 |
 | Gaba | 1 | raleigh 1 | p02120 |
 | Gabaath | 1 | raleigh 1 | p02439 |
 | Gabara | 1 | raleigh 1 | p02128 |
 | Gabatus | 1 | raleigh 1 | p02075 |
+| Gabaza | 1 | raleigh 1 | p04065 |
 | Gaben | 1 | raleigh 1 | p01242 |
+| Gabij | 1 | raleigh 1 | p04398 |
 | Gabions | 1 | raleigh 1 | p03666 |
 | Gadarims | 1 | raleigh 1 | p02072 |
 | Gadda | 1 | raleigh 1 | p02305 |
@@ -11557,11 +12919,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Galiloean | 1 | raleigh 1 | p02123 |
 | Gallants | 1 | raleigh 1 | p03810 |
 | Galles | 1 | raleigh 1 | p02551 |
-| Galleys | 1 | raleigh 1 | p01274 |
 | Gallie | 1 | raleigh 1 | p03664 |
 | Gallis | 1 | raleigh 1 | p01175 |
 | Galls | 1 | prose 1 | note:person:gomer:description |
 | GALLVS | 1 | raleigh 1 | p01222 |
+| Gally | 1 | raleigh 1 | p04208 |
 | Gallyes | 1 | raleigh 1 | p01274 |
 | Gambra | 1 | raleigh 1 | p00985 |
 | Gambray | 1 | raleigh 1 | p00026 |
@@ -11575,15 +12937,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Gardes | 1 | raleigh 1 | p03694 |
 | Gards | 1 | raleigh 1 | p03482 |
 | Garland | 1 | raleigh 1 | p04002 |
+| Garnsey | 1 | raleigh 1 | p04061 |
 | Garrisond | 1 | raleigh 1 | p02275 |
 | Garter | 1 | raleigh 1 | p02231 |
 | Gasa | 1 | raleigh 1 | p01342 |
 | Gasaei | 1 | raleigh 1 | p01341 |
 | Gasaubon | 1 | raleigh 1 | p00018 |
+| Gascoignes | 1 | raleigh 1 | p04300 |
 | Gaser | 1 | raleigh 1 | p02236 |
 | Gather | 1 | prose 1 | note:person:gether:description |
 | Gauare | 1 | raleigh 1 | p00043 |
-| Gauls | 1 | prose 1 | note:event:gauls-sack-rome:summary |
 | Gazah | 1 | raleigh 1 | p00985 |
 | Gazara | 1 | raleigh 1 | p02298 |
 | Gazeans | 1 | raleigh 1 | p02299 |
@@ -11595,10 +12958,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Gedalia | 1 | raleigh 1 | p03399 |
 | Gedeons | 1 | raleigh 1 | p02371 |
 | Gederoth | 1 | raleigh 1 | p02321 |
+| Gedrosia | 1 | raleigh 1 | p04079 |
+| Geese | 1 | raleigh 1 | p04409 |
 | Gehazites | 1 | raleigh 1 | p02260 |
 | Gehenna | 1 | raleigh 1 | p03083 |
 | Gehinnom | 1 | raleigh 1 | p03083 |
 | Gela | 1 | raleigh 1 | p03278 |
+| Gelae | 1 | raleigh 1 | p04034 |
 | Gelasa | 1 | raleigh 1 | p02100 |
 | Gelbo | 1 | raleigh 1 | p02100 |
 | Gemzo | 1 | raleigh 1 | p03086 |
@@ -11621,6 +12987,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Gentils | 1 | raleigh 1 | p00175 |
 | Gentis | 1 | raleigh 1 | p01247 |
 | Gentlewomen | 1 | raleigh 1 | p03839 |
+| Gentrie | 1 | raleigh 1 | p04137 |
 | Geographicall | 1 | raleigh 1 | p02017 |
 | Geometry | 1 | raleigh 1 | p01981 |
 | Georg | 1 | prose 1 | note:event:georg-schmidt-mission-south-africa:summary |
@@ -11629,6 +12996,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Georgiana | 1 | raleigh 1 | p00976 |
 | GEORGIJ | 1 | raleigh 1 | p02231 |
 | GEORGIVM | 1 | raleigh 1 | p02060 |
+| Ger | 1 | raleigh 1 | p04146 |
 | Gergesins | 1 | raleigh 1 | p02391 |
 | Gergesion | 1 | raleigh 1 | p01319 |
 | Geris | 1 | raleigh 1 | p01319 |
@@ -11711,8 +13079,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Grammar | 1 | raleigh 1 | p01715 |
 | Grammaticall | 1 | raleigh 1 | p03977 |
 | Gran | 1 | raleigh 1 | p00054 |
-| Grandchild | 1 | raleigh 1 | p00034 |
 | Grandchilde | 1 | raleigh 1 | p01847 |
+| Grandes | 1 | raleigh 1 | p04016 |
 | Grandfafathers | 1 | raleigh 1 | p00019 |
 | Grandfather | 1 | raleigh 1 | p03254 |
 | Grasiers | 1 | raleigh 1 | p03582 |
@@ -11722,13 +13090,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Greyhound | 1 | prose 1 | note:event:newton-greyhound-storm:summary |
 | Griphes | 1 | raleigh 1 | p01385 |
 | Groecian | 1 | raleigh 1 | p03545 |
+| Ground | 1 | raleigh 1 | p04061 |
 | Group | 1 | prose 1 | note:event:egypt-dynasty-3-memphis:description |
 | Gtlead | 1 | raleigh 1 | p02496 |
-| Guardian | 1 | raleigh 1 | p03874 |
 | Guardians | 1 | raleigh 1 | p03945 |
-| Guards | 1 | raleigh 1 | p00047 |
 | Guilandinus | 1 | raleigh 1 | p01332 |
 | Guilhelmus | 1 | raleigh 1 | p00913 |
+| Guillemins | 1 | prose 1 | note:person:guichardine:description |
+| Guillimins | 1 | raleigh 1 | p04071 |
 | Gulfes | 1 | raleigh 1 | p00930 |
 | Gulielmus | 1 | raleigh 1 | p01228 |
 | Gumme | 1 | raleigh 1 | p02078 |
@@ -11772,6 +13141,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hanc | 1 | raleigh 1 | p02164 |
 | Handi | 1 | raleigh 1 | p01453 |
 | Handling | 1 | raleigh 1 | p03945 |
+| Hands | 1 | raleigh 1 | p04015 |
 | Handy | 1 | raleigh 1 | p01029 |
 | Hangmen | 1 | raleigh 1 | p01393 |
 | Hannibals | 1 | raleigh 1 | p00758 |
@@ -11789,6 +13159,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Harmene | 1 | raleigh 1 | p03808 |
 | Harmonized | 1 | prose 1 | note:event:bali-mazer-tribute-to-shalmaneser-iii:description |
 | Haroseth | 1 | raleigh 1 | p02495 |
+| Harquebusses | 1 | raleigh 1 | p04061 |
 | Harrowes | 1 | raleigh 1 | p02381 |
 | Hascirim | 1 | raleigh 1 | p01898 |
 | Hasham | 1 | raleigh 1 | p02305 |
@@ -11805,6 +13176,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hazeroth | 1 | raleigh 1 | p01873 |
 | Hazza | 1 | raleigh 1 | p02297 |
 | Hcbron | 1 | raleigh 1 | p02232 |
+| Hcire | 1 | raleigh 1 | p04157 |
 | Headland | 1 | raleigh 1 | p03626 |
 | Health | 1 | raleigh 1 | p00051 |
 | Hearbs | 1 | raleigh 1 | p01958 |
@@ -11825,11 +13197,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hebricians | 1 | raleigh 1 | p01261 |
 | Hebroei | 1 | raleigh 1 | p01564 |
 | Hebrona | 1 | raleigh 1 | p01879 |
-| Hec | 1 | raleigh 1 | p03024 |
 | Hecatoeus | 1 | raleigh 1 | p01430 |
 | Hedges | 1 | raleigh 1 | p01868 |
 | Heerein | 1 | raleigh 1 | p03729 |
-| Heereof | 1 | raleigh 1 | p01394 |
 | Hefiodus | 1 | raleigh 1 | p00069 |
 | Heifer | 1 | raleigh 1 | p01785 |
 | Heilotes | 1 | raleigh 1 | p03845 |
@@ -11854,12 +13224,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Heniochij | 1 | raleigh 1 | p01020 |
 | Henochei | 1 | raleigh 1 | p01020 |
 | Henricus | 1 | raleigh 1 | p01128 |
+| Henries | 1 | prose 1 | note:person:henry-ii:description |
 | Hephrauin | 1 | raleigh 1 | p02436 |
 | Heracleans | 1 | raleigh 1 | p03812 |
+| Heracltum | 1 | raleigh 1 | p04031 |
 | Heraldrie | 1 | raleigh 1 | p02187 |
 | Heralds | 1 | raleigh 1 | p01542 |
 | Herbe | 1 | raleigh 1 | p00966 |
 | Herbs | 1 | raleigh 1 | p00966 |
+| Hercucles | 1 | raleigh 1 | p04317 |
 | HERCVLI | 1 | raleigh 1 | p03123 |
 | Hercutes | 1 | raleigh 1 | p02047 |
 | Herdman | 1 | raleigh 1 | p03479 |
@@ -11867,8 +13240,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hereford | 1 | raleigh 1 | p00023 |
 | Hereticall | 1 | raleigh 1 | p02027 |
 | Heretique | 1 | raleigh 1 | p02027 |
-| Hermolaus | 1 | raleigh 1 | p01228 |
 | Hermondurij | 1 | raleigh 1 | p01254 |
+| Hernici | 1 | raleigh 1 | p04417 |
 | Herodes | 1 | raleigh 1 | p02141 |
 | Herodium | 1 | raleigh 1 | p02326 |
 | Herodotns | 1 | raleigh 1 | p03981 |
@@ -11882,6 +13255,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hethalon | 1 | raleigh 1 | p02073 |
 | Hetham | 1 | raleigh 1 | p02314 |
 | Hetites | 1 | raleigh 1 | p01912 |
+| Hetrurian | 1 | raleigh 1 | p04416 |
 | Heu | 1 | raleigh 1 | p01247 |
 | Heui | 1 | raleigh 1 | p01309 |
 | Hexam | 1 | raleigh 1 | p00840 |
@@ -11914,6 +13288,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hinduism | 1 | prose 1 | note:event:hinduism-arrives-in-india:summary |
 | Hinnon | 1 | raleigh 1 | p03224 |
 | Hion | 1 | raleigh 1 | p02117 |
+| Hippaci | 1 | raleigh 1 | p04030 |
 | Hippene | 1 | raleigh 1 | p02390 |
 | Hippion | 1 | raleigh 1 | p02100 |
 | Hipponium | 1 | raleigh 1 | p02476 |
@@ -11926,13 +13301,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Historia | 1 | raleigh 1 | p01637 |
 | Historiae | 1 | raleigh 1 | p03141 |
 | Historiam | 1 | raleigh 1 | p01549 |
-| Hiue | 1 | raleigh 1 | p00026 |
+| Histraine | 1 | raleigh 1 | p04285 |
 | Hiues | 1 | raleigh 1 | p00885 |
 | Hoast | 1 | raleigh 1 | p02304 |
 | Hobal | 1 | raleigh 1 | p01375 |
 | Hogs | 1 | raleigh 1 | p02391 |
 | Holam | 1 | raleigh 1 | p01368 |
-| Hold | 1 | raleigh 1 | p03774 |
 | Hollanders | 1 | raleigh 1 | p00043 |
 | Hom | 1 | raleigh 1 | p01902 |
 | Homily | 1 | raleigh 1 | p01407 |
@@ -11943,6 +13317,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Honesty | 1 | raleigh 1 | p00003 |
 | Hong | 1 | prose 1 | note:event:burns-arrives-hong-kong:summary |
 | Honny | 1 | raleigh 1 | p00905 |
+| Honorable | 1 | raleigh 1 | p04121 |
 | Honourable | 1 | raleigh 1 | p03812 |
 | Hony | 1 | raleigh 1 | p01082 |
 | Hookes | 1 | raleigh 1 | p01671 |
@@ -11961,7 +13336,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hosan | 1 | raleigh 1 | p00962 |
 | Hosee | 1 | raleigh 1 | p01686 |
 | Hospital | 1 | prose 1 | note:event:slessor-honoured:summary |
-| Hostages | 1 | raleigh 1 | p02982 |
 | Howle | 1 | raleigh 1 | p02386 |
 | Hsian | 1 | prose 1 | note:event:nestorian-stele-discovered:summary |
 | Hsuan | 1 | prose 1 | note:event:reign-of-hsuan-tsung:summary |
@@ -11969,6 +13343,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Huang | 1 | prose 1 | note:event:huang-di-dynasty:summary |
 | Huguenot | 1 | prose 1 | note:event:fort-caroline:summary |
 | Humble | 1 | prose 1 | note:event:anno-domini-introduced:summary |
+| Hunger | 1 | raleigh 1 | p04065 |
 | Hunnes | 1 | raleigh 1 | p00035 |
 | Huns | 1 | prose 1 | note:event:attila-the-hun:summary |
 | Huntington | 1 | raleigh 1 | p00017 |
@@ -11987,13 +13362,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Hyperborei | 1 | raleigh 1 | p01180 |
 | Hyperborians | 1 | raleigh 1 | p01484 |
 | Hyperdoulia | 1 | raleigh 1 | p01449 |
-| Hyphasis | 1 | raleigh 1 | p01164 |
 | Hypocrisie | 1 | raleigh 1 | p00009 |
 | Hypocrite | 1 | raleigh 1 | p02221 |
 | Hypostasis | 1 | raleigh 1 | p00876 |
 | Hypsista | 1 | raleigh 1 | p02551 |
 | Hyrcan | 1 | raleigh 1 | p01177 |
 | Hyrcanian | 1 | raleigh 1 | p01369 |
+| Hyrcanians | 1 | raleigh 1 | p04026 |
 | Hyrcanum | 1 | raleigh 1 | p01177 |
 | Hystories | 1 | raleigh 1 | p03521 |
 | Iabesus | 1 | raleigh 1 | p02388 |
@@ -12004,10 +13379,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Iaffa | 1 | raleigh 1 | p02276 |
 | Iafie | 1 | raleigh 1 | p02128 |
 | Iagur | 1 | raleigh 1 | p02312 |
+| Iaile | 1 | raleigh 1 | p04208 |
 | Jamaican | 1 | prose 1 | note:event:jamaican-calabar-mission:summary |
 | Jamestown | 1 | prose 1 | note:event:jamestown-founded:summary |
 | Jan | 1 | prose 1 | note:event:van-riebeeck-lands-at-the-cape:summary |
 | Janeiro | 1 | prose 1 | note:event:first-protestant-church-brazil:summary |
+| Ianiculus | 1 | raleigh 1 | p04402 |
 | Ianoach | 1 | raleigh 1 | p02269 |
 | Ianoah | 1 | raleigh 1 | p02241 |
 | Ianuarie | 1 | raleigh 1 | p01674 |
@@ -12058,7 +13435,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Iepiphanolies | 1 | raleigh 1 | p01180 |
 | Iepnaell | 1 | raleigh 1 | p02117 |
 | Ierath | 1 | raleigh 1 | p01375 |
-| Iered | 1 | raleigh 1 | p01575 |
 | Ieremies | 1 | raleigh 1 | p03356 |
 | Ierichos | 1 | prose 1 | note:person:abiram-son-of-chel:description |
 | Ieromes | 1 | raleigh 1 | p03414 |
@@ -12091,7 +13467,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Imago | 1 | raleigh 1 | p00877 |
 | Imao | 1 | raleigh 1 | p01177 |
 | Imatus | 1 | raleigh 1 | p01176 |
+| Imbros | 1 | raleigh 1 | p04330 |
 | Imbrus | 1 | raleigh 1 | p03835 |
+| Immediatly | 1 | raleigh 1 | p04310 |
 | Immortalitie | 1 | raleigh 1 | p00881 |
 | Impe | 1 | raleigh 1 | p00032 |
 | Imperial | 1 | raleigh 1 | p03975 |
@@ -12106,6 +13484,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Impudencie | 1 | raleigh 1 | p01986 |
 | Inanna | 1 | prose 1 | note:person:naamah:description |
 | Inaus | 1 | raleigh 1 | p01003 |
+| Incamping | 1 | raleigh 1 | p04404 |
 | Incantations | 1 | raleigh 1 | p01495 |
 | Incarnation | 1 | raleigh 1 | p00824 |
 | Incbanters | 1 | raleigh 1 | p01511 |
@@ -12117,6 +13496,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Incloser | 1 | raleigh 1 | p01069 |
 | Incolae | 1 | raleigh 1 | p01166 |
 | Incontinent | 1 | raleigh 1 | p01815 |
+| Increaser | 1 | raleigh 1 | p04278 |
 | Incubi | 1 | raleigh 1 | p01052 |
 | Indea | 1 | raleigh 1 | p01875 |
 | Index | 1 | raleigh 1 | p01720 |
@@ -12138,6 +13518,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ingressus | 1 | raleigh 1 | p01697 |
 | Inhabitant | 1 | raleigh 1 | p01380 |
 | Initio | 1 | raleigh 1 | p00818 |
+| Iniunctions | 1 | raleigh 1 | p04165 |
 | Iniuries | 1 | raleigh 1 | p00781 |
 | Iniustice | 1 | raleigh 1 | p01016 |
 | Inke | 1 | raleigh 1 | p01495 |
@@ -12156,7 +13537,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Interest | 1 | raleigh 1 | p01770 |
 | Internall | 1 | raleigh 1 | p01725 |
 | Interpretations | 1 | raleigh 1 | p01266 |
-| Inuader | 1 | raleigh 1 | p03938 |
+| Intruder | 1 | raleigh 1 | p04370 |
 | Inuentions | 1 | raleigh 1 | p00077 |
 | Inuentorie | 1 | raleigh 1 | p03638 |
 | Inuentour | 1 | raleigh 1 | p01445 |
@@ -12185,12 +13566,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Iroy | 1 | raleigh 1 | p03230 |
 | Irreligion | 1 | raleigh 1 | p02871 |
 | Isaacs | 1 | raleigh 1 | p00840 |
+| Isaurians | 1 | raleigh 1 | p04130 |
 | Iseland | 1 | raleigh 1 | p03197 |
 | ISHI | 1 | raleigh 1 | p01443 |
 | Ishtob | 1 | raleigh 1 | p02699 |
 | Iside | 1 | raleigh 1 | p02038 |
 | Isidor | 1 | raleigh 1 | p01586 |
 | Islanders | 1 | raleigh 1 | p01260 |
+| Islhmian | 1 | raleigh 1 | p04356 |
 | Ismaclites | 1 | raleigh 1 | p01912 |
 | Ismaelite | 1 | raleigh 1 | p02328 |
 | Ismenus | 1 | raleigh 1 | p02553 |
@@ -12203,6 +13586,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Issicus | 1 | raleigh 1 | p00949 |
 | Istob | 1 | raleigh 1 | p02381 |
 | Istria | 1 | raleigh 1 | p01967 |
+| Ithath | 1 | raleigh 1 | p04094 |
 | Ithome | 1 | raleigh 1 | p03247 |
 | Itin | 1 | raleigh 1 | p02060 |
 | Ituraei | 1 | raleigh 1 | p02105 |
@@ -12271,9 +13655,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Kiriathaima | 1 | raleigh 1 | p02348 |
 | Kiriathsepher | 1 | raleigh 1 | p02465 |
 | Kishon | 1 | prose 1 | note:event:deborah-and-barak:summary |
-| Kite | 1 | raleigh 1 | p01496 |
 | Kitron | 1 | raleigh 1 | p02010 |
 | Knaue | 1 | raleigh 1 | p01464 |
+| Knife | 1 | raleigh 1 | p04061 |
 | Knowest | 1 | raleigh 1 | p02614 |
 | Knowing | 1 | raleigh 1 | p03642 |
 | Kong | 1 | prose 1 | note:event:burns-arrives-hong-kong:summary |
@@ -12310,10 +13694,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Lambs | 1 | raleigh 1 | p01975 |
 | Lamentable | 1 | raleigh 1 | p02006 |
 | Lamperti | 1 | raleigh 1 | p02069 |
+| Lance | 1 | raleigh 1 | p04438 |
 | Lances | 1 | raleigh 1 | p03949 |
 | Landcome | 1 | raleigh 1 | p03375 |
 | Landside | 1 | raleigh 1 | p02048 |
 | Lanes | 1 | raleigh 1 | p03582 |
+| Langucdoc | 1 | raleigh 1 | p04040 |
 | Laodemia | 1 | raleigh 1 | p01083 |
 | Laodicene | 1 | raleigh 1 | p01605 |
 | Lapidem | 1 | raleigh 1 | p02628 |
@@ -12356,10 +13742,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Lehem | 1 | raleigh 1 | p02323 |
 | Leicestershire | 1 | raleigh 1 | p01274 |
 | Leigers | 1 | raleigh 1 | p03943 |
+| Lelages | 1 | raleigh 1 | p04034 |
 | Lemniae | 1 | raleigh 1 | p01191 |
 | Lemster | 1 | raleigh 1 | p02155 |
 | Leon | 1 | raleigh 1 | p00040 |
 | Leontes | 1 | raleigh 1 | p02080 |
+| Leontines | 1 | raleigh 1 | p04441 |
 | Leper | 1 | raleigh 1 | p03015 |
 | Leques | 1 | raleigh 1 | p01688 |
 | Leschem | 1 | raleigh 1 | p02093 |
@@ -12382,7 +13770,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Libycus | 1 | raleigh 1 | p02663 |
 | Libyes | 1 | raleigh 1 | p01338 |
 | Licinius | 1 | raleigh 1 | p00792 |
-| Lieutenantship | 1 | raleigh 1 | p02708 |
+| Lightning | 1 | raleigh 1 | p04065 |
 | Lightnings | 1 | raleigh 1 | p00993 |
 | Lights | 1 | raleigh 1 | p00801 |
 | Ligij | 1 | raleigh 1 | p01120 |
@@ -12408,11 +13796,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Lollard | 1 | prose 1 | note:event:william-sawtrey-burned:summary |
 | Lollards | 1 | prose 1 | note:person:john-wycliffe:summary |
 | Lombards | 1 | prose 1 | note:event:lombard-invasion-of-italy:summary |
-| London | 1 | raleigh 1 | p00023 |
 | Londoners | 1 | raleigh 1 | p00023 |
 | Longa | 1 | raleigh 1 | p03117 |
 | Longimanus | 1 | prose 1 | note:person:artaxerxes-artashasht:description |
 | Longinque | 1 | raleigh 1 | p01219 |
+| Looseth | 1 | raleigh 1 | p04377 |
 | Loraes | 1 | raleigh 1 | p00018 |
 | Lordhath | 1 | raleigh 1 | p01857 |
 | Lordships | 1 | raleigh 1 | p02898 |
@@ -12423,6 +13811,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Lubra | 1 | raleigh 1 | p01159 |
 | Lubratenu | 1 | raleigh 1 | p01159 |
 | Lucani | 1 | raleigh 1 | p01118 |
+| Lucania | 1 | raleigh 1 | p04425 |
 | Lucernam | 1 | raleigh 1 | p00058 |
 | Lucilius | 1 | raleigh 1 | p00898 |
 | Lucina | 1 | raleigh 1 | p02542 |
@@ -12442,10 +13831,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Lybanica | 1 | raleigh 1 | p02021 |
 | Lybian | 1 | raleigh 1 | p03690 |
 | Lybicus | 1 | raleigh 1 | p01084 |
+| Lycian | 1 | raleigh 1 | p04014 |
 | Lydda | 1 | raleigh 1 | p01338 |
 | Lyguria | 1 | raleigh 1 | p01126 |
 | Lylimachus | 1 | raleigh 1 | p00699 |
 | Lysanias | 1 | raleigh 1 | p01081 |
+| Lysimachia | 1 | raleigh 1 | p04393 |
+| Lytter | 1 | raleigh 1 | p04052 |
 | Maacah | 1 | raleigh 1 | p02381 |
 | Maachah | 1 | raleigh 1 | p02699 |
 | Maachathites | 1 | raleigh 1 | p02008 |
@@ -12458,6 +13850,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Maceda | 1 | raleigh 1 | p02321 |
 | Macedonie | 1 | raleigh 1 | p03655 |
 | Machathites | 1 | raleigh 1 | p02669 |
+| Machiauel | 1 | raleigh 1 | p04300 |
 | Machina | 1 | raleigh 1 | p01144 |
 | Machmata | 1 | raleigh 1 | p02145 |
 | Macicratis | 1 | raleigh 1 | p03274 |
@@ -12482,7 +13875,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Magicae | 1 | raleigh 1 | p01520 |
 | Magis | 1 | raleigh 1 | p01405 |
 | Magisteria | 1 | raleigh 1 | p01405 |
-| Magistracy | 1 | raleigh 1 | p00882 |
 | Magistratum | 1 | raleigh 1 | p01392 |
 | Magistris | 1 | raleigh 1 | p01662 |
 | Magnanimitie | 1 | raleigh 1 | p03856 |
@@ -12503,7 +13895,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Maidens | 1 | raleigh 1 | p02496 |
 | Maie | 1 | raleigh 1 | p01674 |
 | Maiestatem | 1 | raleigh 1 | p01971 |
-| Maiesticall | 1 | raleigh 1 | p03411 |
 | Maintainer | 1 | raleigh 1 | p01722 |
 | Majorcan | 1 | prose 1 | note:person:raymond-lull:summary |
 | Mais | 1 | raleigh 1 | p01233 |
@@ -12542,9 +13933,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Marchants | 1 | raleigh 1 | p03900 |
 | Marches | 1 | raleigh 1 | p03482 |
 | Marchesuan | 1 | raleigh 1 | p01674 |
+| Mardi | 1 | raleigh 1 | p04042 |
+| Mardons | 1 | raleigh 1 | p04026 |
 | Marethon | 1 | raleigh 1 | p01040 |
 | Margaret | 1 | raleigh 1 | p00043 |
-| Margarita | 1 | raleigh 1 | p01382 |
 | Margaritas | 1 | raleigh 1 | p01043 |
 | Margiani | 1 | raleigh 1 | p01177 |
 | Margianis | 1 | raleigh 1 | p01177 |
@@ -12559,6 +13951,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Married | 1 | prose 1 | note:person:esau:summary |
 | Marriner | 1 | raleigh 1 | p02587 |
 | Marronites | 1 | raleigh 1 | p01709 |
+| Marshalls | 1 | raleigh 1 | p04347 |
 | Marsians | 1 | raleigh 1 | p01516 |
 | Marsilius | 1 | raleigh 1 | p00880 |
 | Marsonane | 1 | raleigh 1 | p01674 |
@@ -12606,6 +13999,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Maygame | 1 | raleigh 1 | p03950 |
 | Mayhew | 1 | prose 1 | note:event:mayhew-mission-martha-s-vineyard:summary |
 | Mazada | 1 | raleigh 1 | p01199 |
+| Mazage | 1 | raleigh 1 | p04068 |
 | Mazar | 1 | raleigh 1 | p01655 |
 | McCheyne | 1 | prose 1 | note:event:mccheyne-bonar-mission:summary |
 | Mcsopotamia | 1 | raleigh 1 | p00245 |
@@ -12621,6 +14015,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Medaua | 1 | raleigh 1 | p02345 |
 | Mediani | 1 | raleigh 1 | p02117 |
 | Mediator | 1 | raleigh 1 | p01148 |
+| Mediatours | 1 | raleigh 1 | p04419 |
 | Medicines | 1 | raleigh 1 | p00033 |
 | Medieval | 1 | prose 1 | note:person:thomas-aquinas:summary |
 | Medioxumi | 1 | raleigh 1 | p01455 |
@@ -12643,6 +14038,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Melanesia | 1 | prose 1 | note:person:john-coleridge-patteson:summary |
 | Mello | 1 | raleigh 1 | p02240 |
 | Mellons | 1 | raleigh 1 | p01151 |
+| Members | 1 | raleigh 1 | p04015 |
 | Memphites | 1 | raleigh 1 | p01691 |
 | Memrim | 1 | raleigh 1 | p02353 |
 | Mendesium | 1 | raleigh 1 | p03694 |
@@ -12681,6 +14077,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mesopotamians | 1 | raleigh 1 | p03032 |
 | Mesos | 1 | raleigh 1 | p00949 |
 | Mesra | 1 | raleigh 1 | p02138 |
+| Message | 1 | raleigh 1 | p04340 |
 | Messages | 1 | raleigh 1 | p03234 |
 | Messall | 1 | raleigh 1 | p02073 |
 | Messeniacks | 1 | raleigh 1 | p00864 |
@@ -12709,18 +14106,20 @@ A name here is a capitalized word of at least three letters, not a function word
 | Migrom | 1 | raleigh 1 | p02440 |
 | Mijsia | 1 | raleigh 1 | p02587 |
 | Miletians | 1 | raleigh 1 | p03667 |
+| Miletum | 1 | raleigh 1 | p04051 |
 | Militem | 1 | raleigh 1 | p02060 |
 | Milites | 1 | raleigh 1 | p04000 |
 | Militum | 1 | raleigh 1 | p03141 |
+| Millan | 1 | raleigh 1 | p04370 |
 | Millanoise | 1 | raleigh 1 | p01496 |
 | Millet | 1 | raleigh 1 | p00971 |
 | Mills | 1 | raleigh 1 | p02066 |
 | Milyada | 1 | raleigh 1 | p01159 |
 | Mindfull | 1 | raleigh 1 | p03772 |
 | Minds | 1 | raleigh 1 | p00885 |
+| Minion | 1 | raleigh 1 | p04099 |
 | Minoan | 1 | prose 1 | note:event:minoan-civilization:summary |
 | Minor | 1 | raleigh 1 | p01159 |
-| Minoritie | 1 | raleigh 1 | p03337 |
 | Minutius | 1 | raleigh 1 | p00742 |
 | Minyaegens | 1 | raleigh 1 | p02754 |
 | Miracula | 1 | raleigh 1 | p02786 |
@@ -12752,7 +14151,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Moeonians | 1 | raleigh 1 | p01366 |
 | Moesia | 1 | raleigh 1 | p03900 |
 | Moffats | 1 | prose 1 | note:event:moffat-furlough-in-england:summary |
-| Mogor | 1 | raleigh 1 | p00975 |
 | Mole | 1 | raleigh 1 | p00027 |
 | Molo | 1 | raleigh 1 | p00778 |
 | Molossia | 1 | raleigh 1 | p01261 |
@@ -12771,6 +14169,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Monica | 1 | prose 1 | note:event:augustine-delayed-at-ostia:summary |
 | Monkes | 1 | raleigh 1 | p02226 |
 | Monkies | 1 | raleigh 1 | p01737 |
+| Monluct | 1 | raleigh 1 | p04007 |
 | Monolith | 1 | prose 1 | note:person:shalmaneser-iii:summary |
 | Montague | 1 | raleigh 1 | p00017 |
 | Montecorvino | 1 | prose 1 | note:event:montecorvino-in-beijing:summary |
@@ -12787,6 +14186,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Moscouia | 1 | raleigh 1 | p00038 |
 | Moscouian | 1 | raleigh 1 | p03332 |
 | Moscouians | 1 | raleigh 1 | p01242 |
+| Moscouite | 1 | raleigh 1 | p04058 |
 | Moscow | 1 | prose 1 | note:event:lutheran-church-in-moscow:summary |
 | Moset | 1 | raleigh 1 | p01057 |
 | Mosocheni | 1 | prose 1 | note:person:meshech:description |
@@ -12797,6 +14197,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mouer | 1 | raleigh 1 | p00801 |
 | Mounster | 1 | raleigh 1 | p02155 |
 | Mountain | 1 | raleigh 1 | p01191 |
+| Mountainers | 1 | raleigh 1 | p04052 |
 | Mountains | 1 | raleigh 1 | p00931 |
 | Mountanes | 1 | raleigh 1 | p01191 |
 | Mountaynous | 1 | raleigh 1 | p01692 |
@@ -12812,6 +14213,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Mughal | 1 | prose 1 | note:event:mughal-empire:summary |
 | Mule | 1 | raleigh 1 | p03387 |
 | Mulene | 1 | raleigh 1 | p01624 |
+| Multa | 1 | raleigh 1 | p04048 |
 | Multum | 1 | raleigh 1 | p00848 |
 | Mundi | 1 | raleigh 1 | p01619 |
 | Munitio | 1 | raleigh 1 | p02375 |
@@ -12823,7 +14225,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Muses | 1 | raleigh 1 | p00981 |
 | Music | 1 | prose 1 | note:event:surrey-gardens-disaster:summary |
 | Musicall | 1 | raleigh 1 | p01975 |
-| Muster | 1 | raleigh 1 | p03784 |
 | Mutiny | 1 | prose 1 | note:event:indian-mutiny:summary |
 | Muziris | 1 | prose 1 | note:event:church-at-muziris:summary |
 | Mycaenae | 1 | raleigh 1 | p02497 |
@@ -12847,6 +14248,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Nabuthodonosor | 1 | raleigh 1 | p03376 |
 | Nadagara | 1 | raleigh 1 | p00759 |
 | Naerden | 1 | raleigh 1 | p00043 |
+| Nagra | 1 | raleigh 1 | p04072 |
 | Nagracot | 1 | raleigh 1 | p01199 |
 | Nahairaijm | 1 | raleigh 1 | p02020 |
 | Nahaliel | 1 | raleigh 1 | p02350 |
@@ -12867,6 +14269,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Naphoth | 1 | raleigh 1 | p02166 |
 | Napolasa | 1 | raleigh 1 | p02228 |
 | Napoleon | 1 | prose 1 | note:event:napoleon-crowned-emperor:summary |
+| Nar | 1 | raleigh 1 | p04418 |
 | Nara | 1 | prose 1 | note:event:nara-capital:summary |
 | Narragas | 1 | raleigh 1 | p00968 |
 | Nassamones | 1 | raleigh 1 | p03976 |
@@ -12879,9 +14282,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Naval | 1 | prose 1 | note:person:allen-gardiner:summary |
 | Nauel | 1 | raleigh 1 | p00928 |
 | Naues | 1 | raleigh 1 | p01223 |
+| Nauic | 1 | raleigh 1 | p04272 |
+| Nauies | 1 | raleigh 1 | p04066 |
 | Nauigable | 1 | raleigh 1 | p00991 |
 | Nauigate | 1 | raleigh 1 | p00065 |
-| Nauigations | 1 | raleigh 1 | p01222 |
 | Nauigationum | 1 | raleigh 1 | p02060 |
 | Nauium | 1 | raleigh 1 | p01282 |
 | Naxij | 1 | raleigh 1 | p03682 |
@@ -12920,6 +14324,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Nesichthon | 1 | raleigh 1 | p01223 |
 | Nethinaei | 1 | raleigh 1 | p02439 |
 | Neutral | 1 | raleigh 1 | p03821 |
+| Neutralitie | 1 | raleigh 1 | p04350 |
 | Newgrange | 1 | prose 1 | note:event:newgrange-built:summary |
 | Neyper | 1 | raleigh 1 | p01180 |
 | Nguema | 1 | prose 1 | note:event:nguema-seizes-power:summary |
@@ -12958,7 +14363,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Nobilitate | 1 | raleigh 1 | p01413 |
 | Nobilium | 1 | raleigh 1 | p01443 |
 | Noblenesse | 1 | raleigh 1 | p01413 |
-| Nobles | 1 | raleigh 1 | p02046 |
 | Noblewoman | 1 | raleigh 1 | p03923 |
 | Nobrega | 1 | prose 1 | note:event:nobrega-mission-to-brazil:summary |
 | Nofolke | 1 | raleigh 1 | p00026 |
@@ -12969,7 +14373,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Nomina | 1 | raleigh 1 | p01093 |
 | Noone | 1 | raleigh 1 | p03981 |
 | Noph | 1 | raleigh 1 | p01655 |
-| Nora | 1 | raleigh 1 | p00657 |
 | Norse | 1 | prose 1 | note:person:leif-erikson:summary |
 | Northampton | 1 | raleigh 1 | p01274 |
 | Norther | 1 | raleigh 1 | p02289 |
@@ -12978,10 +14381,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Northwards | 1 | raleigh 1 | p02377 |
 | Norwaies | 1 | raleigh 1 | p02039 |
 | Nos | 1 | raleigh 1 | p01846 |
+| Noses | 1 | raleigh 1 | p04015 |
 | Notaries | 1 | raleigh 1 | p03645 |
 | Noua | 1 | raleigh 1 | p01365 |
 | Nouale | 1 | raleigh 1 | p00043 |
 | Nouares | 1 | raleigh 1 | p01411 |
+| Nouices | 1 | raleigh 1 | p04380 |
 | Nouioniagus | 1 | raleigh 1 | p00934 |
 | Noune | 1 | raleigh 1 | p00911 |
 | Nouogradskoy | 1 | raleigh 1 | p03332 |
@@ -13015,10 +14420,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Occulta | 1 | raleigh 1 | p00862 |
 | Oceana | 1 | raleigh 1 | p01287 |
 | Oceani | 1 | raleigh 1 | p00928 |
-| Oceano | 1 | raleigh 1 | p01223 |
 | Ochlocratia | 1 | raleigh 1 | p01403 |
 | Ocilis | 1 | raleigh 1 | p01159 |
 | Ocnotrius | 1 | raleigh 1 | p01120 |
+| Ocriculum | 1 | raleigh 1 | p04398 |
 | Octauius | 1 | raleigh 1 | p00798 |
 | Odoacer | 1 | prose 1 | note:event:death-of-odoacer:summary |
 | Odrysius | 1 | raleigh 1 | p02477 |
@@ -13036,6 +14441,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Oldcastle | 1 | prose 1 | note:event:oldcastle-rebellion:summary |
 | Olga | 1 | prose 1 | note:event:baptism-of-olga:summary |
 | Oligarchia | 1 | raleigh 1 | p01402 |
+| Oligarchie | 1 | raleigh 1 | p04123 |
 | Oliuae | 1 | raleigh 1 | p00932 |
 | Olophyxus | 1 | raleigh 1 | p03626 |
 | Olympia | 1 | raleigh 1 | p03056 |
@@ -13069,6 +14475,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Oraculorum | 1 | raleigh 1 | p01511 |
 | Oranges | 1 | raleigh 1 | p02356 |
 | Orationifuerat | 1 | raleigh 1 | p02433 |
+| Orations | 1 | raleigh 1 | p04073 |
 | Oratours | 1 | raleigh 1 | p03903 |
 | Orchards | 1 | raleigh 1 | p03410 |
 | Orchens | 1 | raleigh 1 | p01945 |
@@ -13079,12 +14486,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Orech | 1 | raleigh 1 | p01427 |
 | Oreg | 1 | raleigh 1 | p01427 |
 | Oregon | 1 | prose 1 | note:event:oregon-trail-mission:summary |
+| Orient | 1 | raleigh 1 | p04066 |
 | Orientalem | 1 | raleigh 1 | p00913 |
 | Orientalibus | 1 | raleigh 1 | p00961 |
 | Orientalis | 1 | raleigh 1 | p00913 |
-| Orientis | 1 | raleigh 1 | p01180 |
 | Orighteous | 1 | raleigh 1 | p00823 |
-| Ornaments | 1 | raleigh 1 | p01098 |
 | Orontius | 1 | raleigh 1 | p00840 |
 | Orphus | 1 | raleigh 1 | p00922 |
 | Orta | 1 | raleigh 1 | p01727 |
@@ -13103,13 +14509,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ounce | 1 | raleigh 1 | p01151 |
 | Ounces | 1 | raleigh 1 | p01040 |
 | Owles | 1 | raleigh 1 | p00877 |
-| Oxyartes | 1 | raleigh 1 | p01467 |
+| Oxidracans | 1 | raleigh 1 | p04074 |
 | Pactolus | 1 | raleigh 1 | p03272 |
 | Paedagogia | 1 | raleigh 1 | p01734 |
 | Pagani | 1 | raleigh 1 | p01447 |
-| Page | 1 | raleigh 1 | p02153 |
-| Pageant | 1 | raleigh 1 | p02514 |
-| Pageants | 1 | raleigh 1 | p03948 |
 | Pagidas | 1 | raleigh 1 | p02075 |
 | Pagis | 1 | raleigh 1 | p00961 |
 | Pagus | 1 | raleigh 1 | p01404 |
@@ -13125,7 +14528,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Palestine | 1 | raleigh 1 | p02051 |
 | Pallace | 1 | raleigh 1 | p00035 |
 | Palladium | 1 | raleigh 1 | p02619 |
-| Palliard | 1 | raleigh 1 | p02994 |
 | Palmae | 1 | raleigh 1 | p00972 |
 | Palmitto | 1 | raleigh 1 | p01737 |
 | Palmvrena | 1 | raleigh 1 | p01605 |
@@ -13141,32 +14543,39 @@ A name here is a capitalized word of at least three letters, not a function word
 | Papacy | 1 | prose 1 | note:event:innocent-iii-papacy:summary |
 | Papal | 1 | prose 1 | note:event:cum-deus-optimus:summary |
 | Papall | 1 | raleigh 1 | p00043 |
+| Papamena | 1 | raleigh 1 | p04038 |
 | Paphlagones | 1 | raleigh 1 | p01254 |
-| Paphos | 1 | raleigh 1 | p01455 |
 | Paphus | 1 | raleigh 1 | p02469 |
 | Papyrianae | 1 | raleigh 1 | p01844 |
+| Papyrij | 1 | raleigh 1 | p04412 |
 | Papyrus | 1 | prose 1 | note:event:kahun-medical-papyrus:summary |
 | Paradisi | 1 | raleigh 1 | p00966 |
 | Paradox | 1 | raleigh 1 | p01642 |
+| Paragna | 1 | raleigh 1 | p04036 |
 | Paraguay | 1 | prose 1 | note:person:wilfrid-barbrooke-grubb:summary |
 | Parai | 1 | raleigh 1 | p01143 |
 | Paralipomenon | 1 | raleigh 1 | p03141 |
 | Paralus | 1 | raleigh 1 | p01223 |
 | Param | 1 | raleigh 1 | p01871 |
 | Paramor | 1 | raleigh 1 | p01609 |
+| Paraná | 1 | prose 1 | note:person:ulrich-schmidel:description |
 | Parath | 1 | raleigh 1 | p00978 |
 | Pardon | 1 | raleigh 1 | p03047 |
 | Pardons | 1 | raleigh 1 | p00017 |
 | Pariedri | 1 | raleigh 1 | p01189 |
 | Parish | 1 | raleigh 1 | p01868 |
+| Parks | 1 | raleigh 1 | p04390 |
 | Parlie | 1 | raleigh 1 | p03777 |
 | Parlours | 1 | raleigh 1 | p03230 |
+| PARMENIONIS | 1 | raleigh 1 | p04048 |
 | Parnium | 1 | raleigh 1 | p02094 |
 | Paro | 1 | raleigh 1 | p01021 |
 | Parphar | 1 | raleigh 1 | p02406 |
+| Parramours | 1 | raleigh 1 | p04319 |
 | Parricide | 1 | raleigh 1 | p03686 |
 | Partholan | 1 | prose 1 | note:event:partholan-colonizes-ireland:summary |
 | Partners | 1 | raleigh 1 | p03027 |
+| Party | 1 | raleigh 1 | p04068 |
 | Paruo | 1 | raleigh 1 | p03936 |
 | Pasagardes | 1 | raleigh 1 | p03508 |
 | Pasi | 1 | raleigh 1 | p00968 |
@@ -13184,6 +14593,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Patience | 1 | raleigh 1 | p02615 |
 | Patient | 1 | raleigh 1 | p01609 |
 | Patientia | 1 | raleigh 1 | p02615 |
+| Patras | 1 | raleigh 1 | p04324 |
 | Patrem | 1 | raleigh 1 | p01971 |
 | Patriachs | 1 | raleigh 1 | p03373 |
 | Patrian | 1 | raleigh 1 | p01455 |
@@ -13199,6 +14609,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | PAVLO | 1 | raleigh 1 | p02484 |
 | Pay | 1 | raleigh 1 | p00043 |
 | Pbrygia | 1 | raleigh 1 | p03826 |
+| Peacocks | 1 | raleigh 1 | p04070 |
 | Pedestals | 1 | raleigh 1 | p02094 |
 | Peeces | 1 | raleigh 1 | p03950 |
 | Peere | 1 | raleigh 1 | p03343 |
@@ -13211,6 +14622,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Peloponnefus | 1 | raleigh 1 | p00605 |
 | Pelosa | 1 | raleigh 1 | p02228 |
 | Pembroke | 1 | prose 1 | note:event:whitefield-enters-oxford:summary |
+| Pen | 1 | raleigh 1 | p04061 |
 | Pencill | 1 | raleigh 1 | p01493 |
 | Peneus | 1 | raleigh 1 | p03885 |
 | Peniel | 1 | raleigh 1 | p02375 |
@@ -13226,8 +14638,11 @@ A name here is a capitalized word of at least three letters, not a function word
 | Percrius | 1 | raleigh 1 | p01603 |
 | Percutiens | 1 | raleigh 1 | p02064 |
 | Perdam | 1 | raleigh 1 | p00044 |
+| Perdiceas | 1 | raleigh 1 | p04111 |
+| Peremptorily | 1 | raleigh 1 | p04154 |
 | Periegesis | 1 | raleigh 1 | p01378 |
 | Perinthians | 1 | raleigh 1 | p03900 |
+| Period | 1 | raleigh 1 | p04112 |
 | Periods | 1 | raleigh 1 | p01676 |
 | Peripateticall | 1 | raleigh 1 | p01984 |
 | Periurer | 1 | raleigh 1 | p03252 |
@@ -13235,9 +14650,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Perorsi | 1 | raleigh 1 | p00985 |
 | Perpetua | 1 | prose 1 | note:event:martyrdom-of-perpetua-and-felicitas:summary |
 | Perry | 1 | prose 1 | note:event:perry-visits-japan:summary |
-| Persarum | 1 | raleigh 1 | p01492 |
 | Persecutor | 1 | raleigh 1 | p02876 |
-| Persidis | 1 | raleigh 1 | p03460 |
+| Perswader | 1 | raleigh 1 | p04121 |
 | Perugia | 1 | prose 1 | note:event:preacher-before-sultan-at-damietta:summary |
 | Peruvians | 1 | raleigh 1 | p02737 |
 | Peryardes | 1 | raleigh 1 | p01191 |
@@ -13245,11 +14659,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Pethor | 1 | raleigh 1 | p01388 |
 | Petigree | 1 | raleigh 1 | p01918 |
 | Petigrees | 1 | raleigh 1 | p01914 |
+| Petitioners | 1 | raleigh 1 | p04381 |
 | Petram | 1 | raleigh 1 | p02095 |
 | Petras | 1 | raleigh 1 | p01602 |
 | Peucerus | 1 | raleigh 1 | p01143 |
 | Phaenician | 1 | raleigh 1 | p01600 |
 | Phaenicians | 1 | raleigh 1 | p01084 |
+| Phalereus | 1 | raleigh 1 | p04323 |
 | Phalerus | 1 | raleigh 1 | p03645 |
 | Phallanx | 1 | raleigh 1 | p03951 |
 | Phantasie | 1 | raleigh 1 | p00880 |
@@ -13277,7 +14693,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Philtstims | 1 | raleigh 1 | p02677 |
 | Phinehas | 1 | prose 1 | note:event:battle-of-aphek:summary |
 | Phisicians | 1 | raleigh 1 | p03855 |
-| Phisicion | 1 | raleigh 1 | p03197 |
 | Phisick | 1 | raleigh 1 | p00057 |
 | Phisitian | 1 | raleigh 1 | p00035 |
 | Phisition | 1 | raleigh 1 | p03909 |
@@ -13303,11 +14718,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Piccolominie | 1 | raleigh 1 | p01474 |
 | Piceni | 1 | raleigh 1 | p01118 |
 | Picolomineus | 1 | raleigh 1 | p00829 |
+| Picque | 1 | raleigh 1 | p04007 |
 | Pidna | 1 | raleigh 1 | p03913 |
 | Pie | 1 | raleigh 1 | p03108 |
+| Piet | 1 | raleigh 1 | p04145 |
 | Pietas | 1 | raleigh 1 | p01575 |
 | Pihachcroth | 1 | raleigh 1 | p01696 |
-| Pikes | 1 | raleigh 1 | p03950 |
 | Pillory | 1 | raleigh 1 | p00057 |
 | Pilumnus | 1 | raleigh 1 | p01083 |
 | Pine | 1 | raleigh 1 | p01104 |
@@ -13323,9 +14739,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Pistolcts | 1 | raleigh 1 | p03950 |
 | Pitcher | 1 | raleigh 1 | p03339 |
 | Pithom | 1 | raleigh 1 | p01651 |
-| Pithon | 1 | raleigh 1 | p00678 |
 | Pixirates | 1 | raleigh 1 | p00978 |
 | Place | 1 | raleigh 1 | p02939 |
+| Placing | 1 | raleigh 1 | p04229 |
 | Placuit | 1 | raleigh 1 | p01206 |
 | Plancarpio | 1 | raleigh 1 | p01179 |
 | Plano | 1 | prose 1 | note:event:john-of-plano-carpini-mission:summary |
@@ -13339,7 +14755,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Platonikes | 1 | raleigh 1 | p00880 |
 | Players | 1 | raleigh 1 | p00054 |
 | Playes | 1 | raleigh 1 | p03495 |
+| Plea | 1 | raleigh 1 | p04095 |
 | Pleas | 1 | raleigh 1 | p01846 |
+| Plebeian | 1 | raleigh 1 | p04411 |
 | Plebiscita | 1 | raleigh 1 | p01844 |
 | Plentie | 1 | raleigh 1 | p02495 |
 | Ploughmen | 1 | raleigh 1 | p03003 |
@@ -13366,21 +14784,21 @@ A name here is a capitalized word of at least three letters, not a function word
 | Polonian | 1 | raleigh 1 | p01180 |
 | Polygamie | 1 | raleigh 1 | p01298 |
 | Polynesians | 1 | prose 1 | note:event:polynesians-reach-new-zealand:summary |
-| Polysperchons | 1 | raleigh 1 | p00661 |
+| Polyspherchon | 1 | raleigh 1 | p04174 |
+| Pometia | 1 | raleigh 1 | p04398 |
 | Pomfret | 1 | raleigh 1 | p00023 |
 | Pomoeria | 1 | raleigh 1 | p01136 |
 | Pomona | 1 | raleigh 1 | p00944 |
+| Pompilius | 1 | raleigh 1 | p04398 |
 | Ponds | 1 | raleigh 1 | p03003 |
 | Poniard | 1 | raleigh 1 | p02474 |
 | Ponti | 1 | raleigh 1 | p01189 |
 | Ponticam | 1 | raleigh 1 | p01231 |
 | Pontificall | 1 | raleigh 1 | p03972 |
 | Pontificio | 1 | raleigh 1 | p01526 |
-| Pontius | 1 | prose 1 | note:event:pontius-pilate-governor:summary |
 | Pooles | 1 | raleigh 1 | p01217 |
 | Popedome | 1 | raleigh 1 | p02923 |
 | Poperie | 1 | raleigh 1 | p01868 |
-| Popular | 1 | raleigh 1 | p02197 |
 | Popularity | 1 | raleigh 1 | p00009 |
 | Populus | 1 | raleigh 1 | p01394 |
 | Porches | 1 | raleigh 1 | p03174 |
@@ -13419,6 +14837,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Praeter | 1 | raleigh 1 | p00865 |
 | Prayer | 1 | raleigh 1 | p00852 |
 | Prè | 1 | raleigh 1 | p00039 |
+| Precedencie | 1 | raleigh 1 | p04141 |
 | Precept | 1 | raleigh 1 | p01675 |
 | Predictions | 1 | raleigh 1 | p00858 |
 | Prelate | 1 | raleigh 1 | p03126 |
@@ -13430,16 +14849,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Prerogatiues | 1 | raleigh 1 | p01845 |
 | Presidentship | 1 | raleigh 1 | p03821 |
 | Prestigiators | 1 | raleigh 1 | p01975 |
+| Pretenders | 1 | raleigh 1 | p04094 |
 | Pretending | 1 | raleigh 1 | p03782 |
 | Preterition | 1 | raleigh 1 | p00157 |
 | Pretour | 1 | raleigh 1 | p03266 |
 | Pricsts | 1 | raleigh 1 | p02810 |
-| Pride | 1 | raleigh 1 | p01016 |
 | Priestes | 1 | raleigh 1 | p01153 |
 | Priestly | 1 | raleigh 1 | p03015 |
 | Primacie | 1 | raleigh 1 | p02036 |
 | Prime | 1 | raleigh 1 | p01175 |
 | Primitiue | 1 | raleigh 1 | p02221 |
+| Princesses | 1 | raleigh 1 | p04006 |
 | Principe | 1 | raleigh 1 | p01407 |
 | Principia | 1 | raleigh 1 | p00057 |
 | Principio | 1 | raleigh 1 | p00809 |
@@ -13472,23 +14892,25 @@ A name here is a capitalized word of at least three letters, not a function word
 | Prophetam | 1 | raleigh 1 | p01129 |
 | Prophetia | 1 | raleigh 1 | p01465 |
 | Propont | 1 | raleigh 1 | p03810 |
+| Proportionable | 1 | raleigh 1 | p04073 |
 | Proprietas | 1 | raleigh 1 | p01392 |
 | Proprietie | 1 | raleigh 1 | p01392 |
 | Prosopites | 1 | raleigh 1 | p03694 |
+| Prosperitie | 1 | raleigh 1 | p04243 |
 | Prosperity | 1 | raleigh 1 | p00003 |
 | Protagoras | 1 | raleigh 1 | p01069 |
 | Protaidis | 1 | raleigh 1 | p01653 |
-| Protectorship | 1 | raleigh 1 | p00659 |
 | Protests | 1 | prose 1 | note:event:tiananmen-protests:summary |
 | Protogenia | 1 | raleigh 1 | p01083 |
 | Proude | 1 | raleigh 1 | p02046 |
 | Prouerbe | 1 | raleigh 1 | p03194 |
 | Prouerbes | 1 | raleigh 1 | p02788 |
-| Prouided | 1 | raleigh 1 | p00049 |
 | Prouident | 1 | raleigh 1 | p03856 |
 | Prouidentia | 1 | raleigh 1 | p00070 |
 | Prouidentiam | 1 | raleigh 1 | p00058 |
+| Prouiders | 1 | raleigh 1 | p04399 |
 | Prouinciae | 1 | raleigh 1 | p02027 |
+| Provincial | 1 | prose 1 | note:person:aspastes:description |
 | Prouision | 1 | raleigh 1 | p03806 |
 | Prow | 1 | raleigh 1 | p03763 |
 | Prowe | 1 | raleigh 1 | p02470 |
@@ -13502,6 +14924,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Ptolemaeus | 1 | prose 1 | note:person:inachus:summary |
 | Ptolemaic | 1 | prose 1 | note:person:cleopatra:summary |
 | Ptolemais | 1 | raleigh 1 | p01344 |
+| Ptolemys | 1 | prose 1 | note:person:laomedon-ruler-of-syria:description |
+| Ptolomeis | 1 | raleigh 1 | p04098 |
 | Ptolomtes | 1 | raleigh 1 | p01333 |
 | Puah | 1 | prose 1 | note:event:tola-judges-israel:summary |
 | Publius | 1 | raleigh 1 | p00784 |
@@ -13511,6 +14935,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Pulu | 1 | prose 1 | note:person:tiglath-pileser-iii:description |
 | Punica | 1 | raleigh 1 | p02043 |
 | Punon | 1 | raleigh 1 | p01878 |
+| Pupill | 1 | raleigh 1 | p04317 |
 | Puppers | 1 | raleigh 1 | p02002 |
 | Purim | 1 | raleigh 1 | p03702 |
 | Puritans | 1 | prose 1 | note:event:massachusetts-bay-colony:summary |
@@ -13519,6 +14944,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Purvey | 1 | prose 1 | note:event:wycliffe-bible-completed:summary |
 | Puteus | 1 | raleigh 1 | p01313 |
 | Putting | 1 | raleigh 1 | p03447 |
+| Pylae | 1 | prose 1 | note:person:ariobarzanes:description |
+| Pyloe | 1 | raleigh 1 | p04014 |
 | Pyndarus | 1 | raleigh 1 | p00922 |
 | Pyongyang | 1 | prose 1 | note:event:korean-pentecost:summary |
 | Pyrate | 1 | raleigh 1 | p02490 |
@@ -13530,6 +14957,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Pythagorian | 1 | raleigh 1 | p01979 |
 | Pythagorians | 1 | raleigh 1 | p00898 |
 | Pythian | 1 | raleigh 1 | p03898 |
+| Pythons | 1 | raleigh 1 | p04113 |
+| PYYRRHVS | 1 | raleigh 1 | p04459 |
 | Qarqar | 1 | prose 1 | note:person:shalmaneser-iii:description |
 | Qin | 1 | prose 1 | note:event:qin-unification-of-china:summary |
 | Qing | 1 | prose 1 | note:event:qing-dynasty:summary |
@@ -13539,8 +14968,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Quando | 1 | raleigh 1 | p03414 |
 | Quanta | 1 | raleigh 1 | p03495 |
 | Quarrells | 1 | raleigh 1 | p00737 |
-| Quarrels | 1 | raleigh 1 | p00656 |
 | Quarum | 1 | raleigh 1 | p00862 |
+| Quas | 1 | raleigh 1 | p04030 |
 | Quasi | 1 | raleigh 1 | p00875 |
 | Quercetum | 1 | raleigh 1 | p02117 |
 | Question | 1 | raleigh 1 | p01518 |
@@ -13570,6 +14999,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Rakiagh | 1 | raleigh 1 | p00839 |
 | Ramathaim | 1 | raleigh 1 | p02437 |
 | Ramban | 1 | raleigh 1 | p00912 |
+| Rampiers | 1 | raleigh 1 | p04345 |
 | Rampire | 1 | raleigh 1 | p01531 |
 | Ramula | 1 | raleigh 1 | p02232 |
 | Rangoon | 1 | prose 1 | note:event:judsons-arrive-in-rangoon:summary |
@@ -13582,12 +15012,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Rarotonga | 1 | prose 1 | note:event:williams-reaches-rarotonga:summary |
 | Rarotongan | 1 | prose 1 | note:event:rarotongan-new-testament:summary |
 | Rases | 1 | raleigh 1 | p02419 |
+| Ratements | 1 | raleigh 1 | p04398 |
 | Rationall | 1 | raleigh 1 | p00891 |
 | Rattles | 1 | raleigh 1 | p01084 |
 | Rauen | 1 | raleigh 1 | p00859 |
 | Rauishment | 1 | raleigh 1 | p01761 |
 | Raymond | 1 | raleigh 1 | p01484 |
 | Raysin | 1 | raleigh 1 | p01182 |
+| Rebel | 1 | prose 1 | note:person:arimazes:description |
 | Rebla | 1 | raleigh 1 | p03352 |
 | Reblath | 1 | raleigh 1 | p03352 |
 | Reccath | 1 | raleigh 1 | p02117 |
@@ -13599,7 +15031,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Redeemer | 1 | prose 1 | note:event:the-fall:description |
 | Reede | 1 | raleigh 1 | p03212 |
 | Reeds | 1 | raleigh 1 | p00988 |
+| Refert | 1 | raleigh 1 | p04088 |
 | Reformer | 1 | prose 1 | note:person:martin-bucer:summary |
+| Regal | 1 | prose 1 | note:person:lucius-papyrius-cursor:description |
 | Regale | 1 | raleigh 1 | p01607 |
 | Regalitie | 1 | raleigh 1 | p02990 |
 | Regarding | 1 | raleigh 1 | p01430 |
@@ -13617,8 +15051,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Reguii | 1 | raleigh 1 | p01997 |
 | Regular | 1 | raleigh 1 | p03041 |
 | Regum | 1 | raleigh 1 | p01443 |
+| Regumque | 1 | raleigh 1 | p04066 |
 | Rehoboth | 1 | raleigh 1 | p01434 |
 | Reigne | 1 | raleigh 1 | p02989 |
+| Reinerus | 1 | raleigh 1 | p04261 |
 | Reioyce | 1 | raleigh 1 | p01361 |
 | Rekam | 1 | raleigh 1 | p01937 |
 | Relicta | 1 | raleigh 1 | p02231 |
@@ -13640,7 +15076,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Rephei | 1 | raleigh 1 | p01254 |
 | Rephidim | 1 | raleigh 1 | p00985 |
 | Replete | 1 | raleigh 1 | p00907 |
-| Report | 1 | raleigh 1 | p01118 |
 | Republica | 1 | raleigh 1 | p00824 |
 | Request | 1 | raleigh 1 | p00039 |
 | Rereward | 1 | raleigh 1 | p01864 |
@@ -13655,7 +15090,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Retractations | 1 | raleigh 1 | p00874 |
 | Return | 1 | prose 1 | note:event:cyrus-decree-of-return:description |
 | Returnes | 1 | raleigh 1 | p02736 |
-| Returning | 1 | raleigh 1 | p02138 |
 | Reuenger | 1 | raleigh 1 | p00051 |
 | Reuennues | 1 | raleigh 1 | p03180 |
 | Reuerend | 1 | raleigh 1 | p00009 |
@@ -13689,12 +15123,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Riner | 1 | raleigh 1 | p02377 |
 | Rinocura | 1 | raleigh 1 | p02301 |
 | Rio | 1 | prose 1 | note:event:first-protestant-church-brazil:summary |
+| Riot | 1 | raleigh 1 | p04078 |
 | Riphaei | 1 | raleigh 1 | p01180 |
 | Ripheans | 1 | prose 1 | note:person:riphath:description |
 | Rise | 1 | raleigh 1 | p01871 |
 | Robberies | 1 | raleigh 1 | p02547 |
 | Robbers | 1 | raleigh 1 | p01232 |
 | Robbine | 1 | raleigh 1 | p01146 |
+| Rodians | 1 | raleigh 1 | p04354 |
 | Roe | 1 | raleigh 1 | p02679 |
 | Roially | 1 | raleigh 1 | p02060 |
 | Romana | 1 | raleigh 1 | p00057 |
@@ -13704,14 +15140,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Rose | 1 | raleigh 1 | p00027 |
 | Roth | 1 | raleigh 1 | p02368 |
 | Rouers | 1 | raleigh 1 | p03782 |
+| Rouersouer | 1 | raleigh 1 | p04408 |
 | Rowers | 1 | raleigh 1 | p01023 |
+| Royallbloud | 1 | raleigh 1 | p04225 |
 | Royals | 1 | raleigh 1 | p03950 |
 | Royaltie | 1 | raleigh 1 | p02762 |
+| Royalties | 1 | raleigh 1 | p04298 |
 | Rubaga | 1 | prose 1 | note:event:mackay-arrives-at-rubaga:summary |
 | Rubicon | 1 | prose 1 | note:event:caesar-crosses-the-rubicon:summary |
 | Rubie | 1 | raleigh 1 | p00049 |
 | Rudder | 1 | raleigh 1 | p00844 |
-| Ruffians | 1 | raleigh 1 | p01813 |
 | Rules | 1 | raleigh 1 | p01465 |
 | Runnegates | 1 | raleigh 1 | p01018 |
 | Russes | 1 | raleigh 1 | p03332 |
@@ -13739,6 +15177,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sabyne | 1 | raleigh 1 | p03266 |
 | Sacaea | 1 | raleigh 1 | p03474 |
 | Sacaeans | 1 | raleigh 1 | p03474 |
+| Sacans | 1 | raleigh 1 | p04065 |
 | Sacapene | 1 | raleigh 1 | p01176 |
 | Saccae | 1 | raleigh 1 | p01177 |
 | Saccaei | 1 | raleigh 1 | p02400 |
@@ -13746,12 +15185,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sacchar | 1 | raleigh 1 | p02079 |
 | Saccis | 1 | raleigh 1 | p01177 |
 | Sachrona | 1 | raleigh 1 | p02289 |
+| Sacramentall | 1 | raleigh 1 | p04370 |
 | Sacrificer | 1 | raleigh 1 | p01431 |
 | Sacriledge | 1 | raleigh 1 | p03203 |
 | Sacrilegers | 1 | raleigh 1 | p03889 |
 | Sacris | 1 | raleigh 1 | p00987 |
 | Saddles | 1 | raleigh 1 | p03682 |
 | Sadducees | 1 | raleigh 1 | p02391 |
+| Saemnites | 1 | raleigh 1 | p04427 |
 | Saepius | 1 | raleigh 1 | p01857 |
 | Saffra | 1 | raleigh 1 | p02128 |
 | Sagarenatum | 1 | raleigh 1 | p01175 |
@@ -13794,8 +15235,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Samron | 1 | raleigh 1 | p02242 |
 | Samsons | 1 | raleigh 1 | p02564 |
 | Samuell | 1 | raleigh 1 | p00026 |
+| Samus | 1 | raleigh 1 | p04075 |
 | Samyras | 1 | raleigh 1 | p01223 |
 | Sancho | 1 | raleigh 1 | p00038 |
+| Sanctity | 1 | raleigh 1 | p04066 |
 | SANCTO | 1 | raleigh 1 | p00785 |
 | Sanctuaric | 1 | raleigh 1 | p02590 |
 | Sand | 1 | raleigh 1 | p03554 |
@@ -13820,6 +15263,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sarara | 1 | raleigh 1 | p02284 |
 | Sardeua | 1 | raleigh 1 | p03799 |
 | Sarid | 1 | raleigh 1 | p02129 |
+| Sarke | 1 | raleigh 1 | p04061 |
 | Sarmatarum | 1 | raleigh 1 | p01254 |
 | Sarmatiam | 1 | raleigh 1 | p01180 |
 | Sarmatian | 1 | raleigh 1 | p01180 |
@@ -13831,13 +15275,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Satans | 1 | raleigh 1 | p02551 |
 | Satar | 1 | raleigh 1 | p03104 |
 | Sathan | 1 | raleigh 1 | p00882 |
-| Satrapae | 1 | raleigh 1 | p01442 |
 | Satrape | 1 | raleigh 1 | p01607 |
+| Satrapene | 1 | raleigh 1 | p04009 |
 | Satrapes | 1 | raleigh 1 | p03562 |
 | Saturn | 1 | raleigh 1 | p02038 |
 | Saturnia | 1 | raleigh 1 | p01120 |
 | Sauage | 1 | raleigh 1 | p03266 |
-| Sauages | 1 | raleigh 1 | p02814 |
 | Sauona | 1 | raleigh 1 | p01083 |
 | Savoy | 1 | prose 1 | note:event:piedmont-easter-massacre:summary |
 | Sawces | 1 | raleigh 1 | p01038 |
@@ -13852,13 +15295,15 @@ A name here is a capitalized word of at least three letters, not a function word
 | Scarabaeus | 1 | raleigh 1 | p02485 |
 | Scarabies | 1 | raleigh 1 | p02485 |
 | Sceleribus | 1 | raleigh 1 | p03777 |
+| Scenes | 1 | raleigh 1 | p04341 |
 | Schandalium | 1 | raleigh 1 | p02065 |
 | Schander | 1 | raleigh 1 | p02065 |
 | Schenite | 1 | raleigh 1 | p00949 |
 | Schismaticall | 1 | raleigh 1 | p03172 |
 | Scholastica | 1 | raleigh 1 | p01430 |
+| Scholers | 1 | raleigh 1 | p04432 |
 | Scholiast | 1 | raleigh 1 | p02043 |
-| Schollers | 1 | raleigh 1 | p03040 |
+| Schoolemaster | 1 | raleigh 1 | p04407 |
 | SchooleMistresse | 1 | raleigh 1 | p00046 |
 | Scias | 1 | raleigh 1 | p02769 |
 | Scillitan | 1 | prose 1 | note:event:scillitan-martyrs:summary |
@@ -13870,6 +15315,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Scribo | 1 | raleigh 1 | p02769 |
 | Scripsisse | 1 | raleigh 1 | p01046 |
 | Scripturae | 1 | raleigh 1 | p01464 |
+| Scripturis | 1 | raleigh 1 | p04145 |
 | Sctiptures | 1 | raleigh 1 | p01587 |
 | Scutchions | 1 | raleigh 1 | p02187 |
 | Scyracuse | 1 | raleigh 1 | p01157 |
@@ -13891,12 +15337,10 @@ A name here is a capitalized word of at least three letters, not a function word
 | Secedens | 1 | raleigh 1 | p01104 |
 | Sechemum | 1 | raleigh 1 | p02149 |
 | Secretaries | 1 | raleigh 1 | p01040 |
-| Secretary | 1 | raleigh 1 | p00043 |
 | Sect | 1 | raleigh 1 | p00865 |
 | Sectaries | 1 | raleigh 1 | p01868 |
 | Sedar | 1 | raleigh 1 | p01368 |
 | Sede | 1 | raleigh 1 | p02727 |
-| See | 1 | prose 1 | note:person:demetrius-son-of-antiochus-the-great:description |
 | Seede | 1 | raleigh 1 | p03143 |
 | Seeds | 1 | raleigh 1 | p01520 |
 | Seeking | 1 | raleigh 1 | p03379 |
@@ -13908,6 +15352,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Seilax | 1 | raleigh 1 | p00979 |
 | Selcucus | 1 | raleigh 1 | p00777 |
 | Selencia | 1 | raleigh 1 | p00949 |
+| Selencus | 1 | raleigh 1 | p04434 |
 | Selep | 1 | raleigh 1 | p01375 |
 | Selet | 1 | raleigh 1 | p01070 |
 | Seleuciam | 1 | raleigh 1 | p00949 |
@@ -13960,7 +15405,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Seuenthly | 1 | raleigh 1 | p03537 |
 | Seuerinus | 1 | raleigh 1 | p00912 |
 | Seung | 1 | prose 1 | note:event:first-christian-contact-korea:summary |
-| Seuthes | 1 | raleigh 1 | p01074 |
 | Sexe | 1 | raleigh 1 | p01013 |
 | Shabaei | 1 | raleigh 1 | p01332 |
 | Shabaka | 1 | prose 1 | note:person:sabacos:summary |
@@ -14020,6 +15464,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Silke | 1 | raleigh 1 | p01258 |
 | Silkes | 1 | raleigh 1 | p01413 |
 | Siloe | 1 | raleigh 1 | p03225 |
+| Siluershields | 1 | raleigh 1 | p04219 |
 | Siluij | 1 | raleigh 1 | p02745 |
 | Sim | 1 | raleigh 1 | p01323 |
 | Similia | 1 | raleigh 1 | p03858 |
@@ -14041,6 +15486,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sirbonis | 1 | raleigh 1 | p01340 |
 | Sirnames | 1 | raleigh 1 | p01079 |
 | Sissithrus | 1 | raleigh 1 | p01123 |
+| Sisyonians | 1 | raleigh 1 | p04269 |
 | Sitarchies | 1 | raleigh 1 | p02166 |
 | Sitnath | 1 | raleigh 1 | p01010 |
 | Siuan | 1 | raleigh 1 | p01674 |
@@ -14058,7 +15504,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Smyth | 1 | raleigh 1 | p02647 |
 | Snake | 1 | raleigh 1 | p03919 |
 | Snakes | 1 | raleigh 1 | p01516 |
-| Snow | 1 | raleigh 1 | p02078 |
 | Sobah | 1 | raleigh 1 | p02093 |
 | Sobekhotep | 1 | prose 1 | note:event:death-of-concharis:summary |
 | Socho | 1 | raleigh 1 | p03086 |
@@ -14066,16 +15511,18 @@ A name here is a capitalized word of at least three letters, not a function word
 | Societies | 1 | raleigh 1 | p00862 |
 | Soco | 1 | raleigh 1 | p02321 |
 | Sodomite | 1 | raleigh 1 | p01614 |
+| Sodomiticall | 1 | raleigh 1 | p04040 |
 | Soducene | 1 | raleigh 1 | p01176 |
 | Sogane | 1 | raleigh 1 | p02402 |
+| Sogdian | 1 | raleigh 1 | p04063 |
 | Sogdiani | 1 | raleigh 1 | p01177 |
 | Sogdianis | 1 | raleigh 1 | p01177 |
-| Sogdians | 1 | raleigh 1 | p00640 |
 | Soldane | 1 | raleigh 1 | p02408 |
 | Soldanes | 1 | raleigh 1 | p03168 |
 | Soldens | 1 | raleigh 1 | p03190 |
 | Soldier | 1 | prose 1 | note:person:martin-of-tours:summary |
 | Solemnities | 1 | raleigh 1 | p01676 |
+| Solicitors | 1 | raleigh 1 | p04403 |
 | Solima | 1 | raleigh 1 | p02442 |
 | Solitude | 1 | raleigh 1 | p00949 |
 | Solius | 1 | raleigh 1 | p01523 |
@@ -14086,7 +15533,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sommer | 1 | raleigh 1 | p03819 |
 | Songs | 1 | raleigh 1 | p03249 |
 | Sonneraigned | 1 | raleigh 1 | p03132 |
-| Soothsayers | 1 | raleigh 1 | p01499 |
 | Sophene | 1 | raleigh 1 | p02021 |
 | Sophistae | 1 | raleigh 1 | p01975 |
 | Sophistes | 1 | raleigh 1 | p01475 |
@@ -14099,6 +15545,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sorrowes | 1 | raleigh 1 | p01066 |
 | Sothis | 1 | prose 1 | note:event:death-of-concharis:description |
 | Soucraignetie | 1 | raleigh 1 | p03121 |
+| Soudiers | 1 | raleigh 1 | p04455 |
 | Souer | 1 | raleigh 1 | p00043 |
 | Soueraigetie | 1 | raleigh 1 | p03024 |
 | Soueraignety | 1 | raleigh 1 | p03933 |
@@ -14106,6 +15553,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Soueraignty | 1 | raleigh 1 | p01624 |
 | Soviet | 1 | prose 1 | note:event:fall-of-the-soviet-union:summary |
 | Soul | 1 | raleigh 1 | p03806 |
+| Souldieridly | 1 | raleigh 1 | p04246 |
 | Souldiership | 1 | raleigh 1 | p03847 |
 | Southerne | 1 | raleigh 1 | p01199 |
 | Southwestward | 1 | raleigh 1 | p01262 |
@@ -14131,19 +15579,24 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sphernaim | 1 | raleigh 1 | p03134 |
 | Spice | 1 | raleigh 1 | p00949 |
 | Spicery | 1 | raleigh 1 | p00986 |
+| Spilamenes | 1 | raleigh 1 | p04059 |
 | Spirita | 1 | raleigh 1 | p00808 |
 | Spiritual | 1 | prose 1 | note:event:kuruman-awakening:summary |
 | Spiritualis | 1 | raleigh 1 | p00064 |
 | Spowts | 1 | raleigh 1 | p01134 |
+| Spurn | 1 | raleigh 1 | p04007 |
 | Squadron | 1 | raleigh 1 | p01864 |
 | Square | 1 | prose 1 | note:event:tiananmen-protests:summary |
 | Stabaei | 1 | raleigh 1 | p01332 |
 | Stadia | 1 | raleigh 1 | p03500 |
 | Stages | 1 | raleigh 1 | p02017 |
+| Stagge | 1 | raleigh 1 | p04402 |
 | Stags | 1 | raleigh 1 | p02983 |
+| Stale | 1 | raleigh 1 | p04193 |
 | Stales | 1 | raleigh 1 | p03791 |
 | Standards | 1 | raleigh 1 | p01866 |
 | Standing | 1 | raleigh 1 | p03582 |
+| Stanes | 1 | raleigh 1 | p04070 |
 | Stanles | 1 | raleigh 1 | p00025 |
 | Stanley | 1 | prose 1 | note:event:stanley-meets-mutesa:summary |
 | Stannerie | 1 | raleigh 1 | p01834 |
@@ -14155,6 +15608,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Statute | 1 | raleigh 1 | p01847 |
 | Stay | 1 | raleigh 1 | p03555 |
 | Steaen | 1 | prose 1 | note:person:steaen-gama:description |
+| Steeds | 1 | raleigh 1 | p04403 |
 | Stele | 1 | prose 1 | note:person:ben-hadad-son-of-hazael:description |
 | Sterne | 1 | raleigh 1 | p00844 |
 | Stewards | 1 | raleigh 1 | p03168 |
@@ -14165,24 +15619,28 @@ A name here is a capitalized word of at least three letters, not a function word
 | Stonie | 1 | raleigh 1 | p01659 |
 | Storke | 1 | raleigh 1 | p01496 |
 | Storm | 1 | prose 1 | note:event:newton-greyhound-storm:summary |
+| Storme | 1 | raleigh 1 | p04065 |
 | Strasbourg | 1 | prose 1 | note:person:martin-bucer:summary |
 | Straton | 1 | raleigh 1 | p02164 |
 | Stratons | 1 | raleigh 1 | p01342 |
 | Streets | 1 | raleigh 1 | p03582 |
 | Strozius | 1 | raleigh 1 | p01126 |
 | Strozzius | 1 | raleigh 1 | p01040 |
+| Strumpet | 1 | raleigh 1 | p04018 |
 | Strumpets | 1 | raleigh 1 | p03950 |
 | Stuckius | 1 | raleigh 1 | p01137 |
 | Stymphalis | 1 | raleigh 1 | p02663 |
 | Styx | 1 | raleigh 1 | p03104 |
 | Subdititenentur | 1 | raleigh 1 | p01854 |
 | Subimbre | 1 | raleigh 1 | p02162 |
+| Subsidies | 1 | raleigh 1 | p04398 |
 | Substitutes | 1 | raleigh 1 | p00852 |
 | Substracting | 1 | raleigh 1 | p03392 |
 | Suburbs | 1 | raleigh 1 | p03567 |
 | Succeeded | 1 | prose 1 | note:person:diabies:summary |
 | Succims | 1 | raleigh 1 | p02814 |
 | Succubi | 1 | raleigh 1 | p01052 |
+| Suessa | 1 | raleigh 1 | p04398 |
 | Suetha | 1 | raleigh 1 | p02400 |
 | Suffragan | 1 | raleigh 1 | p02231 |
 | Suffragane | 1 | raleigh 1 | p02138 |
@@ -14192,6 +15650,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Suites | 1 | raleigh 1 | p02400 |
 | Suitis | 1 | raleigh 1 | p02400 |
 | Sulla | 1 | prose 1 | note:event:sulla-dictatorship:summary |
+| Sulphure | 1 | raleigh 1 | p04301 |
 | Sum | 1 | raleigh 1 | p01627 |
 | Summa | 1 | raleigh 1 | p01632 |
 | Summi | 1 | raleigh 1 | p00805 |
@@ -14209,11 +15668,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sura | 1 | prose 1 | note:event:dispersion:description |
 | Susannah | 1 | prose 1 | note:event:spurgeon-marriage:summary |
 | Susian | 1 | raleigh 1 | p01240 |
+| Susoeidoe | 1 | raleigh 1 | p04014 |
 | Swannes | 1 | raleigh 1 | p00052 |
 | Swart | 1 | raleigh 1 | p01253 |
 | Sweden | 1 | prose 1 | note:event:anskar-mission-to-sweden:summary |
 | Swedes | 1 | prose 1 | note:person:anskar:summary |
+| Swinish | 1 | raleigh 1 | p04079 |
 | Swiss | 1 | prose 1 | note:person:pierre-viret:summary |
+| Sycion | 1 | raleigh 1 | p04324 |
 | Sycionians | 1 | raleigh 1 | p01753 |
 | Sycon | 1 | raleigh 1 | p01323 |
 | Sycophanta | 1 | raleigh 1 | p02027 |
@@ -14228,6 +15690,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Syra | 1 | raleigh 1 | p02398 |
 | Syracena | 1 | raleigh 1 | p01242 |
 | Syracusanes | 1 | raleigh 1 | p03164 |
+| Syracusans | 1 | raleigh 1 | p04441 |
 | Syraphoenices | 1 | raleigh 1 | p02021 |
 | Syriac | 1 | raleigh 1 | p00960 |
 | Syriake | 1 | raleigh 1 | p02391 |
@@ -14239,13 +15702,14 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sythe | 1 | raleigh 1 | p01671 |
 | Tabeera | 1 | raleigh 1 | p01873 |
 | Tahnes | 1 | raleigh 1 | p01654 |
+| Taitor | 1 | raleigh 1 | p04026 |
+| Taking | 1 | raleigh 1 | p04444 |
 | Talent | 1 | raleigh 1 | p03294 |
 | Tales | 1 | raleigh 1 | p01082 |
 | Talici | 1 | raleigh 1 | p01083 |
 | Tally | 1 | raleigh 1 | p01676 |
 | Tam | 1 | raleigh 1 | p02773 |
 | Tamen | 1 | raleigh 1 | p01069 |
-| Tamerlane | 1 | raleigh 1 | p00054 |
 | Tamuz | 1 | raleigh 1 | p01674 |
 | Tanaac | 1 | raleigh 1 | p02161 |
 | Tang | 1 | prose 1 | note:event:end-of-tang-dynasty:summary |
@@ -14254,6 +15718,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Taphna | 1 | raleigh 1 | p02329 |
 | Taphuach | 1 | raleigh 1 | p02241 |
 | Tapius | 1 | raleigh 1 | p01653 |
+| Tarentine | 1 | raleigh 1 | p04423 |
 | Targetiers | 1 | raleigh 1 | p02845 |
 | Targum | 1 | raleigh 1 | p00810 |
 | Tarquinians | 1 | raleigh 1 | p03665 |
@@ -14277,6 +15742,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tbebanum | 1 | raleigh 1 | p01976 |
 | Teacher | 1 | raleigh 1 | p00073 |
 | Teaching | 1 | prose 1 | note:event:teaching-of-the-twelve-apostles:summary |
+| Teame | 1 | raleigh 1 | p04024 |
 | Teber | 1 | raleigh 1 | p02534 |
 | Tebeth | 1 | raleigh 1 | p01674 |
 | Teches | 1 | raleigh 1 | p03803 |
@@ -14300,7 +15766,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tempted | 1 | prose 1 | note:event:the-fall:summary |
 | Tenant | 1 | raleigh 1 | p01625 |
 | Tenants | 1 | raleigh 1 | p03828 |
+| Tenedian | 1 | prose 1 | note:person:phoenix-of-tenedos:description |
 | Tenens | 1 | raleigh 1 | p01518 |
+| Tenidian | 1 | raleigh 1 | p04154 |
 | Tenor | 1 | raleigh 1 | p01280 |
 | Tenorio | 1 | raleigh 1 | p00038 |
 | Tens | 1 | raleigh 1 | p01865 |
@@ -14310,6 +15778,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Teredon | 1 | raleigh 1 | p01430 |
 | Terhaka | 1 | raleigh 1 | p00187 |
 | Teridata | 1 | raleigh 1 | p00958 |
+| Termessus | 1 | prose 1 | note:person:alcetas-brother-of-perdiccas:description |
+| Termesus | 1 | raleigh 1 | p04160 |
 | Terpsichore | 1 | raleigh 1 | p02517 |
 | Terra | 1 | raleigh 1 | p01150 |
 | Terrae | 1 | raleigh 1 | p00944 |
@@ -14325,7 +15795,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Teutonici | 1 | raleigh 1 | p02069 |
 | Textor | 1 | raleigh 1 | p01223 |
 | Thahah | 1 | raleigh 1 | p01876 |
-| Thalestris | 1 | raleigh 1 | p00637 |
 | Thalia | 1 | raleigh 1 | p01083 |
 | Thamna | 1 | raleigh 1 | p01653 |
 | Thamnath | 1 | raleigh 1 | p02235 |
@@ -14339,6 +15808,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tharantha | 1 | raleigh 1 | p00985 |
 | Thargum | 1 | raleigh 1 | p01252 |
 | Tharsians | 1 | prose 1 | note:person:tarshish:description |
+| Thcse | 1 | raleigh 1 | p04174 |
 | Theaters | 1 | raleigh 1 | p02017 |
 | Thebai | 1 | raleigh 1 | p01627 |
 | Thebane | 1 | raleigh 1 | p01082 |
@@ -14362,6 +15832,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Thessali | 1 | raleigh 1 | p02476 |
 | Thessaliam | 1 | raleigh 1 | p01118 |
 | Thessalian | 1 | raleigh 1 | p03697 |
+| Thessalte | 1 | raleigh 1 | p04042 |
 | Theurgia | 1 | raleigh 1 | p01512 |
 | Thickets | 1 | raleigh 1 | p01217 |
 | Thiefe | 1 | raleigh 1 | p00852 |
@@ -14389,13 +15860,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Thousands | 1 | raleigh 1 | p01865 |
 | Thoyt | 1 | raleigh 1 | p01970 |
 | Thraces | 1 | raleigh 1 | p02577 |
+| Thraciae | 1 | raleigh 1 | p04066 |
 | Thrasymen | 1 | raleigh 1 | p00741 |
-| Thrones | 1 | raleigh 1 | p03186 |
+| Threescore | 1 | raleigh 1 | p04058 |
 | Thrugramma | 1 | prose 1 | note:person:togarmah:description |
 | Thrugrammeans | 1 | prose 1 | note:person:togarmah:description |
 | Thrush | 1 | raleigh 1 | p01151 |
 | Thule | 1 | raleigh 1 | p03197 |
-| Thunder | 1 | raleigh 1 | p01099 |
 | Thunders | 1 | raleigh 1 | p00993 |
 | Thursday | 1 | raleigh 1 | p03132 |
 | Thuscanes | 1 | raleigh 1 | p03267 |
@@ -14424,6 +15895,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Togar | 1 | raleigh 1 | p01242 |
 | Togordiaion | 1 | raleigh 1 | p01189 |
 | Tolouse | 1 | raleigh 1 | p02136 |
+| Tomb | 1 | prose 1 | note:person:jolaus:description |
 | Tome | 1 | raleigh 1 | p02201 |
 | Tomi | 1 | raleigh 1 | p02527 |
 | Took | 1 | prose 1 | note:person:terah:summary |
@@ -14433,6 +15905,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tormentors | 1 | raleigh 1 | p03952 |
 | Torone | 1 | raleigh 1 | p03894 |
 | Torquati | 1 | raleigh 1 | p02317 |
+| Torquatus | 1 | prose 1 | note:person:manlius-torquatus:description |
 | Torquem | 1 | raleigh 1 | p02317 |
 | Torquemada | 1 | raleigh 1 | p01040 |
 | Torrhebia | 1 | raleigh 1 | p01083 |
@@ -14442,7 +15915,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Toule | 1 | raleigh 1 | p00042 |
 | Tous | 1 | raleigh 1 | p01846 |
 | Tout | 1 | raleigh 1 | p00057 |
-| Towns | 1 | raleigh 1 | p03724 |
 | Trabesunda | 1 | raleigh 1 | p01191 |
 | Trabisond | 1 | raleigh 1 | p03803 |
 | Tracbones | 1 | raleigh 1 | p02379 |
@@ -14452,9 +15924,12 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tradesmen | 1 | raleigh 1 | p01717 |
 | Traditional | 1 | prose 1 | note:event:reign-of-jimmu-tenno:summary |
 | Traditions | 1 | raleigh 1 | p01686 |
+| Tragedians | 1 | raleigh 1 | p04341 |
+| Tragedy | 1 | raleigh 1 | p04208 |
 | Tragicall | 1 | raleigh 1 | p02370 |
 | Tragoedian | 1 | raleigh 1 | p03875 |
 | Trail | 1 | prose 1 | note:event:oregon-trail-mission:summary |
+| Traine | 1 | raleigh 1 | p04065 |
 | Trallians | 1 | raleigh 1 | p03933 |
 | Transition | 1 | raleigh 1 | p00276 |
 | Translator | 1 | raleigh 1 | p01084 |
@@ -14472,7 +15947,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Trezenius | 1 | raleigh 1 | p01118 |
 | Triacosiois | 1 | raleigh 1 | p02564 |
 | Triballi | 1 | raleigh 1 | p03900 |
-| Tribunes | 1 | raleigh 1 | p03090 |
 | Tribunis | 1 | raleigh 1 | p03141 |
 | Triddim | 1 | raleigh 1 | p02117 |
 | Trier | 1 | prose 1 | note:event:founding-of-trier:summary |
@@ -14492,14 +15966,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Trophies | 1 | raleigh 1 | p01389 |
 | Trophonius | 1 | raleigh 1 | p01495 |
 | Trophy | 1 | raleigh 1 | p02434 |
+| Tropic | 1 | prose 1 | note:person:scherues:description |
 | Tropica | 1 | raleigh 1 | p00889 |
 | Tropically | 1 | raleigh 1 | p00889 |
-| Tropick | 1 | raleigh 1 | p00944 |
 | Tropique | 1 | raleigh 1 | p02542 |
+| Troublers | 1 | raleigh 1 | p04090 |
 | Troyes | 1 | prose 1 | note:person:halicarnasseus:description |
 | Trre | 1 | raleigh 1 | p00998 |
 | Truly | 1 | raleigh 1 | p00985 |
 | Trumpet | 1 | raleigh 1 | p01253 |
+| Trumpetter | 1 | raleigh 1 | p04154 |
 | Trumpetters | 1 | raleigh 1 | p02933 |
 | Truncke | 1 | raleigh 1 | p00881 |
 | Trunke | 1 | raleigh 1 | p01539 |
@@ -14520,17 +15996,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Turma | 1 | raleigh 1 | p02305 |
 | Turning | 1 | raleigh 1 | p02314 |
 | Turpintine | 1 | raleigh 1 | p02321 |
-| Turret | 1 | raleigh 1 | p01211 |
 | Turtle | 1 | raleigh 1 | p01496 |
 | Tusculan | 1 | raleigh 1 | p01962 |
+| Tusculum | 1 | raleigh 1 | p04403 |
 | Tutankhamen | 1 | prose 1 | note:event:death-of-tutankhamen:summary |
 | Twentie | 1 | raleigh 1 | p03597 |
 | Twentieth | 1 | raleigh 1 | p01876 |
 | Twenty | 1 | prose 1 | note:event:battle-of-mizpah:summary |
 | Twinnes | 1 | raleigh 1 | p03268 |
 | Twins | 1 | raleigh 1 | p01112 |
+| Tybris | 1 | raleigh 1 | p04398 |
 | Tygres | 1 | raleigh 1 | p01385 |
-| Tyrannous | 1 | raleigh 1 | p03328 |
 | Tyridates | 1 | raleigh 1 | p01473 |
 | Tyriex | 1 | raleigh 1 | p01260 |
 | Tyrij | 1 | raleigh 1 | p02043 |
@@ -14547,6 +16023,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Vacancie | 1 | raleigh 1 | p00447 |
 | Vagabond | 1 | raleigh 1 | p01018 |
 | Vagabonds | 1 | raleigh 1 | p01018 |
+| Vaine | 1 | raleigh 1 | p04021 |
 | Vairus | 1 | raleigh 1 | p01518 |
 | Valcan | 1 | raleigh 1 | p01070 |
 | Valero | 1 | prose 1 | note:event:mission-san-antonio-de-valero:summary |
@@ -14560,7 +16037,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Vanguard | 1 | raleigh 1 | p01993 |
 | Vanitie | 1 | raleigh 1 | p02435 |
 | Vanquishers | 1 | raleigh 1 | p03789 |
-| Vantguard | 1 | raleigh 1 | p03948 |
+| Vantgarde | 1 | raleigh 1 | p04464 |
 | Vanuatu | 1 | prose 1 | note:person:john-paton:summary |
 | Varia | 1 | raleigh 1 | p01079 |
 | Variety | 1 | raleigh 1 | p00080 |
@@ -14573,9 +16050,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Vbiquitie | 1 | raleigh 1 | p00823 |
 | Vcuca | 1 | raleigh 1 | p02117 |
 | Vedas | 1 | prose 1 | note:event:first-vedas:summary |
-| Veientes | 1 | raleigh 1 | p03121 |
 | Vel | 1 | raleigh 1 | p01430 |
 | Velana | 1 | raleigh 1 | p02075 |
+| Velia | 1 | raleigh 1 | p04418 |
 | Velox | 1 | raleigh 1 | p03411 |
 | Venator | 1 | raleigh 1 | p01418 |
 | Venedicus | 1 | raleigh 1 | p01254 |
@@ -14608,6 +16085,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Vienne | 1 | prose 1 | note:event:persecution-at-lyons-177:summary |
 | Vignier | 1 | raleigh 1 | p01233 |
 | Viking | 1 | prose 1 | note:event:first-viking-invasion-of-britain:summary |
+| Vilaine | 1 | raleigh 1 | p04317 |
 | Villaine | 1 | raleigh 1 | p01413 |
 | Villaines | 1 | raleigh 1 | p03332 |
 | Villanie | 1 | raleigh 1 | p03332 |
@@ -14622,13 +16100,16 @@ A name here is a capitalized word of at least three letters, not a function word
 | Violences | 1 | raleigh 1 | p01838 |
 | Violentiae | 1 | raleigh 1 | p01838 |
 | Virginians | 1 | raleigh 1 | p03083 |
+| Virgo | 1 | raleigh 1 | p04288 |
 | Viri | 1 | raleigh 1 | p01902 |
+| Viricidas | 1 | raleigh 1 | p04032 |
 | Virtus | 1 | raleigh 1 | p01413 |
 | Virtute | 1 | raleigh 1 | p00844 |
 | Virtutes | 1 | raleigh 1 | p01484 |
 | Viseo | 1 | raleigh 1 | p00041 |
 | Visier | 1 | raleigh 1 | p01624 |
 | Visigothic | 1 | prose 1 | note:event:council-of-toledo-589:summary |
+| Visitor | 1 | raleigh 1 | p04105 |
 | Vistula | 1 | raleigh 1 | p01254 |
 | Vita | 1 | raleigh 1 | p00864 |
 | Viterbiensis | 1 | raleigh 1 | p01428 |
@@ -14641,8 +16122,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Vlushing | 1 | raleigh 1 | p00047 |
 | Vmbrorum | 1 | raleigh 1 | p01175 |
 | Vna | 1 | raleigh 1 | p01667 |
-| Vncles | 1 | raleigh 1 | p00016 |
 | Vnde | 1 | raleigh 1 | p01124 |
+| Vndercolour | 1 | raleigh 1 | p04311 |
 | Vnformed | 1 | raleigh 1 | p00088 |
 | Vniuersalitie | 1 | raleigh 1 | p00934 |
 | Vnius | 1 | raleigh 1 | p01403 |
@@ -14652,7 +16133,9 @@ A name here is a capitalized word of at least three letters, not a function word
 | Vodkonzki | 1 | raleigh 1 | p01180 |
 | Voiages | 1 | raleigh 1 | p01224 |
 | Void | 1 | raleigh 1 | p00088 |
+| Volscian | 1 | raleigh 1 | p04406 |
 | Voluptas | 1 | raleigh 1 | p01070 |
+| Voluptuous | 1 | raleigh 1 | p04006 |
 | Voluptuousnesse | 1 | raleigh 1 | p02613 |
 | Voronaev | 1 | prose 1 | note:event:voronaev-arrested:summary |
 | Vow | 1 | raleigh 1 | p01512 |
@@ -14676,7 +16159,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | VVarre | 1 | raleigh 1 | p00736 |
 | VVarres | 1 | raleigh 1 | p00724 |
 | VVest | 1 | raleigh 1 | p00043 |
-| VVhen | 1 | raleigh 1 | p00047 |
 | VVhilest | 1 | raleigh 1 | p00047 |
 | Vulture | 1 | raleigh 1 | p01124 |
 | VVorld | 1 | raleigh 1 | p00070 |
@@ -14712,6 +16194,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | Wesley | 1 | prose 1 | note:event:wesley-letter-to-wilberforce:summary |
 | Wester | 1 | raleigh 1 | p03984 |
 | Westside | 1 | raleigh 1 | p01206 |
+| Whales | 1 | raleigh 1 | p04084 |
+| Whcrefore | 1 | raleigh 1 | p04174 |
 | Wheat | 1 | raleigh 1 | p00972 |
 | Wherby | 1 | raleigh 1 | p03711 |
 | Wheresoeuer | 1 | raleigh 1 | p02472 |
@@ -14721,6 +16205,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Whitby | 1 | prose 1 | note:event:synod-of-whitby:summary |
 | Whoredome | 1 | raleigh 1 | p01450 |
 | Whorle | 1 | raleigh 1 | p03071 |
+| Widdow | 1 | raleigh 1 | p04312 |
 | Wilkes | 1 | prose 1 | note:event:zwemer-marriage:summary |
 | Wills | 1 | raleigh 1 | p00026 |
 | Winchester | 1 | raleigh 1 | p00880 |
@@ -14730,7 +16215,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Wintring | 1 | raleigh 1 | p03482 |
 | Wipe | 1 | raleigh 1 | p01413 |
 | Wit | 1 | raleigh 1 | p02840 |
-| Witnesse | 1 | raleigh 1 | p01788 |
 | Wittenberg | 1 | prose 1 | note:person:martin-luther:summary |
 | Wofull | 1 | raleigh 1 | p03351 |
 | Wolfes | 1 | raleigh 1 | p03125 |
@@ -14754,14 +16238,17 @@ A name here is a capitalized word of at least three letters, not a function word
 | Yoke | 1 | raleigh 1 | p03348 |
 | York | 1 | prose 1 | note:person:samuel-kirkland:summary |
 | Youngest | 1 | prose 1 | note:person:benjamin:summary |
+| Youth | 1 | raleigh 1 | p04043 |
 | Yuan | 1 | prose 1 | note:event:yuan-released:summary |
 | Zabulonita | 1 | raleigh 1 | p02120 |
+| Zadracarta | 1 | raleigh 1 | p04026 |
 | Zagmais | 1 | raleigh 1 | p01945 |
 | Zai | 1 | raleigh 1 | p02039 |
 | Zalmona | 1 | raleigh 1 | p01891 |
 | Zamath | 1 | raleigh 1 | p01944 |
 | Zancle | 1 | raleigh 1 | p03254 |
 | Zaphet | 1 | raleigh 1 | p02128 |
+| Zaradris | 1 | raleigh 1 | p04072 |
 | Zaradrus | 1 | raleigh 1 | p00975 |
 | Zaraedrus | 1 | raleigh 1 | p01199 |
 | Zaranda | 1 | raleigh 1 | p00978 |
@@ -14782,6 +16269,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Zimbabwe | 1 | prose 1 | note:event:mugabe-becomes-president:summary |
 | Zinzendorf | 1 | prose 1 | note:event:zinzendorf-meets-christian-david:summary |
 | Zio | 1 | raleigh 1 | p01674 |
+| Zioberis | 1 | raleigh 1 | p04026 |
 | Zion | 1 | raleigh 1 | p02684 |
 | Ziphron | 1 | raleigh 1 | p02402 |
 | Zipingari | 1 | raleigh 1 | p01166 |

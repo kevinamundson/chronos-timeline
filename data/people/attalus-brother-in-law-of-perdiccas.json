@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "attalus-brother-in-law-of-perdiccas",
+  "type": "person",
+  "title": "Attalus brother in-law to Perdiccas",
+  "summary": "Raleigh names Attalus brother in-law to Perdiccas in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Attalus, the brother in-law to Perdiccas, who with Alcetas refused to join Eumenes against Antigonus, and was taken prisoner in Pisidia. He is not Attalus of Macedon, uncle to Cleopatra the wife of Philip, already on record. The one-word title would fold onto that record, so the title is five words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter III, §. XI, sig. 497b–498a"
+    }
+  ]
+}

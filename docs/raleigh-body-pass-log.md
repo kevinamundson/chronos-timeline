@@ -529,6 +529,37 @@ The statements and the figures that were not entered are quoted in `data/raleigh
 - Name forms added: 1,276 (5 through pass 2, 231 in pass 3, 47 in pass 4, 20 in pass 5, 45 in pass 6, 21 in pass 7, 22 in pass 8, 25 in pass 9, 32 in pass 10, 67 in pass 11, 75 in pass 12, 55 in pass 13, 114 in pass 14, 94 in pass 15, 136 in pass 16, 147 in pass 18, 87 in pass 19, 53 in pass 20)
 - Accounts: 4,002 passages on 2,386 records
 
+# Pass 21
+
+Range covered: Book IV, Part I, Chapter II, §. XI, sig. 476b, through Chapter VII, §. V, sig. 536b. The headings are "CHAP. II. Of ALEXANDER the Great." (continued), "CHAP. III. The raigne of ARIDAEVS.", "CHAP. IIII. Of the great Lordship which ANTIGONVS got in Asia.", "CHAP. V. Of the great ciuill Warre betweene ALEXANDERS Captaines: and how they assumed the name and state of Kings.", "CHAP. VI. Of the warres betweene the Kings of Aegypt, Asia, Macedon, I 〈◊ 〉, and others: vntill all ALEXANDERS Princes were consumed.", and "CHAP. VII. The growth of Rome: and setling of the Easterne Kingdomes." Four hundred sixty-five passages, p04003–p04467: 88 (Chapter II, §. XI to the end), 122, 39, 90, 53, and 73. Book IV is now covered through Chapter VII, §. V. The next passage is Book V, Part I, Chapter I. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+Hand table: `scripts/raleigh/b3-ch7-attach.mjs`, PASS21, PASS21_NEW, PASS21_EVENTS. `B4_CHAPTERS` extended from `['1','2']` to `['1','2','3','4','5','6','7']`. Constants: `BOOK4_THROUGH` 2 → 7, `BOOK4_SECTION_THROUGH` '10' → '5' (the last section of Chapter VII) in `scripts/raleigh/xml-text.mjs`.
+
+Counts:
+
+- Dated statements written: 0
+- People created: 212, all first named in this range, all display-only (8, 76, 36, 7, 17, 15, and 53 — first appearance by chapter: §. XI, Chapter II remainder, Chapter III, Chapter IV, Chapter V, Chapter VI, Chapter VII)
+- Places created: 0
+- Events created: 0
+- Name forms added: 104
+- Accounts: 4,467 passages on 2,606 records. The first 4,002 passages are unchanged, no earlier link was dropped, and no earlier record was renamed.
+
+Cumulative totals through pass 21:
+
+- Dated statements: 167
+- People created: 2,088
+- Name forms: 1,380
+
+Events attached (existing records only): `persian-empire-falls-to-alexander` (p04024), `alexander-dies-empire-divided` (p04085–p04086), `battle-of-ipsus` (p04361, p04365), `founding-of-rome` (p04397), `gauls-sack-rome` (p04408–p04409), `st-bartholomews-day-massacre` (p04243), `wars-of-the-diadochi` (p04252, its first Raleigh account).
+
+Surfaces: the chapter drafts wrote surfaces in the stored modern spelling; covered.mjs requires the surface as printed in the original 1617 text. 264 surfaces failed that check; 244 were matched to the printed form (u/v, i/j, diacritics, æ folded; candidates cut from the original text), 1 was fixed by hand (p04398, "Sp. Tricipitinus" → "Tricipitinus", the forename sitting in a gap), and 22 entries were removed because the name is not printed in the passage at all (verified against the original text and the modern files): p04043 (demetrius-of-the-kings-chamber, amyntas-the-conspirator, nicanor-the-conspirator), p04074 (alexander-the-great), p04084 (craterus), p04124 (antipater), p04171 (cassander), p04181 and p04183 (alexander-the-great), p04187 (roxana), p04200 (polysperchon), p04204 (olympias), p04275 (antigonus), p04312 (ptolemie-lagi), p04325 (demetrius-son-of-antigonus; the passage now has no links), p04382 (seleucus-nicanor, ptolemie-lagi, lysimachus, antigonus, demetrius-son-of-antigonus), p04453 and p04455 (pyrrhus). 3 entries were added where the draft under-attached: p04383 (seleucus-nicanor, ptolemie-lagi, antigonus). Final: 398 of the 465 passages carry at least one link.
+
+The sixty-seven passages without a link are: p04003, p04038, p04052, p04061, p04064, p04077, p04089, p04091, p04092, p04101, p04106, p04110, p04115, p04120, p04127, p04133, p04140, p04142, p04143, p04144, p04145, p04146, p04147, p04148, p04149, p04150, p04151, p04156, p04159, p04161, p04164, p04167, p04170, p04175, p04180, p04185, p04189, p04195, p04202, p04203, p04206, p04207, p04209, p04211, p04247, p04248, p04256, p04296, p04305, p04314, p04325, p04328, p04338, p04346, p04350, p04395, p04400, p04411, p04413, p04414, p04415, p04417, p04419, p04425, p04445, p04451, p04452.
+
+One passage is left with a surface question: p04398 attaches `spurius-lucretius-tricipitinus` on the printed surname "Tricipitinus" alone, the forename sitting in a gap. See N111.
+
+Corruption in the source (see N113): the end of Book II, Chapter I, §. V and the whole of §. VI appear twice in the XML — once in their proper place and once misplaced inside Book IV, Chapter III, between §. IX's first paragraph and §. X. The misplaced block also holds the continuation of the Eumenes narrative, so §. IX is split around it. The modern files faithfully reproduce the XML (p04141–p04155). The hand table attaches only genuine Eumenes text in those passages; p04142–p04151 are `[]`. Whether to excise the duplicated block from the Book IV modern files awaits Kevin's ruling (N113).
+
 ## RESUME POINT
 
-Book IV, Part I, Chapter II, §. XI. The heading is “§. XI. Of things following the battaile of Arbela.” Pass 20 stopped at the close of the first Book IV Chapter II section div with `n="10"`, the printed §. X. The last stored passage is p04002, Book IV, Part I, Chapter II, §. X, sig. 476a. The next passage is p04003. Do not start again inside Book III, or inside Book IV Chapter I, or inside Chapter II, §. I–X. The hand table is `scripts/raleigh/b3-ch7-attach.mjs`. `BOOK3_THROUGH` is 12. `BOOK4_THROUGH` is 2. `BOOK4_SECTION_THROUGH` is `'10'`. The next pass raises `BOOK4_SECTION_THROUGH` or `BOOK4_THROUGH` when the next section is stored, and keeps Book IV Chapter II in `B4_CHAPTERS`. Later section divs in that chapter reuse `n` and are not printed §. X. The chapter names many people who share letters with records already stored.
+Book V, Part I, Chapter I, §. I. The heading is "CHAP. I. Of the first Punicke Warre." Pass 21 stopped at the close of Book IV, Part I, Chapter VII, §. V. The last stored passage is p04467, Book IV, Part I, Chapter VII, §. V, sig. 536b. The next passage is p04468, sig. 537b. Do not start again inside Book IV, or inside Book V Chapter I before §. I. The hand table is `scripts/raleigh/b3-ch7-attach.mjs`. `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. `BOOK5_THROUGH` already exists in `scripts/raleigh/xml-text.mjs` (6); the next pass needs a Book V hand table and the covered.mjs CLI args for Book V. Book V names many people who share letters with records already stored.

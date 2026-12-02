@@ -856,3 +856,28 @@ Every record keeps the sort it already had. The new people stay without a sort y
 Book III Chapters VII–XII and Book IV through Chapter II, §. X, were attached by hand in `scripts/raleigh/b3-ch7-attach.mjs`. A tribe is on its patriarch. Iones are `ion`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 254 of the 329 passages carry at least one link. The seventy-five without one are listed in the pass log. See N102–N105.
 
 Existing events received an account where the passage narrates that event: `artaxerxes-decree`, `esther-made-queen`, `peloponnesian-war`, `alexander-destroys-thebes`, `battle-of-issus`, `alexander-destroys-tyre`, `alexander-conquers-egypt`, `founding-of-alexandria`, and `battle-of-gaugamela`. No new event was created. There is no Granicus event, and none was invented. `reign-of-philip-ii` was not attached.
+
+# Pass 21
+
+This pass is a single-size pass. Range covered: Book IV, Part I, Chapter II, §. XI, sig. 476b, through Chapter VII, §. V, sig. 536b. The headings are "CHAP. II. Of ALEXANDER the Great." (continued), "CHAP. III. The raigne of ARIDAEVS.", "CHAP. IIII. Of the great Lordship which ANTIGONVS got in Asia.", "CHAP. V. Of the great ciuill Warre betweene ALEXANDERS Captaines: and how they assumed the name and state of Kings.", "CHAP. VI. Of the warres betweene the Kings of Aegypt, Asia, Macedon, I 〈◊ 〉, and others: vntill all ALEXANDERS Princes were consumed.", and "CHAP. VII. The growth of Rome: and setling of the Easterne Kingdomes." Four hundred sixty-five passages, p04003–p04467: 88, 122, 39, 90, 53, and 73. Book IV is now covered through Chapter VII, §. V. The next passage is Book V, Part I, Chapter I. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+One text note: the XML repeats the end of Book II, Chapter I, §. V and the whole of §. VI inside Book IV, Chapter III (p04141–p04155), splitting the Eumenes narrative of §. IX around it. The hand table attaches only genuine Eumenes text there; p04142–p04151 carry no link. See N113.
+
+## Statements written
+
+None. No yeere of the World is printed in these chapters.
+
+Every record keeps the sort it already had. The new people stay without a sort year. No calculated sort was written.
+
+## Figures that were not entered
+
+- Reign lengths and other men's reckonings, including the reigns of the Diadochi, the kings of Egypt, Asia, and Macedon, and the kings and consuls of Rome in these chapters. See N112.
+- Battle and siege figures, including the battle of Ipsus, the Lamian War, the siege of Rhodes, and the day-counts of the battles in these chapters. The battle of Ipsus was attached to the existing `battle-of-ipsus` event (p04361, p04365) where the passage narrates it; no new event was created for it, the Lamian War, or the siege of Rhodes. See N112.
+- The deaths of Demosthenes, Perdiccas, Antipater, Olympias, Arrhidaeus and Eurydice as events. No event exists for any of them, and none was created. See N112.
+- Army numbers, talents, furlongs, and the counts of ships and men in these chapters. They were not given a new event except where the passage narrates an existing one. See N112.
+
+## Names
+
+Book IV, Chapter II, §. XI through Chapter VII, §. V, was attached by hand in `scripts/raleigh/b3-ch7-attach.mjs` (PASS21). A tribe is on its patriarch. Aetolians are `aetolus`; Macedonians were not attached to `macedon-son-of-osiris`, an asymmetry left for Kevin (see N111). A printed spelling that is already the title or a stored form of another record was not added as a name form. 398 of the 465 passages carry at least one link. The sixty-seven without one are listed in the pass log. See N109–N112.
+
+Existing events received an account where the passage narrates that event: `persian-empire-falls-to-alexander`, `alexander-dies-empire-divided`, `battle-of-ipsus`, `founding-of-rome`, `gauls-sack-rome`, `st-bartholomews-day-massacre`, and `wars-of-the-diadochi` (its first Raleigh account). No new event was created. There is no Lamian War event, no siege-of-Rhodes event, and none was invented.

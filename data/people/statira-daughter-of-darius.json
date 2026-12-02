@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "statira-daughter-of-darius",
+  "type": "person",
+  "title": "Statira daughter of Darius",
+  "summary": "Raleigh names Statira daughter of Darius in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Statira, Darius his eldest Daughter, whom Alexander married at Susa, and whom Roxana by assistance of Perdiccas murdered, with her Sister, and threw their bodies into a Well. She is not Statira, wife of Artaxerxes Mnemon. The one-word title would fold onto that record, so the title is four words. No yeere of the World was taken for her. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter II, §. XII, sig. 487a"
+    }
+  ]
+}

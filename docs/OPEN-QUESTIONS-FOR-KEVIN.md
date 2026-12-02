@@ -2376,6 +2376,61 @@ Pass 19 read Book III, Part I, Chapters I–VI, and stopped at the end of Chapte
 - **Recommendation:** option 2 — the sense is unambiguous in all five, and "bath" as a verb is meaningless. But it is an editorial correction, not a spelling modernization, so it is your call.
 - **Ruling (Kevin, 2026-11-27):** Correct all five to "has" in the modern edition (original text untouched). Applied: `PASSAGE_CORRECTIONS` in `scripts/raleigh/modern-edition.mjs`; stored files regenerated on branch `gb/raleigh-modern-edition` (PR #45).
 
+### N109. Chapters II, §. XI through VII were attached by hand, and the tribes go to the patriarchs
+
+- **Why it matters:** These chapters are Alexander's captains after Arbela, the Diadochi, the wars between the kings, and the growth of Rome. They print most cities, rivers, and mountains in capitals. The automatic linker would have made people of places and headings. So `scripts/raleigh/b3-ch7-attach.mjs` names each person or event on each passage by hand. Names not in that table are not attached. 398 of the 465 passages carry at least one link. The sixty-seven without one are listed in `docs/raleigh-body-pass-log.md`. A passage that names a tribe is on the patriarch. Aetolians are `aetolus`. Iones are `ion`. Gods are attached where printed, as in earlier passes: Jupiter, Diana, Apollo, Bacchus, Neptune. Hercules and Mars stay unattached (N33). A spelling that is already the title or a stored form of another record is not added as a name form.
+- **Options:**
+  1. Leave the tribes on the patriarchs, as now.
+  2. Make a separate record for each tribe, and move the land passages there.
+- **Recommendation:** option 1. It matches N59, N65, N71, N77, N83, N89, N94, N98, and N102.
+
+### N110. Men who share a name in these chapters
+
+- **Why it matters:** Each was kept apart only where the passage says which one it means.
+  - **Seleucus:** Seleucus Nicator is `seleucus-nicanor`, the Raleigh intake's Seleucus. `seleucus-i` (Generations import, 0 Raleigh accounts) is the same man by the table. They stay two records until you say merge.
+  - **Ptolemy:** plain `ptolemy` is the geographer and astrologer (61 accounts; p03799, p03801, p03981, p04288). Ptolemy son of Lagus is `ptolemie-lagi`. Ptolemy Ceraunus is `ptolemy-ceraunus`. Ptolemy nephew of Antigonus is `ptolemy-nephew-of-antigonus` (p04257). Whether any plain-`ptolemy` account is really Ptolemy Lagus is open; p04026 and p04030 were checked and are the geographer.
+  - **Demetrius:** stored `demetrius` is Demetrius II (table reign AM 3790), not Poliorcetes. Demetrius Poliorcetes is `demetrius-son-of-antigonus`. Demetrius Phalereus is the existing `demetrius-phalereus`.
+  - **Artabazus:** stored `artabazus` is the Plataea man. The satrap, Barsine's father, is `artabazus-father-of-barsine`. The field commander against Craterus (p04154) is left unattached; see N111.
+  - **Nicanor:** Nicanor of Munychia was merged into existing `nicanor`. Nicanor son of Parmenio is `nicanor-son-of-parmenio`. Nicanor the conspirator is `nicanor-the-conspirator`. Nicanor of Media is `nicanor-of-media`.
+  - **Amyntas:** Amyntas of Parthenia is `amyntas-of-parthenia`; Amyntas the conspirator is `amyntas-the-conspirator`. They were kept apart; whether they are one man is open.
+  - **Perdiccas:** Perdiccas the Diadoch is `perdiccas-the-captain`. The "general" and "regent" forms were folded into it.
+  - **Peithon:** Pytho, Python, and Pithon are one man, `peithon`.
+  - **Philip:** Philip the commander is `philip-the-commander`, not `philip-ii-of-macedon` and not the table king `philip`.
+  - **Cassander:** two Cassanders attach in p04273 — Cassander son of Antipater (`cassander`) and Cassander of Caria (`cassander-of-caria`).
+  - **Alexander:** Alexander son of Polysperchon is `alexander-son-of-polysperchon`. Alexander the Great stays `alexander-the-great`. Alexander IV is named only by relationship and is unattached.
+  - **Cleopatra and Statira:** Cleopatra daughter of Philip is `cleopatra-daughter-of-philip`. Stored `statira` is Artaxerxes Mnemon's wife; Darius's daughter is `statira-daughter-of-darius`.
+  - **Other shared letters:** Orontes of Armenia is `orontes-of-armenia`, not stored `orontes`. `clytus` is Clitus the Black; `clitus` is Polysperchon's admiral. `agathocles-son-of-lysimachus` is Lysimachus's son; `agathocles` is the Sicilian. The three Decii, the two Fabius Maximi, the two Brennuses, the two Arruns, and the two Appius Claudii in Chapter VII were kept apart. Menelaus brother of Ptolemy is `menelaus-brother-of-ptolemy`. Seuthes, Aeacides, Roxana, Craterus, Leonatus, Peucestes, Phila daughter of Antipater, and Polysperchon each have one record across the chapters.
+- **Options:**
+  1. Leave these as they are.
+  2. Name a passage that should move to another record, or two records that should merge.
+- **Recommendation:** option 1. A silent merge would attach a different man. The open cases are whether `seleucus-i` and `seleucus-nicanor` should merge, whether any plain-`ptolemy` account is Ptolemy Lagus, and whether the two Amyntases are one man.
+
+### N111. Names that were not attached in these chapters
+
+- **Why it matters:** Hercules and Mars stay unlinked (N33). God, the Lord, the Almightie, and Fortune were not made people. Gaps were not filled, including the Consul's name on p04425, and the Chapter VII names whose forename or cognomen sits in a gap: Sextus son of Tarquinius Priscus (p04398, and the passage contradicts itself), Aulus Postumius (p04403), Cossus or Spurius Cassius (p04403), Lucius Minucius (p04406), L. Quinctius Cincinnatus (p04406), Marcus Valerius Corvus (p04409), Mutius Scaevola (p04402). "Antigonus, the son of Seleucus" (p04434) is a textual crux — Seleucus's son is Antiochus, named separately in the same passage — and was left unattached. Daniel was not attached on p04009 (his name sits in a gap). Sisygambis was not attached on p04011 (named only as "Darius Mother"). Alexander IV was not attached anywhere (named only by relationship). The unnamed nephew of Antigonus on p04312 was not attached. Demetrius Phalereus was not attached on p04323 (his forename sits in a gap). Demetrius, Antigonus, and Ptolemy were not attached where only a pronoun or a gap names them (p04260, p04293, p04302, p04319, p04328, p04334, p04337, p04341). Artabazus the field commander on p04154 was left unattached — the satrap or a younger namesake, your call. Bevis of Southampton (p04074) and Pandea (p04030) were attached as literary and mythical figures, as drafted; whether they should stay is open. Lopez (p04040, "Sr. Iohn Borrowes" as printed), "Ed. Lopes", and "Sir John Borrows" were left as printed, unidentified. Gleo and Cleo were treated as one man (`cleo`). Nicanor of Munychia was merged into `nicanor`. "M sists" on p04299 was attached bare to `masistes`, the modern file printing it corruptly. "Antigonns" on p04327 was kept as printed. Aetolians were attached to `aetolus`, but Macedonians were not attached to `macedon-son-of-osiris` — an asymmetry, and Chapter III did not attach Aetolians either. Thessalonica's killer contradicts itself: p03913 says her father-in-law Antipater put her to death (the stored `antipater` description follows it), p04376 says her elder son slew her. One passage carries a surname-only attach: p04398 attaches `spurius-lucretius-tricipitinus` on the printed surname "Tricipitinus" alone, the forename sitting in a gap. Nations, cities, rivers, and headings were not made people.
+- **Options:**
+  1. Leave these unattached, as now.
+  2. Name the man for a passage, and it will be attached.
+- **Recommendation:** option 1, unless you know the man. The surname-only rule (Phalereus left off, Tricipitinus attached) and the tribe asymmetry need your call.
+
+### N112. No yeere of the World, and figures that have no new event
+
+- **Why it matters:** No sentence in p04003–p04467 prints a yeere of the World. `year_am` was not stored. `year_bc_ad` stays null. A new event cannot take a sort year from Raleigh. Reign lengths, Olympiad numbers, army numbers, and the day-counts of the battles in these chapters were not entered (N46, N101, N105). Dated statements written in this pass: 0.
+- **Where an existing event was attached:** the passage narrates it. `persian-empire-falls-to-alexander` (p04024), `alexander-dies-empire-divided` (p04085–p04086), `battle-of-ipsus` (p04361 heading, p04365 narration only), `founding-of-rome` (p04397), `gauls-sack-rome` (p04408–p04409), `st-bartholomews-day-massacre` (p04243, the occasion of Coligny's death), and `wars-of-the-diadochi` (p04252, its first Raleigh account). No Lamian War event exists, and none was created. No siege-of-Rhodes event exists, and none was created. No event exists for the deaths of Demosthenes, Perdiccas, Antipater, Olympias, or Arrhidaeus and Eurydice, and none was created.
+- **Options:**
+  1. Leave the years unstored and these events as attached, as now.
+  2. Name a figure that should be stored, or an existing event that should gain or lose a passage.
+- **Recommendation:** option 1.
+
+### N113. A duplicated Book II block sits inside Book IV, Chapter III (source corruption)
+
+- **Why it matters:** The EarlyPrint XML itself repeats the end of Book II, Chapter I, §. V (the Laban and JEHOVAH text) and the whole of §. VI (the Abraham and Terah birth-order argument) inside Book IV, Chapter III, between §. IX's first paragraph and §. X. The misplaced block also holds the continuation of the Eumenes narrative, so §. IX is split around it: §. IX opens with the long Eumenes paragraph (p04141), the misplaced block follows (p04142–p04152), and the Eumenes narrative resumes inside it (p04152 tail, p04153–p04155). Signatures run continuously (494b → 495a → 495b → 496a → 496b → 497a), so it is in the print, not a transcription error. The stored modern files faithfully reproduce the XML: p04141 ends mid-sentence, spliced into the JEHOVAH and Laban tail; p04142 is wholly Laban; p04143–p04151 are wholly Abraham and Terah; p04152 opens with the Sarah and Rab. Solomon head, spliced mid-sentence into Eumenes battle text; p04153–p04155 are genuine §. IX Eumenes and Craterus narrative, filed under `book-4-part-1-chapter-3-section-6b.md` with a §. VI label. The genuine §. VI is `section-6.md` (p04120–p04126, the peace granted to Athens and the death of Demosthenes). No §. VI text is missing. The hand table attaches only genuine Eumenes text in p04141–p04155; p04142–p04151 carry no link. The same spliced text is in the downloads.
+- **Options:**
+  1. Leave the modern files faithful to the XML, with a note on the affected pages.
+  2. Cut the duplicated Book II block out of the Book IV modern files and re-file the Eumenes continuation under §. IX (changes live passage content for p04141–p04155; the affected downloads are rebuilt; the original XML stays untouched). A separate small fix after Pass 21.
+- **Recommendation:** option 2 — the block is a printer's error in the 1617 text, and a reading edition should not print the same Abraham argument twice. But it is an editorial excision, not a spelling modernization, so it is your call.
+- **Ruling (Kevin, 2026-12-01):** Cut the duplicated block out of Book IV (option 2). A separate fix after Pass 21, on its own branch and PR: excise the duplicated Book II text from the Book IV modern files and re-file the Eumenes continuation under §. IX. The original XML stays untouched.
+
 ## O. Dynasty of Slaves (BLK SHP Scott, 2026)
 
 Source: BLK SHP Scott, *Dynasty of Slaves: Uncovering the Archeological Record of Israel in Egypt* (BLK SHP Publishing, 2026; Kindle Direct Publishing). eBook ISBN 979-8-9960110-3-2; softcover 979-8-9960110-0-1; hardcover 979-8-9960110-2-5; audiobook 979-8-9960110-1-8. © the author, all rights reserved. The dated statements are in `data/dynasty-of-slaves-dates-extract.md`. The chronology `dynasty-of-slaves` is display only. It does not set a sort year. Citations are chapter and section. The edition has no printed page numbers.
