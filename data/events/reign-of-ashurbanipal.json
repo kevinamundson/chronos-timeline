@@ -60,6 +60,30 @@
       "link": "https://heritagepresbyterianchurch.com/product/a-christian-survey-of-world-history-from-creation-to-the-reformation/",
       "source_text_id": "morecraft-christian-survey",
       "note": "From the book's \"Ancient Empires\" pages (credited in an image to Daily Bible Study, keyway.ca)."
+    },
+    {
+      "source": "gertoux",
+      "date": "669–627 BCE",
+      "year_am": null,
+      "year_bc_ad": -669,
+      "year_bc_ad_end": -627,
+      "precision": "year-range",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 1, p. 4",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Table 1: Aššurbanipal, 42 years, 669–627. The four-year co-regency with Aššur-etel-ilâni is not in this AKL column; it is stated on p. 5."
+    },
+    {
+      "source": "gertoux",
+      "date": "669–627 BCE",
+      "year_am": null,
+      "year_bc_ad": -669,
+      "year_bc_ad_end": -627,
+      "precision": "year-range",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 2, p. 5",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Chapter 2: Aššurbanipal (669–627) with a 4-year co-regency of Aššur-etel-ilâni (630–626) deleted in the AKL. Not the opening of ch. 5, p. 22 (that page is the co-regent thesis, with Shalmaneser III)."
     }
   ],
   "people": [],
@@ -69,7 +93,8 @@
   "sources": [
     "generations-preparing",
     "generations-preparing-2e",
-    "morecraft-christian-survey"
+    "morecraft-christian-survey",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -77,6 +102,11 @@
       "source_id": "generations-preparing",
       "url": "https://generationsnew.s3.us-west-2.amazonaws.com/Homeschool+Summits/Relational+Lifestyle+Summit/Bonuses/Preparing+the+World+for+Jesus.pdf",
       "locator": "Preparing the World for Jesus (1st ed., 2020)"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }

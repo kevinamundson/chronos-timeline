@@ -34,6 +34,18 @@
       "link": "https://floydnolenjonesministries.com/wp-content/uploads/2026/07/floydnolenjonesministries_com_files_131144963.pdf",
       "source_text_id": "jones-chronology-ot-2026",
       "note": "Distinct from sennacherib-besieges-jerusalem (Jones's 713 BC first invasion, as Tartan). The angel who slays 185,000 is the next Appendix F line, on angel-slays-the-assyrians."
+    },
+    {
+      "source": "gertoux",
+      "date": "702 BCE",
+      "year_am": null,
+      "year_bc_ad": -702,
+      "year_bc_ad_end": null,
+      "precision": "year",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 4, p. 12",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "His own figure for Sennacherib’s 3rd campaign as king: 702 BCE (= 705 − 3). The chapter title and opening discuss the conventional 701 BCE date and do not adopt it as his figure. p. 17 prints “702/701 BCE” for Sennacherib as king with no co-regent."
     }
   ],
   "people": [
@@ -49,7 +61,8 @@
   ],
   "sources": [
     "jones-chronology-ot-2026",
-    "blb-biblehub"
+    "blb-biblehub",
+    "gertoux-2015"
   ],
   "free_source_links": [
     {
@@ -61,6 +74,11 @@
       "source_id": "blb-biblehub",
       "url": "https://biblehub.com/blb/2_kings/18.htm#13",
       "locator": "2Kgs.18.13"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ],
   "related": [

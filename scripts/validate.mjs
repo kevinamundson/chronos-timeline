@@ -582,6 +582,46 @@ let raleighDerivedSummary = '';
     if (doc.free_source_links?.some((l) => l.source_id === DOS_SRC)) err(rel, 'private copy dynasty-of-slaves-2026 may not be listed in free_source_links');
   }
 }
+// Gertoux 2015 (HAL hal-03207471v4): display only. Never a sort tier, and not provisional.
+{
+  const G = 'gertoux';
+  const G_SRC = 'gertoux-2015';
+  const HAL = 'https://hal.science/hal-03207471v4';
+  const g = chronDoc.chronologies.find((c) => c.id === G);
+  if (!g) err('data/chronologies.json', 'gertoux is missing');
+  else {
+    if (g.primary || !/SECONDARY DISPLAY/.test(g.description)) err('data/chronologies.json', 'gertoux must be a non-primary SECONDARY DISPLAY chronology');
+    if (!/never sets or overrides a sort year/.test(g.description || '')) err('data/chronologies.json', 'gertoux description must say it never sets a sort year');
+    if (g.sort_priority !== 19) err('data/chronologies.json', 'gertoux sort_priority must be 19 so it does not outrank a printed year already stored');
+  }
+  if ((chronDoc.sorting_rule?.tiers || []).some((t) => t.chronology === G || t.tier === G)) err('data/chronologies.json', 'gertoux must not be a sort tier');
+  if (!/gertoux/.test(chronDoc.sorting_rule?.description || '')) err('data/chronologies.json', 'sorting_rule must list gertoux among the display chronologies that never set sorting_year');
+  const src = srcDoc.sources.find((s) => s.id === G_SRC);
+  if (!src) err('data/sources.json', 'gertoux-2015 is missing');
+  else {
+    if (src.access !== 'free-to-read') err('data/sources.json', 'gertoux-2015 must be free-to-read');
+    if (src.url !== HAL) err('data/sources.json', 'gertoux-2015 url must be the HAL v4 record');
+    if (src.year !== '2015') err('data/sources.json', 'gertoux-2015 year must be 2015');
+    if (!/HAL authorisation v1/.test(src.license_note || '')) err('data/sources.json', 'gertoux-2015 license_note must cite HAL authorisation v1');
+  }
+  for (const { rel, doc } of sortingTargets) {
+    const b = doc.sorting_basis || {};
+    if ((b.chronology === G || b.derived_from === G) && b.tier !== 'calculated') err(rel, 'gertoux may never set the sort');
+  }
+  for (const { rel, doc } of Object.values(records)) {
+    const all = [...(doc.chronologies || []), ...Object.values(doc.dates || {}).flat()];
+    for (const e of all.filter((x) => x.source === G)) {
+      if (e.source_text_id !== G_SRC) err(rel, `gertoux entry needs source_text_id ${G_SRC}, got "${e.source_text_id}"`);
+      if (!/HAL hal-03207471v4/.test(e.citation || '') || !/p{1,2}\. /.test(e.citation || '')) err(rel, 'gertoux citation needs HAL hal-03207471v4 and a printed page');
+      if (e.link !== HAL) err(rel, 'gertoux entry link must be the HAL v4 record');
+      if (!e.date) err(rel, 'gertoux entry needs the date as printed');
+      if (e.year_am != null) err(rel, 'gertoux gives no AM years');
+      if (e.year_bc_ad != null && !(e.date || '').includes(String(Math.abs(e.year_bc_ad)))) err(rel, 'gertoux year_bc_ad must be digits printed in the date phrase');
+      if (e.year_bc_ad_end != null && !(e.date || '').includes(String(Math.abs(e.year_bc_ad_end)))) err(rel, 'gertoux year_bc_ad_end must be digits printed in the date phrase');
+      if ((e.note || '').length > 400) err(rel, 'gertoux note too long: keep notes short and in our own words');
+    }
+  }
+}
 // Conventional dating display group (Kevin, 2026-11-12): display only. It never sets the sort, a provisional year,
 // or a standby placement, and is not on the home timeline. Its dates show last, in their own block, on record pages.
 {

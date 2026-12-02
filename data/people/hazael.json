@@ -37,6 +37,30 @@
         "cfah_basis": "beckman_reply",
         "cfah_key": "cfah:beckman:p2-hazael-death"
       }
+    ],
+    "reign": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference (no CFAH anchor point or Table 1 entry found for this)"
+      },
+      {
+        "source": "gertoux",
+        "date": "885–840 BCE",
+        "year_am": null,
+        "year_bc_ad": -885,
+        "year_bc_ad_end": -840,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 7, p. 49",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Chapter 7 heading: list of kings of Damascus anchored on Hazael’s reign (885–840). He prints Thiele’s 842–800 as the shifted figure he rejects."
+      }
     ]
   },
   "events": [
@@ -46,7 +70,8 @@
   ],
   "scripture_refs": [],
   "sources": [
-    "griffith-beckman-reply-2"
+    "griffith-beckman-reply-2",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -54,6 +79,11 @@
       "source_id": "griffith-beckman-reply-2",
       "url": "https://www.academia.edu/130166028/Part_2_An_Objectivist_Answer_to_the_Assyrian_Synchronisms",
       "locator": "section “Hazael”, p. 13"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ],
   "dynasty": "Aram-Damascus"
