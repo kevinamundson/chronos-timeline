@@ -10,9 +10,9 @@ Tubal in a passage or note about Cain’s line resolves to Tubal-cain. Otherwise
 
 - Tubal resolved to Tubal-cain: 9
 - Tubal resolved to Japheth’s son: 40
-- Ambiguous tokens left unlinked: 6427 occurrences, 173 distinct tokens
-- Names that match no record, in the 1617 passages and in summaries and descriptions: 70624 occurrences, 10070 distinct names
-- Capitalized words skipped as citation boilerplate or intake wording: 108896
+- Ambiguous tokens left unlinked: 6437 occurrences, 173 distinct tokens
+- Names that match no record, in the 1617 passages and in summaries and descriptions: 70638 occurrences, 10072 distinct names
+- Capitalized words skipped as citation boilerplate or intake wording: 109358
 - Overrides stored: 0
 
 ## Tubal
@@ -3878,6 +3878,45 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p03191 (Book II, Part I, Chapter XXVI, §. IV, sig. 357b–358a) | 1 | … nothing worth rehearsall of this Ramses, or of Amenophis, and Annemenes, that followed him in order, the… |
 | p03230 (Book II, Part I, Chapter XXVII, §. II, sig. 362b–363a) | 2 | …nd others, that are found in Iosephus, touching Amenophis and his children, to the storie of Amasis, & Ac… |
 
+### Hezekiah
+
+- Occurrences: 33
+- Candidates: hezekiah (Hezekiah); hezekiah-high-priest (Hezekiah)
+- Reason: This token matches more than one person. No context rule or override selects one.
+
+| Unit | Count | Excerpt |
+|---|---|---|
+| note:event:battle-of-eltekah:chronologies:2:note | 1 | … Ashdod, and battle of Eltekeh, all in 712 BCE, Hezekiah’s 14th year. Not stored on sargon-stays-in-the-… |
+| note:event:fall-of-samaria:chronologies:2:note | 1 | …a falls in the first month of Sargon’s year 1 = Hezekiah year 6. |
+| note:event:hezekiah-illness:description | 1 | Hezekiah’s illness. Jones prints that his life was exten… |
+| note:event:hezekiah-illness:summary | 1 | Hezekiah’s illness. Jones prints that his life was exten… |
+| note:event:merodach-baladan-embassy:chronologies:0:note | 1 | Merodach-Baladan sends a messenger seeking Hezekiah as an ally. The Jones Appendix F entry stored h… |
+| note:event:merodach-baladan-embassy:description | 1 | Merodach-baladan sends letters and a present to Hezekiah (2 Kgs 20:12). The year is the Appendix F figur… |
+| note:event:merodach-baladan-embassy:summary | 1 | Merodach-baladan sends letters and a present to Hezekiah (2 Kgs 20:12). |
+| note:event:reign-of-hezekiah:chronologies:3:note | 2 | Table 3, row 35 Hezekiah, 29 years, 726–697, 2 Kings 18:2. The same rang… |
+| note:event:reign-of-hezekiah:chronologies:4:note | 1 | Chapter 4 opening: Hezekiah (726–697); his 14th year is dated 712 BCE (= 72… |
+| note:event:reign-of-hezekiah:summary | 1 | Reign of Hezekiah over Judah |
+| note:event:sargon-against-mannea:chronologies:0:note | 1 | Hezekiah year 11. |
+| note:event:sargon-against-tabal:chronologies:0:note | 1 | Hezekiah year 9. |
+| note:event:sargon-against-urartu-and-musasir:chronologies:0:note | 1 | Printed “Against Urartu and Musasi”. Hezekiah year 13. |
+| note:event:sargon-appoints-governors:chronologies:0:note | 1 | Hezekiah year 12. |
+| note:event:sargon-besieges-ashdod:chronologies:0:note | 1 | Sargon II’s Ashdod campaign (Isaiah 20:1) in Hezekiah year 14, Sennacherib as vice-regent. The author… |
+| note:event:sargon-besieges-ashdod:chronologies:3:note | 1 | … Ashdod, and battle of Eltekeh, all in 712 BCE, Hezekiah’s 14th year. Not stored on sargon-stays-in-the-… |
+| note:event:sennacherib-besieges-jerusalem:chronologies:0:note | 1 | Sennacherib’s assault on Jerusalem in Hezekiah’s 14th year, in early Autumn, during Sargon’s A… |
+| note:event:sennacherib-besieges-jerusalem:chronologies:7:note | 1 | … Ashdod, and battle of Eltekeh, all in 712 BCE, Hezekiah’s 14th year. Not stored on sargon-stays-in-the-… |
+| note:event:sennacherib-besieges-lachish:chronologies:2:note | 1 | … Ashdod, and battle of Eltekeh, all in 712 BCE, Hezekiah’s 14th year. Not stored on sargon-stays-in-the-… |
+| note:event:sennacherib-besieges-lachish:description | 1 | Sennacherib besieges Lachish while dealing with Hezekiah (2 Kings 18:14, 17; 19:8). Event record added f… |
+| note:event:sennacherib-besieges-lachish:summary | 1 | Sennacherib besieges Lachish while dealing with Hezekiah (2 Kings 18:14, 17; 19:8). |
+| note:event:shalmaneser-besieges-samaria:chronologies:0:note | 1 | …aria besieged in Shalmaneser V’s years 4 and 5 (Hezekiah 4–5). |
+| note:person:hezekiah-high-priest:dates:reign:1:note | 1 | … Gaza. An age, not a reign length. Not the king Hezekiah. The word about is printed. |
+| note:person:hezekiah-high-priest:summary | 1 | Hezekiah is named in Cory, Ancient Fragments (1876, ed. … |
+| note:person:hezekiah:dates:reign:3:note | 2 | Table 3, row 35 Hezekiah, 29 years, 726–697, 2 Kings 18:2. The same rang… |
+| note:person:hezekiah:dates:reign:4:note | 1 | Chapter 4 opening: Hezekiah (726–697); his 14th year is dated 712 BCE (= 72… |
+| note:person:hezekiah:name-form:0:citation | 1 | STEPBible TIPNR (CC BY 4.0), individual Hezekiah@2Ki.16.20-Mat, prints the Hebrew חִזְקִיָּהוּ (… |
+| note:person:hezekiah:name-form:2:citation | 2 | STEPBible TIPNR (CC BY 4.0), individual Hezekiah@2Ki.16.20-Mat, prints the English “Hezekiah” be… |
+| note:person:shalmaneser-v:dates:reign:0:note | 1 | Year 1 = 726 BC = Hezekiah year 1; Sargon takes the throne in the tenth mo… |
+| note:person:shalmaneser-v:description | 1 | …Beckman, Part 2, Table 3) his year 1 is 726 BC (Hezekiah’s year 1), Samaria is besieged in his years 4–5… |
+
 ### Abimelech
 
 - Occurrences: 32
@@ -4203,37 +4242,6 @@ Each row is one occurrence. Candidates are the person records whose title, alter
 | p01970 (Book II, Part I, Chapter VI, §. VI, sig. 211a–211b) | 1 | … Alexandrians Thot; and the Greekes( as before) Hermes. And to this Taautus, Sanconiatho, who liued ab… |
 | p01971 (Book II, Part I, Chapter VI, §. VI, sig. 211b–212a) | 3 | It is true, that although this Mercurie or Hermes doth in his Diuinitie differ in many particular… |
 | p01988 (Book II, Part I, Chapter VI, §. VII, sig. 214a) | 1 | … Alexandrinus writeth, that among the Bookes of Hermes, to wit, of the Wisedome of the Aegyptians, the… |
-
-### Hezekiah
-
-- Occurrences: 23
-- Candidates: hezekiah (Hezekiah); hezekiah-high-priest (Hezekiah)
-- Reason: This token matches more than one person. No context rule or override selects one.
-
-| Unit | Count | Excerpt |
-|---|---|---|
-| note:event:fall-of-samaria:chronologies:2:note | 1 | …a falls in the first month of Sargon’s year 1 = Hezekiah year 6. |
-| note:event:hezekiah-illness:description | 1 | Hezekiah’s illness. Jones prints that his life was exten… |
-| note:event:hezekiah-illness:summary | 1 | Hezekiah’s illness. Jones prints that his life was exten… |
-| note:event:merodach-baladan-embassy:chronologies:0:note | 1 | Merodach-Baladan sends a messenger seeking Hezekiah as an ally. The Jones Appendix F entry stored h… |
-| note:event:merodach-baladan-embassy:description | 1 | Merodach-baladan sends letters and a present to Hezekiah (2 Kgs 20:12). The year is the Appendix F figur… |
-| note:event:merodach-baladan-embassy:summary | 1 | Merodach-baladan sends letters and a present to Hezekiah (2 Kgs 20:12). |
-| note:event:reign-of-hezekiah:summary | 1 | Reign of Hezekiah over Judah |
-| note:event:sargon-against-mannea:chronologies:0:note | 1 | Hezekiah year 11. |
-| note:event:sargon-against-tabal:chronologies:0:note | 1 | Hezekiah year 9. |
-| note:event:sargon-against-urartu-and-musasir:chronologies:0:note | 1 | Printed “Against Urartu and Musasi”. Hezekiah year 13. |
-| note:event:sargon-appoints-governors:chronologies:0:note | 1 | Hezekiah year 12. |
-| note:event:sargon-besieges-ashdod:chronologies:0:note | 1 | Sargon II’s Ashdod campaign (Isaiah 20:1) in Hezekiah year 14, Sennacherib as vice-regent. The author… |
-| note:event:sennacherib-besieges-jerusalem:chronologies:0:note | 1 | Sennacherib’s assault on Jerusalem in Hezekiah’s 14th year, in early Autumn, during Sargon’s A… |
-| note:event:sennacherib-besieges-lachish:description | 1 | Sennacherib besieges Lachish while dealing with Hezekiah (2 Kings 18:14, 17; 19:8). Event record added f… |
-| note:event:sennacherib-besieges-lachish:summary | 1 | Sennacherib besieges Lachish while dealing with Hezekiah (2 Kings 18:14, 17; 19:8). |
-| note:event:shalmaneser-besieges-samaria:chronologies:0:note | 1 | …aria besieged in Shalmaneser V’s years 4 and 5 (Hezekiah 4–5). |
-| note:person:hezekiah-high-priest:dates:reign:1:note | 1 | … Gaza. An age, not a reign length. Not the king Hezekiah. The word about is printed. |
-| note:person:hezekiah-high-priest:summary | 1 | Hezekiah is named in Cory, Ancient Fragments (1876, ed. … |
-| note:person:hezekiah:name-form:0:citation | 1 | STEPBible TIPNR (CC BY 4.0), individual Hezekiah@2Ki.16.20-Mat, prints the Hebrew חִזְקִיָּהוּ (… |
-| note:person:hezekiah:name-form:2:citation | 2 | STEPBible TIPNR (CC BY 4.0), individual Hezekiah@2Ki.16.20-Mat, prints the English “Hezekiah” be… |
-| note:person:shalmaneser-v:dates:reign:0:note | 1 | Year 1 = 726 BC = Hezekiah year 1; Sargon takes the throne in the tenth mo… |
-| note:person:shalmaneser-v:description | 1 | …Beckman, Part 2, Table 3) his year 1 is 726 BC (Hezekiah’s year 1), Samaria is besieged in his years 4–5… |
 
 ### Ramesses
 
@@ -6205,7 +6213,7 @@ A name here is a capitalized word of at least three letters, not a function word
 
 | Name | Occurrences | Kinds | Example unit |
 |---|---|---|---|
-| King | 1817 | prose 428, raleigh 1389 | p02248 |
+| King | 1819 | prose 430, raleigh 1389 | p02248 |
 | God | 1659 | prose 37, raleigh 1622 | p01686 |
 | Citie | 987 | prose 13, raleigh 974 | p01882 |
 | Kings | 900 | raleigh 900 | p01880 |
@@ -6264,7 +6272,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sumer | 168 | prose 168 | note:person:abirattash:description |
 | Sparta | 166 | prose 16, raleigh 150 | p02819 |
 | Captaines | 163 | prose 1, raleigh 162 | p04068 |
-| Tyre | 157 | prose 41, raleigh 116 | note:person:abbarus:summary |
+| Tyre | 158 | prose 42, raleigh 116 | note:person:abbarus:summary |
 | Rome | 156 | prose 42, raleigh 114 | p01111 |
 | Eden | 155 | prose 1, raleigh 154 | p01016 |
 | Italie | 155 | prose 10, raleigh 145 | p02542 |
@@ -6280,8 +6288,8 @@ A name here is a capitalized word of at least three letters, not a function word
 | India | 142 | prose 37, raleigh 105 | p01296 |
 | West | 142 | prose 4, raleigh 138 | p01867 |
 | Sunne | 137 | prose 1, raleigh 136 | p03015 |
+| Assyrian | 131 | prose 31, raleigh 100 | p02353 |
 | Euphrates | 130 | prose 5, raleigh 125 | p00949 |
-| Assyrian | 129 | prose 29, raleigh 100 | p02353 |
 | Scripture | 128 | prose 14, raleigh 114 | p01871 |
 | Armenia | 126 | prose 6, raleigh 120 | p01296 |
 | Moab | 125 | prose 9, raleigh 116 | p02353 |
@@ -6468,13 +6476,13 @@ A name here is a capitalized word of at least three letters, not a function word
 | Army | 44 | prose 19, raleigh 25 | p04068 |
 | Gehon | 44 | raleigh 44 | p00985 |
 | Shinar | 44 | prose 1, raleigh 43 | p00949 |
-| Baal | 43 | prose 6, raleigh 37 | p02213 |
 | Babylonians | 43 | prose 2, raleigh 41 | p00920 |
 | Besides | 43 | raleigh 43 | p01871 |
 | Deus | 43 | raleigh 43 | p01048 |
 | Men | 43 | prose 1, raleigh 42 | p01743 |
 | New | 43 | prose 26, raleigh 17 | p01001 |
 | Shinaar | 43 | raleigh 43 | p01296 |
+| Baal | 42 | prose 5, raleigh 37 | p02213 |
 | Embassadors | 42 | raleigh 42 | p04441 |
 | Estate | 42 | raleigh 42 | p02196 |
 | Libanus | 42 | prose 2, raleigh 40 | p00949 |
@@ -6564,6 +6572,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Tyrants | 34 | prose 3, raleigh 31 | p01407 |
 | Families | 33 | prose 1, raleigh 32 | p01397 |
 | Idols | 33 | raleigh 33 | p01572 |
+| List | 33 | prose 31, raleigh 2 | note:person:abdon:description |
 | PROVISIONAL | 33 | prose 33 | note:person:charles-i-of-england:description |
 | Yea | 33 | raleigh 33 | p01759 |
 | Ararat | 32 | prose 1, raleigh 31 | p01206 |
@@ -6571,7 +6580,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Exod | 32 | prose 17, raleigh 15 | note:person:aaron:summary |
 | Hamath | 32 | raleigh 32 | p02698 |
 | Idumaea | 32 | raleigh 32 | p01880 |
-| List | 32 | prose 30, raleigh 2 | note:person:abdon:description |
 | Moneths | 32 | raleigh 32 | p02213 |
 | Pison | 32 | raleigh 32 | p00949 |
 | Reader | 32 | raleigh 32 | p01209 |
@@ -7084,6 +7092,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Terahs | 12 | raleigh 12 | p01574 |
 | Translation | 12 | prose 1, raleigh 11 | p00985 |
 | Turke | 12 | raleigh 12 | p01624 |
+| Tyrian | 12 | prose 5, raleigh 7 | p01443 |
 | Wee | 12 | raleigh 12 | p03015 |
 | Whereas | 12 | raleigh 12 | p02598 |
 | Abila | 11 | prose 4, raleigh 7 | p02347 |
@@ -7145,7 +7154,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Sodome | 11 | raleigh 11 | p00885 |
 | Stories | 11 | raleigh 11 | p02574 |
 | Trachonitis | 11 | prose 1, raleigh 10 | p02398 |
-| Tyrian | 11 | prose 4, raleigh 7 | p01443 |
 | Tyrius | 11 | raleigh 11 | p01654 |
 | Vassals | 11 | raleigh 11 | p02824 |
 | Verses | 11 | raleigh 11 | p03248 |
@@ -7543,6 +7551,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Generals | 7 | prose 1, raleigh 6 | p03975 |
 | Geographie | 7 | prose 1, raleigh 6 | p01175 |
 | Germans | 7 | prose 2, raleigh 5 | note:person:ariovistus:description |
+| Gertoux | 7 | prose 7 | note:person:assur-etel-ilani:summary |
 | Gibeon | 7 | prose 2, raleigh 5 | p02764 |
 | Gosen | 7 | raleigh 7 | p01653 |
 | Guard | 7 | prose 1, raleigh 6 | p01443 |
@@ -7927,7 +7936,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Eretria | 5 | prose 2, raleigh 3 | p03607 |
 | Ethan | 5 | prose 3, raleigh 2 | note:person:chalcal:description |
 | Eugubinus | 5 | raleigh 5 | p01095 |
-| Ezer | 5 | prose 4, raleigh 1 | note:person:bali-mazer:description |
 | Ficus | 5 | raleigh 5 | p01003 |
 | Fields | 5 | raleigh 5 | p02632 |
 | Fons | 5 | raleigh 5 | p01654 |
@@ -8285,6 +8293,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Euangelists | 4 | raleigh 4 | p02097 |
 | Examples | 4 | raleigh 4 | p01039 |
 | EZECH | 4 | raleigh 4 | p01271 |
+| Ezer | 4 | prose 3, raleigh 1 | p02411 |
 | Ezion | 4 | prose 1, raleigh 3 | p02850 |
 | Fabij | 4 | prose 1, raleigh 3 | note:person:fabius-maximus:description |
 | Fabius | 4 | prose 1, raleigh 3 | note:person:fabius-maximus:description |
@@ -9479,6 +9488,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Battalions | 2 | raleigh 2 | p03666 |
 | Bauire | 2 | raleigh 2 | p00035 |
 | Bayes | 2 | raleigh 2 | p00930 |
+| BCE | 2 | prose 2 | note:person:assur-etel-ilani:summary |
 | Beallebeca | 2 | prose 1, raleigh 1 | note:person:leunclavius:description |
 | Beautie | 2 | raleigh 2 | p01084 |
 | Beccus | 2 | raleigh 2 | p03235 |
@@ -11342,6 +11352,7 @@ A name here is a capitalized word of at least three letters, not a function word
 | Assemblie | 1 | raleigh 1 | p00032 |
 | Assertion | 1 | raleigh 1 | p01292 |
 | Associate | 1 | raleigh 1 | p03596 |
+| Assurbanipal | 1 | prose 1 | note:person:assur-etel-ilani:summary |
 | Assyriam | 1 | raleigh 1 | p01430 |
 | Assyrias | 1 | raleigh 1 | p00952 |
 | Assyrijs | 1 | raleigh 1 | p01430 |
@@ -12992,7 +13003,6 @@ A name here is a capitalized word of at least three letters, not a function word
 | Germaine | 1 | raleigh 1 | p03874 |
 | Germanus | 1 | prose 1 | note:event:germanus-opposes-pelagianism:summary |
 | Gershon | 1 | prose 1 | note:person:levi:summary |
-| Gertoux | 1 | prose 1 | note:person:tiglath-pileser-iii:description |
 | Gesar | 1 | raleigh 1 | p02693 |
 | Gesera | 1 | raleigh 1 | p01319 |
 | Geshur | 1 | raleigh 1 | p02410 |

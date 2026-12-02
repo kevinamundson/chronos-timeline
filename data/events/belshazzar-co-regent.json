@@ -34,6 +34,30 @@
       "source_text_id": "generations-preparing",
       "note": "Nabonidus (ruled 556-539 BC) hands the throne to Belshazzar.",
       "edition_note": "1st ed. (2020); not in 2nd ed. (2024): no dated statement for this was found in the 2nd ed. (2024)."
+    },
+    {
+      "source": "gertoux",
+      "date": "553–539 BCE",
+      "year_am": null,
+      "year_bc_ad": -553,
+      "year_bc_ad_end": -539,
+      "precision": "year-range",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 1, p. 4",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Footnote 7: Belshazzar (553–539) co-regent of Nabonidus (556–539), not in the Babylonian king lists. Mapped to the co-regent event and to Raleigh’s Balthasar (Hales already uses that person for Belshazzar)."
+    },
+    {
+      "source": "gertoux",
+      "date": "553–539 BCE",
+      "year_am": null,
+      "year_bc_ad": -553,
+      "year_bc_ad_end": -539,
+      "precision": "year-range",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 5, p. 24",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Chapter 5, p. 24: in 553 BCE Nabonidus established his son Belshazzar (553–539) as co-regent. Ch. 5 p. 22 does not print these years."
     }
   ],
   "people": [],
@@ -41,7 +65,8 @@
   "maps": [],
   "scripture_refs": [],
   "sources": [
-    "generations-preparing"
+    "generations-preparing",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -49,6 +74,11 @@
       "source_id": "generations-preparing",
       "url": "https://generationsnew.s3.us-west-2.amazonaws.com/Homeschool+Summits/Relational+Lifestyle+Summit/Bonuses/Preparing+the+World+for+Jesus.pdf",
       "locator": "Preparing the World for Jesus (1st ed., 2020)"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }
