@@ -587,6 +587,37 @@ Surfaces are the printed 1617 forms. 161 of the 206 passages carry at least one 
 
 The forty-five passages without a link are: p04468, p04471, p04473, p04474, p04477, p04480, p04482, p04483, p04489, p04493, p04496, p04497, p04500, p04501, p04505, p04506, p04508, p04509, p04524, p04526, p04527, p04532, p04534, p04551, p04553, p04556, p04561, p04569, p04570, p04574, p04594, p04611, p04616, p04621, p04622, p04626, p04646, p04648, p04652, p04653, p04655, p04656, p04657, p04662, p04672.
 
+# Pass 23
+
+Range covered: Book V, Part I, Chapter II, sig. 570b, through §. VIII, sig. 595a. The heading is "CHAP. II. Of diuers actions passing betweene the first and second Punick Warres." The section headings are "§. I. Of the cruell warre begunne betweene the Carthaginians and their owne 〈◊ 〉.", "§. II. Diuers obseruations vpon this warre with the mercinaries.", "§. III. How the warre against the Mercinarie was diuerslie mannaged by HANNO and AMILCAR, with variable successe. The bloudy counsailes of the Mercinaries; and their finall destruction.", "§. IIII. How the Mercenaries of the Carthaginians, that were in Sardinia, rebelled: and were afterwards driuen 〈◊ 〉 by the Ilanders. The faithlesse dealing of the Romans with the Carthaginians, in taking from them Sardinia, contrarie to the peace.", "§. V. How the affaires of Carthage went betweene the African Rebellion, and the second Punicke Warre.", "§. VI. The estate of Greece from the death of 〈◊ 〉, to the raigne of PHILIP the sonne of 〈◊ 〉 in Macedon.", "§. VII. How the Illyrians infested the coast of Grecce; and how they were subdued by the Romans.", and "§. VIII. Of the warre betweene the Romans and Gaules, somewhat before the comming of HANNIBAL into Italie." One hundred twenty-two passages, p04674–p04795: 1 (chapter heading), 10, 20, 21, 5, 8, 32, 11, and 14. Book V is now covered through Chapter II. The next passage is Book V, Part I, Chapter III. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+Hand table: `scripts/raleigh/b5-ch2-attach.mjs`, PASS23, PASS23_NEW, PASS23_EVENTS. `B5_CHAPTERS` is `['1','2']`. `BOOK5_THROUGH` is 2 in `scripts/raleigh/xml-text.mjs` (the stored account file; `FULL_THROUGH.book5Through` stays 6 so the modern edition still covers all of Book V). `covered.mjs` treats `--book5=2` as this pass. `--book5=1` still uses the Chapter I note and chapter `'1'`. The spelling note on the new forms is "Spelling only. Read in Book V, Part I, Chapter II."
+
+Counts:
+
+- Dated statements written: 0
+- People created: 69, all first named in this range, all display-only. "Francis the first" (p04789) was not a new person. The title would have folded onto the existing Preface record `francis-i`, so the passage is on that record, and the Preface description was not rewritten.
+- Places created: 0
+- Events created: 0
+- Existing person and event files rewritten: 0. Two existing people who had no account row gained their first: `demetrius` (Demetrius II) and `ptolemie-euergetes`. `gauls-sack-rome` received an account (p04783). `francis-i` gained p04789.
+- Name forms added: 21. The note on each of these forms is "Spelling only. Read in Book V, Part I, Chapter II." No earlier form was rewritten. A surface already held by another record was not stored.
+- Accounts: 4,795 passages on 2,843 records. The first 4,673 passages are unchanged, no earlier link was dropped, and no earlier record was renamed.
+
+Cumulative totals through pass 23:
+
+- Dated statements: 167
+- People created: 2,321
+- Name forms: 1,480
+- Accounts: 4,795 passages on 2,843 records
+
+Events attached (existing records only): `gauls-sack-rome` (p04783, "when they tooke Rome, and burnt it"). It is not attached on p04795, where the city name sits in a gap.
+
+Surfaces are the printed 1617 forms. 107 of the 122 passages carry at least one link.
+
+The fifteen passages without a link are: p04674, p04675, p04676, p04679, p04685, p04686, p04687, p04689, p04693, p04697, p04704, p04726, p04731, p04744, p04771.
+
+The open questions for this chapter are N118–N121.
+
 ## RESUME POINT
 
-Book V, Part I, Chapter II. The heading is "CHAP. II. Of diuers actions passing betweene the first and second Punick Warres." Pass 22 stopped at the close of Book V, Part I, Chapter I, §. XI. The last stored passage is p04673, Book V, Part I, Chapter I, §. XI, sig. 570b. The next passage is p04674, sig. 570b. Do not start again inside Book V Chapter I. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21) and `scripts/raleigh/b5-ch1-attach.mjs` (pass 22). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 1. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1'. Book V still names many people who share letters with records already stored.
+Book V, Part I, Chapter III. The heading is "CHAP. III. Of the second Punick Warre." Pass 23 stopped at the close of Book V, Part I, Chapter II, §. VIII. The last stored passage is p04795, Book V, Part I, Chapter II, §. VIII, sig. 595a. The next passage is p04796, sig. 595b. Do not start again inside Book V Chapter II. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21), `scripts/raleigh/b5-ch1-attach.mjs` (pass 22), and `scripts/raleigh/b5-ch2-attach.mjs` (pass 23). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 2. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1' and '2'. Book V still names many people who share letters with records already stored.

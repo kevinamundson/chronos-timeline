@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "fulvius-against-the-gaules",
+  "type": "person",
+  "title": "Fulvius against the Gaules",
+  "summary": "Raleigh names Fulvius against the Gaules in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Fulvius, one of the new Consuls with Manlius, after the overthrow of the Gauls. He is not C. Fulvius the Consul of the Illyrian war. The one-word title would not say which, so the title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter II, §. VIII, sig. 594b"
+    }
+  ],
+  "alt_names": [
+    "Fuluius"
+  ]
+}
