@@ -560,6 +560,33 @@ One passage is left with a surface question: p04398 attaches `spurius-lucretius-
 
 Corruption in the source (see N113): the end of Book II, Chapter I, §. V and the whole of §. VI appear twice in the XML — once in their proper place and once misplaced inside Book IV, Chapter III, between §. IX's first paragraph and §. X. The misplaced block also holds the continuation of the Eumenes narrative, so §. IX is split around it. The modern files faithfully reproduce the XML (p04141–p04155). The hand table attaches only genuine Eumenes text in those passages; p04142–p04151 are `[]`. Whether to excise the duplicated block from the Book IV modern files awaits Kevin's ruling (N113).
 
+# Pass 22
+
+Range covered: Book V, Part I, Chapter I, sig. 537b, through §. XI, sig. 570b. The heading is "CHAP. I. Of the first Punicke Warre." Two hundred six passages, p04468–p04673: 1 (chapter heading), 13, 15, 11, 100, 3, 11, 6, 9, 12, 14, and 11. Book V is now covered through Chapter I. The next passage is Book V, Part I, Chapter II. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+Hand table: `scripts/raleigh/b5-ch1-attach.mjs`, PASS22, PASS22_NEW, PASS22_EVENTS. `B5_CHAPTERS` is `['1']`. Constants: `BOOK5_THROUGH` 6 → 1 in `scripts/raleigh/xml-text.mjs` (the stored account file; `FULL_THROUGH.book5Through` stays 6 so the modern edition still covers all of Book V). `covered.mjs` gained `--book5=` (0–6; requires `--through=12 --book2=28 --book3=12 --book4=7`). `validate.mjs` and `site/build.mjs` pass `book5Through: BOOK5_THROUGH`.
+
+Counts:
+
+- Dated statements written: 0
+- People created: 164, all first named in this range, all display-only
+- Places created: 0
+- Events created: 0
+- Name forms added: 79
+- Accounts: 4,673 passages on 2,772 records. The first 4,467 passages are unchanged, no earlier link was dropped, and no earlier record was renamed.
+
+Cumulative totals through pass 22:
+
+- Dated statements: 167
+- People created: 2,252
+- Name forms: 1,459
+
+Events attached (existing records only): `founding-of-carthage` (p04485, Dido and the ox-hide at Byrsa).
+
+Surfaces are the printed 1617 forms. 161 of the 206 passages carry at least one link.
+
+The forty-five passages without a link are: p04468, p04471, p04473, p04474, p04477, p04480, p04482, p04483, p04489, p04493, p04496, p04497, p04500, p04501, p04505, p04506, p04508, p04509, p04524, p04526, p04527, p04532, p04534, p04551, p04553, p04556, p04561, p04569, p04570, p04574, p04594, p04611, p04616, p04621, p04622, p04626, p04646, p04648, p04652, p04653, p04655, p04656, p04657, p04662, p04672.
+
 ## RESUME POINT
 
-Book V, Part I, Chapter I, §. I. The heading is "CHAP. I. Of the first Punicke Warre." Pass 21 stopped at the close of Book IV, Part I, Chapter VII, §. V. The last stored passage is p04467, Book IV, Part I, Chapter VII, §. V, sig. 536b. The next passage is p04468, sig. 537b. Do not start again inside Book IV, or inside Book V Chapter I before §. I. The hand table is `scripts/raleigh/b3-ch7-attach.mjs`. `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. `BOOK5_THROUGH` already exists in `scripts/raleigh/xml-text.mjs` (6); the next pass needs a Book V hand table and the covered.mjs CLI args for Book V. Book V names many people who share letters with records already stored.
+Book V, Part I, Chapter II. The heading is "CHAP. II. Of diuers actions passing betweene the first and second Punick Warres." Pass 22 stopped at the close of Book V, Part I, Chapter I, §. XI. The last stored passage is p04673, Book V, Part I, Chapter I, §. XI, sig. 570b. The next passage is p04674, sig. 570b. Do not start again inside Book V Chapter I. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21) and `scripts/raleigh/b5-ch1-attach.mjs` (pass 22). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 1. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1'. Book V still names many people who share letters with records already stored.

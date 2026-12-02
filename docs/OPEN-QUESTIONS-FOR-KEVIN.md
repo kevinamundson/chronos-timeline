@@ -2431,6 +2431,49 @@ Pass 19 read Book III, Part I, Chapters I–VI, and stopped at the end of Chapte
 - **Recommendation:** option 2 — the block is a printer's error in the 1617 text, and a reading edition should not print the same Abraham argument twice. But it is an editorial excision, not a spelling modernization, so it is your call.
 - **Ruling (Kevin, 2026-12-01):** Cut the duplicated block out of Book IV (option 2). A separate fix after Pass 21, on its own branch and PR: excise the duplicated Book II text from the Book IV modern files and re-file the Eumenes continuation under §. IX. The original XML stays untouched.
 
+### N114. Chapter I of Book V was attached by hand, and the tribes go to the patriarchs
+
+- **Why it matters:** This chapter is the first Punic War, with a long Sicilian history before it, and English and later-age comparisons. It prints most cities, rivers, and mountains in capitals. The automatic linker would have made people of places and headings. So `scripts/raleigh/b5-ch1-attach.mjs` names each person or event on each passage by hand. Names not in that table are not attached. 161 of the 206 passages carry at least one link. The forty-five without one are listed in `docs/raleigh-body-pass-log.md`. A passage that names a tribe is on the patriarch. Aetolians are `aetolus`. Phoenicians are `phoenix`. Gods are attached where printed, as in earlier passes: Neptune, Ceres, Proserpina, Pluto, Saturn, Venus. Hercules and Mars stay unattached (N33). A spelling that is already the title or a stored form of another record is not added as a name form.
+- **Options:**
+  1. Leave the tribes on the patriarchs, as now.
+  2. Make a separate record for each tribe, and move the land passages there.
+- **Recommendation:** option 1. It matches N59, N65, N71, N77, N83, N89, N94, N98, N102, and N109.
+
+### N115. Men who share a name in these chapters
+
+- **Why it matters:** Each was kept apart only where the passage says which one it means.
+  - **Hannibal:** stored `hannibal` is the contents-table man of Book V Chapter II (Hannibal Barca). He is attached only where the passage names "the great Hannibal," fathered by Amilcar Barcas (p04664, p04666). Hannibal nephew of Amilcar of Himera is `hannibal-nephew-of-amilcar` (p04564). Hannibal son of Amilcar at Lilybaeum is `hannibal-son-of-amilcar-at-lilybaeum` (p04651). Annibal besieged in Agrigentum is `annibal-in-agrigentum` (p04614, the printed spelling). Plain Hannibal in p04470 ("Hannibals iudgement") and p04487 (three hundred thousand men into Sicily) was left unattached.
+  - **Amilcar / Hamilcar:** Amilcar at Himera is `amilcar-at-himera`. Amilcar who compounded with Agathocles is `amilcar-with-agathocles`. Amilcar son of Gisco is `amilcar-son-of-gisco`. Amilcar against Timoleon is `amilcar-against-timoleon`. Amilcar who brought troops from Sicily to Adis is `amilcar-from-sicil`. Amilcar Barcas, father of the great Hannibal, is `amilcar-barcas`. Plain Amilcar in other passages was left unattached.
+  - **Hanno:** Hanno against Agathocles is `hanno-against-agathocles`. Hanno at Agrigentum is `hanno-at-agrigentum`. Hanno in Africa at Adis is `hanno-in-africa`. Hanno the admiral against Lutatius is `hanno-the-admiral`.
+  - **Hiero:** Hiero brother of Gelon is `hiero-i`. Hiero II, king in the first Punic War, is `hieron-ii`.
+  - **Dionysius:** stored `dionysius` is the god Liber Pater. The tyrant of Syracuse is `dionysius-the-tyrant`. His son is `dionysius-the-younger`. The Dionysius named with Strabo and Pliny on p04511 was left unattached (the author, not the tyrant).
+  - **Appius Claudius:** the decemvir stays `appius-claudius`. The blind Senator stays `appius-claudius-caecus`. The consul at Messana is `appius-claudius-caudex`.
+  - **Xantippus:** stored `xantippus` is the father of Pericles. The Spartan who beat Regulus is `xantippus-the-spartan`.
+  - **Scipio:** stored `scipio` is the contents-table man of Book V Chapter III. "the destruction thereof by Scipio" (p04483) and "Hannibal, in Liuie, spake vnto Scipio" (p04666) were left unattached.
+  - **Philip:** Philip father of Alexander stays `philip-ii-of-macedon`. Philip the Macedonian against whom the Aetolians assisted Rome is `philip-v-of-macedon`. Philip the second of Spain stays `philip-king-of-spaine`.
+  - **Other shared letters:** Cleander of Gela is `cleander-of-gela`, not stored `cleander`. Gorgias the orator is `gorgias-the-orator`, not stored `gorgias`. Hippocrates of Gela is `hippocrates-of-gela`. Thrasybulus brother of Gelon is `thrasibulus-brother-of-gelon`, not stored `thrasybulus`. Arete wife of Dion is `arete-wife-of-dion`, not stored `arete`. Andromachus of Tauromenium is `andromachus-of-tauromenium`. Python the Corinthian is `python-the-corinthian`, not `peithon`. Caecilius the consul is `l-caecilius`, not stored `caecilius` the historiographer. Claudius the consul at Drepanum is `m-claudius-the-consul`, not the emperor `claudius`. Junius the consul is `l-junius`, not stored `junius`. Paulus Aemylius the French historian on p04479 was left unattached; stored `paulus-aemylius` overthrew Perseus.
+- **Options:**
+  1. Leave these as they are.
+  2. Name a passage that should move to another record, or two records that should merge.
+- **Recommendation:** option 1. A silent merge would attach a different man.
+
+### N116. Names that were not attached in these chapters
+
+- **Why it matters:** Hercules and Mars stay unlinked (N33). God, the Lord, Fortune, and "Gods blessing" were not made people. Gaps were not filled. Groups were not split into invented individuals (Mamertines, Campanes, Aeacidae, Branchiadae, Gantois, and the like). Plain Hannibal, Scipio, Amilcar, and Hanno were left off where the passage does not say which man. The Dionysius of p04511 (with Strabo and Pliny) was left off. Paulus Aemylius the French historian (p04479) was left off. "Peter 〈◊ 〉" at the Azores (p04619) sits in a gap. "Sir Iohn 〈◊ 〉" at Fayal (p04647) sits in a gap. Nations, cities, rivers, and headings were not made people. Romans, Carthaginians, Athenians, and Syracusians as armies were not attached to a patriarch.
+- **Options:**
+  1. Leave these unattached, as now.
+  2. Name the man for a passage, and it will be attached.
+- **Recommendation:** option 1, unless you know the man.
+
+### N117. No yeere of the World, and figures that have no new event
+
+- **Why it matters:** No sentence in p04468–p04673 prints a yeere of the World. `year_am` was not stored. `year_bc_ad` stays null. A new event cannot take a sort year from Raleigh. Reign lengths, Olympiad numbers, army numbers, fleet counts, talents, and the calendar years 1378, 1380, 1588, 1589, 1590, 1596, and 1597 were not entered (N46, N101, N105, N112). Dated statements written in this pass: 0.
+- **Where an existing event was attached:** the passage narrates it. `founding-of-carthage` (p04485, Dido and the ox-hide at Byrsa). No first-Punic-War event exists, and none was created. No battle-of-Mylae event exists, and none was created. No Regulus-in-Africa event exists, and none was created.
+- **Options:**
+  1. Leave the years unstored and these events as attached, as now.
+  2. Name a figure that should be stored, or an existing event that should gain or lose a passage.
+- **Recommendation:** option 1.
+
 ## O. Dynasty of Slaves (BLK SHP Scott, 2026)
 
 Source: BLK SHP Scott, *Dynasty of Slaves: Uncovering the Archeological Record of Israel in Egypt* (BLK SHP Publishing, 2026; Kindle Direct Publishing). eBook ISBN 979-8-9960110-3-2; softcover 979-8-9960110-0-1; hardcover 979-8-9960110-2-5; audiobook 979-8-9960110-1-8. © the author, all rights reserved. The dated statements are in `data/dynasty-of-slaves-dates-extract.md`. The chronology `dynasty-of-slaves` is display only. It does not set a sort year. Citations are chapter and section. The edition has no printed page numbers.
