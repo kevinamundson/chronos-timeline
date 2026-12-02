@@ -2696,3 +2696,44 @@ Kevin (2026-11-13): "Make sure the three Griffith and White files are linked to 
 - **Why it matters:** the Jordan texts are © James B. Jordan, included in the repo with the owner's stated permission, and are not covered by the repo's MIT or CC BY 4.0 licences. Putting them on the public site is a publication decision, not a technical one. The reader already carries the licence note ("© James B. Jordan. Included with the owner's stated permission; not covered by this repository's MIT or CC BY 4.0 licences.") on every Jordan landing and Library card, and the file headers (which carry a Google Drive file id in one case) are stripped from the rendered text.
 - **Options:** 1. keep the Jordan books and newsletter in the reader as built (current); 2. keep the newsletter only, drop the nine books; 3. drop all Jordan texts from the reader and link out to the free PDFs instead.
 - **Recommendation:** option 1, if the permission you hold covers publication on the site as well as holding the files in the repo.
+
+## R. Gertoux, *Examination of anachronisms* (2015, HAL hal-03207471v4) — 2026-12-01
+
+Source: Gérard Gertoux, *Examination of anachronisms in biblical and Neo-Assyrian chronologies*, 4th Oxford Postgraduate Conference in Assyriology, 25 April 2015. HAL [hal-03207471v4](https://hal.science/hal-03207471v4), 97 pages, open access, HAL authorisation v1. The dated statements are in `data/gertoux-dates-extract.md`. The chronology `gertoux` is display only. It does not set a sort year. Printed page *N* is PDF page *N*+1.
+
+### R1. The 763 BCE eclipse has no event record
+
+- **Why it matters:** the Abstract (p. 1) and ch. 2 (p. 5) print the total solar eclipse of 15 June 763 BCE as the anchor of Assyrian chronology 1179–609 BCE (eponymy of Bur-Sagale, year 10 of Aššur-dān III). There is no matching event. A new event needs a sort year, and this chronology cannot set one. Ch. 1 p. 3 prints the 1179–609 span and does not print 15 June 763.
+- **Options:** 1. leave it unmapped, as now; 2. name an existing event that should receive it; 3. approve a new event that already has a tier 1–4 year.
+- **Recommendation:** option 1.
+
+### R2. Sennacherib’s Judean campaign: 712 vs 701 vs 713
+
+- **Why it matters:** Gertoux dates the Lachish / Jerusalem / Ashdod / Eltekeh campaign to **712 BCE** (Abstract p. 1; ch. 4 p. 12), Hezekiah’s 14th year. Conventional dating, which he argues against in the ch. 4 title, is **701 BCE**. Griffith & White Part 2 store **713 BCE** on those four events. That is a 1-year difference (Kevin: “only 1 year of Griffith”). Gertoux’s own figure for a later campaign as king is **702 BCE** (= 705 − 3) on p. 12; p. 17 prints “702/701 BCE”. 701 is not stored as his year. The 702 is on `sennacherib-second-invasion` (Jones 709).
+- **Options:** 1. keep 712 on the first-campaign records and 702 on the second-invasion record, as now; 2. store 701 as well, as a conventional figure he reports; 3. move 702 off `sennacherib-second-invasion` if that record is only Jones’s 709 invasion.
+- **Recommendation:** option 1. 701 is the date he rejects. 702 is the year he prints for the later campaign as king.
+
+### R3. Carthage 870 vs 814 vs 869/868
+
+- **Why it matters:** Gertoux prints **870 BCE** for the foundation of Carthage (ch. 9 p. 75), from Menander of Ephesus. He reports Timaeus of Sicily’s **814 BCE** and does not adopt it. Griffith & White Part 3 print **869/868 BCE** on `founding-of-carthage` (close, 1 year). Those Part 3 founding dates overlap this paper.
+- **Options:** 1. keep 870 on `founding-of-carthage` and leave 814 in the note, as now; 2. store 814 as a second Gertoux row of a figure he does not adopt.
+- **Recommendation:** option 1.
+
+### R4. Belshazzar and Assur-etel-ilani co-regencies, and the p. 22 citation
+
+- **Why it matters:** the intake list pointed at ch. 5 p. 22 for both co-regencies. The PDF does not print those years on p. 22 (that page is the co-regent thesis, with Shalmaneser III and Aššur-danin-pal). Belshazzar (553–539) co-regent of Nabonidus (556–539) is footnote 7 on p. 4 and the prose on p. 24. Aššur-etel-ilâni (630–626) with Aššurbanipal (669–627) is ch. 2 p. 5, as a 4-year co-regency deleted in the AKL. Both are stored from those pages.
+- **Options:** 1. keep the pages the PDF prints, as now; 2. name another page that should be cited instead.
+- **Recommendation:** option 1.
+
+### R5. Pulu / Bar-Ga’yah on Tiglath-pileser III, and “Son of the Majesty”
+
+- **Why it matters:** ch. 1 p. 4 identifies Pulu the co-regent (782–746) with Bar-Ga’yah “Son of the Majesty.” Ch. 6 p. 25 identifies Bar Ga’yah (“Son of Majesty”), king of KTK, with Tiglath-pileser as crown prince. Both year ranges are stored on `tiglath-pileser-iii` (already titled Tiglath-Pileser III (Pul); Griffith & White Part 2 already follow Gertoux on crown-prince Pulu 782–746). No separate Pulu person was created. The page prints “Son of the Majesty,” not “Son of the God.”
+- **Options:** 1. keep both on `tiglath-pileser-iii`, as now; 2. create a separate `pulu` person.
+- **Recommendation:** option 1. Splitting them would invent a second man the paper treats as the same king in co-regency.
+
+### R6. New people, and the Hebrew-reigns table span
+
+- **Why it matters:** `baal-ezer-ii` (912–906) and `assur-etel-ilani` (630–626) are new, tier `none`. They were not merged with `baal-of-tyre` (a later Baal) or with any existing Assyrian. The 1533–587 heading of Table 3 is unmapped: it is a table span, not one event. Mapping that whole range onto `exodus` (1533) or `fall-of-jerusalem-586-bc` (587) would make a span look like agreement with 1491 and 586.
+- **Options:** 1. keep the two new people and the unmapped table span, as now; 2. name another existing person for Baal-ezer II or Assur-etel-ilani; 3. store 1533 on `exodus` and 587 on `fall-of-jerusalem-586-bc` as separate rows.
+- **Recommendation:** option 1, unless you want the endpoints stored (option 3).
+

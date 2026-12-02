@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "assur-etel-ilani",
+  "type": "person",
+  "title": "Assur-etel-ilani",
+  "summary": "Assyrian co-regent whose four-year co-regency with Assurbanipal Gertoux prints as 630–626 BCE, suppressed in the Assyrian King List.",
+  "description": "Added from the Gertoux import. Display only. Gertoux’s years are his view. This chronology never sets a sort, and no tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year (Gertoux is display-only and never sets a sort)."
+  },
+  "standby": {
+    "year_bc_ad": -630,
+    "basis": "source-printed",
+    "source_chronology": "gertoux",
+    "from_record": null,
+    "note": "Standby placement only. Gertoux, Examination of anachronisms (2015) prints this BC/AD year on the reign entry (630–626 BCE). It is not a sort year. No Anno Mundi, regnal length, or Julian Period figure was converted to obtain it."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "reign": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference (no CFAH anchor point or Table 1 entry found for this)"
+      },
+      {
+        "source": "gertoux",
+        "date": "630–626 BCE",
+        "year_am": null,
+        "year_bc_ad": -630,
+        "year_bc_ad_end": -626,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 2, p. 5",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Chapter 2: “the 4-year co-regency (real or virtual) between Aššur-etel-ilâni (630-626) and Aššurbanipal (669-627) were thus deleted in the AKL.” Table 2 also prints the AKL sole-reign 627–626. New person."
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "gertoux-2015"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
+    }
+  ]
+}

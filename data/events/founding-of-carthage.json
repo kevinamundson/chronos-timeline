@@ -73,6 +73,18 @@
       "link": "https://texts.earlyprint.org/works/A10357.xml",
       "source_text_id": "raleigh-history-of-the-world-1617",
       "note": "Body intake. Carthage in the 7th yeere of Pygmalion, 143 yeeres and 8 moneths after the Temple, 289 after Troy, and 143 before Rome. Not converted. See N67. Not a yeere of the World. year_am stays null. This does not change the sort."
+    },
+    {
+      "source": "gertoux",
+      "date": "870 BCE",
+      "year_am": null,
+      "year_bc_ad": -870,
+      "year_bc_ad_end": null,
+      "precision": "year",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 9, p. 75",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Chapter 9 heading and close: foundation of Carthage in 870 BCE according to Menander of Ephesus. He reports Timaeus of Sicily’s 814 BCE (38 years before the 1st Olympiad, via Dionysius of Halicarnassus) and does not adopt it."
     }
   ],
   "people": [
@@ -86,7 +98,8 @@
     "generations-preparing",
     "cory-ancient-fragments-1876",
     "griffith-beckman-reply-3",
-    "raleigh-history-of-the-world-1617"
+    "raleigh-history-of-the-world-1617",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -109,6 +122,11 @@
       "source_id": "griffith-beckman-reply-3",
       "url": "https://www.academia.edu/130196584/Part_3_The_Founding_Dates_of_Tyre_and_Carthage",
       "locator": "Table 2, row 869/868, p. 46"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }

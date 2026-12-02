@@ -39,6 +39,15 @@ pass can link a passage to its modern form directly.
   it; the original stays as a quotation: `*Sic vos non vobis* ("Thus you
   labour not for yourselves")`. Translations are in
   `scripts/raleigh/translations.json`.
+- One editorial excision (Kevin, Dec 1, 2026, N113): the duplicated Book II
+  block inside Book IV, Chapter III is cut out of this edition only. The
+  end of Book II, Chapter I, §. V and the whole of §. VI appear twice in
+  the 1617 print — once in their proper place and once misplaced inside
+  Book IV, Chapter III, splitting the Eumenes narrative of §. IX around
+  it. Here p04141 keeps only its Eumenes head, p04142–p04151 are omitted
+  (the text stands in Book II, Chapter I, §. V–VI), p04152 keeps only its
+  Eumenes tail, and p04152–p04155 are filed under §. IX. The two broken
+  joints carry footnotes. The original text is untouched.
 - Dates, figures, and citations are never rewritten. The original text is
   untouched.
 
