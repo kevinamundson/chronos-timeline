@@ -87,6 +87,7 @@ Fallbacks:
 - `shuckford`: volume 1 of the 1819 Creighton edition. Anno Mundi is not converted to BC. It is not a provisional sort tier
 - `jones-2019`: Jones 21st ed. (2019). Display-only comparison under the Ussher–Jones row. The 23rd ed. (2026) sets the sort. Kevin, 2026-10-28
 - `dynasty-of-slaves`: BLK SHP Scott (the pen name of Scott Magdalein), *Dynasty of Slaves* (2026). It is in the Conventional dating group below
+- `gertoux`: Gérard Gertoux, *Examination of anachronisms in biblical and Neo-Assyrian chronologies* (2015, HAL hal-03207471v4)
 - CFAH ruler dates with basis `paper_text`
 - **every new source you add**
 
@@ -156,7 +157,7 @@ scripts/
   validate.mjs           schema + cross-reference + 4-tier sort + MT Genesis 5/11 + BLB + copyright checks
   blb.mjs                Berean Literal Bible link builder
   cfah/                  CFAH importer (import.mjs), curated rows, OSF tables, inconsistencies.mjs, coverage
-  generations/ herodotus/ morecraft/ cory/ shuckford/   per-source importers: curated rows -> data/, plus check-source.mjs
+  generations/ herodotus/ morecraft/ cory/ shuckford/ gertoux/   per-source importers: curated rows -> data/, plus check-source.mjs
   fetch-raleigh.sh       restores the large Raleigh 1617 XML (gitignored)
 sources/jordan/          Jordan full texts (permitted); sources/raleigh/ Raleigh 1617 (EEBO-TCP A10357)
 site/                    build.mjs (zero-dependency generator -> site/dist), src/ (app.js, styles.css, search.js),
@@ -191,6 +192,7 @@ npm run verify:live         # person-timeline checks against production (run aft
 - `node scripts/shuckford/import.mjs`
 - `node scripts/cfah/import.mjs`
 - `node scripts/jones/import-2019.mjs` (display-only 21st ed. comparison; does not write an extract and does not touch the sort)
+- `node scripts/gertoux/import.mjs`
 - `node scripts/standby/compute.mjs`
 
 **Importer order:** if you re-run the Herodotus importer (or any other importer), run `node scripts/cfah/import.mjs` **after it**. The Herodotus importer drops CFAH-only reign slots on its people, and the CFAH importer restores them (see E-section notes in `docs/OPEN-QUESTIONS-FOR-KEVIN.md`). Then run `node scripts/standby/compute.mjs` last, so a record that gained a `sorting_year` loses its standby placement and a record that still has none is placed again. Then run `npm run validate`, and check `git diff --stat` for unexpected churn. The Generations, Herodotus, and Morecraft importers must leave a `calculated` sort in place when they have no higher year. A provisional or tier 1–4 year replaces it. Do not run `scripts/standby/compute.mjs` across the corpus unless a sort year changed, and do not let it put `standby` back on a record that has `sorting_year`. A Raleigh rebuild (`scripts/raleigh/covered.mjs`) must keep `calculated`, `mother`, `spouse`, and a calculated `sorting_year`.

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "polysperchon",
+  "type": "person",
+  "title": "Polysperchon",
+  "summary": "Raleigh names Polysperchon in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Polysperchon, one of the most ancient of Alexanders Captains, by whom Nora was taken in Alexander his journey into India, to whom Antipater bequeathed on his death-bed the Government of Macedon and Greece, together with his Office of Protectorship; under whom the feigned Epistle reported Olympias to have sent a great Army to join with Eumenes, the Epistle being Eumenes his own invention; who taking upon him the title of Captain of Peloponnesus, made head against Cassander, and invaded Peloponnesus with less success, whilst Cassander with a strong army distressed Athens. The printed spelling is kept. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter II, §. XX, sig. 484b–485b"
+    }
+  ],
+  "alt_names": [
+    "POLISPERCHON",
+    "Polysperchons"
+  ]
+}

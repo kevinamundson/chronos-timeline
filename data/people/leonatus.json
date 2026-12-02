@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "leonatus",
+  "type": "person",
+  "title": "Leonatus",
+  "summary": "Raleigh names Leonatus in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Leonatus, of the Royal blood, a goodly Gentleman and valiant, directed by Alexander with Antigonus to break upon Porus his battle of foot at Hydaspes; who with Perdiccas held the fields against the King, and was appointed with Perdiccas Protector of the son of Alexander by Roxana; whom Cleopatra, sister of Alexander, invited unto her, but was cut off by death, ere he came to her presence. The printed spelling is kept. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter II, §. XX, sig. 484b–485b"
+    }
+  ]
+}

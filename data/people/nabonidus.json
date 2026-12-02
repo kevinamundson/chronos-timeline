@@ -15,6 +15,13 @@
     "chronology": "cfah",
     "note": "No tier gives a birth year (Cory is display-only and gives none)."
   },
+  "standby": {
+    "year_bc_ad": -556,
+    "basis": "source-printed",
+    "source_chronology": "gertoux",
+    "from_record": null,
+    "note": "Standby placement only. Gertoux, Examination of anachronisms (2015) prints this BC/AD year on the reign entry (556–539 BCE). It is not a sort year. No Anno Mundi, regnal length, or Julian Period figure was converted to obtain it."
+  },
   "father": null,
   "children": [],
   "dates": {
@@ -52,13 +59,38 @@
         "link": "https://archive.org/details/corysancientfrag00coryuoft/page/n111/mode/1up",
         "source_text_id": "cory-ancient-fragments-1876",
         "note": "The parenthesis is printed, and the sentence continues: Cyrus came out of Persia. Pass 1, p. 88, prints that Nabonidus reigned 17 years. The seventeenth year is not a second full length."
+      },
+      {
+        "source": "gertoux",
+        "date": "556–539 BCE",
+        "year_am": null,
+        "year_bc_ad": -556,
+        "year_bc_ad_end": -539,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 1, p. 4",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Table 1: Nabonidus, 17 years, 556–539. Footnote 7 on this page: Belshazzar (553–539) was the co-regent of Nabonidus (556–539), though omitted from the Babylonian king lists."
+      },
+      {
+        "source": "gertoux",
+        "date": "556–539 BCE",
+        "year_am": null,
+        "year_bc_ad": -556,
+        "year_bc_ad_end": -539,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 5, p. 24",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Chapter 5, p. 24 (not p. 22): Nabonidus (556–539) was king of Babylon; in 553 BCE he established Belshazzar as co-regent before moving to Teima."
       }
     ]
   },
   "events": [],
   "scripture_refs": [],
   "sources": [
-    "cory-ancient-fragments-1876"
+    "cory-ancient-fragments-1876",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -66,6 +98,11 @@
       "source_id": "cory-ancient-fragments-1876",
       "url": "https://archive.org/details/corysancientfrag00coryuoft",
       "locator": "1876 Hodges edition, full view"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }

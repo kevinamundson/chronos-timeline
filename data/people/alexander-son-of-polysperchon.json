@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "alexander-son-of-polysperchon",
+  "type": "person",
+  "title": "Alexander son of Polysperchon",
+  "summary": "Raleigh names Alexander son of Polysperchon in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Alexander, the son of Polysperchon, to whom Antigonus gave five hundred talents to set the war on foot in Peloponnesus, who came with an Army to Athens, and made fair shows to the Citizens whilst he negotiated with Nicanor; and lay before Tegea when Cassander marched into Macedon; who revolted from Antigonus to the Confederates, and was slain by treason of the Sicyonians. He is not Alexander the Great. The one-word title would fold onto that record, so the title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter III, §. XV, sig. 500a"
+    }
+  ]
+}

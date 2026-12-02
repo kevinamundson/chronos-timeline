@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "decius-the-younger",
+  "type": "person",
+  "title": "Decius the Younger",
+  "summary": "Raleigh names Decius the Younger in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Decius the Younger, son of Decius the Elder, who being after Consul imitated his father, devoting himself for his army in the Etrurian war. He is not Decius Mus the Tribune, nor Decius his father. The one-word title would not say which Decius, so the title is three words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book IV, Part I, Chapter VII, §. I, sig. 531b"
+    }
+  ],
+  "alt_names": [
+    "Decius"
+  ]
+}

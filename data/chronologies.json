@@ -2,7 +2,7 @@
   "$schema": "../schema/chronology.schema.json",
   "primary_sort_chronology": "cfah",
   "sorting_rule": {
-    "description": "sorting_year = the BC/AD year of the first tier that has a non-null year_bc_ad. Events use chronologies[]. People use dates.birth[] when a tier 1–4 birth year is stored. A person who has a dates.reign slot and no tier-ranked birth year uses the reign-start year (year_bc_ad already stored on dates.reign); sorting_basis.slot is then reign_start. Within ussher-jones, for that reign-start choice, the 23rd edition (2026) governs over an older Jones edition when both print a year. The first matching entry within a tier is used otherwise; for split years (2348/2347) the start year is used. A year is not invented. Tier \"calculated\" sits below provisional: it is arithmetic on figures already printed, stored on the person in calculated, and it sets sorting_year only when no tier 1–4 year and no provisional year exist. It is not written into year_bc_ad. Kevin, 2026-11-08. Secondary display chronologies (bible, masoretic-genealogy, jordan, josephus, Clonmacnoise, Raleigh, Herodotus, Cory, Shuckford, Hales, jones-2019, Dynasty of Slaves (dynasty-of-slaves)) never set sorting_year. CFAH paper_text (and every other CFAH non-anchor date) is Tier 2 · CFAH non-anchor dates (Kevin, 2026-11-13). The Conventional dating display group (display_groups: conventional, which holds dynasty-of-slaves; Kevin, 2026-11-12) never sets sorting_year, a provisional year, or a standby placement, and is not shown on the home timeline. Exception, pending owner decision: where no tier gives a year, the Generations curriculum supplies a PROVISIONAL sort (tier \"provisional\"; see A8 in docs/OPEN-QUESTIONS-FOR-KEVIN.md). Kevin's ruling, 2026-10-28 (open question M3).",
+    "description": "sorting_year = the BC/AD year of the first tier that has a non-null year_bc_ad. Events use chronologies[]. People use dates.birth[] when a tier 1–4 birth year is stored. A person who has a dates.reign slot and no tier-ranked birth year uses the reign-start year (year_bc_ad already stored on dates.reign); sorting_basis.slot is then reign_start. Within ussher-jones, for that reign-start choice, the 23rd edition (2026) governs over an older Jones edition when both print a year. The first matching entry within a tier is used otherwise; for split years (2348/2347) the start year is used. A year is not invented. Tier \"calculated\" sits below provisional: it is arithmetic on figures already printed, stored on the person in calculated, and it sets sorting_year only when no tier 1–4 year and no provisional year exist. It is not written into year_bc_ad. Kevin, 2026-11-08. Secondary display chronologies (bible, masoretic-genealogy, jordan, josephus, Clonmacnoise, Raleigh, Herodotus, Cory, Shuckford, Hales, jones-2019, Dynasty of Slaves (dynasty-of-slaves), Gertoux (gertoux)) never set sorting_year. CFAH paper_text (and every other CFAH non-anchor date) is Tier 2 · CFAH non-anchor dates (Kevin, 2026-11-13). The Conventional dating display group (display_groups: conventional, which holds dynasty-of-slaves; Kevin, 2026-11-12) never sets sorting_year, a provisional year, or a standby placement, and is not shown on the home timeline. Exception, pending owner decision: where no tier gives a year, the Generations curriculum supplies a PROVISIONAL sort (tier \"provisional\"; see A8 in docs/OPEN-QUESTIONS-FOR-KEVIN.md). Kevin's ruling, 2026-10-28 (open question M3).",
     "tiers": [
       {
         "rank": 1,
@@ -724,6 +724,26 @@
         "dynasty-of-slaves-2026"
       ],
       "anchors": []
+    },
+    {
+      "id": "gertoux",
+      "name": "Gertoux, Examination of anachronisms (2015)",
+      "abbreviation": "Gertoux",
+      "primary": false,
+      "sort_priority": 19,
+      "status": "partial",
+      "authors": [
+        "Gérard Gertoux"
+      ],
+      "description": "SECONDARY DISPLAY CHRONOLOGY. It is never a sort tier and never sets or overrides a sort year, including on records this import creates. It is not a provisional tier. Each entry is a date Gérard Gertoux prints in Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, cited by chapter and printed page. He argues that Assyrian chronology 1179–609 BCE is anchored on the total solar eclipse of 15 June 763 BCE, that the dogma of no Assyrian co-regencies is false, and that with those co-regencies the Masoretic chronology agrees with Assyria. CFAH stays the primary sorting chronology. Agreements and conflicts are listed in data/gertoux-dates-extract.md.",
+      "year_conventions": "year_bc_ad is a BC year he prints (negative; no year 0). A range he prints uses year_bc_ad and year_bc_ad_end. A day he prints (15 June 763 BCE) uses precision day. year_am stays null. A conventional figure he reports and does not adopt is not stored as his year.",
+      "references": [
+        "gertoux-2015"
+      ],
+      "anchors": [],
+      "open_questions": [
+        "R1–R6 in docs/OPEN-QUESTIONS-FOR-KEVIN.md"
+      ]
     }
   ]
 }
