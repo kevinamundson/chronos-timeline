@@ -12,6 +12,13 @@
     "chronology": "cfah",
     "note": "No tier gives a birth year. Raleigh is display-only and is not converted to BC."
   },
+  "standby": {
+    "year_bc_ad": -553,
+    "basis": "source-printed",
+    "source_chronology": "hales",
+    "from_record": null,
+    "note": "Standby placement only. Hales, A New Analysis of Chronology (1830, 2nd ed.) prints this BC/AD year on the death entry (his feast and death 553). It is not a sort year. No Anno Mundi, regnal length, or Julian Period figure was converted to obtain it."
+  },
   "calculated": [
     {
       "slot": "reign_start",
@@ -28,13 +35,6 @@
       "year_am": 3477
     }
   ],
-  "standby": {
-    "year_bc_ad": -553,
-    "basis": "source-printed",
-    "source_chronology": "hales",
-    "from_record": null,
-    "note": "Standby placement only. Hales, A New Analysis of Chronology (1830, 2nd ed.) prints this BC/AD year on the death entry (his feast and death 553). It is not a sort year. No Anno Mundi, regnal length, or Julian Period figure was converted to obtain it."
-  },
   "father": null,
   "children": [],
   "dates": {
@@ -105,6 +105,30 @@
         "link": "https://archive.org/details/newanalysisofchr02hale/page/n39/mode/1up",
         "source_text_id": "hales-new-analysis-1830",
         "note": "On Raleigh’s balthasar, the same king. Belshazzar is an alternate name. Not Nabonidus, and not belshazzar-co-regent."
+      },
+      {
+        "source": "gertoux",
+        "date": "553–539 BCE",
+        "year_am": null,
+        "year_bc_ad": -553,
+        "year_bc_ad_end": -539,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 1, p. 4",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Footnote 7: Belshazzar (553–539) co-regent of Nabonidus (556–539), not in the Babylonian king lists. Mapped to the co-regent event and to Raleigh’s Balthasar (Hales already uses that person for Belshazzar)."
+      },
+      {
+        "source": "gertoux",
+        "date": "553–539 BCE",
+        "year_am": null,
+        "year_bc_ad": -553,
+        "year_bc_ad_end": -539,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 5, p. 24",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Chapter 5, p. 24: in 553 BCE Nabonidus established his son Belshazzar (553–539) as co-regent. Ch. 5 p. 22 does not print these years."
       }
     ]
   },
@@ -112,7 +136,8 @@
   "scripture_refs": [],
   "sources": [
     "raleigh-history-of-the-world-1617",
-    "hales-new-analysis-1830"
+    "hales-new-analysis-1830",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -125,6 +150,11 @@
       "source_id": "hales-new-analysis-1830",
       "url": "https://archive.org/details/newanalysisofchr01hale",
       "locator": "1830 second edition, four volumes, full view"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ],
   "alt_names": [

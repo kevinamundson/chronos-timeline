@@ -2453,6 +2453,25 @@
       "license_note": "Free to read on Academia.edu (a free Academia.edu account may be needed to download). The same papers are OSF components of project 5b64m, which set no license (OSF API, 2026-11-13), so all rights reserved: only short quotes and data values are used here. Academia.edu returns HTTP 403 to scripted requests, so the pages were confirmed through a web search index on 2026-11-13.",
       "verified_on": "2026-11-13",
       "note": "Part 3 of A Reply to Beckman’s Defense of Thiele’s Chronology. Byline on the PDF: Kenneth Griffith and Darrell K. White."
+    },
+    {
+      "id": "gertoux-2015",
+      "title": "Examination of anachronisms in biblical and Neo-Assyrian chronologies (Assyrian and biblical chronologies are they reliable?)",
+      "authors": [
+        "Gérard Gertoux"
+      ],
+      "translator_or_editor": null,
+      "year": "2015",
+      "publication": "4th Oxford Postgraduate Conference in Assyriology, Wolfson College, 25 April 2015. HAL id hal-03207471, version 4, submitted 17 January 2023 (97 pp.). A v5 was submitted 10 August 2023; this record is v4.",
+      "url": "https://hal.science/hal-03207471v4",
+      "alt_urls": [
+        "https://hal.science/hal-03207471v4/document",
+        "https://web.archive.org/web/20240508114523/https://hal.science/hal-03207471v4/document"
+      ],
+      "access": "free-to-read",
+      "license_note": "HAL authorisation v1 (https://about.hal.science/hal-authorisation-v1/), read from the HAL API record for hal-03207471 (licence_s) and from that licence page on 2026-12-01. The depositor authorised HAL to host and distribute the file. The work is copyrighted. Users may read, consult, and cite it with author and source named; reproduction, adaptation, or further use needs the author’s permission beyond legal exceptions. Open access, no sign-in. The PDF and its full text are not in this repository.",
+      "verified_on": "2026-12-01",
+      "note": "The paper heading on printed p. 1 is Gérard Gertoux; the HAL cover sheet and API list Gerard Gertoux. Conference date as printed in footnote 1: Saturday 25 April 2015. HAL producedDate_s is 2015-04-24. Live HAL HTML was behind an Anubis challenge; the v4 PDF (97 pages) was read from the Wayback identity snapshot of the HAL document URL, whose cover prints https://hal.science/hal-03207471v4 and “Submitted on 17 Jan 2023 (v4), last revised 10 Aug 2023 (v5).” Printed page N is PDF page N+1. Display only; never sets the sort."
     }
   ]
 }

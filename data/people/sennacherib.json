@@ -70,6 +70,30 @@
         "link": "https://archive.org/details/corysancientfrag00coryuoft/page/n132/mode/1up",
         "source_text_id": "cory-ancient-fragments-1876",
         "note": "From Sinecherim to Nabucodrossorus. Our check, not a figure of the text beyond the 88: 18 + 8 + 21 + 21 + 20 = 88, using the reigns printed from Sennacherib through Nabopolassar and not Nebuchadnezzar's 43. The 88 matches that sum."
+      },
+      {
+        "source": "gertoux",
+        "date": "715–705 BCE",
+        "year_am": null,
+        "year_bc_ad": -715,
+        "year_bc_ad_end": -705,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, Abstract, p. 1",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Abstract: Sennacherib co-regent with Sargon II (715–705); his 3rd campaign as co-regent is dated 712 BCE."
+      },
+      {
+        "source": "gertoux",
+        "date": "715–705 BCE",
+        "year_am": null,
+        "year_bc_ad": -715,
+        "year_bc_ad_end": -705,
+        "precision": "year-range",
+        "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 4, p. 12",
+        "link": "https://hal.science/hal-03207471v4",
+        "source_text_id": "gertoux-2015",
+        "note": "Chapter 4: he reigned 10 years as co-regent (715–705), then 24 years as king (705–681). The 3rd campaign as co-regent is dated 712 BCE (= 715 − 3)."
       }
     ]
   },
@@ -88,7 +112,8 @@
   "scripture_refs": [],
   "sources": [
     "cory-ancient-fragments-1876",
-    "griffith-beckman-reply-2"
+    "griffith-beckman-reply-2",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -101,6 +126,11 @@
       "source_id": "griffith-beckman-reply-2",
       "url": "https://www.academia.edu/130166028/Part_2_An_Objectivist_Answer_to_the_Assyrian_Synchronisms",
       "locator": "Table 2, row 705, p. 41; Table 3, row 705, p. 45"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }

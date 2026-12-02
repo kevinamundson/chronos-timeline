@@ -48,6 +48,30 @@
       "link": "https://drive.google.com/file/d/1oWd9zewstqGwF1muCS5nysIr93Q8K5fI/view",
       "source_text_id": "generations-preparing-2e",
       "note": "Also the kings table, p. 377."
+    },
+    {
+      "source": "gertoux",
+      "date": "726–697 BCE",
+      "year_am": null,
+      "year_bc_ad": -726,
+      "year_bc_ad_end": -697,
+      "precision": "year-range",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 3, p. 7",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Table 3, row 35 Hezekiah, 29 years, 726–697, 2 Kings 18:2. The same range is restated in ch. 4, p. 12 as Judean King Hezekiah (726–697)."
+    },
+    {
+      "source": "gertoux",
+      "date": "726–697 BCE",
+      "year_am": null,
+      "year_bc_ad": -726,
+      "year_bc_ad_end": -697,
+      "precision": "year-range",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 4, p. 12",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Chapter 4 opening: Hezekiah (726–697); his 14th year is dated 712 BCE (= 726 − 14)."
     }
   ],
   "people": [
@@ -58,7 +82,8 @@
   "scripture_refs": [],
   "sources": [
     "generations-preparing",
-    "generations-preparing-2e"
+    "generations-preparing-2e",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -66,6 +91,11 @@
       "source_id": "generations-preparing",
       "url": "https://generationsnew.s3.us-west-2.amazonaws.com/Homeschool+Summits/Relational+Lifestyle+Summit/Bonuses/Preparing+the+World+for+Jesus.pdf",
       "locator": "Preparing the World for Jesus (1st ed., 2020)"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }

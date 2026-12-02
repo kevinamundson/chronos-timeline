@@ -25,6 +25,30 @@
       "note": "Part of Sargon’s Ashdod campaign, Sennacherib as crown prince (MAN, vice-regent) before Sargon on the Lachish reliefs.",
       "cfah_basis": "beckman_reply",
       "cfah_key": "cfah:beckman:p2-lachish-713"
+    },
+    {
+      "source": "gertoux",
+      "date": "712 BCE",
+      "year_am": null,
+      "year_bc_ad": -712,
+      "year_bc_ad_end": null,
+      "precision": "year",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, Abstract, p. 1",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Abstract: Sennacherib’s campaign in Judea (his 3rd) with the siege of Lachish and Jerusalem, in 712 BCE, during Sargon II’s 10th campaign. Ashdod and Eltekeh are named with this campaign in ch. 4, p. 12."
+    },
+    {
+      "source": "gertoux",
+      "date": "712 BCE",
+      "year_am": null,
+      "year_bc_ad": -712,
+      "year_bc_ad_end": null,
+      "precision": "year",
+      "citation": "Gertoux, Examination of anachronisms in biblical and Neo-Assyrian chronologies, 4th Oxford Postgraduate Conference in Assyriology (2015), HAL hal-03207471v4, ch. 4, p. 12",
+      "link": "https://hal.science/hal-03207471v4",
+      "source_text_id": "gertoux-2015",
+      "note": "Chapter 4: siege of Lachish, siege of Jerusalem, capture of Ashdod, and battle of Eltekeh, all in 712 BCE, Hezekiah’s 14th year. Not stored on sargon-stays-in-the-land-712 (that record is the Eponym Chronicle’s “stayed in the land”)."
     }
   ],
   "people": [
@@ -40,7 +64,8 @@
     "2Kgs.19.8"
   ],
   "sources": [
-    "griffith-beckman-reply-2"
+    "griffith-beckman-reply-2",
+    "gertoux-2015"
   ],
   "related": [],
   "free_source_links": [
@@ -48,6 +73,11 @@
       "source_id": "griffith-beckman-reply-2",
       "url": "https://www.academia.edu/130166028/Part_2_An_Objectivist_Answer_to_the_Assyrian_Synchronisms",
       "locator": "Table 3, row 713, pp. 44–45; section “Confirmation from the Lachish Reliefs”, p. 27"
+    },
+    {
+      "source_id": "gertoux-2015",
+      "url": "https://hal.science/hal-03207471v4",
+      "locator": "HAL hal-03207471v4, open access"
     }
   ]
 }
