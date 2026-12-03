@@ -26,6 +26,7 @@
 // Pass 23 sets BOOK5_THROUGH to 2 (Chapters I and II, through p04795).
 // Pass 24 sets BOOK5_THROUGH to 3 (Chapters I–III, through p05050).
 // Pass 25 sets BOOK5_THROUGH to 5 (Chapters I–V, through p05263).
+// Pass 26 sets BOOK5_THROUGH to 6 (Chapters I–VI, through p05386), the end of Book V, Part I.
 // `<hi>` is the 1617 italic (EarlyPrint leaves the rend off the unadorned file).
 // Each passage carries `italics` as [start, end] pairs into `passage`, derived here.
 // The plain `passage` string does not contain the tags.
@@ -52,14 +53,14 @@ export const BOOK4_SECTION_THROUGH = '5';
  * Last Book V, Part I chapter stored in the account file. Book V has 6 chapters.
  * 0 means Book V is not included. Pass 22 stores Chapter I only.
  * Pass 23 stores through Chapter II (p04795). Pass 24 stores through Chapter III (p05050).
- * Pass 25 stores through Chapter V (p05263).
+ * Pass 25 stores through Chapter V (p05263). Pass 26 stores through Chapter VI
+ * (p05386), the last chapter of Book V, Part I.
  */
-export const BOOK5_THROUGH = 5;
+export const BOOK5_THROUGH = 6;
 /**
  * The full work: Preface, contents, and Books I–V, Part I, whole.
  * `extractFullPassages` uses this (modern edition). It keeps the intake ids.
- * `book5Through` here stays 6 so the stored modern files cover all of Book V,
- * even while the account file stops at Chapter V (BOOK5_THROUGH).
+ * `book5Through` here stays 6, matching BOOK5_THROUGH from pass 26.
  */
 export const FULL_THROUGH = {
   throughChapter: 12,
