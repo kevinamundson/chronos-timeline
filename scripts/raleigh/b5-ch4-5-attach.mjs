@@ -116,6 +116,26 @@ export const PASS25 = {
   p05139: ["philip-v-of-macedon=Philip", "philip-v-of-macedon=Philips", "aetolus=Aetolians", "t-quintius=Quintius"],
   p05140: ["philip-v-of-macedon=Philip", "nabis=Nabis", "cleomenes-son-of-leonidas=Cleomenes", "philocles=Philocles"],
   p05141: ["nabis=Nabis", "t-quintius=Quintius", "philip-v-of-macedon=Philip", "t-quintius=Titus", "attalus-of-pergamum=Attalus"],
+  // §. XIV. The printed heading has "battcile". Cynoscephalae is the place. No battle event was made.
+  p05142: ["philip-v-of-macedon=PHILIP", "t-quintius=T. QVINTIVS"],
+  p05143: ["t-quintius=TITVS", "t-quintius=QVINTIVS", "philip-v-of-macedon=Philip", "nabis=Nabis"],
+  p05144: ["t-quintius=Titus", "philip-v-of-macedon=Philip", "aetolus=Aetolians"],
+  p05145: [],
+  p05146: ["philip-v-of-macedon=Philip", "t-quintius=Titus"],
+  p05147: ["philip-v-of-macedon=Philip", "t-quintius=Quintius", "polybius=Polybius", "alexander-the-great=Alexander", "alexander-the-great=Alexanders", "darius-iii=Darius"],
+  p05148: [],
+  // §. XV.
+  p05149: ["t-quintius=T. QVINTIVS", "aetolus=Aetolians", "philip-v-of-macedon=PHILIP", "antiochus-the-great=ANTIOCHVS"],
+  p05150: ["aetolus=Aetolians", "t-quintius=Titus"],
+  p05151: ["t-quintius=Titus", "philip-v-of-macedon=Philip", "aetolus=Aetolians", "dinocrates=Dinocrates"],
+  p05152: ["demosthenes-the-ambassador=Demosthenes", "t-quintius=Titus", "philip-v-of-macedon=Philip", "aminander=Aminander", "alexander-the-aetolian=Alexander", "aetolus=Aetolians", "phaneas=Phaneas"],
+  p05153: ["philip-v-of-macedon=Philip", "t-quintius=Titus", "aetolus=Aetolian", "aetolus=Aetolians", "phaneas=Phaneas"],
+  p05154: ["t-quintius=Titus", "antiochus-the-great=Antiochus", "philip-v-of-macedon=Philip"],
+  p05155: ["philip-v-of-macedon=Philip", "livy=Liuie", "t-quintius=Titus", "demetrius-son-of-philip=Demetrius", "prusias=Prusias"],
+  p05156: ["t-quintius=Titus", "philip-v-of-macedon=Philip", "aetolus=Aetolians"],
+  p05157: ["philip-v-of-macedon=Philip", "antiochus-the-great=Antiochus", "t-quintius=Titus", "t-quintius=Quintius", "t-quintius=Flaminius", "aetolus=Aetolians"],
+  p05158: ["antiochus-the-great=Antiochus", "t-quintius=Titus", "hagesianax=Hagesianax", "lysias-of-antiochus=Lysias", "philip-v-of-macedon=Philip", "t-quintius=Quintius", "aetolus=Aetolians", "pleuratus=Pleuratus", "aminander=Aminander", "attalus-of-pergamum=Attalus", "eumenes-son-of-attalus=Eumenes"],
+  p05159: ["antiochus-the-great=Antiochus"],
 };
 
 export const PASS25_NEW = {
@@ -180,6 +200,14 @@ export const PASS25_NEW = {
   "charopus": ["Charopus", "Charopus, a prince of the Epirots who favoured the Romans, and sent a herdsman to show T. Quintius a way through the passage which Philip kept. The printed spelling is kept.", "him"],
   "aristaenus": ["Aristaenus", "Aristaenus, chosen Praetor of the Achaeans in place of a man who was passionate for Philip, and who laboured to join the Achaeans with the Romans. The printed spelling is kept.", "him"],
   "l-quintius": ["L. Quintius the Admiral", "L. Quintius, brother of the consul T. Quintius, admiral for the Romans in this war, who joined with King Attalus and the Rhodian fleet. He is not T. Quintius the consul. The one-word title would not say which, so the title is four words.", "him"],
+  "dinocrates": ["Dinocrates", "Dinocrates, the king's lieutenant in the province toward Thessalonica, beaten by the Achaeans and their friends, who thereby recovered the province. The printed spelling is kept.", "him"],
+  "demosthenes-the-ambassador": ["Demosthenes the ambassador", "Demosthenes, sent in haste by Philip, with a banished Achaean, as ambassador to Titus after Cynoscephalae. He is not Demosthenes the orator. The one-word title would fold onto that record, so the title is three words.", "him"],
+  "alexander-the-aetolian": ["Alexander the Aetolian", "Alexander, one of the Aetolians, who at the conference after Cynoscephalae commended Titus for assembling the confederates. He is not Alexander the Great. The one-word title would fold onto that record, so the title is three words.", "him"],
+  "phaneas": ["Phaneas", "Phaneas, another of the Aetolians at the conference after Cynoscephalae, who said that all was come to nothing if Philip were granted easy conditions. The printed spelling is kept.", "him"],
+  "demetrius-son-of-philip": ["Demetrius son of Philip", "Demetrius, the younger son of Philip, delivered to Titus with four hundred talents to remain as hostage for the peace. He is not Demetrius the father of Philip, and not the son of Antiochus the great. The one-word title would fold onto the father, so the title is four words.", "him"],
+  "hagesianax": ["Hagesianax", "Hagesianax, an ambassador of King Antiochus, who with Lysias had audience of Titus and the Romans of his council. The printed spelling is kept.", "him"],
+  "lysias-of-antiochus": ["Lysias of Antiochus", "Lysias, ambassador of King Antiochus with Hagesianax, who had audience of Titus. He is not Lysias, lieutenant to Antiochus, overthrown by Iudas Macchabaeus. The one-word title would fold onto that record, so the title is three words.", "him"],
+  "eumenes-son-of-attalus": ["Eumenes son of Attalus", "Eumenes, son and successor of King Attalus, to whom some of Titus his council would have given Oreum and Eretria. He is not Eumenes the diadoch, and not the Eumenes of Pergamus who beat Antiochus Hierax. The one-word title would fold onto the diadoch, so the title is four words.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
