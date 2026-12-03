@@ -57,6 +57,24 @@ export const PASS25 = {
   p05088: ["aratus=Aratus", "philopoemen=Philopoemen", "cleomenes-son-of-leonidas=Cleomenes"],
   p05089: ["machanidas=Machanidas", "lycurgus-the-tyrant=Lycurgus", "aetolus=Aetolian", "philip-v-of-macedon=Philip"],
   p05090: ["philip-v-of-macedon=Philip", "cleomenes-son-of-leonidas=Cleomenes", "philopoemen=Philopoemen", "machanidas=Machanidas", "polybius=Polybius"],
+  // §. VI.
+  p05091: ["philip-v-of-macedon=PHILIP"],
+  p05092: ["aetolus=Aetolians", "attalus-of-pergamum=Attalus"],
+  p05093: ["attalus-of-pergamum=Attalus", "philetaerus=Philetaerus", "docimus=Docimus", "antigonus=Antigonus", "lysimachus=Lysimachus", "seleucus-nicanor=Seleucus the first", "eumenes-of-pergamum=Eumenes", "seleucus-callinicus=Seleucus Calinicus", "antiochus-hierax=Antiochus Hierax", "antiochus-hierax=Hierax", "antiochus-the-second=Antiochus"],
+  p05094: ["attalus-of-pergamum=Attalus", "philetaerus=Philetaerus", "ariarathes-of-cappadocia=Ariarathes", "achaeus-kinsman-of-antiochus=Achaeus", "antiochus-the-great=Antiochus", "prusias=Prusias"],
+  p05095: ["alexander-the-great=Alexander", "alexander-the-great=Alexanders", "atossa-sister-of-cyrus=Atossa", "cyrus-the-great=Cyrus", "perdiccas-the-captain=Perdiccas", "achaemenes=Achaemenes", "pylaemenes=Pylaemenes", "priamus=Priamus", "prusias=Prusias", "calantus=Calantus"],
+  // §. VII.
+  p05096: ["philip-v-of-macedon=PHILIP", "prusias=PRVSIAS", "attalus-of-pergamum=ATTALVS"],
+  p05097: ["prusias=PRVSIAS", "prusias=Prusias", "attalus-of-pergamum=Attalus", "philip-v-of-macedon=Philip", "aetolus=Aetolians", "antiochus-the-great=Antiochus", "ptolemy-philopator=Ptolomie Philopater", "ptolemie-epiphanes=Ptol. Epiphanes", "ptolemie-epiphanes=Epiphanes", "alexander-the-great=Alexanders"],
+  p05098: ["attalus-of-pergamum=Attalus", "philip-v-of-macedon=Philip"],
+  // §. VIII.
+  p05099: ["philip-v-of-macedon=PHILIP", "attalus-of-pergamum=ATTALVS"],
+  p05100: ["philip-ii-of-macedon=Philip", "philip-v-of-macedon=Philip", "alexander-the-great=Alexander", "hannibal=Hannibal", "attalus-of-pergamum=Attalus", "m-aurelius=M. Aurelius", "aetolus=Aetolians"],
+  p05101: ["philip-v-of-macedon=Philip", "hannibal=Hannibal", "mercurius=Mercurie", "sopater=Sopater", "attalus-of-pergamum=Attalus"],
+  p05102: ["ceres=Ceres", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus"],
+  p05103: ["aetolus=Aetolians", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus"],
+  p05104: ["c-claudius-the-ambassador=C. Claudius", "m-aemylius-the-ambassador=M. Aemylius", "p-sempronius-to-egypt=P. Sempronius", "ptolemie-epiphanes=Ptolemie Epiphanes", "hannibal=Hannibal", "philip-v-of-macedon=Philip", "ptolemy-philopator=Philopator", "antiochus-the-great=Antiochus"],
+  p05105: ["m-aemylius-the-ambassador=M. Aemylius", "m-aemylius-the-ambassador=Aemylius", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus"],
 };
 
 export const PASS25_NEW = {
@@ -88,6 +106,18 @@ export const PASS25_NEW = {
   "barmocal": ["Barmocal", "Barmocal, also printed BARMOCAL, a Carthaginian who with Hannibal, Mago, and Myrcal swore the league with Philip. The printed spelling is kept.", "him"],
   "iolaus-companion-of-hercules": ["Iolaus companion of Hercules", "Printed lolaus, named with Hercules in the Carthaginian oath, before Mars, Triton, and Neptune. He is not the stored Iolaus, who draws the Jews from a named line. The one-word title would fold onto that record, so the title is four words. Hercules and Mars were not attached.", "him"],
   "polycratia": ["Polycratia", "Polycratia, the wife of the younger Aratus, whom Philip took and carried into Macedon. The printed spelling is kept.", "her"],
+  "philetaerus": ["Philetaerus", "Philetaerus, uncle of the line of Attalus, a eunuch who seized Pergamus and nine thousand talents of Lysimachus, offered them to Seleucus the first, and reigned there twenty years. The printed spelling is kept.", "him"],
+  "docimus": ["Docimus", "Docimus, a captaine following Antigonus the first, into whose family Philetaerus was entertained. The printed spelling is kept.", "him"],
+  "eumenes-of-pergamum": ["Eumenes of Pergamus", "Eumenes, who received the kingdom of Pergamus from Philetaerus, enlarged it, and defeated Antiochus Hierax near Sardes. He is not Eumenes the companion of Alexander. The one-word title would fold onto that record, so the title is three words.", "him"],
+  "seleucus-callinicus": ["Seleucus Calinicus", "Seleucus Calinicus, son of the second Antiochus, and brother of Antiochus Hierax. He is not Seleucus the first, and not the Callinicus of Book I. The printed spelling Calinicus is kept.", "him"],
+  "antiochus-hierax": ["Antiochus Hierax", "Antiochus Hierax, son of the second Antiochus, who fought Eumenes of Pergamus near Sardes and was beaten. He is not Antiochus the great. The printed spelling is kept.", "him"],
+  "antiochus-the-second": ["Antiochus the second", "The second Antiochus, father of Seleucus Calinicus and Antiochus Hierax. He is not Antiochus the great, and not Antiochus I Soter. The passage does not print a surname.", "him"],
+  "atossa-sister-of-cyrus": ["Atossa sister of Cyrus", "Atossa, sister unto the great King Cyrus, whom the first of the Cappadocian line married. She is not Queene Atossa, who moved Darius to war against the Greeks, and not Atossa wife of Pharnaces. The one-word title would fold onto the queen, so the title is four words.", "her"],
+  "pylaemenes": ["Pylaemenes", "Pylaemenes, a king from whom the Paphlagonians derived themselves, who assisted Priamus at the war of Troy. The printed spelling is kept.", "him"],
+  "calantus": ["Calantus", "Calantus, one of Alexander's captaines, who made an expedition into Bithynia and was vanquished. The printed spelling is kept.", "him"],
+  "c-claudius-the-ambassador": ["C. Claudius the ambassador", "C. Claudius, one of three Roman ambassadors sent to Ptolemie Epiphanes, with M. Aemylius and P. Sempronius. He is not C. Claudius Nero, and not the emperor Claudius. The title is four words.", "him"],
+  "m-aemylius-the-ambassador": ["M. Aemylius the ambassador", "M. Aemylius, the youngest of the three ambassadors sent to Ptolemie Epiphanes, who visited Philip at the siege of Abydus. He is not Paulus Aemylius, who overthrew Perseus, and not M. Aemilius of the first Punic fleet. The printed spelling Aemylius is kept.", "him"],
+  "p-sempronius-to-egypt": ["P. Sempronius to Egypt", "P. Sempronius, one of the three ambassadors sent to Ptolemie Epiphanes. The passage does not say he is the P. Sempronius who came over with ten thousand foot, so he is kept apart. The title is four words.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
