@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "m-aemylius-the-ambassador",
+  "type": "person",
+  "title": "M. Aemylius the ambassador",
+  "summary": "Raleigh names M. Aemylius the ambassador in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). M. Aemylius, the youngest of the three ambassadors sent to Ptolemie Epiphanes, who visited Philip at the siege of Abydus. He is not Paulus Aemylius, who overthrew Perseus, and not M. Aemilius of the first Punic fleet. The printed spelling Aemylius is kept. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter IV, §. VIII, sig. 698a"
+    }
+  ],
+  "alt_names": [
+    "M. Aemylius",
+    "Aemylius"
+  ]
+}

@@ -8,7 +8,7 @@
 // Hercules and Mars stay unattached (N33). Men who share a name are kept
 // apart only where the passage says which one. See N126 onward.
 // Chapter IIII is p05051–p05159. Chapter V is p05160–p05263.
-// The table grows by section. BOOK5_THROUGH stays 3 until the table is complete.
+// BOOK5_THROUGH is 5. The stored account file ends at p05263.
 
 export const PASS25 = {
   // CHAP. IIII. Of PHILIP the father of PERSEVS.

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "apelles",
+  "type": "person",
+  "title": "Apelles",
+  "summary": "Raleigh names Apelles in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Apelles, also printed Appelles, chief of the counsellors Antigonus Doson left to Philip, who had charge of his person and treasures, and was at last imprisoned. He is not named as a painter. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter IV, §. II, sig. 686a–686b"
+    }
+  ],
+  "alt_names": [
+    "Appelles"
+  ]
+}

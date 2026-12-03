@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "seleucus-ceraunus",
+  "type": "person",
+  "title": "Seleucus Ceraunus",
+  "summary": "Raleigh names Seleucus Ceraunus in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Seleucus Ceraunus, King of Asia and Syria, who died in the hundred thirty ninth Olympiad, and whose brother Antiochus, afterwards called the great, succeeded him. Chapter V says he reigned three years, made war on Attalus the first, and was slain by Nicanor and Apaturius. He is not Seleucus Nicanor, and not Ptolemy Ceraunus. The surname was not put on the Ptolemy record. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter IV, §. I, sig. 682a"
+    }
+  ],
+  "alt_names": [
+    "Seleucus the third"
+  ]
+}

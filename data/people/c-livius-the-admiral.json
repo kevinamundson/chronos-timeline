@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "c-livius-the-admiral",
+  "type": "person",
+  "title": "C. Liuius the Admiral",
+  "summary": "Raleigh names C. Liuius the Admiral in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). C. Liuius, the Roman admiral who fought at sea with Polyxenidas, admiral to Antiochus. He is not Liuie the historian, and not Liuie the Consul. The printed spelling Liuius is kept. The one-word title would fold onto the form Liuius, so the title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter V, §. VII, sig. 738a"
+    }
+  ],
+  "alt_names": [
+    "C. Liuius"
+  ]
+}

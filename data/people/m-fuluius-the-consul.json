@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "m-fuluius-the-consul",
+  "type": "person",
+  "title": "M. Fuluius the Consul",
+  "summary": "Raleigh names M. Fuluius the Consul in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). M. Fuluius, also printed MARC. FVLVIVS and FVLVIVS, chosen Consul with Cn. Manlius Volso, who made warre vpon the Aetolians and besieged Ambracia. He is not C. Fulvius the Consul, not Q. Fuluius, not Ser. Fulvius, and not the Fulvius who fought the Gaules. The printed spelling Fuluius is kept. The title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter V, §. VIII, sig. 742a"
+    }
+  ],
+  "alt_names": [
+    "M. Fuluius",
+    "FVLVIVS",
+    "MARC. FVLVIVS"
+  ]
+}

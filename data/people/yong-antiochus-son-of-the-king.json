@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "yong-antiochus-son-of-the-king",
+  "type": "person",
+  "title": "Yong Antiochus",
+  "summary": "Raleigh names Yong Antiochus in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Yong Antiochus, the Kings sonne, who died during the treaty with the Romans and so hindered the king from giving the ambassadors audience. He is not Antiochus the great, not Antiochus IV Epiphanes, and not Antiochus Eupator. The one-word title would fold onto Antiochus, so the title is two words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter V, §. VI, sig. 730a–730b"
+    }
+  ]
+}

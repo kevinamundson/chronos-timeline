@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "laodice-wife-of-callinicus",
+  "type": "person",
+  "title": "Laodice wife of Callinicus",
+  "summary": "Raleigh names Laodice wife of Callinicus in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Laodice, wife of Seleucus Callinicus, sister of one of his captains whose name is in a gap, which captain was father of Achaeus. By her Callinicus had Seleucus the third and Antiochus the third. She is not Laodice the mother of Callinicus. The one-word title would not say which, so the title is four words. No yeere of the World was taken for her. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter V, §. I, sig. 712b–713b"
+    }
+  ],
+  "alt_names": [
+    "Laodice"
+  ]
+}
