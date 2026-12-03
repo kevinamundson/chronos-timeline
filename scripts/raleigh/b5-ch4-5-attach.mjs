@@ -185,6 +185,16 @@ export const PASS25 = {
   p05201: ["t-quintius=Titus", "antiochus-the-great=Antiochus", "scipio-africanus=Scipio the African", "aetolus=Aetolians", "hannibal=Hannibal"],
   p05202: ["t-quintius=Titus", "demetrius-son-of-philip=Demetrius", "philip-v-of-macedon=Philip", "armenes=Armenes", "nabis=Nabis"],
   p05203: ["antiochus-the-great=Antiochus", "t-quintius=T. Quintius", "t-quintius=Quintius", "t-quintius=Titus", "villius=P. Villius"],
+  // §. V. The Gauls, Ligurians, and Spaniards. Cato. Masanissa and Carthage.
+  p05204: ["cato=M. PORCIVS CATO", "masanissa=MASANISSA"],
+  p05205: ["hannibal=Hannibal", "mago-brother-of-hannibal=Mago", "amilcar-in-gaul=Amilcar", "second-punic-war"],
+  p05206: [],
+  p05207: ["alexander-the-great=Alexander"],
+  p05208: [],
+  p05209: ["scipio-africanus=Scipio", "cato=M. Porcius Cato", "cato=Cato"],
+  p05210: ["cato=M. Cato", "cato=Cato", "scipio-africanus=Scipio the African", "sergius-galba=Sergius Galba", "m-cato-the-vtican=M. Cato the Vtican"],
+  p05211: ["cato=Cato"],
+  p05212: ["hannibal=Hannibal", "masanissa=Masanissa", "scipio-africanus=Scipio", "scipio-africanus=P. Scipio the African", "antiochus-the-great=Antiochus"],
 };
 
 export const PASS25_NEW = {
@@ -312,6 +322,8 @@ export const PASS25_NEW = {
   "m-claudius-marcellus-the-ambassador": ["M. Claudius Marcellus the ambassador", "M. Claudius Marcellus, one of three ambassadors sent to Carthage with C. Seruilius and Q. Terentius. The M. Claudius Marcellus who fought Hannibal has already been killed in the narrative, so this later ambassador is kept apart. The title is five words so it does not fold onto that record.", "him"],
   "pythagoras-son-in-law-of-nabis": ["Pythagoras son-in-law of Nabis", "Pythagoras, the sonne-in-law of Nabis and brother unto his wife, who came from Argos and was sent as ambassador to Titus. He is not Pythagoras the philosopher. The one-word title would fold onto that record, so the title is four words.", "him"],
   "armenes": ["Armenes", "Armenes, the sonne of Nabis, led among the hostages in the triumph of Titus. The printed spelling is kept.", "him"],
+  "sergius-galba": ["Sergius Galba", "Sergius Galba, whom M. Cato accused unto the People, four years after Cato had pleaded in his own defence at the age of fourscore and six. The printed spelling is kept.", "him"],
+  "m-cato-the-vtican": ["M. Cato the Vtican", "M. Cato the Vtican, great grandchild of M. Cato, in whom the nobilitie of that family ended. He is not Marcus Portius Cato his ancestor. The printed spelling Vtican is kept. The one-word title would fold onto Cato, so the title is four words.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
