@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "antiochus-hierax",
+  "type": "person",
+  "title": "Antiochus Hierax",
+  "summary": "Raleigh names Antiochus Hierax in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Antiochus Hierax, son of the second Antiochus, who fought Eumenes of Pergamus near Sardes and was beaten. Chapter V calls him the Hawke. He is not Antiochus the great. The printed spelling is kept. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter IV, §. VI, sig. 694b"
+    }
+  ],
+  "alt_names": [
+    "Hierax"
+  ]
+}

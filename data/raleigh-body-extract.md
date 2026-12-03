@@ -950,3 +950,25 @@ Every record keeps the sort it already had. The new people stay without a sort y
 Book V, Chapter III was attached by hand in `scripts/raleigh/b5-ch3-attach.mjs` (PASS24). A tribe is on its patriarch. Aetolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 227 of the 255 passages carry at least one link. The twenty-eight without one are listed in the pass log. See N122–N125.
 
 Existing events received an account where the passage narrates that event: `second-punic-war` (p04796, p04813); `gauls-sack-rome` (p04842). No new event was created. There is no Trebia event, no Trasimene event, no Cannae event, no Metaurus event, no Zama event, and none was invented.
+
+# Pass 25
+
+This pass covers two chapters. Range covered: Book V, Part I, Chapter IIII, "CHAP. IIII. Of PHILIP the father of PERSEVS, King of Macedon; His first Acts and warre with the Romans, by whom he was subdued.", sig. 681a, through Chapter V, "CHAP. V. The Warres of the Romans with ANTIOCHVS the great, and his adherents.", sig. 712a, through §. IX, sig. 745b–746a. Two hundred thirteen passages, p05051–p05263. Chapter IIII is 109 passages, p05051–p05159: 1, 12, 12, 4, 7, 4, 5, 3, 7, 3, 8, 6, 4, 15, 7, and 11. Chapter V is 104 passages, p05160–p05263: 1, 9, 12, 6, 16, 9, 5, 17, 18, and 11. The last passage of Chapter IIII is p05159, §. XV, sig. 711b. Book V is now covered through Chapter V. The next passage is Book V, Part I, Chapter VI, p05264, "CHAP. VI. The second Macedonian Warre.", sig. 746a. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+## Statements written
+
+None. No yeere of the World is printed in these chapters.
+
+Every record keeps the sort it already had. The new people stay without a sort year. No calculated sort was written.
+
+## Figures that were not entered
+
+- Reign lengths and ages, including fourscore and six, four years after, and the seventeenth year of Scipio's life. See N129.
+- Army numbers, fleets, truces, and tribute years. They were not given a new event. See N129.
+- Olympiad marks, if any, are not yeeres of the World. See N129.
+
+## Names
+
+Book V, Chapters IIII and V were attached by hand in `scripts/raleigh/b5-ch4-5-attach.mjs` (PASS25). A tribe is on its patriarch. Aetolians, Aetolian, and the printed Actolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 208 of the 213 passages carry at least one link. The five without one are listed in the pass log. See N126–N129.
+
+Existing events received an account where the passage prints Punick or Punicke: `second-punic-war` (p05077, p05081, p05128, p05184, p05205, p05226, p05262, p05263). "the first and second Punick Warres" attaches that event only. No new event was created. There is no Magnesia event, no Numantian Warre event, and none was invented.

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "arsinoe-sister-of-philadelphus",
+  "type": "person",
+  "title": "Arsinoe sister of Philadelphus",
+  "summary": "Raleigh names Arsinoe sister of Philadelphus in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Arsinoe, sister of Ptolemie Philadelphus, whom he married. The word before sister is in a gap. She is not attached to the stored Arsinoe, sister of Ptolemy Ceraunus and widow of Lysimachus, because this passage does not say that. The one-word title would fold onto that record, so the title is four words. No yeere of the World was taken for her. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter V, §. I, sig. 712b"
+    }
+  ]
+}

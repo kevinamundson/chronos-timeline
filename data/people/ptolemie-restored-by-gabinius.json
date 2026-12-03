@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "ptolemie-restored-by-gabinius",
+  "type": "person",
+  "title": "Ptolemie restored by Gabinius",
+  "summary": "Raleigh names Ptolemie restored by Gabinius in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Ptolemie King of Aegypt, whom Gabinius the Roman restored to his kingdome. Raleigh sets that restitution beside Sibyl's prophecie, and rejects the reading that it betokened the comming of our Sauiour. He is not Ptolemie Epiphanes, and not any earlier Ptolemy in this war. The one-word title would fold onto a Ptolemy, so the title is four words. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter V, §. IX, sig. 744b–745a"
+    }
+  ],
+  "alt_names": [
+    "Ptolemie"
+  ]
+}
