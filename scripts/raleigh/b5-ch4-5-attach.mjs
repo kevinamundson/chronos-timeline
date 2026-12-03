@@ -100,6 +100,22 @@ export const PASS25 = {
   p05124: ["villius=P. Villius", "villius=Villius", "valerius-antias=Valerius Antias", "livy=Liuie", "philip-v-of-macedon=Philip"],
   p05125: ["hannibal=Hannibal", "amilcar-in-gaul=Amilcar", "masanissa=Masanissa", "vermina=Vermina", "syphax=Syphax"],
   p05126: ["amilcar-in-gaul=Amilcar", "l-furius-the-praetor=L. Furius", "philip-v-of-macedon=Philip", "villius=Villius", "p-sulpicius=Sulpicius", "t-quintius=Quintius", "t-quintius=Flaminius"],
+  // §. XIII.
+  p05127: ["t-quintius=T. QVINTIVS", "philip-v-of-macedon=PHILIP", "aetolus=Aetolians"],
+  p05128: ["philip-v-of-macedon=Philip", "t-quintius=T. Quintius", "t-quintius=Flaminius", "attalus-of-pergamum=Attalus", "antiochus-the-great=Antiochus", "second-punic-war"],
+  p05129: ["t-quintius=Quintius", "villius=Villius", "philip-v-of-macedon=Philip"],
+  p05130: ["philip-v-of-macedon=Philip", "t-quintius=Quintius", "alexander-the-great=Alexander", "philip-ii-of-macedon=Philip"],
+  p05131: ["philip-v-of-macedon=Philip", "charopus=Charopus", "t-quintius=Quintius"],
+  p05132: ["aetolus=Aetolians", "philip-v-of-macedon=Philip", "t-quintius=Quintius"],
+  p05133: ["l-quintius=L. Quintius", "attalus-of-pergamum=Attalus", "philip-v-of-macedon=Philip"],
+  p05134: ["philip-v-of-macedon=Philip", "aratus=Aratus", "philopoemen=Philopoemen", "aristaenus=Aristaenus"],
+  p05135: ["t-quintius=Quintius", "attalus-of-pergamum=Attalus", "philip-v-of-macedon=Philip", "philip-v-of-macedon=Philips"],
+  p05136: ["philip-v-of-macedon=Philip", "philocles=Philocles", "attalus-of-pergamum=Attalus"],
+  p05137: ["philip-v-of-macedon=Philip", "philip-v-of-macedon=Philips", "t-quintius=Titus", "t-quintius=TITVS", "aminander=Aminander", "attalus-of-pergamum=Attalus", "aetolus=Aetolians", "cycliades=Cycliadas", "prusias=Prusias", "venus=Venus"],
+  p05138: ["t-quintius=Quintius", "philip-v-of-macedon=Philip", "aminander=Aminander"],
+  p05139: ["philip-v-of-macedon=Philip", "philip-v-of-macedon=Philips", "aetolus=Aetolians", "t-quintius=Quintius"],
+  p05140: ["philip-v-of-macedon=Philip", "nabis=Nabis", "cleomenes-son-of-leonidas=Cleomenes", "philocles=Philocles"],
+  p05141: ["nabis=Nabis", "t-quintius=Quintius", "philip-v-of-macedon=Philip", "t-quintius=Titus", "attalus-of-pergamum=Attalus"],
 };
 
 export const PASS25_NEW = {
@@ -161,6 +177,9 @@ export const PASS25_NEW = {
   "valerius-antias": ["Valerius Antias", "Valerius Antias, whom Liuie cites as adorning Villius with a great exploit against Philip, which Liuie could not find in any good author. He is not M. Valerius the praetor. The printed spelling is kept.", "him"],
   "amilcar-in-gaul": ["Amilcar in Gaul", "Amilcar, a Carthaginian who stayed behind Asdrubal or Mago and became captaine of the Gaules, then died in the battle at Cremona. He is not Amilcar Barcas. The one-word title would fold onto that record, so the title is three words. The passage does not say which Asdrubal or which Mago, so those names were left off.", "him"],
   "l-furius-the-praetor": ["L. Furius the Praetor", "L. Furius, a Roman praetor, who came upon Amilcar and the Gaules at the siege of Cremona and overcame them. He is not Furius the consul, not P. Furius, and not F. Furius. The title is four words.", "him"],
+  "charopus": ["Charopus", "Charopus, a prince of the Epirots who favoured the Romans, and sent a herdsman to show T. Quintius a way through the passage which Philip kept. The printed spelling is kept.", "him"],
+  "aristaenus": ["Aristaenus", "Aristaenus, chosen Praetor of the Achaeans in place of a man who was passionate for Philip, and who laboured to join the Achaeans with the Romans. The printed spelling is kept.", "him"],
+  "l-quintius": ["L. Quintius the Admiral", "L. Quintius, brother of the consul T. Quintius, admiral for the Romans in this war, who joined with King Attalus and the Rhodian fleet. He is not T. Quintius the consul. The one-word title would not say which, so the title is four words.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
