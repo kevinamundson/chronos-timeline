@@ -195,6 +195,12 @@ export const PASS25 = {
   p05210: ["cato=M. Cato", "cato=Cato", "scipio-africanus=Scipio the African", "sergius-galba=Sergius Galba", "m-cato-the-vtican=M. Cato the Vtican"],
   p05211: ["cato=Cato"],
   p05212: ["hannibal=Hannibal", "masanissa=Masanissa", "scipio-africanus=Scipio", "scipio-africanus=P. Scipio the African", "antiochus-the-great=Antiochus"],
+  // §. VI. The Aetolians stir Antiochus, Philip, and Nabis. Philopoemen beats Nabis.
+  p05213: ["aetolus=Aetolians", "antiochus-the-great=ANTIOCHVS", "philip-v-of-macedon=PHILIP", "nabis=NABIS", "philopoemen=PHILOPOEMEN"],
+  p05214: ["aetolus=Aetolians", "philip-v-of-macedon=Philip", "antiochus-the-great=Antiochus", "nabis=Nabis", "eumenes-son-of-attalus=Eumenes", "t-quintius=Titus", "t-quintius=T. Quintius", "t-quintius=Quintius"],
+  p05215: ["philopoemen=Philopoemen", "philopoemen=Philopoemens", "antigonus-gonatas=Antigonus Gonatas", "nabis=Nabis"],
+  p05216: ["t-quintius=T. Quintius", "antiochus-the-great=Antiochus", "nabis=Nabis", "aetolus=Aetolians", "philip-v-of-macedon=Philip", "ptolemie-epiphanes=Ptolemie", "yong-antiochus-son-of-the-king=Antiochus", "livy=Liuie", "hannibal=Hannibal", "hannibal=HANNIBAL", "scipio-africanus=P. Scipio", "scipio-africanus=Scipio", "alexander-the-great=Alexander of Macedon"],
+  p05217: ["aetolus=Aetolians", "aetolus=Aetolian", "antiochus-the-great=Antiochus", "antiochus-the-great=Antiochus the Great", "philip-v-of-macedon=Philip", "t-quintius=Titus", "t-quintius=T. Quintius", "philopoemen=Philopoemen", "nabis=Nabis", "damocritus=Damocritus", "alexamenus=Alexamenus"],
 };
 
 export const PASS25_NEW = {
@@ -324,6 +330,8 @@ export const PASS25_NEW = {
   "armenes": ["Armenes", "Armenes, the sonne of Nabis, led among the hostages in the triumph of Titus. The printed spelling is kept.", "him"],
   "sergius-galba": ["Sergius Galba", "Sergius Galba, whom M. Cato accused unto the People, four years after Cato had pleaded in his own defence at the age of fourscore and six. The printed spelling is kept.", "him"],
   "m-cato-the-vtican": ["M. Cato the Vtican", "M. Cato the Vtican, great grandchild of M. Cato, in whom the nobilitie of that family ended. He is not Marcus Portius Cato his ancestor. The printed spelling Vtican is kept. The one-word title would fold onto Cato, so the title is four words.", "him"],
+  "yong-antiochus-son-of-the-king": ["Yong Antiochus", "Yong Antiochus, the Kings sonne, who died during the treaty with the Romans and so hindered the king from giving the ambassadors audience. He is not Antiochus the great, not Antiochus IV Epiphanes, and not Antiochus Eupator. The one-word title would fold onto Antiochus, so the title is two words.", "him"],
+  "alexamenus": ["Alexamenus", "Alexamenus, whom the Aetolians sent to Sparta with a thousand foot and thirty horse. He slew Nabis, seized the palace, and was himself slain in the citadel. The printed spelling is kept.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
