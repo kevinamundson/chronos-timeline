@@ -75,6 +75,31 @@ export const PASS25 = {
   p05103: ["aetolus=Aetolians", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus"],
   p05104: ["c-claudius-the-ambassador=C. Claudius", "m-aemylius-the-ambassador=M. Aemylius", "p-sempronius-to-egypt=P. Sempronius", "ptolemie-epiphanes=Ptolemie Epiphanes", "hannibal=Hannibal", "philip-v-of-macedon=Philip", "ptolemy-philopator=Philopator", "antiochus-the-great=Antiochus"],
   p05105: ["m-aemylius-the-ambassador=M. Aemylius", "m-aemylius-the-ambassador=Aemylius", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus"],
+  // §. IX.
+  p05106: ["philip-v-of-macedon=PHILIP"],
+  p05107: ["hannibal=Hannibal", "p-sulpicius=P. Sulpicius", "pyrrhus=Pyrrhus", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus"],
+  p05108: ["c-claudius-at-chalcis=Claudius"],
+  // §. X.
+  p05109: ["philip-v-of-macedon=PHILIP", "nabis=NABIS", "aetolus=Aetolians"],
+  p05110: ["philip-v-of-macedon=PHILIP", "philip-v-of-macedon=Philip", "c-claudius-at-chalcis=C. Claudius", "c-claudius-at-chalcis=Claudius", "attalus-of-pergamum=Attalus"],
+  p05111: ["nabis=Nabis", "machanidas=Machanidas", "apega=Apega", "aetolus=Aetolians", "lycurgus-the-tyrant=Lycurgus", "philip-v-of-macedon=Philip", "philopoemen=Philopoemens", "philopoemen=Philopoemen", "cycliades=Cycliades"],
+  p05112: ["philip-v-of-macedon=Philip", "nabis=Nabis", "cycliades=Cycliades"],
+  p05113: ["philocles=Philocles", "aetolus=Aetolians", "philip-v-of-macedon=Philip"],
+  p05114: ["p-sulpicius=Sulpicius", "apustius=Apustius", "athenagoras=Athenagor", "pleuratus=Pleuratus", "scerdilaidas=Scer dilaidas", "aminander=Aminander", "bato=Bato", "longarus=Longarus", "aetolus=Aetolians", "philip-v-of-macedon=Philip"],
+  p05115: ["aetolus=Aetolian", "aetolus=Aetolians", "philip-v-of-macedon=Philip", "minerua=Minerua", "jupiter=Iupiter", "ceres=Ceres"],
+  p05116: ["dorymachus=Dorymachus", "aetolus=Aetolian"],
+  // §. XI.
+  p05117: ["philip-v-of-macedon=PHILIP", "aetolus=Aetolians", "attalus-of-pergamum=ATTALVS"],
+  p05118: ["philip-v-of-macedon=PHILIP", "aetolus=Aetolians", "perseus-of-macedon=Perseus", "heraclides-the-commander=Heraclides", "attalus-of-pergamum=Attalus", "p-sulpicius=Sulpicius"],
+  p05119: ["philip-v-of-macedon=Philip", "philip-v-of-macedon=Philips", "perseus-of-macedon=Perseus", "athenagoras=Athenagoras", "pyrrhus=Pyrrhus", "p-sulpicius=Sulpicius", "p-sulpicius=Salpicius"],
+  p05120: ["philip-v-of-macedon=Philip", "livy=Liuie", "pleuratus=Pleuratus", "perseus-of-macedon=Perseus", "p-sulpicius=Sulpicius"],
+  p05121: ["philip-v-of-macedon=Philip", "athenagoras=Athenagoras", "aetolus=Aetolians", "damocritus=Damocritus", "pleuratus=Pleuratus", "aminander=Aminander"],
+  p05122: ["attalus-of-pergamum=Attalus", "aetolus=Aetolians"],
+  // §. XII.
+  p05123: ["villius=VILLIVS", "masanissa=MASANISSA", "vermina=VERMINA", "t-quintius=T. QVINTIVS", "t-quintius=FLAMINIVS"],
+  p05124: ["villius=P. Villius", "villius=Villius", "valerius-antias=Valerius Antias", "livy=Liuie", "philip-v-of-macedon=Philip"],
+  p05125: ["hannibal=Hannibal", "amilcar-in-gaul=Amilcar", "masanissa=Masanissa", "vermina=Vermina", "syphax=Syphax"],
+  p05126: ["amilcar-in-gaul=Amilcar", "l-furius-the-praetor=L. Furius", "philip-v-of-macedon=Philip", "villius=Villius", "p-sulpicius=Sulpicius", "t-quintius=Quintius", "t-quintius=Flaminius"],
 };
 
 export const PASS25_NEW = {
@@ -118,6 +143,24 @@ export const PASS25_NEW = {
   "c-claudius-the-ambassador": ["C. Claudius the ambassador", "C. Claudius, one of three Roman ambassadors sent to Ptolemie Epiphanes, with M. Aemylius and P. Sempronius. He is not C. Claudius Nero, and not the emperor Claudius. The title is four words.", "him"],
   "m-aemylius-the-ambassador": ["M. Aemylius the ambassador", "M. Aemylius, the youngest of the three ambassadors sent to Ptolemie Epiphanes, who visited Philip at the siege of Abydus. He is not Paulus Aemylius, who overthrew Perseus, and not M. Aemilius of the first Punic fleet. The printed spelling Aemylius is kept.", "him"],
   "p-sempronius-to-egypt": ["P. Sempronius to Egypt", "P. Sempronius, one of the three ambassadors sent to Ptolemie Epiphanes. The passage does not say he is the P. Sempronius who came over with ten thousand foot, so he is kept apart. The title is four words.", "him"],
+  "c-claudius-at-chalcis": ["C. Claudius at Chalcis", "C. Claudius, also printed Claudius, whom the consul sent with twenty gallies to Athens, and who took Chalcis by scalado. The passage does not call him the ambassador sent to Ptolemie Epiphanes, and does not call him C. Claudius Nero. The title is four words.", "him"],
+  "apega": ["Apega", "Apega, the wife of Nabis the tyrant of Lacedaemon, who fleeced the wives of his subjects, and whose image he used as an engine of torment. The printed spelling is kept.", "her"],
+  "cycliades": ["Cycliades", "Cycliades, a far worse captaine than Philopoemen, chosen Praetor of the Achaeans, who answered Philip that their laws would not let the parliament conclude matters for which it was not assembled. The printed spelling is kept.", "him"],
+  "philocles": ["Philocles", "Philocles, one of Philip's captaines, who with two thousand men had been doing harm in Attica when the king returned from the Achaeans. The printed spelling is kept.", "him"],
+  "apustius": ["Apustius", "Apustius, lieutenant of Sulpicius the consul, sent to waste the borders of Macedon, who took Antipatria with sword and fire. The printed spelling is kept.", "him"],
+  "athenagoras": ["Athenagoras", "Athenagoras, also printed Athenagor, a Macedonian captaine of Philip, who charged Apustius on a brook and later was sent to provoke the Romans and to wait upon the Dardanians. The printed spelling is kept.", "him"],
+  "aminander": ["Aminander", "Aminander, king of the Athamanians, whose country lay between the Aetolians and Thessalie, and who later invaded Thessalie with Damocritus. The printed spelling is kept.", "him"],
+  "bato": ["Bato", "Bato, the son of Longarus, a prince of the Dardanians, who offered assistance to the consul Sulpicius. The printed spelling is kept.", "him"],
+  "longarus": ["Longarus", "Longarus, named as the father of Bato, a prince of the Dardanians. The printed spelling is kept.", "him"],
+  "minerua": ["Minerua", "Minerua, named with Iupiter and Ceres among the gods whose temples at Athens Philip had destroyed. The printed spelling is kept.", "her"],
+  "dorymachus": ["Dorymachus", "Dorymachus, the Aetolian praetor, who shifted off the Roman and Athenian ambassadors with a dilatory answer. The printed spelling is kept.", "him"],
+  "heraclides-the-commander": ["Heraclides the commander", "Heraclides, who commanded the Macedonian fleet that was to keep Attalus, the Rhodians, and the Romans from doing harm by sea. He is not Heraclides who writes of the Greekes before Troy. The one-word title would fold onto that record, so the title is three words.", "him"],
+  "damocritus": ["Damocritus", "Damocritus, praetor of the Aetolians, who joined Aminander and invaded Thessalie when he heard that Philip was beaten. The printed spelling is kept.", "him"],
+  "villius": ["Villius", "Villius, also printed VILLIVS and P. Villius, the Roman consul who took charge of the war in Macedon after Sulpicius and did nothing memorable. The printed spelling is kept.", "him"],
+  "t-quintius": ["T. Quintius the Consul", "T. Quintius, also printed T. QVINTIVS FLAMINIVS, Quintius, and Flaminius, chosen consul and sent against Philip. He is not C. Flaminius who fell at Thrasymene, not T. Quintus Crispinus, and not the emperor Titus. The one-word title would not say which, so the title is four words.", "him"],
+  "valerius-antias": ["Valerius Antias", "Valerius Antias, whom Liuie cites as adorning Villius with a great exploit against Philip, which Liuie could not find in any good author. He is not M. Valerius the praetor. The printed spelling is kept.", "him"],
+  "amilcar-in-gaul": ["Amilcar in Gaul", "Amilcar, a Carthaginian who stayed behind Asdrubal or Mago and became captaine of the Gaules, then died in the battle at Cremona. He is not Amilcar Barcas. The one-word title would fold onto that record, so the title is three words. The passage does not say which Asdrubal or which Mago, so those names were left off.", "him"],
+  "l-furius-the-praetor": ["L. Furius the Praetor", "L. Furius, a Roman praetor, who came upon Amilcar and the Gaules at the siege of Cremona and overcame them. He is not Furius the consul, not P. Furius, and not F. Furius. The title is four words.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
