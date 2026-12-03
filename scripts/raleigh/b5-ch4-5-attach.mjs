@@ -168,6 +168,23 @@ export const PASS25 = {
   p05185: ["ptolemie-epiphanes=Ptolemie", "philip-v-of-macedon=Philip", "attalus-of-pergamum=Attalus", "antiochus-the-great=Antiochus", "scopas=Scopas", "eumenes-son-of-attalus=Eumenes"],
   p05186: ["antiochus-the-great=Antiochus", "ptolemie-epiphanes=Ptolemie", "eumenes-son-of-attalus=Eumenes", "attalus-of-pergamum=Attalus", "attalus-brother-of-eumenes=Attalus"],
   p05187: ["antiochus-the-great=Antiochus", "philip-v-of-macedon=Philip", "aetolus=Aetolians", "t-quintius=T. Quintius", "seleucus-nicanor=Seleucus Nicator", "seleucus-nicanor=Seleucus", "lysimachus=Lysimachus"],
+  // §. IIII. Hannibal leaves Carthage. The Nabis war. Peace denied to Antiochus.
+  p05188: ["antiochus-the-great=ANTIOCHVS", "philip-v-of-macedon=PHILIP", "hannibal=HANNIBAL", "aetolus=Aetolians", "nabis=NABIS", "t-quintius=T. QVINTIVS"],
+  p05189: ["antiochus-the-great=Antiochus", "attalus-of-pergamum=Attalus", "philip-v-of-macedon=Philip", "t-quintius=Quintius"],
+  p05190: ["t-quintius=Quintius", "antiochus-the-great=Antiochus", "philip-v-of-macedon=Philip", "l-cornelius-the-ambassador=L. Cornelius", "l-cornelius-the-ambassador=Cornelius", "ptolemie-epiphanes=Ptolemie", "villius=P. Villius", "villius=Villius", "l-terentius=L. Terentius", "t-quintius=Titus", "hagesianax=Hegesianax", "lysias-of-antiochus=Lysias", "seleucus-nicanor=Seleucus", "lysimachus=Lysimachus"],
+  p05191: ["ptolemie-epiphanes=Ptolemie", "antiochus-the-great=Antiochus", "l-cornelius-the-ambassador=L. Cornelius", "l-cornelius-the-ambassador=Cornelius", "seleucus-son-of-antiochus=Seleucus", "t-quintius=T. Quintius"],
+  p05192: ["antiochus-the-great=Antiochus", "philip-v-of-macedon=Philip", "aetolus=Aetolians"],
+  p05193: ["antiochus-the-great=Antiochus", "hannibal=Hannibal", "hanno-against-the-mercenaries=Hanno", "scipio-africanus=P. Scipio", "c-seruilius-the-ambassador=C. Seruilius", "q-terentius=Q. Terentius", "m-claudius-marcellus-the-ambassador=M. Claudius Marcellus", "masanissa=Masanissa"],
+  p05194: ["hannibal=Hannibal"],
+  p05195: ["antiochus-the-great=Antiochus", "hannibal=Hannibal", "hanno-against-the-mercenaries=Hanno", "t-quintius=T. Quintius", "aetolus=Aetolians"],
+  p05196: ["antiochus-the-great=Antiochus", "aetolus=Aetolians", "aetolus=Aetolian", "aetolus=Actolians", "t-quintius=Titus", "philip-v-of-macedon=Philip", "t-quintius=Quintius", "nabis=Nabis", "scipio-africanus=P. Cornelius Scipio", "hannibal=Hannibal"],
+  p05197: ["t-quintius=Titus", "philip-v-of-macedon=Philip", "eumenes-son-of-attalus=Eumenes", "nabis=Nabis", "aetolus=Aetolians"],
+  p05198: ["t-quintius=Titus", "nabis=Nabis"],
+  p05199: ["nabis=Nabis", "t-quintius=Titus", "eumenes-son-of-attalus=Eumenes", "t-quintius=T. Quintius", "t-quintius=Quintius", "pythagoras-son-in-law-of-nabis=Pythagoras", "philip-v-of-macedon=Philip", "aristaenus=Aristaenus", "agesipolis-the-boy=Agesipolis", "lycurgus-the-tyrant=Lycurgus"],
+  p05200: ["pythagoras-son-in-law-of-nabis=Pythagoras", "t-quintius=T. Quintius"],
+  p05201: ["t-quintius=Titus", "antiochus-the-great=Antiochus", "scipio-africanus=Scipio the African", "aetolus=Aetolians", "hannibal=Hannibal"],
+  p05202: ["t-quintius=Titus", "demetrius-son-of-philip=Demetrius", "philip-v-of-macedon=Philip", "armenes=Armenes", "nabis=Nabis"],
+  p05203: ["antiochus-the-great=Antiochus", "t-quintius=T. Quintius", "t-quintius=Quintius", "t-quintius=Titus", "villius=P. Villius"],
 };
 
 export const PASS25_NEW = {
@@ -287,6 +304,14 @@ export const PASS25_NEW = {
   "tlepolemus-of-egypt": ["Tlepolemus of Egypt", "Tlepolemus, an ambitious man whom Agathocles accused of meaning to set the diadem on his own head, and who was well beloved of the army. He is not Tlepolemus the commander of the Greeks at Troy. The one-word title would fold onto that record, so the title is three words.", "him"],
   "lepidus-sent-to-egypt": ["Lepidus sent to Egypt", "Lepidus, whom Raleigh names as sent from Rome to protect the king of Egypt, and whom he thinks was one of the three ambassadors at the beginning of the war with Philip. The initial M. is in a gap. He is not Lepidus the triumvir. The one-word title would fold onto that record, so the title is four words.", "him"],
   "attalus-brother-of-eumenes": ["Attalus brother of Eumenes", "Attalus, a brother of King Eumenes, who with another brother wondered that Eumenes refused a daughter of Antiochus. He is not Attalus their father, king of Pergamus, and not the other men of that name. The one-word title would fold onto the father, so the title is four words.", "him"],
+  "l-cornelius-the-ambassador": ["L. Cornelius the ambassador", "L. Cornelius, sent from Rome to deal with Antiochus about the towns taken from Ptolemie, and later ready to sail for Egypt when a rumour said that Ptolemie was dead. One sentence prints only L. and leaves the next word in a gap, so that cognomen was not filled. He is not P. Cornelius Scipio, and not Scipio Africanus. The one-word title would fold onto Cornelius the centurion, so the title is four words.", "him"],
+  "l-terentius": ["L. Terentius", "L. Terentius, sent by Titus with P. Villius to the conference with Antiochus at Lysimachia. He is not C. Terentius Varro, and not Q. Terentius who was sent to Carthage. The one-word title would fold onto the form Terentius, so the title is two words.", "him"],
+  "seleucus-son-of-antiochus": ["Seleucus son of Antiochus", "Seleucus, the son of Antiochus the great, to whom the king committed the army and the oversight of the building at Lysimachia. He is not Seleucus Nicator, not Seleucus Callinicus, and not Seleucus Ceraunus. The one-word title would fold onto the form Seleucus, so the title is four words.", "him"],
+  "q-terentius": ["Q. Terentius", "Q. Terentius, one of three ambassadors sent to Carthage, with C. Seruilius and M. Claudius Marcellus. Raleigh says their names import bad affection to Hannibal. He is not C. Terentius Varro, and not L. Terentius at Lysimachia. The one-word title would fold onto the form Terentius, so the title is two words.", "him"],
+  "c-seruilius-the-ambassador": ["C. Seruilius the ambassador", "C. Seruilius, one of three ambassadors sent to Carthage after the peace, with Q. Terentius and M. Claudius Marcellus. He is not Cn. Seruilius, and not C. Servilius who with C. Sempronius spoiled the coast of Africa. The printed spelling Seruilius is kept. The title is four words so it does not fold onto C. Servilius.", "him"],
+  "m-claudius-marcellus-the-ambassador": ["M. Claudius Marcellus the ambassador", "M. Claudius Marcellus, one of three ambassadors sent to Carthage with C. Seruilius and Q. Terentius. The M. Claudius Marcellus who fought Hannibal has already been killed in the narrative, so this later ambassador is kept apart. The title is five words so it does not fold onto that record.", "him"],
+  "pythagoras-son-in-law-of-nabis": ["Pythagoras son-in-law of Nabis", "Pythagoras, the sonne-in-law of Nabis and brother unto his wife, who came from Argos and was sent as ambassador to Titus. He is not Pythagoras the philosopher. The one-word title would fold onto that record, so the title is four words.", "him"],
+  "armenes": ["Armenes", "Armenes, the sonne of Nabis, led among the hostages in the triumph of Titus. The printed spelling is kept.", "him"],
 };
 
 export const PASS25_EVENTS = new Set([
