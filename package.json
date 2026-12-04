@@ -5,12 +5,13 @@
   "type": "module",
   "description": "Universal Ancient History Timeline Portal - data, schemas, validation, static site",
   "scripts": {
-    "validate": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs && node scripts/raleigh/coverage-audit.mjs",
     "build": "node scripts/validate.mjs && node site/build.mjs && node scripts/raleigh/build-downloads.mjs && pagefind --site site/dist",
     "preview": "node site/serve.mjs",
     "verify": "node site/verify.mjs && node site/verify-timelines.mjs",
     "verify:live": "node site/verify-timelines.mjs --base https://chronos.kevinamundson.me --shots",
-    "dore:thumbs": "node scripts/dore/fetch-thumbs.mjs"
+    "dore:thumbs": "node scripts/dore/fetch-thumbs.mjs",
+    "raleigh:coverage": "node scripts/raleigh/coverage-audit.mjs"
   },
   "devDependencies": {
     "@bibleup/bibleup": "^1.1.0",

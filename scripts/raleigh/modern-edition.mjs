@@ -311,7 +311,7 @@ function applyFootnotes(id, text, spans, startN) {
 //     §. VI, as printed: citations are never rewritten.
 // The two broken joints carry footnotes (see FOOTNOTES). A marker that
 // does not occur exactly once throws: the cut must be exact, never guessed.
-const EXCISED_PASSAGES = new Set([
+export const EXCISED_PASSAGES = new Set([
   'p04142', 'p04143', 'p04144', 'p04145', 'p04146',
   'p04147', 'p04148', 'p04149', 'p04150', 'p04151',
 ]);
