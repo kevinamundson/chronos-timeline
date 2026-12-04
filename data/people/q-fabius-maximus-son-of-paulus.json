@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/person.schema.json",
+  "id": "q-fabius-maximus-son-of-paulus",
+  "type": "person",
+  "title": "Q. Fabius Maximus son of Paulus",
+  "summary": "Raleigh names Q. Fabius Maximus son of Paulus in the History of the World (1617).",
+  "description": "Named in Raleigh's History of the World (1617). Q. Fabius Maximus, son of Aemylius Paulus by nature, adopted by one of the Fabij, who with Scipio Aemylianus was sent over Olympus. He is not Q. Fabius the ambassador at Carthage. The title names the father. No yeere of the World was taken for him. Display only. No tier 1–4 chronology dates this person, so there is no sort year.",
+  "sorting_year": null,
+  "sorting_basis": {
+    "tier": "none",
+    "tier_rank": null,
+    "chronology": "cfah",
+    "note": "No tier gives a birth year. Raleigh is display-only."
+  },
+  "father": null,
+  "children": [],
+  "dates": {
+    "birth": [
+      {
+        "source": "cfah",
+        "date": null,
+        "year_am": null,
+        "year_bc_ad": null,
+        "precision": "unknown",
+        "citation": null,
+        "link": null,
+        "note": "pending CFAH reference"
+      }
+    ]
+  },
+  "events": [],
+  "scripture_refs": [],
+  "sources": [
+    "raleigh-history-of-the-world-1617"
+  ],
+  "related": [],
+  "free_source_links": [
+    {
+      "source_id": "raleigh-history-of-the-world-1617",
+      "url": "https://texts.earlyprint.org/works/A10357.xml",
+      "locator": "Book V, Part I, Chapter VI, §. VIII, sig. 768b–769b"
+    }
+  ]
+}

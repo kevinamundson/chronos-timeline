@@ -972,3 +972,25 @@ Every record keeps the sort it already had. The new people stay without a sort y
 Book V, Chapters IIII and V were attached by hand in `scripts/raleigh/b5-ch4-5-attach.mjs` (PASS25). A tribe is on its patriarch. Aetolians, Aetolian, and the printed Actolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 208 of the 213 passages carry at least one link. The five without one are listed in the pass log. See N126–N129.
 
 Existing events received an account where the passage prints Punick or Punicke: `second-punic-war` (p05077, p05081, p05128, p05184, p05205, p05226, p05262, p05263). "the first and second Punick Warres" attaches that event only. No new event was created. There is no Magnesia event, no Numantian Warre event, and none was invented.
+
+# Pass 26
+
+This pass is a single-size pass. Range covered: Book V, Part I, Chapter VI, "CHAP. VI. The second Macedonian Warre.", sig. 746a through §. XII, sig. 780a. One hundred twenty-three passages, p05264–p05386: 1 (chapter heading), 9, 10, 4, 9, 8, 12, 11, 11, 2, 5, 23, and 18. The last passage of Chapter VI is p05386, §. XII, sig. 780a. Book V, Part I is now covered through Chapter VI, its last chapter. After the chapter the 1617 XML has the trailer FINIS, then the back matter "¶ To the Reader." at sig. 780b (the chronological tables), then the tables, and the colophon at sig. 810b. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+## Statements written
+
+None. No yeere of the World is printed in this chapter.
+
+Every record keeps the sort it already had. The new people stay without a sort year. No calculated sort was written.
+
+## Figures that were not entered
+
+- Reign lengths and ages, including Philopoemen at seuentie, Perseus at thirty, Demetrius yonger by fiue yeeres, and Philip about two and forty yeeres. See N133.
+- Army numbers, fleets, truces, tribute, and the Eclipse of the Moone. They were not given a new event. See N133.
+- Olympiad marks, if any, are not yeeres of the World. See N133.
+
+## Names
+
+Book V, Chapter VI was attached by hand in `scripts/raleigh/b5-ch6-attach.mjs` (PASS26). A tribe is on its patriarch. Aetolians are `aetolus`. A printed spelling that is already the title or a stored form of another record was not added as a name form. 111 of the 123 passages carry at least one link. The twelve without one are listed in the pass log. See N130–N133.
+
+No existing event received an account. No sentence prints Punick or Punicke. No new event was created. There is no second-Macedonian-War event, no Pydna event, and none was invented.
