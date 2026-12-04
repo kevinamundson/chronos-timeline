@@ -711,6 +711,24 @@ The twelve passages without a link are: p05264, p05272, p05279, p05281, p05282, 
 
 The open questions for this chapter are N130–N133.
 
-## RESUME POINT
+# Close-out
 
-Book V, Part I is complete through Chapter VI, its last chapter. The printed heading of that chapter is "CHAP. VI. The second Macedonian Warre." Pass 26 stopped at the close of Book V, Part I, Chapter VI, §. XII. The last stored passage is p05386, Book V, Part I, Chapter VI, §. XII, sig. 780a. After the chapter the 1617 XML has the trailer FINIS, then the back matter "¶ To the Reader." at sig. 780b (the chronological tables), then the tables, and the colophon at sig. 810b. The chronological table was already imported. Do not start again inside Book V Chapter VI. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21), `scripts/raleigh/b5-ch1-attach.mjs` (pass 22), `scripts/raleigh/b5-ch2-attach.mjs` (pass 23), `scripts/raleigh/b5-ch3-attach.mjs` (pass 24), `scripts/raleigh/b5-ch4-5-attach.mjs` (pass 25), and `scripts/raleigh/b5-ch6-attach.mjs` (pass 26). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 6. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1', '2', '3', '4', '5', and '6'.
+2026-12-03. Body intake of the stored range is complete. The checker is `scripts/raleigh/coverage-audit.mjs` (`npm run raleigh:coverage`). It also runs at the end of `npm run validate`. It reads the extractor at the current through-values and `data/raleigh-accounts.json`. It writes nothing. Hard failures: 0. The run took under 2 seconds.
+
+Counts: 5,386 passages, p00001 (Preface, sig. 3b) through p05386 (Book V, Part I, Chapter VI, §. XII, sig. 780a), on 3,247 accounts. 18,941 account links. 4,368 passages are linked. 1,018 are empty. People created: 2,723. Body-pass name forms: 1,711, the same figure as the cumulative line and as the sum of the per-pass additions. Dated statements on that same measure: 167, again the same as the cumulative line and the per-pass sum.
+
+No passage id is missing or repeated. Stored text matches the 1617 extract. No account points at a missing record or at a passage outside the extract. No Raleigh chronology has a `year_bc_ad`. No `sorting_year` was set by Raleigh as a tier. Every stored passage except p04142–p04151 is in `data/raleigh-modern/index.json`, and the modern file named there contains that passage’s heading. Those ten are the passages Kevin omitted from the modern edition on 2026-12-01 (N113). The original passages stay stored. Book IV, Chapter VII has no passages after section n="5".
+
+Mismatches, reported and not rewritten:
+
+- Nine Chronological Table name forms are not a contiguous string in the cell. Belus is printed `Bel{us}`. Demtrius is printed `Demtri{us}.`. Syl Alba, Syl Alladius, Syl Latinus, Syl Posthumus, Syl Procas, and Syl Tybermus are printed with a period after Syl. Syl Amulius is printed `Syl▪ Amulius`. Joining the gap, or dropping the period, was left as a judgment.
+- Seven body forms were stored outside the pass-log counter. The note on each is "Spelling only. The form is the one printed in the cited passage." They are Ada on `adah`, Iubal on `jubal`, Noëma, Noema, Naamath, and Naamah on `naamah`, and Silla on `zillah`. Body citations are therefore 1,718. Chronological Table citations are 201. Raleigh history forms in all: 1,919.
+- Dated statements: 170 stored entries whose note starts "Body intake", and 163 unique date-and-citation pairs. Three sentences were counted once in this log and stored on two records, so 170 − 3 = 167. They are Eglon’s eighteen years (`eglon` and `oppression-of-eglon`), Moses’s wandering of forty years, and the thirty-eight years consumed (each of those two on `moses` and `wilderness-wanderings`). Four other sentences are stored on two records and were counted on each: Acherres and Cherres, Mahaleel and Enoch, Typhon and Hercules, and Iosua with `death-of-joshua`.
+
+After p05386 the 1617 XML has the body FINIS, then "¶ To the Reader." at sig. 780b, the chronological table already imported by `scripts/raleigh/table.mjs` (42 sections, 483 data rows, sig. 781b–794a), the alphabetical index, and the colophon at sig. 810b. A second FINIS stands after the colophon. `list_of_kings` is inside the body, first signature 266b, and the extractor does not make it a passage. None of that was intaken.
+
+No stored passage, account, person, or name form was changed in this close-out. The notes index is `docs/raleigh-open-questions-index.md`.
+
+## Where the stored range stops
+
+Body intake of the stored range is complete through Book V, Part I, Chapter VI. The last stored passage is p05386, Book V, Part I, Chapter VI, §. XII, sig. 780a. What follows in the 1617 text is the body FINIS, "¶ To the Reader." at sig. 780b, the chronological table already imported, the alphabetical index, and the colophon at sig. 810b. That is not body intake. Nothing in this stored range remains to intake. Do not start again inside Book V Chapter VI. Open notes are indexed in `docs/raleigh-open-questions-index.md`. The through-values that match the stored file are Book I chapter 12, Book II chapter 28, Book III chapter 12, Book IV chapter 7 section 5, and Book V chapter 6. They describe what is stored. They are not a cue to continue.

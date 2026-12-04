@@ -1,5 +1,7 @@
 # Raleigh, *The History of the World* (1617) — body, pass 1
 
+Status (2026-12-03): body intake of the stored range is complete through Book V, Part I, Chapter VI (p05386). The sections below are the pass narratives, in the order they were written. They are not a resume point. Open notes are indexed in `docs/raleigh-open-questions-index.md`.
+
 Edition read: London, printed by William Stansby for Walter Burre, 1617. EEBO-TCP A10357. Working text: EarlyPrint unadorned XML (`sources/raleigh/A10357.earlyprint-unadorned.xml`). Doubtful readings were checked in `sources/raleigh/A10357.tcp-p5.xml`. Display only. `year_bc_ad` stays null. He gives no yeere of the World in the range of this pass, so these statements also have `year_am` null. The italic year is not computed when `year_am` is null.
 
 Range covered in pass 1: the Preface (sig. 3b–23a), the contents of the five books (sig. 23b–42b), and Book I, Part I, Chapter I, sections I–XV (sig. 43b–54a). Passes 2, 3, and 4 are the sections below. The next pass starts at Book II, the first part, Chapter I, §. I, sig. 157b.

@@ -54,7 +54,7 @@ Kevin may reorder these.
 **Pitfalls:**
 
 - **Herodotus is already done** (all nine Books, 116 statements). Only gap-filling remains, so do not create a second Herodotus chronology.
-- Clonmacnoise exists (4 events; B5 unverified). Raleigh is on hold ("Not now").
+- Clonmacnoise exists (4 events; B5 unverified). Raleigh is on hold ("Not now"). The 1617 chronological table, and the body through Book V, Part I, Chapter VI, are already stored, so that hold is not a resume point for this intake.
 - Roadmap claims are unverified until you read the edition, for example "3952 BC" for Bede, "~120 statements", or "ca. 5500 BC" for Africanus.
 - Wikisource and Gutenberg texts: confirm which printed edition they transcribe, and cite that edition's pages.
 - Reject snippet or limited-view Google Books and HathiTrust "search only" items. The roadmap's Loeb, Jacobsen and Taliaferro notes need a renewal check for 1931–1964 works.
