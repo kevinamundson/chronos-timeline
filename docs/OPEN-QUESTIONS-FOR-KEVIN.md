@@ -2614,6 +2614,50 @@ Pass 19 read Book III, Part I, Chapters I–VI, and stopped at the end of Chapte
   2. Name a figure that should be stored, or an existing event that should gain or lose a passage.
 - **Recommendation:** option 1.
 
+### N130. Chapter VI of Book V was attached by hand, and the tribes go to the patriarchs
+
+- **Why it matters:** Chapter VI is the second Macedonian War (p05264–p05386), the last chapter of Book V, Part I. Raleigh prints most cities, rivers, and mountains in capitals. The automatic linker would have made people of places and headings. So `scripts/raleigh/b5-ch6-attach.mjs` names each person or event on each passage by hand. Names not in that table are not attached. 111 of the 123 passages carry at least one link. The twelve without one are p05264, p05272, p05279, p05281, p05282, p05309, p05338, p05380, p05382, p05383, p05385, and p05386. A passage that names a tribe is on the patriarch. Aetolians are `aetolus`. Romans, Achaeans and Achaeins and Achaians, Rhodians, Carthaginians, Gaules, Spaniards, Ligurians, Thracians, Athenians, Lacedaemonians, Messenians, Boeotians, Dardanians, Bastarnae, Illyrians, Epirots, Alabanders, Cretians, Thessalians, Macedonians as a people, Barbarians, and the Turkes were not attached to a patriarch. "the Macedonian" where the passage means Philip is on `philip-v-of-macedon`; where it means Perseus it is on `perseus-of-macedon`. Places in capitals, including Aenus, Maronea, Tempe, Pydna, Delphi, and Samothrace, were not made people. Hercules, Mars, God, the Lord, Fortune, and Death stay unattached (N33). Iupiter, Apollo, Minerua, Aesculapius, and Bellona are stored records. A spelling that is already the title or a stored form of another record is not added as a name form.
+- **Options:**
+  1. Leave the tribes on the patriarchs, as now.
+  2. Make a separate record for each tribe, and move the land passages there.
+- **Recommendation:** option 1. It matches N59, N65, N71, N77, N83, N89, N94, N98, N102, N109, N114, N118, N122, and N126.
+
+### N131. Men who share a name in this chapter
+
+- **Why it matters:** Each was kept apart only where the passage says which one it means.
+  - **Philip:** Philip of this narrative, including "Philip of Macedon" where that phrase is the king of this war, is `philip-v-of-macedon`. The spelling "Philip of Macedon" stays on `philip-ii-of-macedon`, so the passage is attached and the form is not copied. Philip the elder son of Perseus, only by adoption his son and his brother by nature, is `philip-son-of-perseus`. Philip son of Charles the fift is `philip-king-of-spaine`.
+  - **Demetrius:** The younger son of Philip, hostage and later slain, is `demetrius-son-of-philip`. Demetrius Soter, son of Antiochus the Great, is `demetrius-soter`. Demetrius the father of Antigonus Gonatas is `demetrius-son-of-antigonus`.
+  - **Antiochus:** ANTIOCHVS the Great, and the king of the former war, are `antiochus-the-great`. ANTIOCHVS, Antiochus Epiphanes, and the Syrian who invaded Aegypt are `antiochus-iv-epiphanes`. Bare Antiochus in p05324 is attached to both, because the passage names the Great in the historical list and Epiphanes as the addressee.
+  - **Ptolemy:** Epiphanes, including the father of Philometor and the king who was too young, is `ptolemie-epiphanes`. Ptolemie Philometor is `ptolemie-philometor`. Physcon and Phiscon are `ptolemie-physcon`. Bare Ptolemy, where the surname is not printed, was left off (p05316, p05357, p05362, p05365).
+  - **Antigonus:** Antigonus the sonne of Demetrius is `antigonus-gonatas`. King Antigonus the Tutor is `antigonus-doson`. The cousin of Philip, later slain by Perseus, is `antigonus-cousin-of-philip`. The messenger to the Bastarnae is `antigonus-the-messenger`. The first Antigonus, named with Alexander among men who would be thought gods, is stored `antigonus`.
+  - **Scipio:** SCIPIO in the heading of §. II, "the African", and the two Scipioes of the previous chapter, are `scipio-africanus` and, for the plural, also `l-cornelius-scipio-the-asiatique`. Scipio Aemylianus, son of Paulus, is `scipio-aemylianus`. Bare Scipio who brake with the Consul before Pydna is `p-cornelius-scipio-nasica`. The father's record was not used.
+  - **Apelles and Philocles:** The counsellor left by Doson stays `apelles`. The ambassador who brought the forged letter is `apelles-the-ambassador`. Philocles the captain already stored is the same king's man and was reused.
+  - **Cassander:** The diadoch stays `cassander`. Cassander of Maronea, poisoned by the way, is `cassander-of-maronea`.
+  - **Appius Claudius:** App. Claudius the ambassador to the Achaeans is `app-claudius-the-ambassador`. Ap. Claudius sent into Illyria is `ap-claudius-in-illyria`. Neither is the decemvir, Caecus, or Caudex.
+  - **Licinius, Lucretius, Hostilius:** Licinius the Consul against Perseus is `licinius-the-consul`, not the colleague of Scipio. C. Licinius his brother is `c-licinius`. M. Lucretius the Admiral's brother is `m-lucretius`. Lucretius the Admiral is `lucretius-the-admiral`, not the poet. Hostilius the Consul, also printed Hostilins, is `hostilius`, not Tullus Hostilius. A. Hostilius the ambassador with Popilius is `a-hostilius-the-ambassador`.
+  - **Other shared names:** Dinocrates of Messene is not the lieutenant toward Thessalonica. Leontius the later emperor is not the captain of the targettiers. Euander of Perseus is not Euander in Virgil. Pantauchus the ambassador is not the lieutenant of Demetrius. Harpalus the ambassador is not the Treasurer. Iason the priest is not Iason of Pheres. Menelaus the priest is not Menelaus of Troy. Lysimachus brother of Menelaus is not the diadoch. Sostratus of Jerusalem is not Sostratus who served Pyrrhus. Xenon the Achaean is not Xenon of Hermione. Nicomedes son of Prusias is not Nicomedes who set the Gauls on Antiochus Soter. Pharnaces neighbor of Eumenes is not Pharnaces who married Atossa. The two Mithridates of this chapter are `mithridates-neighbor-of-eumenes` and `mithridates-of-the-later-war`. Nicanor slain by Iudas is not the other Nicanors. Arius King of the Spartans is not the stored Arius. Simon of Beniamin is not Simon Maccabeus and not Simon Magus. Q. Fabius Maximus son of Paulus is not Q. Fabius the ambassador at Carthage. Lord Cromwell is not Oliver Cromwell. Maximus who murdered Valentinian is not the British Maximus. Anastasius vassall of Philippicus is not Anastasius slain with lightning. Theodosius who made Anastasius priest is not Theodosius of the Olympian games. C. Sulpicius Gallus is not P. Sulpicius. Sulpitius the historian is not P. Sulpicius. Varro who lost Cannae is `c-terentius-varro`. Asdrubal father-in-law of Syphax is `asdrubal-son-of-gisco`. Eumenes of this war is `eumenes-son-of-attalus`. Attalus the brother is `attalus-brother-of-eumenes`; Attalus the father who helped against Philip is `attalus-of-pergamum`. T. Quintius Flaminius stays `t-quintius`. L. Aemylius Paulus stays `paulus-aemylius`. M. Cato is stored `cato`. King Edward with Roger Mortimer is not the stored King Edward who was in prison with King Richard.
+- **Options:**
+  1. Leave these as they are.
+  2. Name a passage that should move to another record, or two records that should merge. The open cases are bare Ptolemy, the two Antiochus in p05324, and bare Scipio at Pydna.
+- **Recommendation:** option 1. A silent merge would attach a different man.
+
+### N132. Names that were not attached in this chapter
+
+- **Why it matters:** Hercules, Mars, God, the Lord, Fortune, and Death stay unlinked (N33, N130). Gaps were not filled. The first king of Aenus and Maronea sits in a gap in p05269. Henry the 〈◊ 〉 was not attached. The gapped Hannibal and Flaminius at the start of p05276, the gapped African in p05277, the gapped souldiour who slew Mauritius, the gapped Cappadocian in p05310, and other gapped captains and kings were not filled. Bare Ptolemy was left off where the surname is not printed. Bare Iustine in p05278 names two emperors with one spelling and was left off. Bare L. Aemylius in the list with Coriolanus was left off. Nations, cities, rivers, and headings were not made people. "her Majestie" and "his Maiestie" are not printed names. Twelve passages have no link: p05264, p05272, p05279, p05281, p05282, p05309, p05338, p05380, p05382, p05383, p05385, p05386.
+- **Options:**
+  1. Leave these unattached, as now.
+  2. Name the man for a passage, and it will be attached.
+- **Recommendation:** option 1, unless you know the man.
+
+### N133. No yeere of the World, and figures that have no new event
+
+- **Why it matters:** No sentence in p05264–p05386 prints a yeere of the World. `year_am` was not stored. `year_bc_ad` stays null. Every new person has `sorting_year` null. Reign lengths, ages (including Philopoemen at seuentie, Perseus at thirty, Demetrius yonger by fiue yeeres, Philip about two and forty yeeres), army numbers, fleets, truces, tribute, the Eclipse of the Moone, and Olympiad marks, if any, were not entered (N46, N101, N105, N112, N117, N121, N125, N129). Dated statements written in this pass: 0.
+- **Where an existing event was attached:** none. No sentence prints Punick or Punicke. The second Macedonian Warre was not stored as a new event. Pydna, the sack of Epirus, and the war of Antiochus on Aegypt were not made events.
+- **Options:**
+  1. Leave the years unstored and no new event, as now.
+  2. Name a figure that should be stored, or an existing event that should gain a passage.
+- **Recommendation:** option 1.
+
 ## O. Dynasty of Slaves (BLK SHP Scott, 2026)
 
 Source: BLK SHP Scott, *Dynasty of Slaves: Uncovering the Archeological Record of Israel in Egypt* (BLK SHP Publishing, 2026; Kindle Direct Publishing). eBook ISBN 979-8-9960110-3-2; softcover 979-8-9960110-0-1; hardcover 979-8-9960110-2-5; audiobook 979-8-9960110-1-8. © the author, all rights reserved. The dated statements are in `data/dynasty-of-slaves-dates-extract.md`. The chronology `dynasty-of-slaves` is display only. It does not set a sort year. Citations are chapter and section. The edition has no printed page numbers.

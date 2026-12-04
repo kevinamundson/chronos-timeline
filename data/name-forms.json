@@ -3,6 +3,21 @@
   "note": "Each form was read in the cited source. Biblical Hebrew, Aramaic and Greek letters are the forms printed by STEPBible TIPNR (CC BY 4.0), file “Proper Nouns/TIPNR - Translators Individualised Proper Names with all References - STEPBible.org CC BY.txt” in github.com/STEPBible/STEPBible-Data, read 2026-10-24. That file is not copied into this repository. History spellings are letters already printed in a passage stored on the person. No inscription has been entered. TIPNR rows whose individual id contains “(?)” were not used; the file marks those identifications as uncertain.",
   "people": [
     {
+      "id": "a-hostilius-the-ambassador",
+      "forms": [
+        {
+          "form": "A. Hostilius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 777a. The passage prints “A. Hostilius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "aaron",
       "forms": [
         {
@@ -2002,6 +2017,31 @@
       ]
     },
     {
+      "id": "andronicus-of-antioch",
+      "forms": [
+        {
+          "form": "Andronicus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 775a–775b. The passage prints “Andronicus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "ANDRONICVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 775b. The passage prints “ANDRONICVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "annibal-in-agrigentum",
       "forms": [
         {
@@ -2113,6 +2153,16 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapter II."
+        },
+        {
+          "form": "King Antigonus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. III, sig. 753a–753b. The passage prints “King Antigonus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -2218,6 +2268,26 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapters IIII and V."
+        },
+        {
+          "form": "ANTIOCHVS the Great",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774a–774b. The passage prints “ANTIOCHVS the Great”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Great Antiochus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774b. The passage prints “Great Antiochus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -2283,6 +2353,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book II, Part I, Chapters XXIV–XXVIII."
+        }
+      ]
+    },
+    {
+      "id": "ap-claudius-in-illyria",
+      "forms": [
+        {
+          "form": "App. Claudius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 768b. The passage prints “App. Claudius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -2368,6 +2453,31 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book III, Part I, Chapters VII–XII, and Book IV, Part I, through Chapter II, §. X."
+        }
+      ]
+    },
+    {
+      "id": "app-claudius-the-ambassador",
+      "forms": [
+        {
+          "form": "App. Claudius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. I, sig. 747b–748a. The passage prints “App. Claudius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Appius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. I, sig. 747b–748a. The passage prints “Appius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -4983,6 +5093,21 @@
       ]
     },
     {
+      "id": "c-popilius-lenus",
+      "forms": [
+        {
+          "form": "Popilius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 777a. The passage prints “Popilius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "c-servilius",
       "forms": [
         {
@@ -4994,6 +5119,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapter I."
+        }
+      ]
+    },
+    {
+      "id": "c-sulpicius-gallus",
+      "forms": [
+        {
+          "form": "Sulpicius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 769b–770a. The passage prints “Sulpicius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -5019,6 +5159,31 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapter III."
+        }
+      ]
+    },
+    {
+      "id": "c-valerius-the-ambassador",
+      "forms": [
+        {
+          "form": "C. Valerius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. V, sig. 759a–759b. The passage prints “C. Valerius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Velerius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. V, sig. 759a–759b. The passage prints “Velerius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -6248,6 +6413,31 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapters IIII and V."
+        }
+      ]
+    },
+    {
+      "id": "cn-octauius",
+      "forms": [
+        {
+          "form": "Octauius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 771a–772a. The passage prints “Octauius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "OCTAVIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XII, sig. 777b. The passage prints “OCTAVIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -7760,6 +7950,21 @@
       ]
     },
     {
+      "id": "earle-of-egmond",
+      "forms": [
+        {
+          "form": "Egmond",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. II, sig. 749b–750b. The passage prints “Egmond”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "earle-of-flanders",
       "forms": [
         {
@@ -7771,6 +7976,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapter I."
+        }
+      ]
+    },
+    {
+      "id": "earle-of-horn",
+      "forms": [
+        {
+          "form": "Horn",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. II, sig. 749b–750b. The passage prints “Horn”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -9679,6 +9899,21 @@
       ]
     },
     {
+      "id": "gentius",
+      "forms": [
+        {
+          "form": "GENTIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 764b. The passage prints “GENTIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "george-of-clarence",
       "forms": [
         {
@@ -9812,6 +10047,21 @@
           "source_text_id": "stepbible-tipnr",
           "scripture_ref": "Gen.10.23",
           "note": null
+        }
+      ]
+    },
+    {
+      "id": "gilbert-the-captain",
+      "forms": [
+        {
+          "form": "Gilbert",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. II, sig. 750b. The passage prints “Gilbert”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -11581,6 +11831,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book I, Part I, Chapters IX–XII."
+        }
+      ]
+    },
+    {
+      "id": "hostilius",
+      "forms": [
+        {
+          "form": "Hostilins",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 764b–765a. The passage prints “Hostilins”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -14224,6 +14489,16 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapter I."
+        },
+        {
+          "form": "Iulius Coesar",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XII, sig. 779a. The passage prints “Iulius Coesar”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -14674,6 +14949,31 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book V, Part I, Chapters IIII and V."
+        }
+      ]
+    },
+    {
+      "id": "l-anicius",
+      "forms": [
+        {
+          "form": "Anicius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 768b. The passage prints “Anicius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "ANICIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XII, sig. 777b. The passage prints “ANICIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -15396,6 +15696,21 @@
       ]
     },
     {
+      "id": "licinius-the-consul",
+      "forms": [
+        {
+          "form": "LICINIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VI, sig. 760a. The passage prints “LICINIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "linus",
       "forms": [
         {
@@ -15665,6 +15980,31 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book III, Part I, Chapters I–VI."
+        }
+      ]
+    },
+    {
+      "id": "lycurgus",
+      "forms": [
+        {
+          "form": "Lyeurgus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. I, sig. 747b–748a. The passage prints “Lyeurgus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Lysurgus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. I, sig. 747b–748a. The passage prints “Lysurgus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -16780,6 +17120,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book II, Part I, Chapters XIV–XVII."
+        }
+      ]
+    },
+    {
+      "id": "menelaus-the-priest",
+      "forms": [
+        {
+          "form": "MENELAVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 775b. The passage prints “MENELAVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -18211,6 +18566,21 @@
       ]
     },
     {
+      "id": "nero",
+      "forms": [
+        {
+          "form": "Emperour Nero",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 775b–776a. The passage prints “Emperour Nero”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "nesroch",
       "forms": [
         {
@@ -19349,6 +19719,71 @@
       ]
     },
     {
+      "id": "paulus-aemylius",
+      "forms": [
+        {
+          "form": "L. Aemylius Paulus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 768a. The passage prints “L. Aemylius Paulus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "PAVLVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 768b. The passage prints “PAVLVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "AEMYLIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 768b. The passage prints “AEMYLIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Amylius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 770a–770b. The passage prints “Amylius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "L. Aemylius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 768a. The passage prints “L. Aemylius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "L. AEMYLIVS PAVLVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VIII, sig. 768b. The passage prints “L. AEMYLIVS PAVLVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "paulus-the-consul",
       "forms": [
         {
@@ -19617,6 +20052,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book III, Part I, Chapters VII–XII, and Book IV, Part I, through Chapter II, §. X."
+        }
+      ]
+    },
+    {
+      "id": "peregrine-berty",
+      "forms": [
+        {
+          "form": "L. Willoughby of Eresby",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. II, sig. 750b. The passage prints “L. Willoughby of Eresby”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -20454,6 +20904,21 @@
       ]
     },
     {
+      "id": "polybius",
+      "forms": [
+        {
+          "form": "POLYBIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 764b. The passage prints “POLYBIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "polybus",
       "forms": [
         {
@@ -21009,6 +21474,46 @@
       ]
     },
     {
+      "id": "ptolemie-philometor",
+      "forms": [
+        {
+          "form": "Philometor",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774b. The passage prints “Philometor”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
+      "id": "ptolemie-physcon",
+      "forms": [
+        {
+          "form": "Physcon",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774b. The passage prints “Physcon”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Ptolemie Phiscon",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774b. The passage prints “Ptolemie Phiscon”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "ptolemie-restored-by-gabinius",
       "forms": [
         {
@@ -21334,6 +21839,51 @@
       ]
     },
     {
+      "id": "q-martius",
+      "forms": [
+        {
+          "form": "MARTIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. III, sig. 751a–751b. The passage prints “MARTIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Q. MARTIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 764b. The passage prints “Q. MARTIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Quintus Martius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. VII, sig. 764b–765a. The passage prints “Quintus Martius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "QVINTVS MARTIVS",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. III, sig. 751a–751b. The passage prints “QVINTVS MARTIVS”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "quintus",
       "forms": [
         {
@@ -21592,6 +22142,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book II, Part I, Chapters XI–XIII."
+        }
+      ]
+    },
+    {
+      "id": "rammius",
+      "forms": [
+        {
+          "form": "Rummius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. V, sig. 759a–759b. The passage prints “Rummius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -23139,6 +23704,21 @@
       ]
     },
     {
+      "id": "seleucus-son-of-antiochus",
+      "forms": [
+        {
+          "form": "Seleucus Philopator",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774a–774b. The passage prints “Seleucus Philopator”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
       "id": "semiramis",
       "forms": [
         {
@@ -24034,6 +24614,41 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book II, Part I, Chapters XI–XIII."
+        },
+        {
+          "form": "Simon Macchabeus",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774a–774b. The passage prints “Simon Macchabeus”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
+      "id": "simon-of-benjamin",
+      "forms": [
+        {
+          "form": "Simon",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774a–774b. The passage prints “Simon”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
+        },
+        {
+          "form": "Traitour Simon",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774b. The passage prints “Traitour Simon”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -24758,6 +25373,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book II, Part I, Chapter VI."
+        }
+      ]
+    },
+    {
+      "id": "sulpitius-the-historian",
+      "forms": [
+        {
+          "form": "Sulpitius",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. XI, sig. 774a–774b. The passage prints “Sulpitius”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },
@@ -27119,6 +27749,21 @@
           "link": "https://texts.earlyprint.org/works/A10357.xml",
           "source_text_id": "raleigh-history-of-the-world-1617",
           "note": "Spelling only. Read in Book II, Part I, Chapter IV."
+        }
+      ]
+    },
+    {
+      "id": "valentinian-the-emperour",
+      "forms": [
+        {
+          "form": "Valentinian",
+          "script": "latin",
+          "role": "alternate",
+          "witness": "history",
+          "citation": "Raleigh, The History of the World (1617, EEBO-TCP A10357), Book V, Part I, Chapter VI, §. II, sig. 749b–750b. The passage prints “Valentinian”.",
+          "link": "https://texts.earlyprint.org/works/A10357.xml",
+          "source_text_id": "raleigh-history-of-the-world-1617",
+          "note": "Spelling only. Read in Book V, Part I, Chapter VI."
         }
       ]
     },

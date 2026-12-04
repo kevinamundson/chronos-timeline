@@ -680,6 +680,37 @@ The five passages without a link are: p05145, p05148, p05206, p05208, p05232.
 
 The open questions for these chapters are N126–N129.
 
+# Pass 26
+
+Range covered: Book V, Part I, Chapter VI, sig. 746a, through §. XII, sig. 780a. The printed Chapter VI heading is "CHAP. VI. The second Macedonian Warre." One hundred twenty-three passages, p05264–p05386: 1 (chapter heading), 9, 10, 4, 9, 8, 12, 11, 11, 2, 5, 23, and 18. The last passage of Chapter VI is p05386, §. XII, sig. 780a. Book V, Part I is now covered through Chapter VI, its last chapter. After the chapter the 1617 XML has the trailer FINIS, then the back matter "¶ To the Reader." at sig. 780b (the chronological tables), then the tables, and the colophon at sig. 810b. No yeere of the World is printed. No new `year_am` was written. `year_bc_ad` stays null.
+
+Hand table: `scripts/raleigh/b5-ch6-attach.mjs`, PASS26, PASS26_NEW, PASS26_EVENTS. `B5_CHAPTERS` is `['1','2','3','4','5','6']`. `BOOK5_THROUGH` is 6 in `scripts/raleigh/xml-text.mjs` (the stored account file now matches `FULL_THROUGH.book5Through` 6). `covered.mjs` treats `--book5=6` as this pass (`pass26 = book5Through >= 6`). `pass25` is `book5Through >= 4 && !pass26`. `--book5=5` still uses the Chapters IIII and V note and does not treat Chapter VI as pass 25. The spelling note on the new forms is "Spelling only. Read in Book V, Part I, Chapter VI."
+
+Counts:
+
+- Dated statements written: 0
+- People created: 127, all first named in this range, all display-only
+- Places created: 0
+- Events created: 0
+- Existing person and event files rewritten: 0
+- Name forms added: 50. The note on each of these forms is "Spelling only. Read in Book V, Part I, Chapter VI." No earlier form was rewritten. A surface already held by another record was not stored.
+- Accounts: 5,386 passages on 3,247 records. The first 5,263 passages are unchanged, no earlier link was dropped, and no earlier record was renamed.
+
+Cumulative totals through pass 26:
+
+- Dated statements: 167
+- People created: 2,723
+- Name forms: 1,711
+- Accounts: 5,386 passages on 3,247 records
+
+Events attached (existing records only): none. No sentence prints Punick or Punicke. No new event was created.
+
+Surfaces are the printed 1617 forms. 111 of the 123 passages carry at least one link.
+
+The twelve passages without a link are: p05264, p05272, p05279, p05281, p05282, p05309, p05338, p05380, p05382, p05383, p05385, p05386.
+
+The open questions for this chapter are N130–N133.
+
 ## RESUME POINT
 
-Book V, Part I, Chapter VI. The printed heading is "CHAP. VI. The second Macedonian Warre." Pass 25 stopped at the close of Book V, Part I, Chapter V, §. IX. The last stored passage is p05263, Book V, Part I, Chapter V, §. IX, sig. 745b–746a. The next passage is p05264, sig. 746a. Do not start again inside Book V Chapter V. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21), `scripts/raleigh/b5-ch1-attach.mjs` (pass 22), `scripts/raleigh/b5-ch2-attach.mjs` (pass 23), `scripts/raleigh/b5-ch3-attach.mjs` (pass 24), and `scripts/raleigh/b5-ch4-5-attach.mjs` (pass 25). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 5. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1', '2', '3', '4', and '5'. Book V still names many people who share letters with records already stored.
+Book V, Part I is complete through Chapter VI, its last chapter. The printed heading of that chapter is "CHAP. VI. The second Macedonian Warre." Pass 26 stopped at the close of Book V, Part I, Chapter VI, §. XII. The last stored passage is p05386, Book V, Part I, Chapter VI, §. XII, sig. 780a. After the chapter the 1617 XML has the trailer FINIS, then the back matter "¶ To the Reader." at sig. 780b (the chronological tables), then the tables, and the colophon at sig. 810b. The chronological table was already imported. Do not start again inside Book V Chapter VI. The hand tables are `scripts/raleigh/b3-ch7-attach.mjs` (passes 20–21), `scripts/raleigh/b5-ch1-attach.mjs` (pass 22), `scripts/raleigh/b5-ch2-attach.mjs` (pass 23), `scripts/raleigh/b5-ch3-attach.mjs` (pass 24), `scripts/raleigh/b5-ch4-5-attach.mjs` (pass 25), and `scripts/raleigh/b5-ch6-attach.mjs` (pass 26). `BOOK4_THROUGH` is 7. `BOOK4_SECTION_THROUGH` is `'5'`. `BOOK5_THROUGH` is 6. Book IV chapters in `B4_CHAPTERS` are '1'–'7'. Book V chapters in `B5_CHAPTERS` are '1', '2', '3', '4', '5', and '6'.
