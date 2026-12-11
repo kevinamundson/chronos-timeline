@@ -345,8 +345,8 @@
     if (r.width < 1 || r.height < 1) return false;
     const iw = Math.min(r.right, sr.right) - Math.max(r.left, sr.left);
     const ih = Math.min(r.bottom, sr.bottom) - Math.max(r.top, sr.top);
-    if (iw <= 0 || ih <= 0) return false;
-    return (iw * ih) / (r.width * r.height) > 0.94;
+    // Keep a tag drawn while any part of it is still on the page.
+    return iw > 0 && ih > 0;
   }
 
   function fadeEdges() {
