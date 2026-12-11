@@ -18,6 +18,7 @@ import { protectHtml } from './email-protect.mjs';
 import { doreUrls, doreThumbPublicPath, DISPLAY_W, SMALL_W, THUMB_W } from '../scripts/dore/urls.mjs';
 import { createNameLinker, unitsForRecord } from '../scripts/names/link.mjs';
 import { mdParse, splitBlocksH2 } from '../scripts/md.mjs';
+import { dosWindowModel } from '../scripts/dynasty-of-slaves/window-timeline.mjs';
 
 assertRaleighDerived();
 assertJulianSplit();
@@ -84,6 +85,7 @@ const convIds = new Set(convGroup?.chronologies || []);
 const isConv = (e) => convIds.has(e?.source);
 const notConv = (list) => (list || []).filter((e) => !isConv(e));
 const DOS_TIMELINE = '/chronologies/dynasty-of-slaves/';
+const DOS_WINDOW = '/chronologies/dynasty-of-slaves/timeline/';
 let dosPageCounts = null;
 const sourceById = Object.fromEntries(sources.map((s) => [s.id, s]));
 // A source superseded for links (e.g. KJV/Gutenberg → BLB on BibleHub) is shown as its replacement wherever it is linked.
@@ -2185,6 +2187,7 @@ ${kls.length ? `<p class="small">King lists: ${kls.map((l) => `<a href="/king-li
 <p>The people, events, and dynasties named in BLK SHP Scott, <i>${esc(src?.title || 'Dynasty of Slaves')}</i> (BLK SHP Publishing, 2026), in the order of the years he prints. BLK SHP Scott is the pen name of Scott Magdalein. ${src?.url ? ext(src.url, 'Public listing') : ''}</p>
 <p class="small">This page shows his order only. Each record keeps its place on the main timeline. Where his year differs from the site's sort year, both are shown. Citations are chapter and section; the edition has no page numbers. <a href="/chronologies/#${DOS}">About this chronology</a></p>
 <p class="small muted">${counts.datedEvents} events and ${counts.datedPeople} people with a year he prints (${counts.items} dated entries), ${counts.undated} named with no year printed, ${counts.dynasties} dynasties.</p>
+<p class="small"><a href="${DOS_WINDOW}">Full-window timeline of the dates he prints</a></p>
 <nav aria-label="On this page"><ul class="chip-list"><li><a href="#dos-timeline">Timeline</a></li><li><a href="#dos-dynasties">Dynasties</a></li><li><a href="#dos-undated">Named, no year printed</a></li></ul></nav>
 </section>
 <section class="card" id="dos-timeline" aria-labelledby="dos-timeline-h"><h2 id="dos-timeline-h">His years, earliest first</h2>
@@ -2198,6 +2201,76 @@ ${dynHtml}${dynPhraseHtml}</section>
 <ul class="dos-undated">${undatedHtml}</ul></section>
 </article>`;
   out('chronologies/dynasty-of-slaves/index.html', page({ title: 'Dynasty of Slaves', desc: "BLK SHP Scott's Dynasty of Slaves (2026): people, events, and dynasties in the order of his printed years. Conventional dating, display only.", body, path: DOS_PAGE, type: 'Chronology' }));
+}
+
+// Full-window Dynasty of Slaves timeline. His printed dates only. No site header.
+// Display only: it reads rows and the records, and writes nothing.
+{
+  const model = dosWindowModel();
+  const dosRef = (target) => {
+    const id = String(target).replace(/:(birth|reign|death|translated|lifespan)$/, '');
+    const r = byId[id];
+    if (!r) throw new Error(`Dynasty of Slaves window: no record ${id}`);
+    return { id, name: displaySpelling(r.title), type: r.type === 'event' ? 'event' : 'person', href: urlOf(r) };
+  };
+  const marks = model.marks.map((m) => ({ ...dosRef(m.target), kind: m.kind, year: m.year, start: m.start, end: m.end, phrases: m.phrases, cites: m.cites, reported: !!m.reported, note: m.note || '' }));
+  const off = model.off.map((o) => ({ who: o.targets.map(dosRef), phrases: o.phrases, cites: o.cites, why: o.why }));
+  const kindWord = (t) => (t === 'event' ? 'event' : 'person');
+  const axisItems = marks.map((m) => `<li><a href="${esc(m.href)}">${esc(m.name)}</a> <span class="ph">${kindWord(m.type)}</span> <span class="ph">${esc(m.phrases.join(' · '))}</span>${m.kind === 'century' ? ' <span class="ph">century</span>' : ''}${m.reported ? ' <span class="ph">reported, not his date</span>' : ''}<span class="cite">${esc(m.cites.join('; '))}</span>${m.note ? `<span class="why">${esc(m.note)}</span>` : ''}</li>`).join('');
+  const offItems = off.map((o) => `<li>${o.who.map((w) => `<a href="${esc(w.href)}">${esc(w.name)}</a> <span class="ph">${kindWord(w.type)}</span>`).join('; ')} <span class="ph">${esc(o.phrases.join(' · '))}</span><span class="cite">${esc(o.cites.join('; '))}</span><span class="why">${esc(o.why)}</span></li>`).join('');
+  const payload = { marks, off };
+  const body = `<a class="skip" href="#stage">Skip to the timeline</a>
+<header class="topbar">
+  <a class="back" href="${DOS_TIMELINE}">Back to site</a>
+  <div class="title">
+    <h1>Dynasty of Slaves</h1>
+    <p class="sub">Dates as printed by BLK SHP Scott</p>
+    <p class="readout" id="readout" aria-live="polite"></p>
+  </div>
+  <div class="zooms" role="group" aria-label="Zoom">
+    <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+    <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+    <button type="button" id="zoom-fit" aria-label="Fit all dates">Fit</button>
+  </div>
+</header>
+<p class="visually-hidden">The dates are the years, ranges, and centuries printed in the book. Scroll or drag to move along the axis. Pinch, or use the zoom buttons, to zoom. Arrow keys pan when focus is not on a link. A dashed mark is a date he reports and does not adopt.</p>
+<div class="stage" id="stage" tabindex="0" aria-label="Timeline of dates printed in Dynasty of Slaves">
+  <div class="world" id="world">
+    <svg id="svg" aria-hidden="true"></svg>
+    <div class="tags" id="tags"></div>
+  </div>
+</div>
+<div class="dock">
+  <details id="off-panel">
+    <summary>Dates printed without a BC year</summary>
+    <ul>${offItems}</ul>
+  </details>
+  <p class="legend"><i class="person" aria-hidden="true"></i>person <i class="event" aria-hidden="true"></i>event <i class="reported" aria-hidden="true"></i>reported, not his date</p>
+  <details id="list-panel">
+    <summary>Dates on the axis, earliest first</summary>
+    <ol>${axisItems}</ol>
+  </details>
+</div>
+${jsonScript('dos-data', payload)}
+<noscript><p>The movable timeline needs JavaScript. The date lists above are the same dates.</p></noscript>`;
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dynasty of Slaves · Ancient History Timeline</title>
+<meta name="description" content="Every date printed in BLK SHP Scott, Dynasty of Slaves (2026), on one movable timeline. Conventional dating, display only.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14120f">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/dos-window.css">
+</head>
+<body data-pagefind-ignore>
+${body}
+<script src="/assets/dos-window.js" defer></script>
+</body>
+</html>`;
+  out('chronologies/dynasty-of-slaves/timeline/index.html', html);
 }
 
 // Gallery
