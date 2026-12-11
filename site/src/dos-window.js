@@ -27,6 +27,8 @@
   let drag = null;
   const pointers = new Map();
   let pinch = null;
+  let textScale = 1;
+  const TEXT_STEPS = [0.8, 0.9, 1, 1.15, 1.3, 1.5, 1.75, 2];
 
   function xOf(bc) {
     return leftPad + (maxBC - bc) * scale;
@@ -260,7 +262,7 @@
     svg.setAttribute('height', worldH);
     svg.replaceChildren();
     const axis = axisY;
-    svg.append(svgEl('line', { x1: 0, y1: axis, x2: worldW, y2: axis, stroke: '#d4af37', 'stroke-width': 1 }));
+    svg.append(svgEl('line', { x1: 0, y1: axis, x2: worldW, y2: axis, stroke: '#d4af37', 'stroke-width': 1 * textScale }));
     const target = 92;
     const steps = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
     const raw = target / scale;
@@ -268,9 +270,9 @@
     const first = Math.ceil(minBC / step) * step;
     for (let bc = first; bc <= maxBC; bc += step) {
       const x = xOf(bc);
-      svg.append(svgEl('line', { x1: x, y1: axis - 5, x2: x, y2: axis + 5, stroke: '#c9a24a', 'stroke-width': 1 }));
+      svg.append(svgEl('line', { x1: x, y1: axis - 5 * textScale, x2: x, y2: axis + 5 * textScale, stroke: '#c9a24a', 'stroke-width': 1 * textScale }));
       const label = svgEl('text', {
-        x, y: axis + 16, fill: '#c9a24a', 'font-size': 10, 'font-family': 'Palatino, Georgia, serif',
+        x, y: axis + 8 + 8 * textScale, fill: '#c9a24a', 'font-size': 10 * textScale, 'font-family': 'Palatino, Georgia, serif',
         'font-weight': 400, 'text-anchor': 'middle', 'letter-spacing': '0.08em',
       });
       label.textContent = fmt(bc);
@@ -281,7 +283,7 @@
           for (let k = 1; k < 5; k++) {
             const mx = xOf(bc - k * minor);
             if (mx < leftPad || mx > worldW - rightPad + 40) continue;
-            svg.append(svgEl('line', { x1: mx, y1: axis - 3, x2: mx, y2: axis + 3, stroke: 'rgba(201,162,74,0.4)', 'stroke-width': 1 }));
+            svg.append(svgEl('line', { x1: mx, y1: axis - 3 * textScale, x2: mx, y2: axis + 3 * textScale, stroke: 'rgba(201,162,74,0.4)', 'stroke-width': 1 * textScale }));
           }
         }
       }
@@ -293,8 +295,8 @@
       svg.append(svgEl('line', {
         x1, y1: y, x2, y2: y,
         stroke: bar.reported ? 'rgba(196,180,138,0.75)' : '#d4af37',
-        'stroke-width': bar.kind === 'century' ? 1.25 : 2.25,
-        'stroke-dasharray': bar.kind === 'century' || bar.reported ? '2 4' : 'none',
+        'stroke-width': (bar.kind === 'century' ? 1.25 : 2.25) * textScale,
+        'stroke-dasharray': bar.kind === 'century' || bar.reported ? (2 * textScale) + ' ' + (4 * textScale) : 'none',
         'stroke-linecap': 'round',
       }));
     }
@@ -303,18 +305,18 @@
       const leader = svgEl('line', {
         x1: p.x, y1: y0, x2: p.x, y2: p.y + shift,
         stroke: p.m.reported ? 'rgba(196,180,138,0.55)' : 'rgba(212,175,55,0.55)',
-        'stroke-width': 1,
-        'stroke-dasharray': p.m.reported ? '1 3' : 'none',
+        'stroke-width': 1 * textScale,
+        'stroke-dasharray': p.m.reported ? (1 * textScale) + ' ' + (3 * textScale) : 'none',
       });
       p.leader = leader;
       svg.append(leader);
       if (p.m.kind === 'point') {
         svg.append(svgEl('circle', {
-          cx: p.x, cy: axis, r: p.m.reported ? 2.2 : 2.6,
+          cx: p.x, cy: axis, r: (p.m.reported ? 2.2 : 2.6) * textScale,
           fill: 'none',
           stroke: p.m.reported ? '#c4b48a' : '#e4d7b0',
-          'stroke-width': 1,
-          'stroke-dasharray': p.m.reported ? '1 2' : 'none',
+          'stroke-width': 1 * textScale,
+          'stroke-dasharray': p.m.reported ? (1 * textScale) + ' ' + (2 * textScale) : 'none',
         }));
       }
     }
@@ -522,14 +524,51 @@
   document.getElementById('zoom-out').addEventListener('click', () => zoomTo(scale / 1.25, stage.clientWidth / 2));
   document.getElementById('zoom-fit').addEventListener('click', fitAll);
 
+  const sizeDown = document.getElementById('size-down');
+  const sizeUp = document.getElementById('size-up');
+  function applyTextScale(next) {
+    const idx = TEXT_STEPS.indexOf(textScale);
+    const target = TEXT_STEPS[Math.min(TEXT_STEPS.length - 1, Math.max(0, idx + next))];
+    if (target === textScale) return;
+    const leftBC = bcOf(camX);
+    const axisScreen = axisY - camY;
+    const oldMin = minScale;
+    const atMin = Math.abs(scale - minScale) < 0.001;
+    textScale = target;
+    document.documentElement.style.setProperty('--ts', String(textScale));
+    sizeDown.disabled = TEXT_STEPS.indexOf(textScale) === 0;
+    sizeUp.disabled = TEXT_STEPS.indexOf(textScale) === TEXT_STEPS.length - 1;
+    fitChrome();
+    const keep = scale;
+    measure();
+    comfortable();
+    if (!atMin && keep > minScale) {
+      scale = keep;
+    } else if (!atMin && keep <= minScale) {
+      scale = minScale;
+    }
+    layout();
+    camX = xOf(leftBC);
+    camY = axisY - axisScreen;
+    applyCam();
+  }
+  function fitChrome() {
+    const bar = document.querySelector('.topbar').getBoundingClientRect();
+    const dock = document.querySelector('.dock').getBoundingClientRect();
+    stage.style.top = Math.ceil(bar.bottom + 6) + 'px';
+    stage.style.bottom = Math.ceil(window.innerHeight - dock.top + 6) + 'px';
+  }
+  sizeDown.addEventListener('click', () => applyTextScale(-1));
+  sizeUp.addEventListener('click', () => applyTextScale(1));
+
   let resizeTimer = 0;
   window.addEventListener('resize', () => {
     clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(comfortable, 80);
+    resizeTimer = setTimeout(() => { fitChrome(); comfortable(); }, 80);
   });
 
   buildTags();
-  const start = () => { measure(); comfortable(); };
+  const start = () => { fitChrome(); measure(); comfortable(); };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
   else start();
 })();

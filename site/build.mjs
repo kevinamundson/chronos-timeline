@@ -2227,10 +2227,17 @@ ${dynHtml}${dynPhraseHtml}</section>
     <p class="sub">Dates as printed by BLK SHP Scott</p>
     <p class="readout" id="readout" aria-live="polite"></p>
   </div>
-  <div class="zooms" role="group" aria-label="Zoom">
-    <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-    <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-    <button type="button" id="zoom-fit" aria-label="Fit all dates">Fit</button>
+  <div class="controls">
+    <div class="sizes" role="group" aria-label="Text and line size">
+      <span class="size-label" aria-hidden="true">Size</span>
+      <button type="button" id="size-down" aria-label="Smaller text and thinner lines">−</button>
+      <button type="button" id="size-up" aria-label="Larger text and thicker lines">+</button>
+    </div>
+    <div class="zooms" role="group" aria-label="Zoom">
+      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+      <button type="button" id="zoom-fit" aria-label="Fit all dates">Fit</button>
+    </div>
   </div>
 </header>
 <p class="visually-hidden">The dates are the years, ranges, and centuries printed in the book. Scroll or drag to move along the axis. Pinch, or use the zoom buttons, to zoom. Arrow keys pan when focus is not on a link. A dashed mark is a date he reports and does not adopt.</p>
