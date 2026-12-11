@@ -2221,7 +2221,7 @@ ${dynHtml}${dynPhraseHtml}</section>
   const payload = { marks, off };
   const body = `<a class="skip" href="#stage">Skip to the timeline</a>
 <header class="topbar">
-  <a class="back" href="${DOS_TIMELINE}">Back to site</a>
+  <a class="back" href="${DOS_TIMELINE}"><span class="material-icons" aria-hidden="true">chevron_left</span><span>Back to site</span></a>
   <div class="title">
     <h1>Dynasty of Slaves</h1>
     <p class="sub">Dates as printed by BLK SHP Scott</p>
@@ -2230,13 +2230,13 @@ ${dynHtml}${dynPhraseHtml}</section>
   <div class="controls">
     <div class="sizes" role="group" aria-label="Text and line size">
       <span class="size-label" aria-hidden="true">Size</span>
-      <button type="button" id="size-down" aria-label="Smaller text and thinner lines">−</button>
-      <button type="button" id="size-up" aria-label="Larger text and thicker lines">+</button>
+      <button type="button" id="size-down" aria-label="Smaller text and thinner lines"><span class="material-icons" aria-hidden="true">text_decrease</span></button>
+      <button type="button" id="size-up" aria-label="Larger text and thicker lines"><span class="material-icons" aria-hidden="true">text_increase</span></button>
     </div>
     <div class="zooms" role="group" aria-label="Zoom">
-      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-      <button type="button" id="zoom-fit" aria-label="Fit all dates">Fit</button>
+      <button type="button" id="zoom-out" aria-label="Zoom out"><span class="material-icons" aria-hidden="true">zoom_out</span></button>
+      <button type="button" id="zoom-in" aria-label="Zoom in"><span class="material-icons" aria-hidden="true">zoom_in</span></button>
+      <button type="button" id="zoom-fit" aria-label="Fit all dates" title="Fit all dates"><span class="material-icons" aria-hidden="true">fit_screen</span></button>
     </div>
   </div>
 </header>
@@ -2270,6 +2270,9 @@ ${jsonScript('dos-data', payload)}
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#14120f">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons&display=block">
 <link rel="stylesheet" href="/assets/dos-window.css">
 </head>
 <body data-pagefind-ignore>
