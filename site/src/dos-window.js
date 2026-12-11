@@ -468,17 +468,37 @@
     applyCam();
   }, { passive: false });
 
+  // Panning, clicking, and zooming on the stage must never select text or start a native drag.
+  const DRAG_SLOP = 4; // px of travel before a press on a tag counts as a drag rather than a click
+  let press = null; // { id, x, y, link, moved }
+  let suppressClick = false;
+
   stage.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('a')) return;
-    stage.setPointerCapture(e.pointerId);
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    suppressClick = false;
+    // For a mouse, this stops the browser from starting a text selection. Touch presses are left
+    // alone, because WebKit drops the tap's click when a touch pointerdown is cancelled; CSS
+    // user-select and touch-callout keep touch from selecting. Focus is kept for keyboard users:
+    // a pressed tag keeps focus, and a press on the stage itself focuses the stage.
+    if (e.pointerType === 'mouse' && e.cancelable) e.preventDefault();
+    const link = e.target.closest('a');
+    if (link) {
+      if (document.activeElement !== link) link.focus({ preventScroll: true });
+    } else if (document.activeElement !== stage) {
+      stage.focus({ preventScroll: true });
+    }
+    if (!link) stage.setPointerCapture(e.pointerId);
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     stage.classList.add('is-drag');
     if (pointers.size === 2) {
       drag = null;
+      if (press) press.moved = true;
       const pts = [...pointers.values()];
       pinch = { dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1, scale, mid: (pts[0].x + pts[1].x) / 2 };
     } else {
-      drag = { x: e.clientX, y: e.clientY, camX, camY };
+      press = { id: e.pointerId, x: e.clientX, y: e.clientY, link, moved: false };
+      // A press on a tag pans only once it moves past DRAG_SLOP, so a plain click still opens the tag.
+      drag = link ? null : { x: e.clientX, y: e.clientY, camX, camY };
     }
   });
   stage.addEventListener('pointermove', (e) => {
@@ -492,6 +512,12 @@
       zoomTo(pinch.scale * (dist / pinch.dist), mid);
       return;
     }
+    if (press && press.link && !press.moved && press.id === e.pointerId) {
+      if (Math.hypot(e.clientX - press.x, e.clientY - press.y) <= DRAG_SLOP) return;
+      press.moved = true;
+      drag = { x: press.x, y: press.y, camX, camY };
+      try { press.link.setPointerCapture(e.pointerId); } catch { /* pointer already gone */ }
+    }
     if (!drag) return;
     camX = drag.camX - (e.clientX - drag.x);
     camY = drag.camY - (e.clientY - drag.y);
@@ -501,12 +527,29 @@
     pointers.delete(e.pointerId);
     if (pointers.size < 2) pinch = null;
     if (pointers.size === 0) {
+      if (press && press.link && press.moved && e.type === 'pointerup') suppressClick = true;
+      press = null;
       drag = null;
       stage.classList.remove('is-drag');
     }
   }
   stage.addEventListener('pointerup', endPointer);
   stage.addEventListener('pointercancel', endPointer);
+  // A drag that began on a tag must not open the tag when the button is released.
+  stage.addEventListener('click', (e) => {
+    if (!suppressClick) return;
+    suppressClick = false;
+    if (e.detail === 0) return; // keyboard activation (Enter) is never suppressed
+    e.preventDefault();
+    e.stopPropagation();
+  }, true);
+  stage.addEventListener('dragstart', (e) => e.preventDefault());
+  stage.addEventListener('selectstart', (e) => e.preventDefault());
+  stage.addEventListener('dblclick', (e) => {
+    if (e.cancelable) e.preventDefault();
+    const sel = window.getSelection();
+    if (sel && sel.rangeCount && stage.contains(sel.anchorNode)) sel.removeAllRanges();
+  });
 
   window.addEventListener('keydown', (e) => {
     if (e.target.closest('a, button, summary, details, input, textarea')) return;

@@ -127,6 +127,13 @@ button, input, summary, h1, h2, a, b, strong { font-weight: 400; font-family: in
   cursor: grab;
 }
 .stage.is-drag { cursor: grabbing; }
+/* The timeline stage is for panning, not for selecting text. The header and dock stay selectable. */
+.stage, .stage * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.stage .dos-tag, .stage svg text { -webkit-user-drag: none; }
 .world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .world svg { position: absolute; left: 0; top: 0; overflow: visible; }
 .tags { position: absolute; left: 0; top: 0; }
