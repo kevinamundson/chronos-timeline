@@ -1936,7 +1936,7 @@ ${c.id === 'raleigh-history-of-the-world' ? '<p><a href="/chronologies/raleigh-c
 ${c.authors?.length ? `<p class="muted">${esc(c.authors.join(', '))}</p>` : ''}<p>${shown(c.description)}</p>
 ${c.year_conventions ? `<p class="small muted">${esc(c.year_conventions)}</p>` : ''}
 ${c.id === 'cfah' ? cfahPlatformListHtml('cfah-platforms') : (c.references?.length ? `<ul class="links">${uniqSrc(c.references).map((s) => `<li>${ext(s.url, esc(s.title))} <span class="tag">${esc(s.access)}</span>${readerLinkForSource(s.id)}</li>`).join('')}</ul>` : '')}
-${c.open_questions?.length ? `<ul class="flag-list">${c.open_questions.map((q) => `<li><span class="flag flag-oq">Open question</span> ${esc(q)}</li>`).join('')}</ul>` : ''}</section>`).join('')}
+${c.open_questions?.length ? `<ul class="flag-list">${c.open_questions.map((q) => `<li><span class="flag flag-oq">Open question</span> ${esc(q)}</li>`).join('')}</ul>` : ''}${c.id === 'cfah' ? `<div class="cfah-supplementary"><p class="cfah-supplementary-label">Supplementary Material:</p><p>${ext('https://assets.answersresearchjournal.org/doc/articles/arj/v16/cfah4data.xlsx', 'CFAH Data Spreadsheet with listed Anchor Points')}.</p></div>` : ''}</section>`).join('')}
 <section class="card" id="sources"><h2>All free sources</h2><ul class="links">${freeSourceItems}</ul></section>`;
   out('chronologies/index.html', page({ title: 'Chronologies', desc: 'Chronologies used and the CFAH-weighted sorting rule.', body, path: '/chronologies/', type: 'Chronology' }));
 }

@@ -149,6 +149,10 @@ table.chron td.superseded summary { cursor: pointer; }
 .cfah-platforms > .cfah-platform { margin-top: 14px; }
 .cfah-platforms > .cfah-platform > a { font-weight: 600; }
 .cfah-responses-label { margin: 10px 0 0; font-weight: 600; }
+.cfah-supplementary { margin-top: 16px; }
+.cfah-supplementary-label { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.cfah-supplementary p:last-child { margin: 0; }
+.cfah-supplementary a { overflow-wrap: anywhere; }
 .cfah-responses,
 .cfah-responses ol,
 .cfah-responses ul,
